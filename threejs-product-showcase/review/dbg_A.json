@@ -1,0 +1,1 @@
+[{"name": "dbg_A_slots.png", "state": {"cam": {"az": 40, "el": 38, "dist": 0.55, "target": [0.07, 0.42, -0.1], "focal": 85}, "ch": {"lidDeg": 95}}}, {"name": "dbg_A_lid_open.png", "state": {"cam": {"az": 18, "el": 40, "dist": 1.1, "target": [0, 0.33, -0.05], "focal": 60}, "ch": {"lidDeg": 95}}}]

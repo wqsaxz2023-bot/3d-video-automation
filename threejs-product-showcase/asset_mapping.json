@@ -1,0 +1,1705 @@
+{
+ "generated": "2026-11-13 06:12:01",
+ "note": "语义角色 → parts_map 里的真实零件 ID（GLB 节点 extras.source_group_id）。没有杜撰节点名；加载时引用缺失会直接 reject。",
+ "products": {
+  "A": {
+   "label": "0.7kg 顶开盖波轮机",
+   "units": "米（GLB）；parts_map 的证据数值为毫米",
+   "axes": "Y 上，正面 +Z，观者右 +X（产品坐标）",
+   "source_frame": "product = (-obj_z, obj_y+289.252, obj_x)/1000；GLB = product 绕 Y 180°",
+   "glb_to_product": "GLB 正面 −Z → 加载器 GLB_TO_PRODUCT_FRAME 绕 Y 180° 一次（不重复翻转）",
+   "glb": [
+    "assets/base/base0.glb",
+    "assets/base/base1.glb",
+    "assets/base/base2.glb"
+   ],
+   "detail": [],
+   "part_count": 92,
+   "bounds_m": {
+    "min": [
+     -0.15954799950122836,
+     -3.137867202320446e-07,
+     -0.15956873172667108
+    ],
+    "max": [
+     0.15954799950122836,
+     0.33871355697111977,
+     0.1595687174044332
+    ],
+    "size": [
+     0.3190959990024567,
+     0.33871387075784,
+     0.3191374491311043
+    ]
+   },
+   "display_parent_matrix": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    3.137867202320446e-07,
+    0,
+    1
+   ],
+   "display_note": "展示父组只做落地/抬升/居中；零件相对位置、铰链与桶轴不变",
+   "corrections_applied": [],
+   "doors": {
+    "lid": {
+     "parts": [
+      70,
+      71,
+      79,
+      75,
+      62,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      76,
+      78,
+      80,
+      82,
+      84,
+      85,
+      83,
+      86,
+      81
+     ],
+     "hinge": [
+      0.0,
+      0.3173,
+      -0.1156
+     ],
+     "axis": [
+      1,
+      0,
+      0
+     ],
+     "open_sign": -1,
+     "max_deg": 100,
+     "status": {
+      "axis_position": "geometry(销孔拟合)",
+      "angle": "photo(产品图开盖约 95–100°)+tools/hinge_sweep.py"
+     }
+    }
+   },
+   "drums": {
+    "basket": {
+     "parts": [
+      36,
+      34,
+      38,
+      35,
+      68,
+      69,
+      96
+     ],
+     "center": [
+      0,
+      0.196,
+      0
+     ],
+     "axis": [
+      0,
+      1,
+      0
+     ],
+     "status": "geometry"
+    }
+   },
+   "material_roles": {
+    "bodyGraphite": {
+     "ids": [
+      61
+     ],
+     "status": "photo+user(主图)",
+     "note": "石墨灰细腻金属漆"
+    },
+    "baseBlack": {
+     "ids": [
+      52,
+      28,
+      29,
+      30,
+      31,
+      39,
+      57,
+      58,
+      59
+     ],
+     "status": "photo",
+     "note": "黑色哑光底座与脚垫"
+    },
+    "trimGrey": {
+     "ids": [
+      60
+     ],
+     "status": "user(口沿颜色实拍)",
+     "note": "浅灰哑光塑料，不是镀铬/银色"
+    },
+    "lidGlass": {
+     "ids": [
+      70
+     ],
+     "status": "photo",
+     "note": "黑色钢化玻璃，面板图案代码绘制（UI 贴纸核对）"
+    },
+    "lidEdge": {
+     "ids": [
+      71
+     ],
+     "status": "photo",
+     "note": "黑色亮面盖沿（外壳 g71）"
+    },
+    "tubWhite": {
+     "ids": [
+      79,
+      77,
+      34,
+      84,
+      85,
+      83,
+      86
+     ],
+     "status": "photo",
+     "note": "开盖可见：上盖内衬 g79 白色（新版 OBJ 删除圆形内板后露出椭圆凸台与格栅，与实拍上盖内侧一致），桶口白色圈 + 内桶顶部带长方格孔的白色平衡圈 g34（用户内桶实拍）"
+    },
+    "steelDiamond": {
+     "ids": [
+      36
+     ],
+     "status": "photo+user(内桶实拍 2026-10-09)",
+     "note": "不锈钢内桶：侧壁菱形压纹（法线贴图，CAD 为光面多孔）；桶底/桶口水平面自动拆为抛光不锈钢"
+    },
+    "rubber": {
+     "ids": [
+      62,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93
+     ],
+     "status": "inferred",
+     "note": "盖沿缓冲垫"
+    },
+    "hingeDark": {
+     "ids": [
+      50,
+      87,
+      51,
+      94,
+      95,
+      76,
+      78
+     ],
+     "status": "inferred",
+     "note": "黑色塑料铰链/卡扣"
+    }
+   },
+   "hidden": {
+    "ids": [],
+    "reason": ""
+   },
+   "hide_unless_focus": [
+    82,
+    81
+   ],
+   "geometry_edits": null,
+   "functions_geometry": {
+    "drying": "上盖内：风机 g80（盖后半部）→ PTC 加热块 g82（带散热片，罩 g84/g85）→ 挡片 g83/g86 → g84 底部格栅出风口 → 向下吹入内桶 → 回到上盖（推定为循环风）",
+    "heatwash": "外桶底部右侧：加热器 g3（44×54×90mm，跑道形密封圈 g1），45℃ 加热洗 / 95℃ 除菌洗（产品图配置表）",
+    "rear": "背面接口（产品图）：排水口（x≈+41mm，排水软管 g32）、电源线（x≈0，g23/g24 线卡）、进水口（x≈−42mm，进水阀 g27）"
+   },
+   "groups": {
+    "body": [
+     61
+    ],
+    "base": [
+     52
+    ],
+    "trim_ring_spout": [
+     60
+    ],
+    "lid_glass": [
+     70
+    ],
+    "lid_frame": [
+     71
+    ],
+    "lid_inner_shell": [
+     79
+    ],
+    "lid_pcb": [
+     75
+    ],
+    "lid_bumpers": [
+     62,
+     88,
+     89,
+     90,
+     91,
+     92,
+     93
+    ],
+    "lid_pins": [
+     94,
+     95,
+     76,
+     78
+    ],
+    "dry_fan": [
+     80
+    ],
+    "dry_ptc": [
+     82
+    ],
+    "dry_ptc_housing": [
+     84,
+     85
+    ],
+    "dry_flaps": [
+     83,
+     86
+    ],
+    "dry_sensor": [
+     81
+    ],
+    "hinge": [
+     50,
+     87
+    ],
+    "front_catch": [
+     51
+    ],
+    "tub_top_rings": [
+     77
+    ],
+    "outer_tub": [
+     0
+    ],
+    "corner_blocks": [
+     6,
+     46,
+     47,
+     48
+    ],
+    "basket": [
+     36
+    ],
+    "basket_top_ring": [
+     34
+    ],
+    "basket_cap": [
+     38,
+     35
+    ],
+    "drive_coupling": [
+     68,
+     69,
+     96
+    ],
+    "motor_shaft": [
+     18
+    ],
+    "drive_flange": [
+     17
+    ],
+    "water_heater": [
+     3
+    ],
+    "water_heater_seal": [
+     1
+    ],
+    "suspension": [
+     7,
+     9,
+     11,
+     13,
+     15,
+     37,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45
+    ],
+    "feet": [
+     28,
+     29,
+     30,
+     31,
+     39,
+     57,
+     58,
+     59
+    ],
+    "screws_bosses": [
+     53,
+     54,
+     55,
+     56
+    ],
+    "inlet_elbow": [
+     16
+    ],
+    "inlet_valve": [
+     27
+    ],
+    "level_tube": [
+     26
+    ],
+    "hose_j": [
+     33
+    ],
+    "drain_bellows": [
+     21,
+     32
+    ],
+    "drain_valve_group": [
+     19,
+     20,
+     22,
+     63,
+     64,
+     65,
+     66
+    ],
+    "control_box": [
+     49
+    ],
+    "rear_cord": [
+     23,
+     24
+    ],
+    "sensor": [
+     25
+    ],
+    "misc": [
+     2,
+     4,
+     5,
+     67,
+     97,
+     98
+    ]
+   },
+   "adapter": {
+    "box": [
+     0.3190959990024567,
+     0.33871387075784,
+     0.3191374491311043
+    ],
+    "slotFix": {
+     "part": 79,
+     "darkened": 9648,
+     "total": 46796,
+     "debug": false
+    },
+    "hiddenUnlessFocus": [
+     82,
+     81
+    ],
+    "colorWhitelist": {
+     "default": "gray",
+     "alt": "white",
+     "parts": [
+      61
+     ],
+     "meshes": 4
+    },
+    "basketInnerR_mm": 93,
+    "heaterCenter_mm": [
+     69.5,
+     74.7,
+     -1
+    ],
+    "dryOutlet_mm": [
+     0,
+     287.9,
+     40.9
+    ]
+   },
+   "triangles": 735172
+  },
+  "B": {
+   "label": "0.9kg 前开单滚筒",
+   "units": "米（GLB）；parts_map 的证据数值为毫米",
+   "axes": "Y 上，正面 +Z，观者右 +X（产品坐标）",
+   "source_frame": "product = (obj_z, obj_x+171.713, obj_y)/1000；GLB = product 绕 Y 180°",
+   "glb_to_product": "GLB 正面 −Z → 加载器 GLB_TO_PRODUCT_FRAME 绕 Y 180° 一次（不重复翻转）",
+   "glb": [
+    "assets/base/base0.glb",
+    "assets/base/base1.glb",
+    "assets/base/base2.glb",
+    "assets/base/base3.glb"
+   ],
+   "detail": [],
+   "part_count": 60,
+   "bounds_m": {
+    "min": [
+     -0.14980608224868777,
+     -5.030813374203654e-07,
+     -0.09839966709062599
+    ],
+    "max": [
+     0.14980603754520416,
+     0.33151859816197216,
+     0.22460704412743743
+    ],
+    "size": [
+     0.2996121197938919,
+     0.3315191012433096,
+     0.3230067112180634
+    ]
+   },
+   "display_parent_matrix": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0.035000503081337425,
+    0,
+    1
+   ],
+   "display_note": "展示父组只做落地/抬升/居中；零件相对位置、铰链与桶轴不变",
+   "corrections_applied": [
+    "blue_light_relocated"
+   ],
+   "doors": {
+    "main": {
+     "parts": [
+      21,
+      18,
+      36,
+      22,
+      12,
+      54,
+      46,
+      34
+     ],
+     "hinge": [
+      -0.10777,
+      0.171713,
+      0.2045
+     ],
+     "axis": [
+      0,
+      1,
+      0
+     ],
+     "open_sign": -1,
+     "max_deg": 105,
+     "status": {
+      "side": "geometry(铰链支架 g33/g32 在观者左、锁舌 g46 在右)",
+      "axis_position": "geometry(销孔拟合)",
+      "angle": "inferred(沿用双筒约 100°)"
+     }
+    }
+   },
+   "drums": {
+    "main": {
+     "parts": [
+      26,
+      13,
+      4,
+      17,
+      51,
+      57,
+      14,
+      24,
+      25
+     ],
+     "center": [
+      0,
+      0.171713,
+      0
+     ],
+     "axis": [
+      0,
+      0,
+      1
+     ],
+     "status": "geometry"
+    }
+   },
+   "material_roles": {
+    "steelDiamond": {
+     "ids": [
+      26
+     ],
+     "status": "photo(双筒实拍)",
+     "note": "不锈钢侧壁；菱形压纹为法线贴图（CAD 为光面多孔圆柱）"
+    },
+    "steelPolished": {
+     "ids": [
+      13,
+      4,
+      17,
+      51,
+      57
+     ],
+     "status": "photo(双筒实拍)",
+     "note": "桶底/口沿/三叉支架/转轴：抛光不锈钢"
+    },
+    "lifter": {
+     "ids": [
+      14,
+      24,
+      25
+     ],
+     "status": "user",
+     "note": "硬约束：与机身同色（MTL 历史值 Material1 为蓝灰色，不采用；不得为红/银）"
+    },
+    "rubber": {
+     "ids": [
+      35,
+      42,
+      43,
+      44,
+      45
+     ],
+     "status": "photo+inferred",
+     "note": "门封黑色橡胶；4 个吸盘脚按黑色橡胶处理（推定）"
+    },
+    "body": {
+     "ids": [
+      0,
+      19,
+      5,
+      21,
+      37
+     ],
+     "status": "photo(双筒实拍)+inferred",
+     "note": "瓷白机身、前面板、开口外圈面框、门内侧壳体；后部上方出风格栅 g37 同机身色（推定）"
+    },
+    "blueLightModule": {
+     "ids": [
+      48
+     ],
+     "status": "user+inferred",
+     "note": "蓝光抑菌模块（外壳按白色塑料，出光时发蓝光）"
+    },
+    "doorGlass": {
+     "ids": [
+      18,
+      36
+     ],
+     "status": "photo(双筒实拍)",
+     "note": "黑色玻璃门面（显示界面另以代码绘制）"
+    },
+    "hingeClear": {
+     "ids": [
+      46
+     ],
+     "status": "user(双筒同款)",
+     "note": "透明塑料门锁舌，与面框右侧方口对应"
+    },
+    "hingeWhite": {
+     "ids": [
+      33,
+      32
+     ],
+     "status": "user(双筒同款)",
+     "note": "铰链支架/嵌件：白色不透明塑料"
+    },
+    "hingeMetal": {
+     "ids": [
+      34
+     ],
+     "status": "photo",
+     "note": "锁扣方形铁丝（按用户双筒要求隐藏）"
+    }
+   },
+   "hidden": {
+    "ids": [
+     34,
+     36
+    ],
+    "status": "user",
+    "reason": "①锁扣方形铁丝 g34：沿用用户在双筒中的要求“隐藏掉这个方形直角铁丝件”；②CAD 显示片 g36 带凸起文字（版式与显示贴设计稿不完全一致），会与代码绘制的界面重影 → 隐藏，门前盖 g18 本身为完整黑玻璃面（build/cmp_door36.jpg 对照）"
+   },
+   "hide_unless_focus": null,
+   "geometry_edits": [
+    {
+     "ids": [
+      21
+     ],
+     "tool": "tools/fill_door_hole.py",
+     "status": "user",
+     "what": "门内壳 g21 原蓝光孔（R4.75mm，门心上方 30mm）删除孔壁并两侧封平（用户 2026-10-09：已补上）；只作用于派生副本 build/edits/g21.obj，原始 OBJ 不变"
+    }
+   ],
+   "functions_geometry": {
+    "drying": "风机 g6（顶部后方）→ PTC 加热块 g30（推定，位于风机出口与弯头之间，罩 g27）→ 弯头风道 g28（内有隔板 g29）→ 法兰 g31 → 外桶顶部前方矩形进风口 → 门内侧 → 内桶 → 外桶后上方风道 → 后壳上方出风格栅 g37",
+    "heatwash": "外桶后壁下方矩形窗口装 PTC 加热器 g20（密封圈 g15），加热块伸入内桶后方",
+    "bluelight": "蓝光模块 g48 位于盛水筒（外桶）上方风机旁，出光点 [47.76, 268.1, -3.5] mm，出光方向 [-0.4439, -0.8961, -0.0]（指向滚筒轴）"
+   },
+   "groups": {
+    "cabinet": [
+     0
+    ],
+    "front_panel": [
+     19
+    ],
+    "bezel": [
+     5
+    ],
+    "bezel_ring_inner": [
+     11
+    ],
+    "drum_wall": [
+     26
+    ],
+    "drum_back": [
+     13
+    ],
+    "drum_rim": [
+     4
+    ],
+    "drum_spider": [
+     17
+    ],
+    "drum_shaft": [
+     51,
+     57
+    ],
+    "lifters": [
+     14,
+     24,
+     25
+    ],
+    "gasket": [
+     35
+    ],
+    "outer_tub": [
+     53
+    ],
+    "door_housing": [
+     21
+    ],
+    "door_front": [
+     18
+    ],
+    "door_display_disc": [
+     36
+    ],
+    "door_inner": [
+     22,
+     12,
+     54
+    ],
+    "latch_tongue": [
+     46
+    ],
+    "latch_wire": [
+     34
+    ],
+    "hinge_block": [
+     33
+    ],
+    "hinge_insert": [
+     32
+    ],
+    "fan": [
+     6
+    ],
+    "ptc_cover": [
+     27
+    ],
+    "ptc_block": [
+     30
+    ],
+    "ptc_elbow": [
+     28
+    ],
+    "ptc_plate": [
+     29
+    ],
+    "inlet_flange": [
+     31
+    ],
+    "outlet_grille": [
+     37
+    ],
+    "water_ptc": [
+     20
+    ],
+    "water_ptc_seal": [
+     15
+    ],
+    "feet": [
+     42,
+     43,
+     44,
+     45
+    ],
+    "control_box": [
+     3,
+     49
+    ],
+    "motor": [
+     7,
+     56,
+     58,
+     8
+    ],
+    "bearings": [
+     1,
+     2,
+     23
+    ],
+    "pump": [
+     10
+    ],
+    "valve": [
+     16
+    ],
+    "hoses": [
+     38,
+     39
+    ],
+    "blocks": [
+     40,
+     41,
+     50
+    ],
+    "bracket_bottom": [
+     9
+    ],
+    "misc": [
+     47,
+     52,
+     55,
+     59
+    ],
+    "blue_light": [
+     48
+    ]
+   },
+   "adapter": {
+    "box": [
+     0.2996121197938919,
+     0.3315191012433095,
+     0.3230067112180634
+    ],
+    "plinthHeight": 0.035,
+    "colorWhitelist": {
+     "default": "white",
+     "alt": "gray",
+     "parts": [
+      0,
+      19,
+      5,
+      37
+     ],
+     "meshes": 5
+    },
+    "drumInnerR_mm": 93,
+    "clothClip": "S05S06",
+    "clothFrames": 198,
+    "clothVerts": 4606
+   },
+   "triangles": 1013550
+  },
+  "C": {
+   "label": "双滚筒",
+   "units": "米（GLB）；parts_map 的证据数值为毫米",
+   "axes": "Y 上，正面 +Z，观者右 +X（产品坐标）",
+   "source_frame": "product = GLB 绕 Y 180° = (-obj_x, obj_z+501.553, obj_y)/1000；Y 上、正面 +Z、观者右 = +X",
+   "glb_to_product": "GLB 正面 −Z → 加载器 GLB_TO_PRODUCT_FRAME 绕 Y 180° 一次（不重复翻转）",
+   "glb": "assets/washer_base.glb",
+   "detail": [
+    "assets/detail/drum_upper.glb",
+    "assets/detail/drum_lower.glb",
+    "assets/detail/front_upper.glb",
+    "assets/detail/front_lower.glb",
+    "assets/detail/rear_shell_v.glb"
+   ],
+   "part_count": 240,
+   "bounds_m": {
+    "min": [
+     -0.159153625369072,
+     -3.0994415283203125e-06,
+     -0.09794804453849791
+    ],
+    "max": [
+     0.15914943814277646,
+     0.6791460514068604,
+     0.241260439157486
+    ],
+    "size": [
+     0.31830306351184845,
+     0.6791491508483887,
+     0.3392084836959839
+    ]
+   },
+   "display_parent_matrix": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    3.0994415283203125e-06,
+    0,
+    1
+   ],
+   "display_note": "展示父组只做落地/抬升/居中；零件相对位置、铰链与桶轴不变",
+   "corrections_applied": [
+    "tub_assembly_upper",
+    "door_fasteners_upper",
+    "hinge_block_upper",
+    "bezel_latch_slot_upper",
+    "bezel_discs_inward_upper",
+    "tub_assembly_lower",
+    "door_fasteners_lower",
+    "hinge_block_lower",
+    "bezel_latch_slot_lower",
+    "bezel_discs_inward_lower"
+   ],
+   "doors": {
+    "upper": {
+     "parts": [
+      21,
+      75,
+      52,
+      40,
+      57,
+      67,
+      82,
+      80
+     ],
+     "hinge": [
+      -0.108,
+      0.501553,
+      0.2136
+     ],
+     "axis": [
+      0,
+      1,
+      0
+     ],
+     "open_sign": -1,
+     "max_deg": 105,
+     "status": {
+      "side": "photo(观者左侧竖直铰链)",
+      "angle": "photo(约 100–110°)",
+      "axis_position": "geometry(销孔拟合) + user photo"
+     }
+    },
+    "lower": {
+     "parts": [
+      238,
+      239,
+      123,
+      107,
+      124,
+      133,
+      145,
+      141
+     ],
+     "hinge": [
+      -0.108,
+      0.177606,
+      0.2136
+     ],
+     "axis": [
+      0,
+      1,
+      0
+     ],
+     "open_sign": -1,
+     "max_deg": 105,
+     "status": {
+      "side": "photo(观者左侧竖直铰链)",
+      "angle": "photo(约 100–110°)",
+      "axis_position": "geometry(销孔拟合) + user photo"
+     }
+    }
+   },
+   "drums": {
+    "upper": {
+     "parts": [
+      201,
+      206,
+      168,
+      68,
+      160,
+      174,
+      150,
+      104,
+      185,
+      205,
+      42,
+      49,
+      216,
+      72,
+      106,
+      109,
+      127,
+      162,
+      175,
+      196,
+      198,
+      217
+     ],
+     "center": [
+      0,
+      0.501553,
+      0
+     ],
+     "axis": [
+      0,
+      0,
+      1
+     ],
+     "status": "geometry"
+    },
+    "lower": {
+     "parts": [
+      61,
+      170,
+      39,
+      97,
+      50,
+      169,
+      209,
+      90,
+      190,
+      71,
+      114,
+      210,
+      100,
+      155,
+      37,
+      125,
+      178,
+      59,
+      166
+     ],
+     "center": [
+      0,
+      0.177606,
+      0
+     ],
+     "axis": [
+      0,
+      0,
+      1
+     ],
+     "status": "geometry"
+    }
+   },
+   "material_roles": {
+    "steelDiamond": {
+     "ids": [
+      201,
+      61
+     ],
+     "status": "photo",
+     "note": "不锈钢侧壁；菱形压纹为法线贴图(CAD 为光面多孔圆柱)"
+    },
+    "steelPolished": {
+     "ids": [
+      206,
+      170,
+      168,
+      39,
+      68,
+      97
+     ],
+     "status": "photo",
+     "note": "桶底/口沿/三叉支架抛光不锈钢"
+    },
+    "screw": {
+     "ids": [
+      160,
+      174,
+      150,
+      42,
+      49,
+      216,
+      72,
+      106,
+      109,
+      127,
+      162,
+      175,
+      196,
+      198,
+      217,
+      90,
+      190,
+      71,
+      114,
+      210,
+      100,
+      155,
+      37,
+      125,
+      178,
+      59,
+      166,
+      126,
+      132,
+      139,
+      142,
+      149,
+      157,
+      164,
+      171,
+      180,
+      186,
+      193,
+      199,
+      207,
+      212,
+      214,
+      219,
+      40,
+      57,
+      67,
+      82,
+      107,
+      124,
+      133,
+      145,
+      32,
+      47,
+      66,
+      73,
+      92,
+      115,
+      131,
+      138,
+      143,
+      151,
+      158,
+      165,
+      172,
+      181,
+      187,
+      194,
+      200,
+      211
+     ],
+     "status": "inferred",
+     "note": null
+    },
+    "lifter": {
+     "ids": [
+      104,
+      185,
+      205,
+      50,
+      169,
+      209
+     ],
+     "status": "user+photo",
+     "note": "硬约束：与机身同色（MTL 历史值为纯红 Kd 1,0,0；旧 GLB 为灰金属，均不采用）"
+    },
+    "rubber": {
+     "ids": [
+      63,
+      130
+     ],
+     "status": "photo",
+     "note": null
+    },
+    "body": {
+     "ids": [
+      34,
+      96
+     ],
+     "status": "photo",
+     "note": "开口外圈白色面框"
+    },
+    "hingeClear": {
+     "ids": [
+      52,
+      123
+     ],
+     "status": "user",
+     "note": "透明塑料门锁舌（用户照片 2026-10-09）"
+    },
+    "hingeWhite": {
+     "ids": [
+      30,
+      237,
+      89,
+      148
+     ],
+     "status": "user",
+     "note": "铰链支架/嵌件：白色不透明塑料（用户铰链实拍 2026-10-09，忽略色差）"
+    },
+    "hingeMetal": {
+     "ids": [
+      80,
+      141
+     ],
+     "status": "photo",
+     "note": "锁扣铁丝（已按用户要求隐藏）"
+    },
+    "interior": {
+     "ids": [
+      38,
+      51,
+      101,
+      121
+     ],
+     "status": "user",
+     "note": null
+    }
+   },
+   "hidden": {
+    "ids": [
+     38,
+     51,
+     101,
+     121,
+     80,
+     141
+    ],
+    "status": "user",
+    "reason": "用户 2026-10-09：①面框上“这两个圆坑不需要”——凸台/凹坑由 tools/fill_bezel_pockets.py 在细节几何中封平，坑内圆片 38/51/101/121 隐藏；②“隐藏掉这个方形直角铁丝件”——锁扣方形铁丝 80/141 隐藏"
+   },
+   "hide_unless_focus": null,
+   "geometry_edits": [
+    {
+     "ids": [
+      34,
+      96
+     ],
+     "tool": "tools/fill_bezel_pockets.py",
+     "status": "user",
+     "what": "删除面框 4 处圆形凸台(每处 23,167 面)并按边界高度封平；仅作用于细节层副本，原始 OBJ 不变"
+    }
+   ],
+   "functions_geometry": null,
+   "groups": {
+    "drum_wall": {
+     "upper": [
+      201
+     ],
+     "lower": [
+      61
+     ]
+    },
+    "drum_back": {
+     "upper": [
+      206
+     ],
+     "lower": [
+      170
+     ]
+    },
+    "drum_rim": {
+     "upper": [
+      168
+     ],
+     "lower": [
+      39
+     ]
+    },
+    "drum_spider": {
+     "upper": [
+      68
+     ],
+     "lower": [
+      97
+     ]
+    },
+    "spider_screws": {
+     "upper": [
+      160,
+      174,
+      150
+     ],
+     "lower": []
+    },
+    "lifters": {
+     "upper": [
+      104,
+      185,
+      205
+     ],
+     "lower": [
+      50,
+      169,
+      209
+     ]
+    },
+    "lifter_clips": {
+     "upper": [
+      42,
+      49,
+      216,
+      72,
+      106,
+      109,
+      127,
+      162,
+      175,
+      196,
+      198,
+      217
+     ],
+     "lower": [
+      90,
+      190,
+      71,
+      114,
+      210,
+      100,
+      155,
+      37,
+      125,
+      178,
+      59,
+      166
+     ]
+    },
+    "gasket": {
+     "upper": [
+      63
+     ],
+     "lower": [
+      130
+     ]
+    },
+    "gasket_screws": {
+     "upper": [
+      126,
+      132,
+      139,
+      142,
+      149,
+      157,
+      164,
+      171
+     ],
+     "lower": [
+      180,
+      186,
+      193,
+      199,
+      207,
+      212,
+      214,
+      219
+     ]
+    },
+    "bezel": {
+     "upper": [
+      34
+     ],
+     "lower": [
+      96
+     ]
+    },
+    "bezel_screws": {
+     "upper": [
+      143,
+      151,
+      158,
+      165,
+      172
+     ],
+     "lower": [
+      181,
+      187,
+      194,
+      200,
+      211
+     ]
+    },
+    "bezel_discs": {
+     "upper": [
+      38,
+      51
+     ],
+     "lower": [
+      101,
+      121
+     ]
+    },
+    "door_core": {
+     "upper": [
+      21,
+      75,
+      52
+     ],
+     "lower": [
+      238,
+      239,
+      123
+     ]
+    },
+    "door_fasteners": {
+     "upper": [
+      40,
+      57,
+      67,
+      82
+     ],
+     "lower": [
+      107,
+      124,
+      133,
+      145
+     ]
+    },
+    "latch_wire": {
+     "upper": [
+      80
+     ],
+     "lower": [
+      141
+     ]
+    },
+    "hinge_block": {
+     "upper": [
+      30
+     ],
+     "lower": [
+      237
+     ]
+    },
+    "hinge_insert": {
+     "upper": [
+      89
+     ],
+     "lower": [
+      148
+     ]
+    },
+    "hinge_screws": {
+     "upper": [
+      32,
+      47,
+      66,
+      73
+     ],
+     "lower": [
+      92,
+      115,
+      131,
+      138
+     ]
+    }
+   },
+   "adapter": {
+    "box": [
+     0.31830306351184845,
+     0.6791491508483887,
+     0.3392084836959839
+    ],
+    "lift": 0,
+    "wallZ": -0.09894804453849791,
+    "colorWhitelist": {
+     "default": "white",
+     "alt": "gray",
+     "parts": [
+      0,
+      235,
+      34,
+      96
+     ],
+     "meshesVertical": 7,
+     "meshesHorizontal": 7
+    },
+    "horizontal": {
+     "parts": 240,
+     "corrections": [
+      "bezel_discs_inward_upper",
+      "bezel_discs_inward_lower",
+      "undo_door_core_upper",
+      "undo_door_core_lower",
+      "undo_rear_shell"
+     ],
+     "detail": [
+      {
+       "id": 0,
+       "primitives": 3,
+       "sizeErr_mm": 0.02
+      },
+      {
+       "id": 21,
+       "primitives": 3,
+       "sizeErr_mm": 0
+      },
+      {
+       "id": 30,
+       "primitives": 1,
+       "sizeErr_mm": 0.03
+      },
+      {
+       "id": 34,
+       "primitives": 1,
+       "sizeErr_mm": 0.01
+      },
+      {
+       "id": 52,
+       "primitives": 1,
+       "sizeErr_mm": 0
+      },
+      {
+       "id": 63,
+       "primitives": 1,
+       "sizeErr_mm": 0.29
+      },
+      {
+       "id": 89,
+       "primitives": 2,
+       "sizeErr_mm": 0.02
+      },
+      {
+       "id": 123,
+       "primitives": 1,
+       "sizeErr_mm": 0
+      },
+      {
+       "id": 130,
+       "primitives": 1,
+       "sizeErr_mm": 0.74
+      },
+      {
+       "id": 148,
+       "primitives": 2,
+       "sizeErr_mm": 0.01
+      },
+      {
+       "id": 237,
+       "primitives": 1,
+       "sizeErr_mm": 0.04
+      },
+      {
+       "id": 238,
+       "primitives": 3,
+       "sizeErr_mm": 0
+      },
+      {
+       "id": 96,
+       "primitives": 1,
+       "sizeErr_mm": 0.01
+      },
+      {
+       "id": 235,
+       "primitives": 4,
+       "sizeErr_mm": 0.02
+      }
+     ],
+     "box": [
+      0.6791491508483887,
+      0.31830306351184856,
+      0.3392084836959839
+     ],
+     "frame": {
+      "rotate_z_deg": -90,
+      "position": [
+       -0.339576,
+       0.159163,
+       0
+      ],
+      "note": "机身绕正面 Z 轴 −90°：CAD 顶(+Y)→观者右；机身 +X 侧着地；高约 318mm、宽约 679mm"
+     },
+     "hinge": {
+      "upper": [
+       0,
+       0.39355300000000004,
+       0.2136
+      ],
+      "lower": [
+       0,
+       0.06960600000000002,
+       0.2136
+      ]
+     },
+     "displayPosition": [
+      4.52401733397334e-06,
+      -1.3561857223537421e-05,
+      0
+     ],
+     "status": "inferred+photo"
+    }
+   },
+   "triangles": 2098869,
+   "horizontal_variant": {
+    "label": "横版（左右双筒）",
+    "detail": [
+     "assets/detail/drum_upper.glb",
+     "assets/detail/drum_lower.glb",
+     "assets/detail/front_upper.glb",
+     "assets/detail/front_lower.glb",
+     "assets/detail/rear_shell_h.glb"
+    ],
+    "storyboard": "config/storyboard_horizontal.json",
+    "status": "inferred+photo",
+    "evidence": "CAD 原始门系统为“铰链在门下、锁舌/方口在门上”，整机绕正面轴 −90°（CAD 顶→观者右）后即为左右双筒、铰链在左、锁舌与方口在右，与用户横放参考图（把手在右）一致。竖版的门盖 −90°、后壳 180° 校正在横版中撤销；铰链块/面框/紧固件的竖版校正不使用。待用户横版实拍视频核对。",
+    "exclude_corrections": [
+     "tub_assembly_upper",
+     "door_fasteners_upper",
+     "hinge_block_upper",
+     "bezel_latch_slot_upper",
+     "tub_assembly_lower",
+     "door_fasteners_lower",
+     "hinge_block_lower",
+     "bezel_latch_slot_lower"
+    ],
+    "corrections": [
+     {
+      "id": "undo_door_core_upper",
+      "type": "rotate_z",
+      "deg": 90,
+      "center": [
+       0,
+       0.501553,
+       0
+      ],
+      "ids": [
+       21,
+       75,
+       52
+      ],
+      "reason": "撤销 2026-10-06 为竖版做的门盖 −90°，回到 CAD 原始（横版）方向",
+      "status": "geometry"
+     },
+     {
+      "id": "undo_door_core_lower",
+      "type": "rotate_z",
+      "deg": 90,
+      "center": [
+       0,
+       0.177606,
+       0
+      ],
+      "ids": [
+       238,
+       239,
+       123
+      ],
+      "reason": "同上（下门）",
+      "status": "geometry"
+     },
+     {
+      "id": "undo_rear_shell",
+      "type": "rotate_z",
+      "deg": 180,
+      "center": [
+       0,
+       0.339576,
+       0
+      ],
+      "ids": [
+       235
+      ],
+      "reason": "撤销竖版后壳 180°，回到 CAD 原始方向（接口凹位随整机转到观者右端）",
+      "status": "inferred"
+     }
+    ],
+    "doors": {
+     "upper": {
+      "parts": [
+       21,
+       75,
+       52,
+       40,
+       57,
+       67,
+       82,
+       80
+      ],
+      "hinge": [
+       0,
+       0.39355300000000004,
+       0.2136
+      ],
+      "axis": [
+       1,
+       0,
+       0
+      ],
+      "open_sign": 1,
+      "max_deg": 105,
+      "status": "geometry",
+      "evidence": "同竖版销轴（CAD 原始方向：门心下 108mm）；整机 −90° 后为门左侧竖直轴"
+     },
+     "lower": {
+      "parts": [
+       238,
+       239,
+       123,
+       107,
+       124,
+       133,
+       145,
+       141
+      ],
+      "hinge": [
+       0,
+       0.06960600000000002,
+       0.2136
+      ],
+      "axis": [
+       1,
+       0,
+       0
+      ],
+      "open_sign": 1,
+      "max_deg": 105,
+      "status": "geometry",
+      "evidence": "同竖版销轴（CAD 原始方向：门心下 108mm）；整机 −90° 后为门左侧竖直轴"
+     }
+    },
+    "panel": {
+     "rotation_deg": 90
+    },
+    "frame": {
+     "rotate_z_deg": -90,
+     "position": [
+      -0.339576,
+      0.159163,
+      0
+     ],
+     "note": "机身绕正面 Z 轴 −90°：CAD 顶(+Y)→观者右；机身 +X 侧着地；高约 318mm、宽约 679mm"
+    },
+    "shadow_size": [
+     0.86,
+     0.5
+    ]
+   }
+  }
+ }
+}

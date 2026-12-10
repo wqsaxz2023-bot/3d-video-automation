@@ -1,0 +1,172 @@
+[
+ {
+  "name": "P01_开门产品预览",
+  "t": 9.5,
+  "opts": {
+   "captions": false,
+   "labels": false
+  }
+ },
+ {
+  "name": "P02_关门正面",
+  "t": 0.6,
+  "opts": {
+   "captions": false,
+   "yaw": 0,
+   "camera": {
+    "pos": [
+     0.0,
+     0.17,
+     1.3
+    ],
+    "target": [
+     0,
+     0.15,
+     0
+    ],
+    "fov": 27
+   }
+  }
+ },
+ {
+  "name": "P03_内桶不锈钢特写",
+  "t": 13.6,
+  "opts": {
+   "captions": false,
+   "labels": false
+  }
+ },
+ {
+  "name": "P04_零件角色核验",
+  "t": 9.5,
+  "opts": {
+   "captions": false,
+   "labels": false,
+   "review": "roles"
+  }
+ },
+ {
+  "name": "P05_铰链_白色支架与销轴",
+  "t": 9.5,
+  "opts": {
+   "captions": false,
+   "labels": false,
+   "camera": {
+    "pos": [
+     0.03,
+     0.2,
+     0.33
+    ],
+    "target": [
+     -0.1,
+     0.17,
+     0.135
+    ],
+    "fov": 30
+   }
+  }
+ },
+ {
+  "name": "P06_锁舌与面框方口",
+  "t": 9.5,
+  "opts": {
+   "captions": false,
+   "labels": false,
+   "yaw": 0,
+   "doors": [
+    0
+   ],
+   "ghost": 0.18,
+   "camera": {
+    "pos": [
+     0.25,
+     0.21,
+     0.3
+    ],
+    "target": [
+     0.095,
+     0.172,
+     0.13
+    ],
+    "fov": 30
+   }
+  }
+ },
+ {
+  "name": "P07_洗涤",
+  "t": 16.5,
+  "opts": {}
+ },
+ {
+  "name": "P08_门玻璃显示_运行中",
+  "t": 26.8,
+  "opts": {}
+ },
+ {
+  "name": "P09_加热洗_巴氏除菌_X光",
+  "t": 31.5,
+  "opts": {}
+ },
+ {
+  "name": "P10_烘干_热风路径_X光",
+  "t": 38.5,
+  "opts": {}
+ },
+ {
+  "name": "P11_后部上方出风口",
+  "t": 0.6,
+  "opts": {
+   "captions": false,
+   "yaw": 180,
+   "camera": {
+    "pos": [
+     0.36,
+     0.52,
+     0.82
+    ],
+    "target": [
+     0,
+     0.2,
+     0.0
+    ],
+    "fov": 30
+   }
+  }
+ },
+ {
+  "name": "P12_收尾",
+  "t": 49.5,
+  "opts": {}
+ },
+ {
+  "name": "P13_门内壳_原蓝光孔已补平",
+  "t": 9.5,
+  "opts": {
+   "captions": false,
+   "labels": false,
+   "camera": {
+    "pos": [
+     0.44,
+     0.27,
+     0.4
+    ],
+    "target": [
+     -0.115,
+     0.18,
+     0.235
+    ],
+    "fov": 30
+   }
+  }
+ },
+ {
+  "name": "P14_蓝光抑菌_X光_模块在盛水筒上方风机旁",
+  "t": 43.8,
+  "opts": {}
+ },
+ {
+  "name": "P15_蓝光抑菌_正面",
+  "t": 46.2,
+  "opts": {}
+ }
+]

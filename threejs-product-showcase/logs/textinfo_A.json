@@ -1,0 +1,797 @@
+[
+ {
+  "frame": 55,
+  "shot": "A1",
+  "style": "title",
+  "value": "0.7kg 小件专洗",
+  "tone": null,
+  "plate": false,
+  "color": "rgb(241, 243, 245)",
+  "rect": [
+   320.234375,
+   1549,
+   445.125,
+   84
+  ]
+ },
+ {
+  "frame": 151,
+  "shot": "A2",
+  "style": "title",
+  "value": "精巧结构",
+  "tone": null,
+  "plate": false,
+  "color": "rgb(241, 243, 245)",
+  "rect": [
+   410.609375,
+   1539,
+   264.390625,
+   84
+  ]
+ },
+ {
+  "frame": 285,
+  "shot": "A3",
+  "style": "title",
+  "value": "无内盖 投取方便",
+  "tone": null,
+  "plate": false,
+  "color": "rgb(241, 243, 245)",
+  "rect": [
+   300.265625,
+   1539,
+   485.0625,
+   84
+  ]
+ },
+ {
+  "frame": 450,
+  "shot": "A4",
+  "style": "tag",
+  "value": "结构示意",
+  "tone": null,
+  "plate": true,
+  "color": "rgb(201, 210, 218)",
+  "rect": [
+   75.59375,
+   138.234375,
+   170.46875,
+   62.4375
+  ]
+ },
+ {
+  "frame": 450,
+  "shot": "A4",
+  "style": "title",
+  "value": "不锈钢菱形压纹",
+  "tone": null,
+  "plate": false,
+  "color": "rgb(241, 243, 245)",
+  "rect": [
+   311.453125,
+   1539,
+   462.6875,
+   84
+  ]
+ },
+ {
+  "frame": 451,
+  "shot": "A4",
+  "style": "tag",
+  "value": "结构示意",
+  "tone": null,
+  "plate": true,
+  "color": "rgb(201, 210, 218)",
+  "rect": [
+   75.59375,
+   138.234375,
+   170.46875,
+   62.4375
+  ]
+ },
+ {
+  "frame": 451,
+  "shot": "A4",
+  "style": "title",
+  "value": "不锈钢菱形压纹",
+  "tone": null,
+  "plate": false,
+  "color": "rgb(241, 243, 245)",
+  "rect": [
+   311.453125,
+   1539,
+   462.6875,
+   84
+  ]
+ },
+ {
+  "frame": 615,
+  "shot": "A5",
+  "style": "tag",
+  "value": "结构示意",
+  "tone": null,
+  "plate": true,
+  "color": "rgb(201, 210, 218)",
+  "rect": [
+   75.59375,
+   138.234375,
+   170.46875,
+   62.4375
+  ]
+ },
+ {
+  "frame": 615,
+  "shot": "A5",
+  "style": "card",
+  "value": "加热洗",
+  "tone": null,
+  "plate": true,
+  "color": "rgb(241, 243, 245)",
+  "rect": [
+   118.796875,
+   1353.59375,
+   388.796875,
+   212.890625
+  ]
+ },
+ {
+  "frame": 615,
+  "shot": "A5",
+  "style": "card",
+  "value": "高温洗",
+  "tone": null,
+  "plate": true,
+  "color": "rgb(241, 243, 245)",
+  "rect": [
+   572.390625,
+   1353.59375,
+   388.796875,
+   212.890625
+  ]
+ },
+ {
+  "frame": 615,
+  "shot": "A5",
+  "style": "note",
+  "value": "两个独立程序",
+  "tone": null,
+  "plate": false,
+  "color": "rgb(185, 191, 199)",
+  "rect": [
+   0,
+   1666.546875,
+   1080,
+   45
+  ]
+ },
+ {
+  "frame": 620,
+  "shot": "A5",
+  "style": "tag",
+  "value": "结构示意",
+  "tone": null,
+  "plate": true,
+  "color": "rgb(201, 210, 218)",
+  "rect": [
+   75.59375,
+   138.234375,
+   170.46875,
+   62.4375
+  ]
+ },
+ {
+  "frame": 620,
+  "shot": "A5",
+  "style": "card",
+  "value": "加热洗",
+  "tone": null,
+  "plate": true,
+  "color": "rgb(241, 243, 245)",
+  "rect": [
+   118.796875,
+   1353.59375,
+   388.796875,
+   212.890625
+  ]
+ },
+ {
+  "frame": 620,
+  "shot": "A5",
+  "style": "card",
+  "value": "高温洗",
+  "tone": null,
+  "plate": true,
+  "color": "rgb(241, 243, 245)",
+  "rect": [
+   572.390625,
+   1353.59375,
+   388.796875,
+   212.890625
+  ]
+ },
+ {
+  "frame": 620,
+  "shot": "A5",
+  "style": "note",
+  "value": "两个独立程序",
+  "tone": null,
+  "plate": false,
+  "color": "rgb(185, 191, 199)",
+  "rect": [
+   0,
+   1666.546875,
+   1080,
+   45
+  ]
+ },
+ {
+  "frame": 635,
+  "shot": "A5",
+  "style": "tag",
+  "value": "结构示意",
+  "tone": null,
+  "plate": true,
+  "color": "rgb(201, 210, 218)",
+  "rect": [
+   75.59375,
+   138.234375,
+   170.46875,
+   62.4375
+  ]
+ },
+ {
+  "frame": 635,
+  "shot": "A5",
+  "style": "card",
+  "value": "加热洗",
+  "tone": null,
+  "plate": true,
+  "color": "rgb(241, 243, 245)",
+  "rect": [
+   118.796875,
+   1353.59375,
+   388.796875,
+   212.890625
+  ]
+ },
+ {
+  "frame": 635,
+  "shot": "A5",
+  "style": "card",
+  "value": "高温洗",
+  "tone": null,
+  "plate": true,
+  "color": "rgb(241, 243, 245)",
+  "rect": [
+   572.390625,
+   1353.59375,
+   388.796875,
+   212.890625
+  ]
+ },
+ {
+  "frame": 635,
+  "shot": "A5",
+  "style": "note",
+  "value": "两个独立程序",
+  "tone": null,
+  "plate": false,
+  "color": "rgb(185, 191, 199)",
+  "rect": [
+   0,
+   1666.546875,
+   1080,
+   45
+  ]
+ },
+ {
+  "frame": 642,
+  "shot": "A5",
+  "style": "tag",
+  "value": "结构示意",
+  "tone": null,
+  "plate": true,
+  "color": "rgb(201, 210, 218)",
+  "rect": [
+   75.59375,
+   138.234375,
+   170.46875,
+   62.4375
+  ]
+ },
+ {
+  "frame": 642,
+  "shot": "A5",
+  "style": "card",
+  "value": "加热洗",
+  "tone": null,
+  "plate": true,
+  "color": "rgb(241, 243, 245)",
+  "rect": [
+   118.796875,
+   1353.59375,
+   388.796875,
+   212.890625
+  ]
+ },
+ {
+  "frame": 642,
+  "shot": "A5",
+  "style": "card",
+  "value": "高温洗",
+  "tone": null,
+  "plate": true,
+  "color": "rgb(241, 243, 245)",
+  "rect": [
+   572.390625,
+   1353.59375,
+   388.796875,
+   212.890625
+  ]
+ },
+ {
+  "frame": 642,
+  "shot": "A5",
+  "style": "note",
+  "value": "两个独立程序",
+  "tone": null,
+  "plate": false,
+  "color": "rgb(185, 191, 199)",
+  "rect": [
+   0,
+   1666.546875,
+   1080,
+   45
+  ]
+ },
+ {
+  "frame": 765,
+  "shot": "A6",
+  "style": "tag",
+  "value": "原理示意",
+  "tone": null,
+  "plate": true,
+  "color": "rgb(201, 210, 218)",
+  "rect": [
+   75.59375,
+   138.234375,
+   170.46875,
+   62.4375
+  ]
+ },
+ {
+  "frame": 765,
+  "shot": "A6",
+  "style": "title",
+  "value": "盖内热风烘干",
+  "tone": null,
+  "plate": false,
+  "color": "rgb(241, 243, 245)",
+  "rect": [
+   344.515625,
+   1539,
+   396.578125,
+   84
+  ]
+ },
+ {
+  "frame": 766,
+  "shot": "A6",
+  "style": "tag",
+  "value": "原理示意",
+  "tone": null,
+  "plate": true,
+  "color": "rgb(201, 210, 218)",
+  "rect": [
+   75.59375,
+   138.234375,
+   170.46875,
+   62.4375
+  ]
+ },
+ {
+  "frame": 766,
+  "shot": "A6",
+  "style": "title",
+  "value": "盖内热风烘干",
+  "tone": null,
+  "plate": false,
+  "color": "rgb(241, 243, 245)",
+  "rect": [
+   344.515625,
+   1539,
+   396.578125,
+   84
+  ]
+ },
+ {
+  "frame": 915,
+  "shot": "A7",
+  "style": "tag",
+  "value": "原理示意",
+  "tone": null,
+  "plate": true,
+  "color": "rgb(201, 210, 218)",
+  "rect": [
+   75.59375,
+   138.234375,
+   170.46875,
+   62.4375
+  ]
+ },
+ {
+  "frame": 915,
+  "shot": "A7",
+  "style": "title",
+  "value": "盖内热风烘干",
+  "tone": null,
+  "plate": false,
+  "color": "rgb(241, 243, 245)",
+  "rect": [
+   344.515625,
+   1539,
+   396.578125,
+   84
+  ]
+ },
+ {
+  "frame": 910,
+  "shot": "A7",
+  "style": "tag",
+  "value": "原理示意",
+  "tone": null,
+  "plate": true,
+  "color": "rgb(201, 210, 218)",
+  "rect": [
+   75.59375,
+   138.234375,
+   170.46875,
+   62.4375
+  ]
+ },
+ {
+  "frame": 910,
+  "shot": "A7",
+  "style": "title",
+  "value": "盖内热风烘干",
+  "tone": null,
+  "plate": false,
+  "color": "rgb(241, 243, 245)",
+  "rect": [
+   344.515625,
+   1539,
+   396.578125,
+   84
+  ]
+ },
+ {
+  "frame": 1066,
+  "shot": "A8",
+  "style": "title",
+  "value": "小件专洗",
+  "tone": null,
+  "plate": false,
+  "color": "rgb(241, 243, 245)",
+  "rect": [
+   410.609375,
+   1539,
+   264.390625,
+   84
+  ]
+ },
+ {
+  "frame": 1066,
+  "shot": "A8",
+  "style": "pin",
+  "value": "排水口",
+  "tone": null,
+  "plate": false,
+  "color": "rgb(241, 243, 245)",
+  "rect": [
+   146.5859375,
+   1314.15625,
+   106.921875,
+   45
+  ]
+ },
+ {
+  "frame": 1066,
+  "shot": "A8",
+  "style": "pin",
+  "value": "电源线",
+  "tone": null,
+  "plate": false,
+  "color": "rgb(241, 243, 245)",
+  "rect": [
+   416.1953125,
+   1376.796875,
+   106.921875,
+   45
+  ]
+ },
+ {
+  "frame": 1066,
+  "shot": "A8",
+  "style": "pin",
+  "value": "进水口",
+  "tone": null,
+  "plate": false,
+  "color": "rgb(241, 243, 245)",
+  "rect": [
+   687.4765625,
+   1294.109375,
+   106.921875,
+   45
+  ]
+ },
+ {
+  "frame": 1075,
+  "shot": "A8",
+  "style": "title",
+  "value": "小件专洗",
+  "tone": null,
+  "plate": false,
+  "color": "rgb(241, 243, 245)",
+  "rect": [
+   410.609375,
+   1539,
+   264.390625,
+   84
+  ]
+ },
+ {
+  "frame": 1075,
+  "shot": "A8",
+  "style": "pin",
+  "value": "排水口",
+  "tone": null,
+  "plate": false,
+  "color": "rgb(241, 243, 245)",
+  "rect": [
+   150.8046875,
+   1310.625,
+   106.921875,
+   45
+  ]
+ },
+ {
+  "frame": 1075,
+  "shot": "A8",
+  "style": "pin",
+  "value": "电源线",
+  "tone": null,
+  "plate": false,
+  "color": "rgb(241, 243, 245)",
+  "rect": [
+   419.7734375,
+   1372.875,
+   106.921875,
+   45
+  ]
+ },
+ {
+  "frame": 1075,
+  "shot": "A8",
+  "style": "pin",
+  "value": "进水口",
+  "tone": null,
+  "plate": false,
+  "color": "rgb(241, 243, 245)",
+  "rect": [
+   690.3515625,
+   1290.15625,
+   106.921875,
+   45
+  ]
+ },
+ {
+  "frame": 1080,
+  "shot": "A8",
+  "style": "title",
+  "value": "小件专洗",
+  "tone": null,
+  "plate": false,
+  "color": "rgb(241, 243, 245)",
+  "rect": [
+   410.609375,
+   1539,
+   264.390625,
+   84
+  ]
+ },
+ {
+  "frame": 1080,
+  "shot": "A8",
+  "style": "pin",
+  "value": "排水口",
+  "tone": null,
+  "plate": false,
+  "color": "rgb(241, 243, 245)",
+  "rect": [
+   152.9453125,
+   1308.828125,
+   106.921875,
+   45
+  ]
+ },
+ {
+  "frame": 1080,
+  "shot": "A8",
+  "style": "pin",
+  "value": "电源线",
+  "tone": null,
+  "plate": false,
+  "color": "rgb(241, 243, 245)",
+  "rect": [
+   421.5859375,
+   1370.890625,
+   106.921875,
+   45
+  ]
+ },
+ {
+  "frame": 1080,
+  "shot": "A8",
+  "style": "pin",
+  "value": "进水口",
+  "tone": null,
+  "plate": false,
+  "color": "rgb(241, 243, 245)",
+  "rect": [
+   691.8046875,
+   1288.15625,
+   106.921875,
+   45
+  ]
+ },
+ {
+  "frame": 1085,
+  "shot": "A8",
+  "style": "title",
+  "value": "小件专洗",
+  "tone": null,
+  "plate": false,
+  "color": "rgb(241, 243, 245)",
+  "rect": [
+   410.609375,
+   1539,
+   264.390625,
+   84
+  ]
+ },
+ {
+  "frame": 1085,
+  "shot": "A8",
+  "style": "pin",
+  "value": "排水口",
+  "tone": null,
+  "plate": false,
+  "color": "rgb(241, 243, 245)",
+  "rect": [
+   154.9765625,
+   1307.140625,
+   106.921875,
+   45
+  ]
+ },
+ {
+  "frame": 1085,
+  "shot": "A8",
+  "style": "pin",
+  "value": "电源线",
+  "tone": null,
+  "plate": false,
+  "color": "rgb(241, 243, 245)",
+  "rect": [
+   423.3046875,
+   1369,
+   106.921875,
+   45
+  ]
+ },
+ {
+  "frame": 1085,
+  "shot": "A8",
+  "style": "pin",
+  "value": "进水口",
+  "tone": null,
+  "plate": false,
+  "color": "rgb(241, 243, 245)",
+  "rect": [
+   693.1796875,
+   1286.28125,
+   106.921875,
+   45
+  ]
+ },
+ {
+  "frame": 1192,
+  "shot": "A9",
+  "style": "tag",
+  "value": "灰色",
+  "tone": null,
+  "plate": true,
+  "color": "rgb(201, 210, 218)",
+  "rect": [
+   75.59375,
+   138.234375,
+   125.546875,
+   73.59375
+  ]
+ },
+ {
+  "frame": 1192,
+  "shot": "A9",
+  "style": "title",
+  "value": "白色 / 灰色 可选",
+  "tone": null,
+  "plate": false,
+  "color": "rgb(241, 243, 245)",
+  "rect": [
+   298.78125,
+   1539,
+   488.03125,
+   84
+  ]
+ },
+ {
+  "frame": 1297,
+  "shot": "A9",
+  "style": "tag",
+  "value": "白色",
+  "tone": null,
+  "plate": true,
+  "color": "rgb(201, 210, 218)",
+  "rect": [
+   75.59375,
+   138.234375,
+   125.546875,
+   73.59375
+  ]
+ },
+ {
+  "frame": 1297,
+  "shot": "A9",
+  "style": "title",
+  "value": "白色 / 灰色 可选",
+  "tone": null,
+  "plate": false,
+  "color": "rgb(241, 243, 245)",
+  "rect": [
+   298.78125,
+   1539,
+   488.03125,
+   84
+  ]
+ },
+ {
+  "frame": 1251,
+  "shot": "A9",
+  "style": "tag",
+  "value": "白色",
+  "tone": null,
+  "plate": true,
+  "color": "rgb(201, 210, 218)",
+  "rect": [
+   75.59375,
+   138.234375,
+   125.546875,
+   73.59375
+  ]
+ },
+ {
+  "frame": 1251,
+  "shot": "A9",
+  "style": "title",
+  "value": "白色 / 灰色 可选",
+  "tone": null,
+  "plate": false,
+  "color": "rgb(241, 243, 245)",
+  "rect": [
+   298.78125,
+   1539,
+   488.03125,
+   84
+  ]
+ }
+]

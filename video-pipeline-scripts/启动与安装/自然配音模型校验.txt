@@ -1,0 +1,13 @@
+模型来源：mlx-community/Qwen3-TTS-12Hz-0.6B-CustomVoice-bf16
+固定版本：6415d95f88be018ff9e46813119dc3bc12261328
+来源API：https://huggingface.co/api/models/mlx-community/Qwen3-TTS-12Hz-0.6B-CustomVoice-bf16/tree/6415d95f88be018ff9e46813119dc3bc12261328?recursive=true
+
+model.safetensors
+大小：1811626550 bytes
+SHA256：e6eb20e645c5a28ee66bf8434edb5b67a5f151530dab63afe22787d71bcf5382
+
+speech_tokenizer/model.safetensors
+大小：682293092 bytes
+SHA256：836b7b357f5ea43e889936a3709af68dfe3751881acefe4ecf0dbd30ba571258
+
+2026-10-04 本机已完成下载，并用 shasum SHA256 核对上述两个文件，均与来源一致。

@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>内衣精灵主图</title>
+<style>
+  :root { --bg: #1d2024; }
+  html, body { margin: 0; height: 100%; background: var(--bg); }
+  body { display: grid; place-items: center; }
+  #out { width: min(100vw, 100vh); height: min(100vw, 100vh); display: block; }
+  body.capture #out { width: auto; height: auto; }
+</style>
+<script type="importmap">{"imports":{"three":"./vendor/three/three.module.js","three/addons/":"./vendor/three/addons/"}}</script>
+</head>
+<body>
+<canvas id="out"></canvas>
+<script>if (new URLSearchParams(location.search).get('capture')) document.body.classList.add('capture');</script>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

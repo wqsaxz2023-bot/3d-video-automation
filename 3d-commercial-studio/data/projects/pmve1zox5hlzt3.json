@@ -1,0 +1,261 @@
+{
+ "id": "pmve1zox5hlzt3",
+ "name": "0.7kg 洗烘版 · PTC 热风烘干原理 · 抖音 9:16 10s",
+ "productId": "07kg-xihong",
+ "templateId": "v04-ptc-drying",
+ "platformId": "douyin",
+ "aspect": "9:16",
+ "duration": 10,
+ "fps": 30,
+ "sceneId": "studio-dark",
+ "tracks": [
+  {
+   "id": "trk_camera",
+   "type": "camera",
+   "name": "镜头",
+   "clips": [
+    {
+     "id": "cmve1zox50owm6",
+     "start": 0,
+     "end": 2.6,
+     "kind": "pushIn",
+     "params": {
+      "transition": "fade",
+      "frame": "low"
+     },
+     "label": "开场推近"
+    },
+    {
+     "id": "cmve1zox55exz9",
+     "start": 2.6,
+     "end": 7.6,
+     "kind": "dryerXray",
+     "params": {
+      "transition": "fade"
+     },
+     "label": "上盖透视"
+    },
+    {
+     "id": "cmve1zox5breha",
+     "start": 7.6,
+     "end": 10,
+     "kind": "endHero",
+     "params": {
+      "transition": "fade"
+     },
+     "label": "收尾定格"
+    }
+   ]
+  },
+  {
+   "id": "trk_product",
+   "type": "product",
+   "name": "产品动画",
+   "clips": [
+    {
+     "id": "cmve1zox51jllv",
+     "start": 0,
+     "end": 2.6,
+     "kind": "turntable",
+     "params": {
+      "from": -18,
+      "to": 6,
+      "ease": "out"
+     },
+     "label": "开场"
+    },
+    {
+     "id": "cmve1zox57vbre",
+     "start": 2.6,
+     "end": 7.6,
+     "kind": "dryTumble",
+     "params": {},
+     "label": "热风路径"
+    },
+    {
+     "id": "cmve1zox58nmto",
+     "start": 2.6,
+     "end": 7.6,
+     "kind": "panel",
+     "params": {
+      "program": "dry",
+      "digits": "2:30",
+      "tapAt": -1
+     },
+     "label": "热风路径"
+    },
+    {
+     "id": "cmve1zox5cjt7g",
+     "start": 7.6,
+     "end": 10,
+     "kind": "turntable",
+     "params": {
+      "from": 6,
+      "to": 28,
+      "ease": "out"
+     },
+     "label": "收尾"
+    }
+   ]
+  },
+  {
+   "id": "trk_fx",
+   "type": "fx",
+   "name": "功能动画",
+   "clips": [
+    {
+     "id": "cmve1zox56h1nd",
+     "start": 2.6,
+     "end": 7.6,
+     "kind": "drying",
+     "params": {
+      "exhaust": false,
+      "recirc": false
+     },
+     "label": "热风路径"
+    }
+   ]
+  },
+  {
+   "id": "trk_scene",
+   "type": "scene",
+   "name": "场景",
+   "clips": []
+  },
+  {
+   "id": "trk_light",
+   "type": "light",
+   "name": "灯光",
+   "clips": [
+    {
+     "id": "cmve1zox539lmv",
+     "start": 0.2,
+     "end": 2.2,
+     "kind": "sweep",
+     "params": {
+      "strength": 1,
+      "dir": "lr"
+     },
+     "label": "开场"
+    },
+    {
+     "id": "cmve1zox5ej0ps",
+     "start": 7.8,
+     "end": 9.6,
+     "kind": "sweep",
+     "params": {
+      "strength": 0.9,
+      "dir": "rl"
+     },
+     "label": "收尾"
+    }
+   ]
+  },
+  {
+   "id": "trk_caption",
+   "type": "caption",
+   "name": "字幕",
+   "clips": [
+    {
+     "id": "cmve1zox52dz27",
+     "start": 0.25,
+     "end": 2.5,
+     "kind": "hook",
+     "params": {
+      "text": "洗完直接烘",
+      "sub": "上盖内置 PTC 热风烘干"
+     },
+     "label": "开场"
+    },
+    {
+     "id": "cmve1zox59yomc",
+     "start": 2.9,
+     "end": 7.5,
+     "kind": "lower",
+     "params": {
+      "text": "风机送风 → PTC 加热",
+      "sub": "热风经上盖出风口吹入内桶"
+     },
+     "label": "热风路径"
+    },
+    {
+     "id": "cmve1zox5dqlld",
+     "start": 7.9,
+     "end": 10,
+     "kind": "end",
+     "params": {
+      "text": "0.7kg 洗烘一体",
+      "sub": "洗完直接烘 · 一键烘干"
+     },
+     "label": "收尾"
+    }
+   ]
+  },
+  {
+   "id": "trk_voice",
+   "type": "voice",
+   "name": "旁白",
+   "clips": []
+  },
+  {
+   "id": "trk_sfx",
+   "type": "sfx",
+   "name": "音效",
+   "clips": [
+    {
+     "id": "cmve1zox54r8bt",
+     "start": 0,
+     "end": 0.8,
+     "kind": "whoosh",
+     "params": {
+      "gain": 0.7
+     },
+     "label": "开场"
+    },
+    {
+     "id": "cmve1zox5afvod",
+     "start": 2.6,
+     "end": 7.6,
+     "kind": "fan",
+     "params": {
+      "gain": 0.55
+     },
+     "label": "热风路径"
+    },
+    {
+     "id": "cmve1zox5fe5s4",
+     "start": 7.9,
+     "end": 9.4,
+     "kind": "chime",
+     "params": {
+      "gain": 0.6
+     },
+     "label": "收尾"
+    }
+   ]
+  },
+  {
+   "id": "trk_music",
+   "type": "music",
+   "name": "背景音乐",
+   "clips": [
+    {
+     "id": "cmve1zox5gai2h",
+     "start": 0,
+     "end": 10,
+     "kind": "music",
+     "params": {
+      "preset": "calm-tech",
+      "gain": 0.55,
+      "fadeIn": 0.6,
+      "fadeOut": 1.4
+     },
+     "label": "背景音乐"
+    }
+   ]
+  }
+ ],
+ "createdAt": "2026-10-18T16:42:13.865Z",
+ "updatedAt": "2026-10-18T22:08:40.353Z",
+ "rev": 2
+}

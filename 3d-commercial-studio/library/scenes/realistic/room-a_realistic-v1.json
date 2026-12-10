@@ -1,0 +1,559 @@
+{
+  "_doc": "A 现代洗衣区 · 写实版 realistic-v1（Blender Cycles）。坐标一律用 Studio 产品坐标：米，Y 上，正面 +Z，产品底面中心为原点，台面上表面 y=0。Blender 换算 (x, -z, y)。旧版 room-a@1（Three.js）保留不动。",
+  "sceneId": "room-a",
+  "look": "realistic-v1",
+  "version": "room-a@realistic-v1.0",
+  "renderer": "Blender 4.5 Cycles (Metal GPU)",
+  "product": {
+    "id": "07kg-xihong",
+    "glbDir": "$HOME/Documents/ClaudeCodeProjects/波轮洗衣机0.7kg_Blender广告/assets/glb",
+    "partsMap": "$HOME/Documents/ClaudeCodeProjects/波轮洗衣机0.7kg_Blender广告/config/parts_map.json",
+    "panelPrint": "$HOME/Documents/ClaudeCodeProjects/波轮洗衣机0.7kg_Blender广告/assets/tex/panel_print.png",
+    "diamondTex": "$HOME/Documents/ClaudeCodeProjects/波轮洗衣机0.7kg_Blender广告/assets/tex",
+    "colors": {
+      "bodyGraphite": "#6b6d71",
+      "trimGrey": "#d4d5d7",
+      "baseBlack": "#08090a"
+    },
+    "colorSource": "60 秒母版 variants.json 07kg_graphite（用户 10-19 第三张图确认的深石墨灰即此母版渲染）",
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "yawDeg": 0,
+    "bodyFinish": {
+      "mrcc": [
+        0.22,
+        0.38,
+        0.5,
+        0.1
+      ],
+      "_doc": "[metallic, roughness, coat, coatRoughness]。底色不变（#6b6d71）；母版 0.4/0.36/0.45/0.16 是黑棚参数，在明亮室内金属分量会把整圈白墙反射成银白，故降金属、清漆略亮（漆面而非塑料）"
+    }
+  },
+  "room": {
+    "floorY": -0.86,
+    "ceilingY": 1.64,
+    "counter": {
+      "x": [
+        -1.2,
+        0.85
+      ],
+      "z": [
+        -0.32,
+        0.3
+      ],
+      "thickness": 0.03,
+      "edgeBevel": 0.003
+    },
+    "window": {
+      "wall": "left",
+      "x": -1.2,
+      "z": [
+        -0.15,
+        0.65
+      ],
+      "y": [
+        0.22,
+        1.42
+      ],
+      "wallThickness": 0.2
+    },
+    "shelves": [
+      {
+        "x": [
+          -1.02,
+          -0.42
+        ],
+        "y": 0.5
+      },
+      {
+        "x": [
+          -1.02,
+          -0.42
+        ],
+        "y": 0.85
+      }
+    ],
+    "tallCabinet": {
+      "x": [
+        0.85,
+        1.45
+      ]
+    }
+  },
+  "materials": {
+    "_doc": "全部为 Blender 程序化 PBR（baseColor / roughness / bump-normal），按物体坐标的真实米制尺度生成，无平铺重复；无外部贴图",
+    "wallTile": {
+      "size": [
+        0.3,
+        0.6
+      ],
+      "grout": 0.002,
+      "colors": [
+        "#ece8e1",
+        "#e5e0d8"
+      ],
+      "groutColor": "#cbc5bb",
+      "roughness": 0.22
+    },
+    "floorTile": {
+      "size": [
+        0.6,
+        0.6
+      ],
+      "grout": 0.002,
+      "colors": [
+        "#cdc8c0",
+        "#c6c0b7"
+      ],
+      "groutColor": "#aea79d",
+      "roughness": 0.42
+    },
+    "quartz": {
+      "color": "#dcd7ce",
+      "roughness": 0.34
+    },
+    "lacquer": {
+      "color": "#d9d5ce",
+      "roughness": 0.5
+    },
+    "paint": {
+      "color": "#ebe8e2",
+      "roughness": 0.9
+    },
+    "oak": {
+      "light": "#c9a57a",
+      "dark": "#a47b52",
+      "roughness": 0.55
+    }
+  },
+  "light": {
+    "_doc": "磨砂窗：窗外大面积漫射发光面（天空 + 日光经磨砂玻璃漫射），对相机显示为磨砂玻璃；室内照明全部来自它与墙面间接反弹，另有相机侧门洞方向的弱暖色补光",
+    "window": {
+      "strength": 26,
+      "colorK": 6200,
+      "topBoost": 0.35
+    },
+    "fill": {
+      "strength": 6,
+      "colorK": 4600,
+      "size": [
+        2.0,
+        1.4
+      ]
+    },
+    "exposure": -0.2,
+    "view": "AgX",
+    "look": "AgX - Medium High Contrast",
+    "whiteBalanceK": 5600
+  },
+  "props": {
+    "towelsShelf": true,
+    "towelsCounter": true,
+    "basket": true,
+    "bottle": true,
+    "jar": true,
+    "plants": false,
+    "_plants": "用户 10-19：植物无法写实则减少 → realistic-v1 不放植物"
+  },
+  "cameras": {
+    "_doc": "photo cam：pos/target 为 Studio 坐标；level=true 时俯仰为 0（竖线保持竖直），构图用 shiftY；focal 为 35mm 全画幅等效（36mm 对应长边）",
+    "wide": {
+      "pos": [
+        0.3,
+        0.45,
+        3.4
+      ],
+      "target": [
+        -0.55,
+        0.45,
+        0
+      ],
+      "level": true,
+      "focal": 35,
+      "shiftX": 0,
+      "shiftY": -0.05,
+      "fstop": 8,
+      "focus": [
+        0,
+        0.17,
+        0
+      ]
+    },
+    "mid": {
+      "pos": [
+        0.62,
+        0.3,
+        1.38
+      ],
+      "target": [
+        0.0,
+        0.3,
+        0
+      ],
+      "level": true,
+      "focal": 50,
+      "shiftX": 0,
+      "shiftY": -0.06,
+      "fstop": 5.6,
+      "focus": [
+        0,
+        0.17,
+        0
+      ]
+    },
+    "close": {
+      "pos": [
+        0.42,
+        0.56,
+        1.05
+      ],
+      "target": [
+        0.0,
+        0.17,
+        0
+      ],
+      "level": false,
+      "pitchMax": 10,
+      "focal": 55,
+      "shiftX": 0,
+      "shiftY": -0.2,
+      "fstop": 4.5,
+      "focus": [
+        0,
+        0.3,
+        0.12
+      ]
+    }
+  },
+  "render": {
+    "samples": 128,
+    "adaptiveThreshold": 0.012,
+    "denoise": "OIDN (albedo+normal)",
+    "clampIndirect": 6,
+    "bounces": {
+      "total": 12,
+      "diffuse": 5,
+      "glossy": 6,
+      "transmission": 10
+    },
+    "animSamples": 32,
+    "animAdaptiveThreshold": 0.04,
+    "_animDoc": "动画镜头采样：本机 8GB 内存在其他应用占用下 48 spp 约 64 s/帧；48 spp 对 128 spp PSNR 48.7 dB，故 30 秒广告用 32 spp + 阈值 0.04（成片前用 128 spp 参考帧复核）"
+  },
+  "sources": [
+    {
+      "item": "产品几何",
+      "source": "0.7kg 新版 OBJ → 按零件拆分 GLB（波轮洗衣机0.7kg_Blender广告/assets/glb），只读引用，不改顶点",
+      "license": "企业自有"
+    },
+    {
+      "item": "面板丝印贴图",
+      "source": "波轮洗衣机0.7kg_Blender广告/assets/tex/panel_print.png（UI 贴纸核对）",
+      "license": "企业自有"
+    },
+    {
+      "item": "场景几何与材质",
+      "source": "本脚本程序化生成（blender/realistic/*.py）",
+      "license": "自制"
+    },
+    {
+      "item": "外部资产",
+      "source": "无",
+      "license": "-"
+    }
+  ],
+  "refDims": {
+    "w": 0.319,
+    "d": 0.319,
+    "h": 0.3387,
+    "_doc": "机位按此产品尺寸设计；换产品时以包围半径与高度比例缩放相机偏移（sceneLibrary photo 机位）"
+  },
+  "shots": {
+    "_doc": "场景广告模板的 sceneWide/Mid/Close/Hero/End 在写实版里对应以下 photo cam（from→to 缓动），预览与 Cycles 同一定义；带下方字幕的镜头 shiftY 更负（产品上移、让出字幕区），竖线仍保持竖直",
+    "wide": {
+      "from": {
+        "pos": [
+          0.3,
+          0.45,
+          3.4
+        ],
+        "target": [
+          -0.55,
+          0.45,
+          0
+        ],
+        "level": true,
+        "focal": 35,
+        "shiftX": 0,
+        "shiftY": -0.05,
+        "fstop": 8,
+        "focus": [
+          0,
+          0.17,
+          0
+        ]
+      },
+      "to": {
+        "pos": [
+          0.24,
+          0.45,
+          3.0
+        ],
+        "target": [
+          -0.5,
+          0.45,
+          0
+        ],
+        "level": true,
+        "focal": 35,
+        "shiftX": 0,
+        "shiftY": -0.05,
+        "fstop": 8,
+        "focus": [
+          0,
+          0.17,
+          0
+        ]
+      },
+      "ease": "out"
+    },
+    "mid": {
+      "from": {
+        "pos": [
+          0.78,
+          0.3,
+          1.46
+        ],
+        "target": [
+          0.06,
+          0.3,
+          0
+        ],
+        "level": true,
+        "focal": 50,
+        "shiftX": 0,
+        "shiftY": -0.13,
+        "fstop": 5.6,
+        "focus": [
+          0,
+          0.17,
+          0
+        ]
+      },
+      "to": {
+        "pos": [
+          0.62,
+          0.3,
+          1.38
+        ],
+        "target": [
+          0.0,
+          0.3,
+          0
+        ],
+        "level": true,
+        "focal": 50,
+        "shiftX": 0,
+        "shiftY": -0.13,
+        "fstop": 5.6,
+        "focus": [
+          0,
+          0.17,
+          0
+        ]
+      },
+      "ease": "inOut"
+    },
+    "close": {
+      "from": {
+        "pos": [
+          0.42,
+          0.56,
+          1.05
+        ],
+        "target": [
+          0.0,
+          0.17,
+          0
+        ],
+        "level": false,
+        "pitchMax": 10,
+        "focal": 55,
+        "shiftX": 0,
+        "shiftY": -0.27,
+        "fstop": 4.5,
+        "focus": [
+          0,
+          0.3,
+          0.12
+        ]
+      },
+      "to": {
+        "pos": [
+          0.38,
+          0.54,
+          0.95
+        ],
+        "target": [
+          0.0,
+          0.17,
+          0
+        ],
+        "level": false,
+        "pitchMax": 10,
+        "focal": 55,
+        "shiftX": 0,
+        "shiftY": -0.27,
+        "fstop": 4.5,
+        "focus": [
+          0,
+          0.3,
+          0.12
+        ]
+      },
+      "ease": "linear"
+    },
+    "hero": {
+      "from": {
+        "pos": [
+          -0.36,
+          0.3,
+          1.62
+        ],
+        "target": [
+          0.0,
+          0.3,
+          0
+        ],
+        "level": true,
+        "focal": 45,
+        "shiftY": -0.12,
+        "fstop": 5.6,
+        "focus": [
+          0,
+          0.17,
+          0
+        ]
+      },
+      "to": {
+        "pos": [
+          -0.3,
+          0.3,
+          1.46
+        ],
+        "target": [
+          0.0,
+          0.3,
+          0
+        ],
+        "level": true,
+        "focal": 45,
+        "shiftY": -0.12,
+        "fstop": 5.6,
+        "focus": [
+          0,
+          0.17,
+          0
+        ]
+      },
+      "ease": "out"
+    },
+    "end": {
+      "from": {
+        "pos": [
+          0.3,
+          0.42,
+          1.85
+        ],
+        "target": [
+          0.0,
+          0.42,
+          0
+        ],
+        "level": true,
+        "focal": 45,
+        "shiftY": 0.0,
+        "fstop": 5.6,
+        "focus": [
+          0,
+          0.17,
+          0
+        ]
+      },
+      "to": {
+        "pos": [
+          0.27,
+          0.42,
+          1.68
+        ],
+        "target": [
+          0.0,
+          0.42,
+          0
+        ],
+        "level": true,
+        "focal": 45,
+        "shiftY": 0.0,
+        "fstop": 5.6,
+        "focus": [
+          0,
+          0.17,
+          0
+        ]
+      },
+      "ease": "out"
+    }
+  },
+  "push": {
+    "_doc": "5–8 秒缓推预览（无字幕）",
+    "duration": 6.0,
+    "fps": 30,
+    "ease": "inOut",
+    "from": {
+      "pos": [
+        0.62,
+        0.36,
+        2.25
+      ],
+      "target": [
+        -0.05,
+        0.36,
+        0
+      ],
+      "level": true,
+      "focal": 40,
+      "shiftY": -0.07,
+      "fstop": 6.3,
+      "focus": [
+        0,
+        0.17,
+        0
+      ]
+    },
+    "to": {
+      "pos": [
+        0.47,
+        0.32,
+        1.55
+      ],
+      "target": [
+        0.0,
+        0.32,
+        0
+      ],
+      "level": true,
+      "focal": 45,
+      "shiftY": -0.06,
+      "fstop": 5.6,
+      "focus": [
+        0,
+        0.17,
+        0
+      ]
+    }
+  },
+  "panelGlowStrength": 3.0
+}

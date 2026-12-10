@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>0.7kg 波轮 · 电商图版式</title>
+<style>
+  @font-face { font-family: 'LTH-Heavy'; src: url(assets/fonts/LantingheiSC-Heavy.ttf); }
+  @font-face { font-family: 'LTH-Demi'; src: url(assets/fonts/LantingheiSC-Demibold.ttf); }
+  @font-face { font-family: 'DINA'; src: url(assets/fonts/DINAlternate-Bold.ttf); }
+  html, body { margin: 0; background: #000; }
+  #page { position: relative; overflow: hidden; width: 1920px; font-family: 'PingFang SC', 'LTH-Demi', sans-serif; color: #fff; }
+  #page * { box-sizing: border-box; }
+  .abs { position: absolute; }
+  .full { position: absolute; inset: 0; }
+  img.layer { position: absolute; display: block; }
+  .h1 { font-family: 'LTH-Heavy'; line-height: 1.08; letter-spacing: 0.02em; white-space: nowrap; }
+  .demi { font-family: 'LTH-Demi'; }
+  .num { font-family: 'DINA', 'LTH-Heavy'; }
+  .sub { font-family: 'PingFang SC'; font-weight: 500; line-height: 1.55; letter-spacing: 0.04em; }
+  .grad-text { -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .pill { display: inline-flex; align-items: center; justify-content: center; border-radius: 999px; font-family: 'LTH-Demi'; white-space: nowrap; }
+  .card { position: absolute; border-radius: 48px; overflow: hidden; }
+  .card .t { position: absolute; font-family: 'LTH-Heavy'; white-space: nowrap; }
+  .card .s { position: absolute; font-family: 'PingFang SC'; font-weight: 500; white-space: nowrap; letter-spacing: 0.04em; }
+  .card img { position: absolute; display: block; }
+  svg.ov { position: absolute; left: 0; top: 0; overflow: visible; pointer-events: none; }
+  .callout { position: absolute; font-family: 'LTH-Demi'; white-space: nowrap; }
+  .holo { position: absolute; mix-blend-mode: screen; transform-origin: 50% 50%; }
+  .blur { filter: blur(40px); }
+</style>
+<script type="importmap">
+{ "imports": { "three": "./vendor/three/three.module.js", "three/addons/": "./vendor/three/addons/" } }
+</script>
+</head>
+<body>
+<div id="page"></div>
+<script type="module" src="js/layout.js"></script>
+</body>
+</html>

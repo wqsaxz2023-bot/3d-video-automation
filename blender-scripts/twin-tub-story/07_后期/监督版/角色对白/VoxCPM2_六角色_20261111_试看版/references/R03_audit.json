@@ -1,0 +1,16 @@
+{
+  "id": "R03",
+  "ref_audio": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/references/R03_左袜_v2.wav",
+  "reference_sha256": "9ffa775a206550c0b3f609e6ff133d09c7594d46c36f55613a5d0aaa78126386",
+  "expected_ref_text": "小伙伴们，你们慢一点，我想跟大家靠得近一些。前面的路有点黑，不过有你们陪着，我的心里就觉得暖暖的。",
+  "asr_transcript": "小伙伴们 你们慢一点 我想跟大家靠得近一些前面的路有点黑 不过有你们陪着我的心里就觉得暖暖的",
+  "normalized_match": true,
+  "acoustic_summary": {
+    "median_f0_hz": 320.0,
+    "f0_p10_hz": 249.6153846153846,
+    "f0_p90_hz": 445.714285714286,
+    "voiced_frames": 320,
+    "note": "Pitch supports comparison only; does not establish child timbre or speaker identity."
+  },
+  "status": "asr_checked_pending_subjective_voice_acceptance"
+}

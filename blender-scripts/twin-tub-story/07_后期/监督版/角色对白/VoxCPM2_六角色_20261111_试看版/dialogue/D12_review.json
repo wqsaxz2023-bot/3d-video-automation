@@ -1,0 +1,9 @@
+{
+  "id": "D12",
+  "sha256": "2bfe102c514dbfacf8e25d61e53e4d6793c65cde450eb5fb4bc25aaa07c9b968",
+  "expected_text": "嗯……这才像话。",
+  "phonetic_equivalence_checked": false,
+  "basis": "采用首版，ASR正文这才像话一致；起始嗯被识别为呃或哦，待试听，不标逐字通过。",
+  "preview_mix_usable": true,
+  "voice_acceptance": "pending_human_listening"
+}

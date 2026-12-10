@@ -1,0 +1,22 @@
+{
+  "id": "D09",
+  "file": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/dialogue/D09.wav",
+  "sha256": "f317cdd3f7403453ca8a6d3ef6971c4db68e67308ac0b3a140e29ad11ed44d34",
+  "expected_text": "那是……小房子？",
+  "asr_transcript": "那是…小房子?",
+  "normalized_match": true,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.7600000000000002,
+      "text": "那是…小房子?",
+      "avg_logprob": -0.6221459448337555,
+      "no_speech_prob": 0.027257686480879784
+    }
+  ],
+  "seconds": 2.66,
+  "duration_target_met": true,
+  "voice": "zuozuo",
+  "reference": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/references/R03_左袜_v2.wav",
+  "voice_acceptance": "pending_human_listening"
+}

@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>双筒洗衣机功能演示</title>
+<style>
+  :root { --ink: #1d1f22; --muted: #6b6f75; --accent: #0a84ff; --warn: #d97706; --ui: #141518; --ui2: #23252a; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; background: #0e0f11; color: #eee; font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system-ui, sans-serif; }
+  #app { display: flex; flex-direction: column; height: 100%; }
+  #stage { position: relative; flex: 1; min-height: 0; overflow: hidden; background: #e8e5e0; }
+  body.fixed-size #stage { flex: none; }
+  canvas { display: block; }
+  #overlay { position: absolute; inset: 0; pointer-events: none; }
+  #loading { position: absolute; inset: 0; display: grid; place-items: center; color: var(--muted); font-size: 18px; }
+  #caption { position: absolute; left: 0; right: 0; bottom: 6.5%; text-align: center; transition: none; opacity: 0; }
+  #caption .t { display: inline-block; font-size: clamp(18px, 3.1vmin, 44px); font-weight: 600; color: var(--ink); letter-spacing: .04em;
+    background: rgba(255,255,255,.78); padding: .28em .9em; border-radius: .5em; backdrop-filter: blur(6px); }
+  #caption .s { display: inline-block; margin-top: .5em; font-size: clamp(12px, 1.75vmin, 24px); color: #2b2f34; background: rgba(255,255,255,.72); padding: .22em .8em; border-radius: .45em; }
+  #caption .s:empty { display: none; }
+  .badge { position: absolute; top: 4.5%; left: 3.5%; padding: .35em .8em; border-radius: .4em; font-size: clamp(12px, 1.6vmin, 22px);
+    background: rgba(10,132,255,.92); color: #fff; opacity: 0; font-weight: 600; }
+  .badge.warn { background: rgba(217,119,6,.95); top: calc(4.5% + 2.6em); }
+  #pip { position: absolute; right: 4%; top: 50%; transform: translateY(-50%); width: 21%; opacity: 0; background: #fff; padding: .45%; border-radius: 8px;
+    box-shadow: 0 10px 30px rgba(0,0,0,.25); }
+  #pip img { width: 100%; display: block; border-radius: 5px; }
+  #pip span { display: block; font-size: clamp(10px, 1.3vmin, 18px); color: #333; padding: .4em .2em .1em; text-align: center; }
+  .label { position: absolute; left: 0; top: 0; opacity: 0; white-space: nowrap; }
+  .label i { position: absolute; left: -6px; top: -6px; width: 12px; height: 12px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 4px rgba(10,132,255,.25); }
+  .label span { position: absolute; left: 14px; top: -14px; font-size: clamp(11px, 1.55vmin, 21px); font-weight: 600; color: #fff; background: rgba(20,24,30,.82);
+    padding: .3em .7em; border-radius: .4em; }
+  .label.left span { left: auto; right: 14px; }
+  #arrows { position: absolute; inset: 0; width: 100%; height: 100%; }
+  #arrows path { fill: none; stroke: rgba(10,132,255,.9); stroke-width: 5; stroke-linecap: round; }
+  #arrows polygon { fill: rgba(10,132,255,.95); }
+  #arrows line.axis { stroke: rgba(10,132,255,.8); stroke-width: 3; stroke-dasharray: 9 7; }
+  #thermo { position: absolute; right: 4%; top: 18%; width: 9%; min-width: 88px; opacity: 0; background: rgba(255,255,255,.86); border-radius: 12px; padding: 12px 10px; text-align: center; box-shadow: 0 8px 24px rgba(0,0,0,.15); }
+  #thermo .k { font-size: clamp(11px, 1.4vmin, 18px); color: #444; }
+  #thermo .v { font-size: clamp(20px, 3.4vmin, 44px); font-weight: 700; color: #1f6fd1; font-variant-numeric: tabular-nums; margin: .15em 0 .3em; }
+  #thermo.hot .v { color: #e4572e; }
+  #thermo .bar { margin: 0 auto; width: 26%; height: clamp(80px, 16vmin, 200px); border-radius: 99px; background: #e8ecf1; position: relative; overflow: hidden; }
+  #thermo .bar i { position: absolute; left: 0; right: 0; bottom: 0; background: linear-gradient(#ff8a3d, #ffb36b 40%, #6fb6ff); border-radius: 99px; }
+  #wm { position: absolute; right: 2%; top: 2.5%; font-size: clamp(10px, 1.2vmin, 16px); color: rgba(0,0,0,.38); }
+  #legend { position: absolute; left: 2%; bottom: 2%; background: rgba(255,255,255,.9); color: #222; font-size: 12px; padding: 8px 10px; border-radius: 6px; display: none; line-height: 1.6; }
+  #legend b { display: inline-block; width: 12px; height: 12px; border-radius: 2px; vertical-align: -1px; margin-right: 5px; }
+  #bar { background: var(--ui); padding: 10px 14px; display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: center; border-top: 1px solid #2a2c31; }
+  #bar button, #bar select { background: var(--ui2); color: #eee; border: 1px solid #34373d; border-radius: 6px; padding: 6px 11px; font: inherit; font-size: 13px; cursor: pointer; }
+  #bar button:hover { border-color: #4b4f57; }
+  #play { min-width: 86px; font-weight: 600; }
+  #scrub { flex: 1 1 260px; accent-color: var(--accent); }
+  #time { font-size: 13px; color: #aab; min-width: 190px; font-variant-numeric: tabular-nums; }
+  #shots { display: flex; flex-wrap: wrap; gap: 6px; width: 100%; }
+  #shots button.on { background: var(--accent); border-color: var(--accent); color: #fff; }
+  #bar label { font-size: 13px; color: #ccd; display: flex; gap: 5px; align-items: center; }
+  body.no-ui #bar, body.no-ui #wm { display: none; }
+</style>
+<script type="importmap">
+{ "imports": { "three": "./vendor/three/three.module.js", "three/addons/": "./vendor/three/addons/" } }
+</script>
+</head>
+<body>
+<div id="app">
+  <div id="stage">
+    <div id="loading">加载产品模型…</div>
+    <div id="overlay">
+      <svg id="arrows"></svg>
+      <div id="caption"><div class="t"></div><br><div class="s"></div></div>
+      <div id="pip"><img alt="实拍参考"><span></span></div>
+      <div id="thermo"><div class="k">水温</div><div class="v">20℃</div><div class="bar"><i></i></div></div>
+      <div id="legend">
+        <div><b style="background:#d8d4cc"></b>机身/面框（瓷白）</div>
+        <div><b style="background:#ff8a00"></b>提升筋（与机身同色）</div>
+        <div><b style="background:#00e1c4"></b>不锈钢桶壁</div>
+        <div><b style="background:#2fb5ff"></b>不锈钢桶底/口沿/三叉支架</div>
+        <div><b style="background:#1d2a6b"></b>黑色玻璃门</div>
+        <div><b style="background:#9ad0ff"></b>镀铬细边</div>
+        <div><b style="background:#111"></b>黑色橡胶密封圈</div>
+        <div><b style="background:#e64bff"></b>透明锁舌</div>
+        <div><b style="background:#f0c0ff"></b>白色铰链支架（机身侧）</div>
+        <div><b style="background:#b000b5"></b>透明件内金属件</div>
+        <div><b style="background:#7a7aff"></b>螺钉/紧固件</div>
+        <div><b style="background:#4a3b2a"></b>内部不可见零件</div>
+      </div>
+    </div>
+  </div>
+  <div id="bar">
+    <button id="play">▶ 播放</button>
+    <input id="scrub" type="range" min="0" value="0">
+    <span id="time"></span>
+    <label>版本 <select id="variant"><option value="vertical">竖版（上下双筒）</option><option value="horizontal">横版（左右双筒）</option></select></label>
+    <label><input id="freecam" type="checkbox">自由视角</label>
+    <label><input id="labels" type="checkbox" checked>标注</label>
+    <label>着色 <select id="review"><option value="normal">真实材质</option><option value="roles">零件角色核验</option><option value="mtl">MTL 历史色（仅审核）</option></select></label>
+    <div id="shots"></div>
+  </div>
+</div>
+<script type="module" src="./js/app.js"></script>
+</body>
+</html>

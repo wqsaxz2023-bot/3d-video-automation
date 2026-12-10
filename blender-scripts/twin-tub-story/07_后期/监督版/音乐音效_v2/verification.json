@@ -1,0 +1,11 @@
+{
+  "duration_seconds": 90,
+  "sample_rate": 48000,
+  "channels": 2,
+  "pcm_bits": 16,
+  "sample_peak_dbfs": -17.99946995427544,
+  "active_events": 36,
+  "retained_disabled_events": 4,
+  "original_version_unchanged": true,
+  "output": "/private/tmp/xiaoyifu-supervised-audio-v2"
+}

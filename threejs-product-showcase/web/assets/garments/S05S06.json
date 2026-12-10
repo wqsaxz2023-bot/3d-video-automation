@@ -1,0 +1,16 @@
+{
+ "clip": "S05S06",
+ "board_start": 14.6,
+ "frames": 198,
+ "bending": 0.6,
+ "smooth_iterations": 6,
+ "verts": 4606,
+ "settle_frames": 90,
+ "drum_angle_start_rad": 0.0,
+ "max_radius_m": 0.09039637446403503,
+ "max_step_m": 0.05275244265794754,
+ "axial_range_m": [
+  0.0053085144609212875,
+  0.15332958102226257
+ ]
+}

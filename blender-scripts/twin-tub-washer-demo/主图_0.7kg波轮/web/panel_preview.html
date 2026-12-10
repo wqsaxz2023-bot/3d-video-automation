@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>面板平面核对</title>
+<style>html,body{margin:0;background:#111}canvas{display:block}</style></head>
+<body><canvas id="c" width="1400" height="1400"></canvas>
+<script type="module">
+// 面板平面核对：把 panel.js 的丝印层 + 发光层平铺合成，方便与 UI 贴纸并排比对（不经过三维渲染）
+import { makePanelTextures, PANEL } from './js/panel.js';
+const f1 = new FontFace('LTH-Heavy', 'url(../build/fonts/LantingheiSC-Heavy.ttf)'), f2 = new FontFace('LTH-Demi', 'url(../build/fonts/LantingheiSC-Demibold.ttf)');
+for (const f of [f1, f2]) { await f.load(); document.fonts.add(f); }
+const MOCK = { CanvasTexture: class { constructor(c) { this.c = c; } }, SRGBColorSpace: 1, NoColorSpace: 0, LinearMipmapLinearFilter: 0 };
+const { canvases: [pc, gc] } = makePanelTextures(MOCK, PANEL);
+const c = document.getElementById('c'), x = c.getContext('2d');
+// 只显示 Ø183mm 贴纸范围
+const k = PANEL.px / PANEL.sizeMM, half = 183 / 2 * k, src = PANEL.px / 2 - half;
+x.drawImage(pc, src, src, half * 2, half * 2, 0, 0, 1400, 1400);
+x.globalCompositeOperation = 'lighter';
+x.drawImage(gc, src, src, half * 2, half * 2, 0, 0, 1400, 1400);
+window.READY = true;
+</script></body></html>

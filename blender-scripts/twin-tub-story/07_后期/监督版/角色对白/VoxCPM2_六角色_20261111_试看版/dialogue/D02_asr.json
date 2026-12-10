@@ -1,0 +1,22 @@
+{
+  "id": "D02",
+  "file": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/dialogue/D02.wav",
+  "sha256": "706a499dd7f33e32d9a041683109bcf7f21127cfba706bb8658038298144e91d",
+  "expected_text": "嘘，我有张秘密地图。",
+  "asr_transcript": "虚 我有张秘密地图。",
+  "normalized_match": false,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "虚 我有张秘密地图。",
+      "avg_logprob": -0.33139254252115885,
+      "no_speech_prob": 0.050282519310712814
+    }
+  ],
+  "seconds": 2.15,
+  "duration_target_met": true,
+  "voice": "xinxin",
+  "reference": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/references/R01_白背心.wav",
+  "voice_acceptance": "pending_human_listening"
+}

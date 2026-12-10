@@ -1,0 +1,20 @@
+{
+  "id": "V31",
+  "file": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/动画重制_v3/新增对白/V31.wav",
+  "sha256": "4ca90476b34e022fa640e7569135035e24d4847a2dd404710c06cfad88be66cc",
+  "expected_text": "两间房，住得下我们四个？",
+  "asr_model": "small",
+  "asr_initial_prompt": "卡通角色的标准普通话对白，用简体中文逐字记录。",
+  "asr_transcript": "两间房,住得下我们四个。",
+  "normalized_match": true,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.5,
+      "text": "两间房,住得下我们四个。",
+      "avg_logprob": -0.351654195359775,
+      "no_speech_prob": 0.0454629622399807
+    }
+  ],
+  "voice_acceptance": "not_auditioned_pending_human_listening"
+}

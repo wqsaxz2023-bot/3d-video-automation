@@ -1,0 +1,518 @@
+{
+ "generated": "2026-11-13 06:12:01",
+ "project": "$HOME/Documents/ClaudeCodeProjects/洗衣机_ThreeJS_产品展示_20261113",
+ "policy": "来源工程与原始 OBJ/GLB 只读；本工程只保存副本、派生代码、缓存与输出。未调用生成式媒体或付费云服务。",
+ "big_sources_not_copied": {
+  "A 新版 OBJ": {
+   "path": "$HOME/Documents/ClaudeCodeProjects/川科特_3D_Commercial_Studio/library/products/07kg-xihong/model/桌面洗衣机_stp.obj",
+   "sha256_recorded": "01f13a196b95da09dcfa0edd32a68fbc8596ce913aae2f3f94d823a96748c008",
+   "note": "GLB 由它派生（原工程 fix_lid_overlap → build_base_obj → blender_base）；未用旧版 421MB OBJ 及其编号"
+  },
+  "B 原始高模": "$HOME/Documents/ClaudeCodeProjects/单筒洗衣机_功能演示/assets/洗衣机_stp_2.obj",
+  "C 原始 CAD 导出": "$HOME/Documents/ClaudeCodeProjects/双桶洗衣机_功能演示/assets/洗衣机-0611-改_x_t.obj",
+  "proxy-twin-size": "未使用"
+ },
+ "runtime": {
+  "three": "r180（web/vendor/three，本地副本）",
+  "ffmpeg": "ffmpeg version 9.0.2 Copyright (c) 2000-2026 the FFmpeg developers",
+  "python": "$HOME/Documents/Codex/抖音工作流/bin/python (3.13)",
+  "playwright": "1.63.0",
+  "chromium": "PLAYWRIGHT_BROWSERS_PATH=$HOME/Documents/Codex/抖音工作流/runtime/playwright (chromium-1243)",
+  "pillow": "12.3.0",
+  "numpy": "2.5.3"
+ },
+ "copied_assets": [
+  {
+   "path": "web/assets/A/base0.glb",
+   "bytes": 5592136,
+   "sha256": "465915cfe2ba1beea0e0a009664326e4548f3ae086a8fca9e6f01f48534137cb",
+   "source": "$HOME/Documents/ClaudeCodeProjects/波轮洗衣机0.7kg_电商图/web/assets/base/base0.glb",
+   "source_exists": true,
+   "identical_to_source": true
+  },
+  {
+   "path": "web/assets/A/base1.glb",
+   "bytes": 5337040,
+   "sha256": "1db5354b64a5a11fe3eb78d049ebe8a53dc544e6ecda593412ab389cb92eb886",
+   "source": "$HOME/Documents/ClaudeCodeProjects/波轮洗衣机0.7kg_电商图/web/assets/base/base1.glb",
+   "source_exists": true,
+   "identical_to_source": true
+  },
+  {
+   "path": "web/assets/A/base2.glb",
+   "bytes": 5308944,
+   "sha256": "cdd98adc4dbfa776d850748aa8a6962e86fa9a99c8df3ca6c8656ff6786c105b",
+   "source": "$HOME/Documents/ClaudeCodeProjects/波轮洗衣机0.7kg_电商图/web/assets/base/base2.glb",
+   "source_exists": true,
+   "identical_to_source": true
+  },
+  {
+   "path": "web/assets/B/base0.glb",
+   "bytes": 8964384,
+   "sha256": "c4003c22c817b937d3bdfba99a7b240378b900953bed8be978e325181979bf75",
+   "source": "$HOME/Documents/ClaudeCodeProjects/单筒洗衣机_功能演示/web/assets/base/base0.glb",
+   "source_exists": true,
+   "identical_to_source": true
+  },
+  {
+   "path": "web/assets/B/base1.glb",
+   "bytes": 5328888,
+   "sha256": "e0c767897ad9995d40e502624ef048bdb29d7d7d602b3680885a6c855aa3dac0",
+   "source": "$HOME/Documents/ClaudeCodeProjects/单筒洗衣机_功能演示/web/assets/base/base1.glb",
+   "source_exists": true,
+   "identical_to_source": true
+  },
+  {
+   "path": "web/assets/B/base2.glb",
+   "bytes": 4553584,
+   "sha256": "4450c6597f3e5c1f27fdb1cfb33fbf81e62894fd1c148034e4ba98cfaea23426",
+   "source": "$HOME/Documents/ClaudeCodeProjects/单筒洗衣机_功能演示/web/assets/base/base2.glb",
+   "source_exists": true,
+   "identical_to_source": true
+  },
+  {
+   "path": "web/assets/B/base3.glb",
+   "bytes": 3911684,
+   "sha256": "09a79b5a3a4818139822c8c7feedaa93ef8cf1475ca40ab1c8b726ea4b6de9cb",
+   "source": "$HOME/Documents/ClaudeCodeProjects/单筒洗衣机_功能演示/web/assets/base/base3.glb",
+   "source_exists": true,
+   "identical_to_source": true
+  },
+  {
+   "path": "web/assets/C/washer_base.glb",
+   "bytes": 15214956,
+   "sha256": "2d7b59b725ef20f86115480fe04dd5a603f42d495005d6c289a0308a9ffaa907",
+   "source": "$HOME/Documents/ClaudeCodeProjects/双桶洗衣机_功能演示/web/assets/washer_base.glb",
+   "source_exists": true,
+   "identical_to_source": true
+  },
+  {
+   "path": "web/assets/C/detail/drum_lower.glb",
+   "bytes": 14547896,
+   "sha256": "d3e0addca9285e2b37acc4410df25ea4662a8c455c75560fc808a75c08c8914b",
+   "source": "$HOME/Documents/ClaudeCodeProjects/双桶洗衣机_功能演示/web/assets/detail/drum_lower.glb",
+   "source_exists": true,
+   "identical_to_source": true
+  },
+  {
+   "path": "web/assets/C/detail/drum_upper.glb",
+   "bytes": 14782048,
+   "sha256": "2552f27ce336b26292ee24d7dd1803fccb59fe64d5ff09b7f0b6d0512fc05d8f",
+   "source": "$HOME/Documents/ClaudeCodeProjects/双桶洗衣机_功能演示/web/assets/detail/drum_upper.glb",
+   "source_exists": true,
+   "identical_to_source": true
+  },
+  {
+   "path": "web/assets/C/detail/front_lower.glb",
+   "bytes": 3137340,
+   "sha256": "5e0d87c03a9e50d7691a4d0ae3fd5b4a261d9e7db97d69fb5eb46b609f00ebd4",
+   "source": "$HOME/Documents/ClaudeCodeProjects/双桶洗衣机_功能演示/web/assets/detail/front_lower.glb",
+   "source_exists": true,
+   "identical_to_source": true
+  },
+  {
+   "path": "web/assets/C/detail/front_upper.glb",
+   "bytes": 4743340,
+   "sha256": "015ec66a4dbbbdb3996fee3fc3b7775f1664efb6ae4a7fbce4a38cc7ee32e05d",
+   "source": "$HOME/Documents/ClaudeCodeProjects/双桶洗衣机_功能演示/web/assets/detail/front_upper.glb",
+   "source_exists": true,
+   "identical_to_source": true
+  },
+  {
+   "path": "web/assets/C/detail/rear_shell_h.glb",
+   "bytes": 5891756,
+   "sha256": "eaa5a77aee9a288ee7ec8423224d87280f1a10a4e6a154e79ff06fe9a0db884b",
+   "source": "$HOME/Documents/ClaudeCodeProjects/双桶洗衣机_功能演示/web/assets/detail/rear_shell_h.glb",
+   "source_exists": true,
+   "identical_to_source": true
+  },
+  {
+   "path": "web/assets/C/detail/rear_shell_v.glb",
+   "bytes": 5886692,
+   "sha256": "f435559c78009572937101c5f81367703c21bb7475f3e1ea697496bf57f7038f",
+   "source": "$HOME/Documents/ClaudeCodeProjects/双桶洗衣机_功能演示/web/assets/detail/rear_shell_v.glb",
+   "source_exists": true,
+   "identical_to_source": true
+  },
+  {
+   "path": "web/assets/garments/S05S06.bin",
+   "bytes": 10943856,
+   "sha256": "0097ea1dabe87a4b029095fccd21c4bf01655279acc6fad6106b0b444bd1ceca",
+   "source": "$HOME/Documents/ClaudeCodeProjects/双桶洗衣机_功能演示/web/assets/garments/sim/S05S06.bin",
+   "source_exists": true,
+   "identical_to_source": true
+  },
+  {
+   "path": "web/assets/garments/S05S06.json",
+   "bytes": 314,
+   "sha256": "9ebde4dcf6ea4d09a2b08d095b37ad18dffd6d81d7850f5ba62e2683b75ebb4f",
+   "source": "$HOME/Documents/ClaudeCodeProjects/双桶洗衣机_功能演示/web/assets/garments/sim/S05S06.json",
+   "source_exists": true,
+   "identical_to_source": true
+  },
+  {
+   "path": "web/assets/garments/mesh.json",
+   "bytes": 150852,
+   "sha256": "61faa74c8585dace0c6d3264cb2febabe5d349af8da928e0d486a8ffd2a4fd7a",
+   "source": "$HOME/Documents/ClaudeCodeProjects/双桶洗衣机_功能演示/web/assets/garments/sim/mesh.json",
+   "source_exists": true,
+   "identical_to_source": true
+  },
+  {
+   "path": "web/assets/fonts/DINAlternate-Bold.ttf",
+   "bytes": 147808,
+   "sha256": "e3dbba7da8bc75a8098134cc811d6ee9d6b2525be35da069f366fb94df00c73d",
+   "source": "$HOME/Documents/ClaudeCodeProjects/波轮洗衣机0.7kg_电商图/web/assets/fonts/DINAlternate-Bold.ttf",
+   "source_exists": true,
+   "identical_to_source": true
+  },
+  {
+   "path": "web/assets/fonts/LantingheiSC-Demibold.ttf",
+   "bytes": 7689560,
+   "sha256": "e35d3e68918d41208d7a182f6d148adcaef034252bfcdda21a660832b6ac8c59",
+   "source": "$HOME/Documents/ClaudeCodeProjects/波轮洗衣机0.7kg_电商图/web/assets/fonts/LantingheiSC-Demibold.ttf",
+   "source_exists": true,
+   "identical_to_source": true
+  },
+  {
+   "path": "web/assets/fonts/LantingheiSC-Heavy.ttf",
+   "bytes": 7965560,
+   "sha256": "c85339a462c883ea0eb531d839b3c98d74f663c20ceafa3d1e0b76360b24c961",
+   "source": "$HOME/Documents/ClaudeCodeProjects/波轮洗衣机0.7kg_电商图/web/assets/fonts/LantingheiSC-Heavy.ttf",
+   "source_exists": true,
+   "identical_to_source": true
+  },
+  {
+   "path": "web/vendor/three/LICENSE",
+   "bytes": 1081,
+   "sha256": "bfe119ea4fd413f5f7ca3fcd63adb0c4a073ed39daa2fe7d3e6b769e21272601",
+   "source": "$HOME/Documents/ClaudeCodeProjects/单筒洗衣机_功能演示/web/vendor/three/LICENSE",
+   "source_exists": true,
+   "identical_to_source": true
+  },
+  {
+   "path": "web/vendor/three/addons/controls/OrbitControls.js",
+   "bytes": 38703,
+   "sha256": "b97879c748170baadeb3fb84cea1ffdf4674e283dc06042f34e2acb95a76042c",
+   "source": "$HOME/Documents/ClaudeCodeProjects/单筒洗衣机_功能演示/web/vendor/three/addons/controls/OrbitControls.js",
+   "source_exists": true,
+   "identical_to_source": true
+  },
+  {
+   "path": "web/vendor/three/addons/environments/RoomEnvironment.js",
+   "bytes": 4899,
+   "sha256": "c20f0b4677f6128a138d7152b85cbef9091f4f45cdfa05adca04d40c1697c7ae",
+   "source": "$HOME/Documents/ClaudeCodeProjects/单筒洗衣机_功能演示/web/vendor/three/addons/environments/RoomEnvironment.js",
+   "source_exists": true,
+   "identical_to_source": true
+  },
+  {
+   "path": "web/vendor/three/addons/loaders/GLTFLoader.js",
+   "bytes": 114739,
+   "sha256": "67ac5551fdafa6e349bd80c8f8e5e39c136d6b2fb1ad647db9abb21dc86f9e4a",
+   "source": "$HOME/Documents/ClaudeCodeProjects/单筒洗衣机_功能演示/web/vendor/three/addons/loaders/GLTFLoader.js",
+   "source_exists": true,
+   "identical_to_source": true
+  },
+  {
+   "path": "web/vendor/three/addons/math/SimplexNoise.js",
+   "bytes": 15154,
+   "sha256": "dd1f3c42c1bc9fa1b76c1c0796d352521accf0a3a95cc7d0caf479abc5a444a2",
+   "source": "$HOME/Documents/ClaudeCodeProjects/单筒洗衣机_功能演示/web/vendor/three/addons/math/SimplexNoise.js",
+   "source_exists": true,
+   "identical_to_source": true
+  },
+  {
+   "path": "web/vendor/three/addons/postprocessing/EffectComposer.js",
+   "bytes": 8477,
+   "sha256": "4b8c855f28eed2570bed898adc0ab89c585a8a281ecb6d905c09d00697f9f50a",
+   "source": "$HOME/Documents/ClaudeCodeProjects/单筒洗衣机_功能演示/web/vendor/three/addons/postprocessing/EffectComposer.js",
+   "source_exists": true,
+   "identical_to_source": true
+  },
+  {
+   "path": "web/vendor/three/addons/postprocessing/GTAOPass.js",
+   "bytes": 19890,
+   "sha256": "855fd7953e81c1050a4abea8af4bfeb5ad9b6d879f793a9c650e3768aaec62a3",
+   "source": "$HOME/Documents/ClaudeCodeProjects/单筒洗衣机_功能演示/web/vendor/three/addons/postprocessing/GTAOPass.js",
+   "source_exists": true,
+   "identical_to_source": true
+  },
+  {
+   "path": "web/vendor/three/addons/postprocessing/MaskPass.js",
+   "bytes": 4694,
+   "sha256": "7cd08eee9d5d6f5578beaddbdcbe9c384f6873810af27f22ab7db3ceeb127aa3",
+   "source": "$HOME/Documents/ClaudeCodeProjects/单筒洗衣机_功能演示/web/vendor/three/addons/postprocessing/MaskPass.js",
+   "source_exists": true,
+   "identical_to_source": true
+  },
+  {
+   "path": "web/vendor/three/addons/postprocessing/OutputPass.js",
+   "bytes": 4029,
+   "sha256": "f5b81c96e76b6b28b4b3ba8c41c4aeb982b1e03f3d82883242d951b2ab082fa2",
+   "source": "$HOME/Documents/ClaudeCodeProjects/单筒洗衣机_功能演示/web/vendor/three/addons/postprocessing/OutputPass.js",
+   "source_exists": true,
+   "identical_to_source": true
+  },
+  {
+   "path": "web/vendor/three/addons/postprocessing/Pass.js",
+   "bytes": 4218,
+   "sha256": "444b409c235ead986893c472e720da1b779a56985c7d10b279c7944b52bd61c5",
+   "source": "$HOME/Documents/ClaudeCodeProjects/单筒洗衣机_功能演示/web/vendor/three/addons/postprocessing/Pass.js",
+   "source_exists": true,
+   "identical_to_source": true
+  },
+  {
+   "path": "web/vendor/three/addons/postprocessing/RenderPass.js",
+   "bytes": 4112,
+   "sha256": "fd91229aacc5830e3984b0f2bdefcf566163ea028f4c1f1ab233fa6665a133ac",
+   "source": "$HOME/Documents/ClaudeCodeProjects/单筒洗衣机_功能演示/web/vendor/three/addons/postprocessing/RenderPass.js",
+   "source_exists": true,
+   "identical_to_source": true
+  },
+  {
+   "path": "web/vendor/three/addons/postprocessing/SMAAPass.js",
+   "bytes": 50379,
+   "sha256": "1a96804b8cb33ba76a67f9a8e77f2d5e2bf47b1a5c9a8476901aa75e24acb85c",
+   "source": "$HOME/Documents/ClaudeCodeProjects/单筒洗衣机_功能演示/web/vendor/three/addons/postprocessing/SMAAPass.js",
+   "source_exists": true,
+   "identical_to_source": true
+  },
+  {
+   "path": "web/vendor/three/addons/postprocessing/ShaderPass.js",
+   "bytes": 3228,
+   "sha256": "e2500a5913b26bbf5148ceaae644c6edcff06a18b01494ee37bf856353d2ab9d",
+   "source": "$HOME/Documents/ClaudeCodeProjects/单筒洗衣机_功能演示/web/vendor/three/addons/postprocessing/ShaderPass.js",
+   "source_exists": true,
+   "identical_to_source": true
+  },
+  {
+   "path": "web/vendor/three/addons/shaders/CopyShader.js",
+   "bytes": 729,
+   "sha256": "a33057d5ac91c43304c186ac0e8816e62bb2ed471d3a00ff3018dfd5c0389718",
+   "source": "$HOME/Documents/ClaudeCodeProjects/单筒洗衣机_功能演示/web/vendor/three/addons/shaders/CopyShader.js",
+   "source_exists": true,
+   "identical_to_source": true
+  },
+  {
+   "path": "web/vendor/three/addons/shaders/GTAOShader.js",
+   "bytes": 11910,
+   "sha256": "d4b06ed5bbb7a177be6b0030986916f6f085721e2745e4632ab1773d02ca743c",
+   "source": "$HOME/Documents/ClaudeCodeProjects/单筒洗衣机_功能演示/web/vendor/three/addons/shaders/GTAOShader.js",
+   "source_exists": true,
+   "identical_to_source": true
+  },
+  {
+   "path": "web/vendor/three/addons/shaders/OutputShader.js",
+   "bytes": 1876,
+   "sha256": "353479f77a8d7e2629d49ccac9fc2f5dbfdda5442e0adf867b00377a2fcb0cb2",
+   "source": "$HOME/Documents/ClaudeCodeProjects/单筒洗衣机_功能演示/web/vendor/three/addons/shaders/OutputShader.js",
+   "source_exists": true,
+   "identical_to_source": true
+  },
+  {
+   "path": "web/vendor/three/addons/shaders/PoissonDenoiseShader.js",
+   "bytes": 6945,
+   "sha256": "e01b574599d31ae3b9f08c6112da72c06bbd536ccbde094fd46e4bebe579e473",
+   "source": "$HOME/Documents/ClaudeCodeProjects/单筒洗衣机_功能演示/web/vendor/three/addons/shaders/PoissonDenoiseShader.js",
+   "source_exists": true,
+   "identical_to_source": true
+  },
+  {
+   "path": "web/vendor/three/addons/shaders/SMAAShader.js",
+   "bytes": 15002,
+   "sha256": "48ce320a6bf5c33806c4fa13ade7e3ab199f7856838d36b05ae82204db8a1c15",
+   "source": "$HOME/Documents/ClaudeCodeProjects/单筒洗衣机_功能演示/web/vendor/three/addons/shaders/SMAAShader.js",
+   "source_exists": true,
+   "identical_to_source": true
+  },
+  {
+   "path": "web/vendor/three/addons/utils/BufferGeometryUtils.js",
+   "bytes": 35539,
+   "sha256": "fda7e946b8e0b5ab39b779206589e7a1079a22eb24efb89d7223e03fdfb1f751",
+   "source": "$HOME/Documents/ClaudeCodeProjects/单筒洗衣机_功能演示/web/vendor/three/addons/utils/BufferGeometryUtils.js",
+   "source_exists": true,
+   "identical_to_source": true
+  },
+  {
+   "path": "web/vendor/three/three.core.js",
+   "bytes": 1403455,
+   "sha256": "eb077d2417f61d3e6d9264c317cabc4ea35769ed6b0ab533067292a550784c20",
+   "source": "$HOME/Documents/ClaudeCodeProjects/单筒洗衣机_功能演示/web/vendor/three/three.core.js",
+   "source_exists": true,
+   "identical_to_source": true
+  },
+  {
+   "path": "web/vendor/three/three.module.js",
+   "bytes": 603113,
+   "sha256": "c8211c69345d2e9949dc7a8ac969380497aa0600a5a8ac6a459c8cd02dd9cb8a",
+   "source": "$HOME/Documents/ClaudeCodeProjects/单筒洗衣机_功能演示/web/vendor/three/three.module.js",
+   "source_exists": true,
+   "identical_to_source": true
+  },
+  {
+   "path": "web/config/A_parts_map.json",
+   "bytes": 6056,
+   "sha256": "d735309f61bd9b2c21a94c58c622d39d8858869f37fe584db22a2591e8d8253a",
+   "source": "$HOME/Documents/ClaudeCodeProjects/波轮洗衣机0.7kg_电商图/web/config/parts_map.json",
+   "source_exists": true,
+   "identical_to_source": true
+  },
+  {
+   "path": "web/config/B_parts_map.json",
+   "bytes": 9197,
+   "sha256": "301c326f0daf3fefe05ccf00d0ee7c2f0214546631a4458460dd83325b613ed2",
+   "source": "$HOME/Documents/ClaudeCodeProjects/单筒洗衣机_功能演示/web/config/parts_map.json",
+   "source_exists": true,
+   "identical_to_source": true
+  },
+  {
+   "path": "web/config/C_parts_map.json",
+   "bytes": 21267,
+   "sha256": "6090fe93e251300adda154c941584d3f018466630343e2721981339250be352d",
+   "source": "$HOME/Documents/ClaudeCodeProjects/双桶洗衣机_功能演示/web/config/parts_map.json",
+   "source_exists": true,
+   "identical_to_source": true
+  },
+  {
+   "path": "web/js/lib/product.js",
+   "bytes": 20707,
+   "sha256": "7eb9a277912814d7b632679a7d9cd26d01e4cfb2c48a6ae9654874c9fbd6588e",
+   "source": "$HOME/Documents/ClaudeCodeProjects/波轮洗衣机0.7kg_电商图/web/js/product.js",
+   "identical_to_source": true,
+   "note": "原样复制（三款共用的加载器：多 GLB、矩阵校正、竖直内桶、变体）"
+  },
+  {
+   "path": "web/js/lib/materials.js",
+   "bytes": 7625,
+   "sha256": "6f34cf7bd20576f0b85a39424a2a3d64e5b77d65b418dd48902af434253983b9",
+   "source": "$HOME/Documents/ClaudeCodeProjects/波轮洗衣机0.7kg_电商图/web/js/materials.js",
+   "identical_to_source": true,
+   "note": "原样复制；颜色在 products.js 里按产品覆盖"
+  },
+  {
+   "path": "web/js/lib/panel07.js",
+   "bytes": 17023,
+   "sha256": "09ee0535ccb74d23a2392fece1b7ef657cf7ea0d5598bb0f9ea5dc3d1da6f725",
+   "source": "$HOME/Documents/ClaudeCodeProjects/波轮洗衣机0.7kg_电商图/web/js/panel07.js",
+   "identical_to_source": true,
+   "note": "原样复制（A 上盖面板丝印）"
+  },
+  {
+   "path": "web/js/lib/panel_drum.js",
+   "bytes": 15302,
+   "sha256": "4456a64cdc4f32ce445db3fa6bf3d2d0ed8d2d22f3da8386bccd08bfbfe81c39",
+   "source": "$HOME/Documents/ClaudeCodeProjects/单筒洗衣机_功能演示/web/js/panel.js",
+   "identical_to_source": false,
+   "note": "复制后扩展：长按电源示意、选中程序高亮（DS05）"
+  }
+ ],
+ "all_copies_identical": true,
+ "own_code": [
+  {
+   "path": "web/config/timeline_A.json",
+   "bytes": 35178,
+   "sha256": "fb7c9c35448bd42e2fb1b6ac5913a7087f3a63494ea93bdc3f68b8fcaabe556b"
+  },
+  {
+   "path": "web/config/timeline_B.json",
+   "bytes": 31238,
+   "sha256": "28e68fd3b7e075ca0362fbd5bd093ea68f07f0afe4249db828fcfe3b7dae3019"
+  },
+  {
+   "path": "web/config/timeline_C.json",
+   "bytes": 35340,
+   "sha256": "adb75f632975888a10cb918c07b80c8492a3cc7b42c12440d429ccbccebc4f85"
+  },
+  {
+   "path": "web/css/style.css",
+   "bytes": 5386,
+   "sha256": "2e55faa09bc35dbc8f527d7125288581b5f435bb72d8da32ff532e6f1909aaef"
+  },
+  {
+   "path": "web/index.html",
+   "bytes": 687,
+   "sha256": "9fa7e95bb5442ec7ab862335c8c56ce811f005f5910d618778bbbddac9fd5d04"
+  },
+  {
+   "path": "web/js/fx.js",
+   "bytes": 21887,
+   "sha256": "12fb8e50347b47639206a84cf6edfc316de2ea38869b44466b2472ca6930bf35"
+  },
+  {
+   "path": "web/js/main.js",
+   "bytes": 19781,
+   "sha256": "8a63987f554393c5824f86f9dad6fa0ec0728d6806c7ffcf11b0f2951f39365e"
+  },
+  {
+   "path": "web/js/products.js",
+   "bytes": 23222,
+   "sha256": "90155a2c981d8d2763ff4b8cabf67e411400447230be40bf050864fd6db900e0"
+  },
+  {
+   "path": "web/js/stage.js",
+   "bytes": 11164,
+   "sha256": "45ffb6ea76676329b90be9bd70233881d5a6aaa83543e4147e89c05a3c5c00d8"
+  },
+  {
+   "path": "web/js/timeline.js",
+   "bytes": 6784,
+   "sha256": "b7937ce506aad9b86ce3276aa1aa8583d8d4f038babab49a98301a9650b19ff2"
+  },
+  {
+   "path": "tools/asset_manifest.py",
+   "bytes": 7361,
+   "sha256": "97b1c8395f8cee2fb220386b9ea58c453cae69628762badd6960bc751bfbfd7f"
+  },
+  {
+   "path": "tools/build_timelines.py",
+   "bytes": 32010,
+   "sha256": "4b11c1b57bd8161c3264afc19f013726171ea430a53158e32a72587b39e33d31"
+  },
+  {
+   "path": "tools/capture.py",
+   "bytes": 13802,
+   "sha256": "24f346be6761876a382a80b58654f9c0bb1cf1e95cc77629cee6de269a322d2a"
+  },
+  {
+   "path": "tools/encode.py",
+   "bytes": 6364,
+   "sha256": "951a09b354c92d04f3d4481faf16b7c379bc030feecc364ce22c1a2aec809a09"
+  },
+  {
+   "path": "tools/keyframes.py",
+   "bytes": 1303,
+   "sha256": "5b3ff0af804246239d9eefabc3280813364f0329a6ebab19669cd85f9d25de96"
+  },
+  {
+   "path": "tools/make_audio.py",
+   "bytes": 15359,
+   "sha256": "b23e71e66d2a308a7ae396a28d81540967cc9bc8e4b56578a509f3267d235fa6"
+  },
+  {
+   "path": "tools/qa.py",
+   "bytes": 20271,
+   "sha256": "76df9896d047d1c2065f7fff463e8a69a9573622e1a7d34665a0e2ba87fda737"
+  },
+  {
+   "path": "tools/sheet.py",
+   "bytes": 1233,
+   "sha256": "70d11b4472718de185eb55b770924bc43a012e3127399cd943332c4592866e65"
+  },
+  {
+   "path": "tools/strip.py",
+   "bytes": 557,
+   "sha256": "7e0d227e329d19bba7e0aacad8e95a693df6dced3b018986c8a3519882495357"
+  },
+  {
+   "path": "tools/finalize.sh",
+   "bytes": 2370,
+   "sha256": "e4826b32ae8a78796debce32ad3558f082d6e9ea8889c0caf97776e9f46d18c2"
+  },
+  {
+   "path": "tools/produce.sh",
+   "bytes": 1813,
+   "sha256": "b05eac004ec1ca53e057f3a2a3d9a9efea2971a6f867edc4575b8259d4d0e4bf"
+  }
+ ]
+}

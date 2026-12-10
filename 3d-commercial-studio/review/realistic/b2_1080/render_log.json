@@ -1,0 +1,108 @@
+{
+ "renderer": "Blender 4.5.9 LTS Cycles",
+ "device": [
+  "Apple M2 (GPU - 10 cores)"
+ ],
+ "config": "$HOME/Documents/ClaudeCodeProjects/川科特_3D_Commercial_Studio/library/scenes/realistic/room-b_realistic-v2.json",
+ "configSha256": "4e7b65e4508482bd",
+ "override": null,
+ "version": "room-b@realistic-v2.0",
+ "samples": 128,
+ "adaptiveThreshold": 0.012000000104308128,
+ "denoiser": "OIDN albedo+normal",
+ "view": [
+  "AgX",
+  "AgX - Medium High Contrast"
+ ],
+ "res": [
+  1080,
+  1920
+ ],
+ "buildSec": 1.4,
+ "renders": [
+  {
+   "shot": "wide",
+   "file": "$HOME/Documents/ClaudeCodeProjects/川科特_3D_Commercial_Studio/review/realistic/b2_1080/wide.png",
+   "sec": 7127.4,
+   "camera": {
+    "pos": [
+     0.44,
+     0.4,
+     1.32
+    ],
+    "target": [
+     0.0,
+     0.4,
+     0
+    ],
+    "level": true,
+    "focal": 35,
+    "shiftX": 0,
+    "shiftY": -0.1,
+    "fstop": 6.3,
+    "focus": [
+     0,
+     0.17,
+     0
+    ]
+   },
+   "pitchDeg": 0.0
+  },
+  {
+   "shot": "mid",
+   "file": "$HOME/Documents/ClaudeCodeProjects/川科特_3D_Commercial_Studio/review/realistic/b2_1080/mid.png",
+   "sec": 132.1,
+   "camera": {
+    "pos": [
+     0.46,
+     0.3,
+     1.1
+    ],
+    "target": [
+     0.02,
+     0.3,
+     0
+    ],
+    "level": true,
+    "focal": 50,
+    "shiftX": 0,
+    "shiftY": -0.06,
+    "fstop": 5.0,
+    "focus": [
+     0,
+     0.17,
+     0
+    ]
+   },
+   "pitchDeg": 0.0
+  },
+  {
+   "shot": "close",
+   "file": "$HOME/Documents/ClaudeCodeProjects/川科特_3D_Commercial_Studio/review/realistic/b2_1080/close.png",
+   "sec": 186.6,
+   "camera": {
+    "pos": [
+     0.4,
+     0.36,
+     0.95
+    ],
+    "target": [
+     0.0,
+     0.36,
+     0
+    ],
+    "level": true,
+    "focal": 55,
+    "shiftX": 0,
+    "shiftY": -0.1,
+    "fstop": 4.0,
+    "focus": [
+     0,
+     0.2,
+     0.12
+    ]
+   },
+   "pitchDeg": 0.0
+  }
+ ]
+}

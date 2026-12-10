@@ -1,0 +1,9 @@
+{
+  "id": "D08",
+  "sha256": "7f45b28688c3631253e3f08bcdb54acce8a3fed3a8d5e1aee1b93591ee11bad6",
+  "expected_text": "拖鞋山？绕过去！",
+  "asr_transcript": "拖鞋衫 绕过去",
+  "phonetic_equivalence_checked": true,
+  "basis": "山与衫均为 shan1。其余正文一致；这是ASR同音字书写差异，非人工听音验收。",
+  "voice_acceptance": "pending_human_listening"
+}

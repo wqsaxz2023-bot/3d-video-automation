@@ -1,0 +1,22 @@
+{
+  "id": "D20",
+  "file": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/dialogue/D20.wav",
+  "sha256": "38f6769cb3badb441729fe41ce17d0850b94b4f3288c8aa02f77db4be14584fd",
+  "expected_text": "哇，好干净！",
+  "asr_transcript": "哇 好干净",
+  "normalized_match": true,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "哇 好干净",
+      "avg_logprob": -0.4790187031030655,
+      "no_speech_prob": 0.06319675594568253
+    }
+  ],
+  "seconds": 1.52,
+  "duration_target_met": true,
+  "voice": "youyou",
+  "reference": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/references/R04_右袜_v2.wav",
+  "voice_acceptance": "pending_human_listening"
+}

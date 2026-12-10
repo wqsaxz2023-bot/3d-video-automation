@@ -1,0 +1,22 @@
+{
+  "id": "D12",
+  "file": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/dialogue/D12.wav",
+  "sha256": "2bfe102c514dbfacf8e25d61e53e4d6793c65cde450eb5fb4bc25aaa07c9b968",
+  "expected_text": "嗯……这才像话。",
+  "asr_transcript": "嗯……这才笑话…………",
+  "normalized_match": false,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.36,
+      "text": "嗯……这才笑话…………",
+      "avg_logprob": -0.7839654386043549,
+      "no_speech_prob": 0.11380844563245773
+    }
+  ],
+  "seconds": 2.365,
+  "duration_target_met": true,
+  "voice": "jinjin",
+  "reference": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/references/R02_黄巾.wav",
+  "voice_acceptance": "pending_human_listening"
+}

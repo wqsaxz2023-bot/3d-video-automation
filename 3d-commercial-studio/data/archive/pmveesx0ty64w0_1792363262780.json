@@ -1,0 +1,442 @@
+{
+ "id": "pmveesx0ty64w0",
+ "name": "[抽样] 0.7kg 洗烘版 · 底部加热洗涤原理 · 抖音 9:16 20s",
+ "productId": "07kg-xihong",
+ "templateId": "v05-bottom-heating",
+ "platformId": "douyin",
+ "aspect": "9:16",
+ "duration": 20,
+ "fps": 30,
+ "sceneId": "studio-dark",
+ "tracks": [
+  {
+   "id": "trk_camera",
+   "type": "camera",
+   "name": "镜头",
+   "clips": [
+    {
+     "id": "cmveesx0s01zbp",
+     "start": 0,
+     "end": 2.7,
+     "kind": "heroLow",
+     "params": {
+      "transition": "fade",
+      "frame": "low"
+     },
+     "label": "开场推近"
+    },
+    {
+     "id": "cmveesx0s53ms3",
+     "start": 2.7,
+     "end": 5,
+     "kind": "panelMacro",
+     "params": {
+      "transition": "cut"
+     },
+     "label": "控制面板特写"
+    },
+    {
+     "id": "cmveesx0s99kgx",
+     "start": 5,
+     "end": 10.1,
+     "kind": "heaterXray",
+     "params": {
+      "transition": "fade"
+     },
+     "label": "桶底透视"
+    },
+    {
+     "id": "cmveesx0sggvoh",
+     "start": 10.1,
+     "end": 12.4,
+     "kind": "panelMacro",
+     "params": {
+      "transition": "cut"
+     },
+     "label": "控制面板特写"
+    },
+    {
+     "id": "cmveesx0skvnes",
+     "start": 12.4,
+     "end": 17.5,
+     "kind": "heaterXray",
+     "params": {
+      "transition": "fade"
+     },
+     "label": "桶底透视"
+    },
+    {
+     "id": "cmveesx0srckfc",
+     "start": 17.5,
+     "end": 20,
+     "kind": "endHero",
+     "params": {
+      "transition": "fade"
+     },
+     "label": "收尾定格"
+    }
+   ]
+  },
+  {
+   "id": "trk_product",
+   "type": "product",
+   "name": "产品动画",
+   "clips": [
+    {
+     "id": "cmveesx0s1n439",
+     "start": 0,
+     "end": 2.7,
+     "kind": "turntable",
+     "params": {
+      "from": -8,
+      "to": 4,
+      "ease": "out"
+     },
+     "label": "开场"
+    },
+    {
+     "id": "cmveesx0s6u6ke",
+     "start": 2.7,
+     "end": 5,
+     "kind": "panel",
+     "params": {
+      "program": "heat45",
+      "digits": "0:45",
+      "prevProgram": null,
+      "tapAt": 0.575
+     },
+     "label": "面板 · 加热洗 45℃"
+    },
+    {
+     "id": "cmveesx0sb584v",
+     "start": 5.4,
+     "end": 10.1,
+     "kind": "wash",
+     "params": {},
+     "label": "加热 45℃"
+    },
+    {
+     "id": "cmveesx0scn8nf",
+     "start": 5,
+     "end": 10.1,
+     "kind": "panel",
+     "params": {
+      "program": "heat45",
+      "digits": "0:45",
+      "tapAt": -1
+     },
+     "label": "加热 45℃"
+    },
+    {
+     "id": "cmveesx0shs2tq",
+     "start": 10.1,
+     "end": 12.4,
+     "kind": "panel",
+     "params": {
+      "program": "heat95",
+      "digits": "1:05",
+      "prevProgram": "heat45",
+      "tapAt": 0.575
+     },
+     "label": "面板 · 需要除菌时选"
+    },
+    {
+     "id": "cmveesx0smbv2t",
+     "start": 12.8,
+     "end": 17.5,
+     "kind": "wash",
+     "params": {},
+     "label": "加热 95℃"
+    },
+    {
+     "id": "cmveesx0sn7mm2",
+     "start": 12.4,
+     "end": 17.5,
+     "kind": "panel",
+     "params": {
+      "program": "heat95",
+      "digits": "1:05",
+      "tapAt": -1
+     },
+     "label": "加热 95℃"
+    },
+    {
+     "id": "cmveesx0stm1s4",
+     "start": 17.5,
+     "end": 20,
+     "kind": "turntable",
+     "params": {
+      "from": 6,
+      "to": 28,
+      "ease": "out"
+     },
+     "label": "收尾"
+    }
+   ]
+  },
+  {
+   "id": "trk_fx",
+   "type": "fx",
+   "name": "功能动画",
+   "clips": [
+    {
+     "id": "cmveesx0sam321",
+     "start": 5,
+     "end": 10.1,
+     "kind": "heat",
+     "params": {
+      "target": 45,
+      "from": 25
+     },
+     "label": "加热 45℃"
+    },
+    {
+     "id": "cmveesx0slykm4",
+     "start": 12.4,
+     "end": 17.5,
+     "kind": "heat",
+     "params": {
+      "target": 95,
+      "from": 25
+     },
+     "label": "加热 95℃"
+    }
+   ]
+  },
+  {
+   "id": "trk_scene",
+   "type": "scene",
+   "name": "场景",
+   "clips": [
+    {
+     "id": "cmveesx0ssairb",
+     "start": 17.5,
+     "end": 20,
+     "kind": "scene",
+     "params": {
+      "sceneId": "studio-dark-stage"
+     },
+     "label": "展示台亮起"
+    }
+   ]
+  },
+  {
+   "id": "trk_light",
+   "type": "light",
+   "name": "灯光",
+   "clips": [
+    {
+     "id": "cmveesx0s3jdmm",
+     "start": 0.2,
+     "end": 2.2,
+     "kind": "sweep",
+     "params": {
+      "strength": 1,
+      "dir": "lr"
+     },
+     "label": "开场"
+    },
+    {
+     "id": "cmveesx0sv05il",
+     "start": 17.7,
+     "end": 19.5,
+     "kind": "sweep",
+     "params": {
+      "strength": 0.9,
+      "dir": "rl"
+     },
+     "label": "收尾"
+    }
+   ]
+  },
+  {
+   "id": "trk_caption",
+   "type": "caption",
+   "name": "字幕",
+   "clips": [
+    {
+     "id": "cmveesx0s2slte",
+     "start": 0.25,
+     "end": 2.6,
+     "kind": "hook",
+     "params": {
+      "text": "小件衣物 加热洗",
+      "sub": "桶底独立加热装置"
+     },
+     "label": "开场"
+    },
+    {
+     "id": "cmveesx0s7mwuw",
+     "start": 2.9,
+     "end": 4.9,
+     "kind": "lower",
+     "params": {
+      "text": "加热洗 45℃",
+      "sub": "分解污渍"
+     },
+     "label": "面板 · 加热洗 45℃"
+    },
+    {
+     "id": "cmveesx0sd81mj",
+     "start": 5.3,
+     "end": 10,
+     "kind": "lower",
+     "params": {
+      "text": "桶底加热 洗涤水升温",
+      "sub": "水温升至约 45℃"
+     },
+     "label": "加热 45℃"
+    },
+    {
+     "id": "cmveesx0siqkm5",
+     "start": 10.3,
+     "end": 12.3,
+     "kind": "lower",
+     "params": {
+      "text": "需要除菌时选",
+      "sub": "另一个程序 · 除菌洗 95℃"
+     },
+     "label": "面板 · 需要除菌时选"
+    },
+    {
+     "id": "cmveesx0sotj87",
+     "start": 12.7,
+     "end": 17.4,
+     "kind": "lower",
+     "params": {
+      "text": "除菌洗 95℃",
+      "sub": "独立程序 · 高温洗涤"
+     },
+     "label": "加热 95℃"
+    },
+    {
+     "id": "cmveesx0sur5pr",
+     "start": 17.8,
+     "end": 20,
+     "kind": "end",
+     "params": {
+      "text": "0.7kg 洗烘一体",
+      "sub": "45℃ 加热洗 · 95℃ 除菌洗"
+     },
+     "label": "收尾"
+    }
+   ]
+  },
+  {
+   "id": "trk_voice",
+   "type": "voice",
+   "name": "旁白",
+   "clips": []
+  },
+  {
+   "id": "trk_sfx",
+   "type": "sfx",
+   "name": "音效",
+   "clips": [
+    {
+     "id": "cmveesx0s4siwz",
+     "start": 0,
+     "end": 0.8,
+     "kind": "whoosh",
+     "params": {
+      "gain": 0.7
+     },
+     "label": "开场"
+    },
+    {
+     "id": "cmveesx0s8k3f3",
+     "start": 3.275,
+     "end": 3.575,
+     "kind": "tap",
+     "params": {
+      "gain": 0.8
+     },
+     "label": "面板 · 加热洗 45℃"
+    },
+    {
+     "id": "cmveesx0seznu0",
+     "start": 5.8,
+     "end": 10.1,
+     "kind": "heat",
+     "params": {
+      "gain": 0.45
+     },
+     "label": "加热 45℃"
+    },
+    {
+     "id": "cmveesx0sf8bxo",
+     "start": 5.4,
+     "end": 10.1,
+     "kind": "wash",
+     "params": {
+      "gain": 0.4
+     },
+     "label": "加热 45℃"
+    },
+    {
+     "id": "cmveesx0sjxwt2",
+     "start": 10.675,
+     "end": 10.975,
+     "kind": "tap",
+     "params": {
+      "gain": 0.8
+     },
+     "label": "面板 · 需要除菌时选"
+    },
+    {
+     "id": "cmveesx0spux2y",
+     "start": 13.2,
+     "end": 17.5,
+     "kind": "heat",
+     "params": {
+      "gain": 0.45
+     },
+     "label": "加热 95℃"
+    },
+    {
+     "id": "cmveesx0sqc95j",
+     "start": 12.8,
+     "end": 17.5,
+     "kind": "wash",
+     "params": {
+      "gain": 0.4
+     },
+     "label": "加热 95℃"
+    },
+    {
+     "id": "cmveesx0swdsrd",
+     "start": 17.8,
+     "end": 19.3,
+     "kind": "chime",
+     "params": {
+      "gain": 0.6
+     },
+     "label": "收尾"
+    }
+   ]
+  },
+  {
+   "id": "trk_music",
+   "type": "music",
+   "name": "背景音乐",
+   "clips": [
+    {
+     "id": "cmveesx0sx6ba8",
+     "start": 0,
+     "end": 20,
+     "kind": "music",
+     "params": {
+      "preset": "calm-tech",
+      "gain": 0.55,
+      "fadeIn": 0.6,
+      "fadeOut": 1.4
+     },
+     "label": "背景音乐"
+    }
+   ]
+  }
+ ],
+ "createdAt": "2026-10-18T22:40:52.780Z",
+ "updatedAt": "2026-10-18T22:40:52.785Z",
+ "rev": 1
+}

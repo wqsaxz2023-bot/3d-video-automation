@@ -1,0 +1,16 @@
+{
+ "clip": "S07",
+ "board_start": 21.2,
+ "frames": 105,
+ "bending": 0.6,
+ "smooth_iterations": 6,
+ "verts": 4606,
+ "settle_frames": 90,
+ "drum_angle_start_rad": 39.7338166850525,
+ "max_radius_m": 0.09028157591819763,
+ "max_step_m": 0.02995520457625389,
+ "axial_range_m": [
+  0.005586796440184116,
+  0.15251044929027557
+ ]
+}

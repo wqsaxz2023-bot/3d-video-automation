@@ -1,0 +1,81 @@
+{
+ "product": "B",
+ "parts": 60,
+ "meshes": 72,
+ "corrections": [
+  "blue_light_relocated"
+ ],
+ "detail": [],
+ "detailSkipped": [],
+ "triangles": 1013550,
+ "box": {
+  "min": [
+   -0.14980608224868777,
+   -5.030813374203654e-07,
+   -0.09839966709062599
+  ],
+  "max": [
+   0.14980603754520416,
+   0.33151859816197216,
+   0.22460704412743743
+  ],
+  "size": [
+   0.2996121197938919,
+   0.3315191012433096,
+   0.3230067112180634
+  ]
+ },
+ "display": [
+  1,
+  0,
+  0,
+  0,
+  0,
+  1,
+  0,
+  0,
+  0,
+  0,
+  1,
+  0,
+  0,
+  0.035000503081337425,
+  0,
+  1
+ ],
+ "gl": {
+  "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+  "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M2, Unspecified Version)",
+  "three": "180",
+  "maxSamples": 4
+ },
+ "shots": 1,
+ "frames": 1,
+ "variant": "v916",
+ "w": 1080,
+ "h": 1920,
+ "ss": 2,
+ "adapter": {
+  "box": [
+   0.2996121197938919,
+   0.3315191012433095,
+   0.3230067112180634
+  ],
+  "plinthHeight": 0.035,
+  "colorWhitelist": {
+   "default": "white",
+   "alt": "gray",
+   "parts": [
+    0,
+    19,
+    5,
+    37
+   ],
+   "meshes": 5
+  },
+  "drumInnerR_mm": 93,
+  "clothClip": "S05S06",
+  "clothFrames": 198,
+  "clothVerts": 4606
+ }
+}

@@ -1,0 +1,522 @@
+{
+ "id": "pmvhwups914uq38",
+ "name": "[受控 mix 0] 0.7kg 洗烘版 · S1 · 家居场景商业广告 · 抖音 9:16 30s",
+ "productId": "07kg-xihong",
+ "templateId": "scene-ad",
+ "platformId": "douyin",
+ "aspect": "9:16",
+ "duration": 30,
+ "fps": 30,
+ "sceneId": "room-a",
+ "tracks": [
+  {
+   "id": "trk_camera",
+   "type": "camera",
+   "name": "镜头",
+   "clips": [
+    {
+     "id": "cmvhwups90a1jo",
+     "start": 0,
+     "end": 4,
+     "kind": "sceneWide",
+     "params": {
+      "transition": "fade"
+     },
+     "label": "环境建立"
+    },
+    {
+     "id": "cmvhwups93ox8i",
+     "start": 4,
+     "end": 7,
+     "kind": "sceneMid",
+     "params": {
+      "transition": "fade"
+     },
+     "label": "产品近景"
+    },
+    {
+     "id": "cmvhwups95ae4h",
+     "start": 7,
+     "end": 10,
+     "kind": "sceneClose",
+     "params": {
+      "transition": "fade"
+     },
+     "label": "材质特写"
+    },
+    {
+     "id": "cmvhwups9audfr",
+     "start": 10,
+     "end": 12,
+     "kind": "panelMacro",
+     "params": {
+      "transition": "cut"
+     },
+     "label": "面板特写"
+    },
+    {
+     "id": "cmvhwups9e6lsp",
+     "start": 12,
+     "end": 16,
+     "kind": "heaterXray",
+     "params": {
+      "transition": "fade"
+     },
+     "label": "桶底透视"
+    },
+    {
+     "id": "cmvhwups9leee8",
+     "start": 16,
+     "end": 18,
+     "kind": "panelMacro",
+     "params": {
+      "transition": "cut"
+     },
+     "label": "面板特写"
+    },
+    {
+     "id": "cmvhwups9p03bg",
+     "start": 18,
+     "end": 22,
+     "kind": "dryerXray",
+     "params": {
+      "transition": "fade"
+     },
+     "label": "上盖透视"
+    },
+    {
+     "id": "cmvhwups9v7ww8",
+     "start": 22,
+     "end": 27,
+     "kind": "sceneHero",
+     "params": {
+      "transition": "fade"
+     },
+     "label": "环境英雄镜头"
+    },
+    {
+     "id": "cmvhwups9z3p6m",
+     "start": 27,
+     "end": 30,
+     "kind": "sceneEnd",
+     "params": {
+      "transition": "fade",
+      "frame": "low"
+     },
+     "label": "家居收尾"
+    }
+   ]
+  },
+  {
+   "id": "trk_product",
+   "type": "product",
+   "name": "产品动画",
+   "clips": [
+    {
+     "id": "cmvhwups968rzj",
+     "start": 8.8,
+     "end": 10,
+     "kind": "panel",
+     "params": {
+      "program": null,
+      "digits": "0:35",
+      "tapAt": 0.3
+     },
+     "label": "材质特写"
+    },
+    {
+     "id": "cmvhwups9bucgd",
+     "start": 10,
+     "end": 12,
+     "kind": "panel",
+     "params": {
+      "program": "heat45",
+      "digits": "0:45",
+      "tapAt": 0.4
+     },
+     "label": "面板 · 加热洗 45℃"
+    },
+    {
+     "id": "cmvhwups9gvyik",
+     "start": 12.4,
+     "end": 16,
+     "kind": "wash",
+     "params": {},
+     "label": "桶底加热（透视）"
+    },
+    {
+     "id": "cmvhwups9hf1b3",
+     "start": 12,
+     "end": 16,
+     "kind": "panel",
+     "params": {
+      "program": "heat45",
+      "digits": "0:45",
+      "tapAt": -1
+     },
+     "label": "桶底加热（透视）"
+    },
+    {
+     "id": "cmvhwups9mdott",
+     "start": 16,
+     "end": 18,
+     "kind": "panel",
+     "params": {
+      "program": "dry",
+      "digits": "2:30",
+      "tapAt": 0.4,
+      "prevProgram": "heat45"
+     },
+     "label": "面板 · 一键烘干"
+    },
+    {
+     "id": "cmvhwups9rfcuu",
+     "start": 18,
+     "end": 22,
+     "kind": "dryTumble",
+     "params": {},
+     "label": "热风烘干（透视）"
+    },
+    {
+     "id": "cmvhwups9snkr7",
+     "start": 18,
+     "end": 22,
+     "kind": "panel",
+     "params": {
+      "program": "dry",
+      "digits": "2:30",
+      "tapAt": -1
+     },
+     "label": "热风烘干（透视）"
+    },
+    {
+     "id": "cmvhwups9w39co",
+     "start": 22,
+     "end": 27,
+     "kind": "panel",
+     "params": {
+      "program": "dry",
+      "digits": "2:30",
+      "tapAt": -1
+     },
+     "label": "环境英雄镜头"
+    },
+    {
+     "id": "cmvhwups9109sju",
+     "start": 27,
+     "end": 30,
+     "kind": "panel",
+     "params": {
+      "program": "dry",
+      "digits": "2:30",
+      "tapAt": -1
+     },
+     "label": "收尾"
+    }
+   ]
+  },
+  {
+   "id": "trk_fx",
+   "type": "fx",
+   "name": "功能动画",
+   "clips": [
+    {
+     "id": "cmvhwups9fcwvq",
+     "start": 12,
+     "end": 16,
+     "kind": "heat",
+     "params": {
+      "target": 45,
+      "from": 25,
+      "xray": false,
+      "fadeIn": 0,
+      "fadeOut": 0
+     },
+     "label": "桶底加热（透视）"
+    },
+    {
+     "id": "cmvhwups9qztv9",
+     "start": 18,
+     "end": 22,
+     "kind": "drying",
+     "params": {
+      "branchAt": 2,
+      "xray": false,
+      "fadeIn": 0,
+      "fadeOut": 0
+     },
+     "label": "热风烘干（透视）"
+    },
+    {
+     "id": "cmvhwups9fcwvq_xr",
+     "start": 12,
+     "end": 16,
+     "kind": "xray",
+     "params": {
+      "focus": [
+       3
+      ],
+      "mix": 0,
+      "fadeIn": 0,
+      "fadeOut": 0
+     },
+     "label": "X 光（受控 mix）"
+    },
+    {
+     "id": "cmvhwups9qztv9_xr",
+     "start": 18,
+     "end": 22,
+     "kind": "xray",
+     "params": {
+      "focus": [
+       80,
+       82,
+       84,
+       85,
+       83,
+       86
+      ],
+      "mix": 0,
+      "fadeIn": 0,
+      "fadeOut": 0
+     },
+     "label": "X 光（受控 mix）"
+    }
+   ]
+  },
+  {
+   "id": "trk_scene",
+   "type": "scene",
+   "name": "场景",
+   "clips": []
+  },
+  {
+   "id": "trk_light",
+   "type": "light",
+   "name": "灯光",
+   "clips": []
+  },
+  {
+   "id": "trk_caption",
+   "type": "caption",
+   "name": "字幕",
+   "clips": [
+    {
+     "id": "cmvhwups91pitn",
+     "start": 0.3,
+     "end": 3.9,
+     "kind": "hook",
+     "params": {
+      "text": "内裤袜子 单独洗烘",
+      "sub": "0.7kg 小型洗衣机"
+     },
+     "label": "环境建立"
+    },
+    {
+     "id": "cmvhwups940nsk",
+     "start": 4.3,
+     "end": 6.9,
+     "kind": "lower",
+     "params": {
+      "text": "0.7kg 洗烘一体",
+      "sub": "石墨灰机身 · 黑色玻璃上盖"
+     },
+     "label": "产品近景"
+    },
+    {
+     "id": "cmvhwups989ql2",
+     "start": 7.3,
+     "end": 9.9,
+     "kind": "lower",
+     "params": {
+      "text": "玻璃触控面板",
+      "sub": "6 种程序 + 中央烘干键"
+     },
+     "label": "材质特写"
+    },
+    {
+     "id": "cmvhwups9cziri",
+     "start": 10.2,
+     "end": 11.9,
+     "kind": "lower",
+     "params": {
+      "text": "加热洗 45℃",
+      "sub": "分解污渍"
+     },
+     "label": "面板 · 加热洗 45℃"
+    },
+    {
+     "id": "cmvhwups9io1pl",
+     "start": 12.3,
+     "end": 15.9,
+     "kind": "lower",
+     "params": {
+      "text": "桶底加热 洗涤水升温",
+      "sub": "水温升至约 45℃"
+     },
+     "label": "桶底加热（透视）"
+    },
+    {
+     "id": "cmvhwups9npkpz",
+     "start": 16.2,
+     "end": 17.9,
+     "kind": "lower",
+     "params": {
+      "text": "一键烘干",
+      "sub": "中央烘干键 · 2:30"
+     },
+     "label": "面板 · 一键烘干"
+    },
+    {
+     "id": "cmvhwups9t9513",
+     "start": 18.3,
+     "end": 21.9,
+     "kind": "lower",
+     "params": {
+      "text": "风机送风 → PTC 加热",
+      "sub": "湿热空气一部分侧方排出"
+     },
+     "label": "热风烘干（透视）"
+    },
+    {
+     "id": "cmvhwups9yw8op",
+     "start": 22.4,
+     "end": 26.9,
+     "kind": "lower",
+     "params": {
+      "text": "洗完直接烘",
+      "sub": "45℃ 加热洗 · 95℃ 除菌洗 · 一键烘干"
+     },
+     "label": "环境英雄镜头"
+    },
+    {
+     "id": "cmvhwups911xxon",
+     "start": 27.3,
+     "end": 30,
+     "kind": "end",
+     "params": {
+      "text": "0.7kg 洗烘一体",
+      "sub": "洗 · 脱 · 烘 一机完成"
+     },
+     "label": "收尾"
+    }
+   ]
+  },
+  {
+   "id": "trk_voice",
+   "type": "voice",
+   "name": "旁白",
+   "clips": []
+  },
+  {
+   "id": "trk_sfx",
+   "type": "sfx",
+   "name": "音效",
+   "clips": [
+    {
+     "id": "cmvhwups92x7dy",
+     "start": 0,
+     "end": 0.8,
+     "kind": "whoosh",
+     "params": {
+      "gain": 0.5
+     },
+     "label": "环境建立"
+    },
+    {
+     "id": "cmvhwups994rjh",
+     "start": 9.1,
+     "end": 9.4,
+     "kind": "tap",
+     "params": {
+      "gain": 0.7
+     },
+     "label": "材质特写"
+    },
+    {
+     "id": "cmvhwups9djfm9",
+     "start": 10.4,
+     "end": 10.7,
+     "kind": "tap",
+     "params": {
+      "gain": 0.8
+     },
+     "label": "面板 · 加热洗 45℃"
+    },
+    {
+     "id": "cmvhwups9joc0f",
+     "start": 12.6,
+     "end": 16,
+     "kind": "heat",
+     "params": {
+      "gain": 0.4
+     },
+     "label": "桶底加热（透视）"
+    },
+    {
+     "id": "cmvhwups9k5s7r",
+     "start": 12.4,
+     "end": 16,
+     "kind": "wash",
+     "params": {
+      "gain": 0.35
+     },
+     "label": "桶底加热（透视）"
+    },
+    {
+     "id": "cmvhwups9onf4t",
+     "start": 16.4,
+     "end": 16.7,
+     "kind": "tap",
+     "params": {
+      "gain": 0.8
+     },
+     "label": "面板 · 一键烘干"
+    },
+    {
+     "id": "cmvhwups9ubb03",
+     "start": 18,
+     "end": 22,
+     "kind": "fan",
+     "params": {
+      "gain": 0.45
+     },
+     "label": "热风烘干（透视）"
+    },
+    {
+     "id": "cmvhwups9127tuo",
+     "start": 27.3,
+     "end": 28.8,
+     "kind": "chime",
+     "params": {
+      "gain": 0.5
+     },
+     "label": "收尾"
+    }
+   ]
+  },
+  {
+   "id": "trk_music",
+   "type": "music",
+   "name": "背景音乐",
+   "clips": [
+    {
+     "id": "cmvhwups913vc7h",
+     "start": 0,
+     "end": 30,
+     "kind": "music",
+     "params": {
+      "preset": "calm-tech",
+      "gain": 0.55,
+      "fadeIn": 0.6,
+      "fadeOut": 1.4
+     },
+     "label": "背景音乐"
+    }
+   ]
+  }
+ ],
+ "createdAt": "2026-10-21T09:29:28.329Z",
+ "updatedAt": "2026-10-21T09:29:28.369Z",
+ "rev": 1
+}

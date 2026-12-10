@@ -1,0 +1,1665 @@
+{
+  "total_seconds": 90.0,
+  "sample_rate": 48000,
+  "channels": 2,
+  "pcm_bits": 16,
+  "tempo_bpm": 96,
+  "music_target_lufs": -25,
+  "copyright": "Original procedural composition and original synthetic foley; no samples, lyrics or external audio.",
+  "source_script": "/private/tmp/xiaoyifu-supervised-audio/make_supervised_audio.py",
+  "music_file": "BGM.wav",
+  "sfx_file": "SFX.wav",
+  "sfx_mix_gain_db": 0.0,
+  "dialogue_ducking_applied": false,
+  "recommended_dialogue_duck_db": {
+    "music": -4,
+    "ambience": -6,
+    "foley": -2
+  },
+  "sections": [
+    {
+      "start": 0,
+      "end": 10,
+      "mood": "soft plucked suspense"
+    },
+    {
+      "start": 10,
+      "end": 25,
+      "mood": "bright discovery"
+    },
+    {
+      "start": 25,
+      "end": 35,
+      "mood": "gentle cat and slipper humour"
+    },
+    {
+      "start": 35,
+      "end": 60,
+      "mood": "theme development"
+    },
+    {
+      "start": 60,
+      "end": 70,
+      "mood": "warm bubble fantasy"
+    },
+    {
+      "start": 70,
+      "end": 90,
+      "mood": "theme return and cadence"
+    }
+  ],
+  "score": [
+    {
+      "bar": 1,
+      "start": 0.0,
+      "chord": "Am",
+      "section": "night",
+      "melody": [
+        [
+          64,
+          1
+        ],
+        [
+          null,
+          1
+        ],
+        [
+          67,
+          0.5
+        ],
+        [
+          64,
+          0.5
+        ],
+        [
+          60,
+          1
+        ]
+      ]
+    },
+    {
+      "bar": 2,
+      "start": 2.5,
+      "chord": "Em",
+      "section": "night",
+      "melody": [
+        [
+          62,
+          1.5
+        ],
+        [
+          59,
+          0.5
+        ],
+        [
+          null,
+          1
+        ],
+        [
+          64,
+          1
+        ]
+      ]
+    },
+    {
+      "bar": 3,
+      "start": 5.0,
+      "chord": "F",
+      "section": "night",
+      "melody": [
+        [
+          60,
+          1
+        ],
+        [
+          64,
+          1
+        ],
+        [
+          65,
+          0.5
+        ],
+        [
+          64,
+          0.5
+        ],
+        [
+          62,
+          1
+        ]
+      ]
+    },
+    {
+      "bar": 4,
+      "start": 7.5,
+      "chord": "G",
+      "section": "night",
+      "melody": [
+        [
+          59,
+          1
+        ],
+        [
+          62,
+          1
+        ],
+        [
+          67,
+          1.5
+        ],
+        [
+          null,
+          0.5
+        ]
+      ]
+    },
+    {
+      "bar": 5,
+      "start": 10.0,
+      "chord": "C",
+      "section": "discovery",
+      "melody": [
+        [
+          67,
+          0.5
+        ],
+        [
+          72,
+          1
+        ],
+        [
+          76,
+          0.5
+        ],
+        [
+          74,
+          1
+        ],
+        [
+          72,
+          1
+        ]
+      ]
+    },
+    {
+      "bar": 6,
+      "start": 12.5,
+      "chord": "Am",
+      "section": "discovery",
+      "melody": [
+        [
+          69,
+          1
+        ],
+        [
+          72,
+          0.5
+        ],
+        [
+          76,
+          0.5
+        ],
+        [
+          79,
+          1
+        ],
+        [
+          76,
+          1
+        ]
+      ]
+    },
+    {
+      "bar": 7,
+      "start": 15.0,
+      "chord": "F",
+      "section": "discovery",
+      "melody": [
+        [
+          77,
+          0.75
+        ],
+        [
+          76,
+          0.25
+        ],
+        [
+          74,
+          1
+        ],
+        [
+          72,
+          1
+        ],
+        [
+          69,
+          1
+        ]
+      ]
+    },
+    {
+      "bar": 8,
+      "start": 17.5,
+      "chord": "G",
+      "section": "discovery",
+      "melody": [
+        [
+          67,
+          1
+        ],
+        [
+          71,
+          0.5
+        ],
+        [
+          74,
+          0.5
+        ],
+        [
+          76,
+          1
+        ],
+        [
+          74,
+          1
+        ]
+      ]
+    },
+    {
+      "bar": 9,
+      "start": 20.0,
+      "chord": "C",
+      "section": "discovery",
+      "melody": [
+        [
+          72,
+          0.5
+        ],
+        [
+          76,
+          0.5
+        ],
+        [
+          79,
+          1
+        ],
+        [
+          81,
+          0.5
+        ],
+        [
+          79,
+          0.5
+        ],
+        [
+          76,
+          1
+        ]
+      ]
+    },
+    {
+      "bar": 10,
+      "start": 22.5,
+      "chord": "G",
+      "section": "discovery",
+      "melody": [
+        [
+          74,
+          1
+        ],
+        [
+          71,
+          0.5
+        ],
+        [
+          67,
+          0.5
+        ],
+        [
+          72,
+          1.5
+        ],
+        [
+          null,
+          0.5
+        ]
+      ]
+    },
+    {
+      "bar": 11,
+      "start": 25.0,
+      "chord": "Am",
+      "section": "humour",
+      "melody": [
+        [
+          64,
+          0.5
+        ],
+        [
+          null,
+          0.5
+        ],
+        [
+          67,
+          0.5
+        ],
+        [
+          null,
+          0.5
+        ],
+        [
+          65,
+          0.5
+        ],
+        [
+          64,
+          0.5
+        ],
+        [
+          60,
+          1
+        ]
+      ]
+    },
+    {
+      "bar": 12,
+      "start": 27.5,
+      "chord": "Dm",
+      "section": "humour",
+      "melody": [
+        [
+          62,
+          0.5
+        ],
+        [
+          65,
+          0.5
+        ],
+        [
+          null,
+          0.5
+        ],
+        [
+          69,
+          0.5
+        ],
+        [
+          67,
+          1
+        ],
+        [
+          null,
+          1
+        ]
+      ]
+    },
+    {
+      "bar": 13,
+      "start": 30.0,
+      "chord": "C",
+      "section": "humour",
+      "melody": [
+        [
+          60,
+          0.5
+        ],
+        [
+          64,
+          0.5
+        ],
+        [
+          67,
+          0.5
+        ],
+        [
+          null,
+          0.5
+        ],
+        [
+          72,
+          0.5
+        ],
+        [
+          67,
+          0.5
+        ],
+        [
+          64,
+          1
+        ]
+      ]
+    },
+    {
+      "bar": 14,
+      "start": 32.5,
+      "chord": "G",
+      "section": "humour",
+      "melody": [
+        [
+          62,
+          0.5
+        ],
+        [
+          59,
+          0.5
+        ],
+        [
+          62,
+          1
+        ],
+        [
+          67,
+          1
+        ],
+        [
+          71,
+          0.5
+        ],
+        [
+          null,
+          0.5
+        ]
+      ]
+    },
+    {
+      "bar": 15,
+      "start": 35.0,
+      "chord": "C",
+      "section": "theme",
+      "melody": [
+        [
+          72,
+          1
+        ],
+        [
+          76,
+          0.5
+        ],
+        [
+          79,
+          0.5
+        ],
+        [
+          76,
+          1
+        ],
+        [
+          74,
+          1
+        ]
+      ]
+    },
+    {
+      "bar": 16,
+      "start": 37.5,
+      "chord": "Am",
+      "section": "theme",
+      "melody": [
+        [
+          72,
+          0.5
+        ],
+        [
+          69,
+          0.5
+        ],
+        [
+          72,
+          1
+        ],
+        [
+          76,
+          1.5
+        ],
+        [
+          null,
+          0.5
+        ]
+      ]
+    },
+    {
+      "bar": 17,
+      "start": 40.0,
+      "chord": "Dm",
+      "section": "theme",
+      "melody": [
+        [
+          74,
+          1
+        ],
+        [
+          77,
+          0.5
+        ],
+        [
+          81,
+          0.5
+        ],
+        [
+          79,
+          1
+        ],
+        [
+          77,
+          1
+        ]
+      ]
+    },
+    {
+      "bar": 18,
+      "start": 42.5,
+      "chord": "G",
+      "section": "theme",
+      "melody": [
+        [
+          76,
+          0.5
+        ],
+        [
+          74,
+          0.5
+        ],
+        [
+          71,
+          1
+        ],
+        [
+          67,
+          1
+        ],
+        [
+          74,
+          1
+        ]
+      ]
+    },
+    {
+      "bar": 19,
+      "start": 45.0,
+      "chord": "C",
+      "section": "theme",
+      "melody": [
+        [
+          76,
+          0.5
+        ],
+        [
+          79,
+          0.5
+        ],
+        [
+          84,
+          1
+        ],
+        [
+          83,
+          0.5
+        ],
+        [
+          81,
+          0.5
+        ],
+        [
+          79,
+          1
+        ]
+      ]
+    },
+    {
+      "bar": 20,
+      "start": 47.5,
+      "chord": "F",
+      "section": "theme",
+      "melody": [
+        [
+          77,
+          1
+        ],
+        [
+          76,
+          0.5
+        ],
+        [
+          74,
+          0.5
+        ],
+        [
+          72,
+          1
+        ],
+        [
+          69,
+          1
+        ]
+      ]
+    },
+    {
+      "bar": 21,
+      "start": 50.0,
+      "chord": "Em",
+      "section": "theme",
+      "melody": [
+        [
+          67,
+          0.5
+        ],
+        [
+          72,
+          0.5
+        ],
+        [
+          76,
+          1
+        ],
+        [
+          74,
+          0.5
+        ],
+        [
+          72,
+          0.5
+        ],
+        [
+          71,
+          1
+        ]
+      ]
+    },
+    {
+      "bar": 22,
+      "start": 52.5,
+      "chord": "F",
+      "section": "theme",
+      "melody": [
+        [
+          69,
+          0.5
+        ],
+        [
+          72,
+          0.5
+        ],
+        [
+          77,
+          1
+        ],
+        [
+          76,
+          1
+        ],
+        [
+          74,
+          1
+        ]
+      ]
+    },
+    {
+      "bar": 23,
+      "start": 55.0,
+      "chord": "G",
+      "section": "theme",
+      "melody": [
+        [
+          71,
+          1
+        ],
+        [
+          74,
+          0.5
+        ],
+        [
+          79,
+          0.5
+        ],
+        [
+          77,
+          1
+        ],
+        [
+          74,
+          1
+        ]
+      ]
+    },
+    {
+      "bar": 24,
+      "start": 57.5,
+      "chord": "C",
+      "section": "theme",
+      "melody": [
+        [
+          72,
+          2
+        ],
+        [
+          67,
+          1
+        ],
+        [
+          null,
+          1
+        ]
+      ]
+    },
+    {
+      "bar": 25,
+      "start": 60.0,
+      "chord": "Am",
+      "section": "bubble",
+      "melody": [
+        [
+          76,
+          1.5
+        ],
+        [
+          79,
+          0.5
+        ],
+        [
+          81,
+          1
+        ],
+        [
+          79,
+          1
+        ]
+      ]
+    },
+    {
+      "bar": 26,
+      "start": 62.5,
+      "chord": "F",
+      "section": "bubble",
+      "melody": [
+        [
+          77,
+          1
+        ],
+        [
+          81,
+          1
+        ],
+        [
+          84,
+          1.5
+        ],
+        [
+          null,
+          0.5
+        ]
+      ]
+    },
+    {
+      "bar": 27,
+      "start": 65.0,
+      "chord": "C",
+      "section": "bubble",
+      "melody": [
+        [
+          79,
+          1
+        ],
+        [
+          76,
+          0.5
+        ],
+        [
+          74,
+          0.5
+        ],
+        [
+          72,
+          1
+        ],
+        [
+          76,
+          1
+        ]
+      ]
+    },
+    {
+      "bar": 28,
+      "start": 67.5,
+      "chord": "G",
+      "section": "bubble",
+      "melody": [
+        [
+          74,
+          1.5
+        ],
+        [
+          71,
+          0.5
+        ],
+        [
+          67,
+          1
+        ],
+        [
+          null,
+          1
+        ]
+      ]
+    },
+    {
+      "bar": 29,
+      "start": 70.0,
+      "chord": "C",
+      "section": "return",
+      "melody": [
+        [
+          72,
+          1
+        ],
+        [
+          76,
+          0.5
+        ],
+        [
+          79,
+          0.5
+        ],
+        [
+          76,
+          1
+        ],
+        [
+          74,
+          1
+        ]
+      ]
+    },
+    {
+      "bar": 30,
+      "start": 72.5,
+      "chord": "Am",
+      "section": "return",
+      "melody": [
+        [
+          72,
+          0.5
+        ],
+        [
+          69,
+          0.5
+        ],
+        [
+          72,
+          1
+        ],
+        [
+          76,
+          1
+        ],
+        [
+          79,
+          1
+        ]
+      ]
+    },
+    {
+      "bar": 31,
+      "start": 75.0,
+      "chord": "F",
+      "section": "return",
+      "melody": [
+        [
+          77,
+          1
+        ],
+        [
+          76,
+          0.5
+        ],
+        [
+          74,
+          0.5
+        ],
+        [
+          72,
+          1
+        ],
+        [
+          69,
+          1
+        ]
+      ]
+    },
+    {
+      "bar": 32,
+      "start": 77.5,
+      "chord": "G",
+      "section": "return",
+      "melody": [
+        [
+          67,
+          1
+        ],
+        [
+          71,
+          0.5
+        ],
+        [
+          74,
+          0.5
+        ],
+        [
+          76,
+          1
+        ],
+        [
+          74,
+          1
+        ]
+      ]
+    },
+    {
+      "bar": 33,
+      "start": 80.0,
+      "chord": "Am",
+      "section": "return",
+      "melody": [
+        [
+          76,
+          0.5
+        ],
+        [
+          79,
+          0.5
+        ],
+        [
+          81,
+          1
+        ],
+        [
+          79,
+          0.5
+        ],
+        [
+          76,
+          0.5
+        ],
+        [
+          72,
+          1
+        ]
+      ]
+    },
+    {
+      "bar": 34,
+      "start": 82.5,
+      "chord": "G",
+      "section": "return",
+      "melody": [
+        [
+          77,
+          1
+        ],
+        [
+          76,
+          1
+        ],
+        [
+          74,
+          1
+        ],
+        [
+          71,
+          1
+        ]
+      ]
+    },
+    {
+      "bar": 35,
+      "start": 85.0,
+      "chord": "C",
+      "section": "return",
+      "melody": [
+        [
+          72,
+          1
+        ],
+        [
+          67,
+          1
+        ],
+        [
+          64,
+          1
+        ],
+        [
+          67,
+          1
+        ]
+      ]
+    },
+    {
+      "bar": 36,
+      "start": 87.5,
+      "chord": "C",
+      "section": "return",
+      "melody": [
+        [
+          72,
+          3
+        ],
+        [
+          null,
+          1
+        ]
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": 1,
+      "scene": "S01",
+      "name": "large_washer_water",
+      "type": "machine_water",
+      "start_seconds": 0.0,
+      "duration_seconds": 4.9,
+      "end_seconds": 4.9,
+      "file": "events/01_S01_large_washer_water.wav",
+      "peak_dbfs": -24,
+      "pan": -0.25,
+      "mix_gain_db": 0,
+      "dialogue_duck_class": "ambience",
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "scene": "S02",
+      "name": "basket_cloth_rustle",
+      "type": "cloth",
+      "start_seconds": 5.5,
+      "duration_seconds": 2.7,
+      "end_seconds": 8.2,
+      "file": "events/02_S02_basket_cloth_rustle.wav",
+      "peak_dbfs": -23,
+      "pan": -0.2,
+      "mix_gain_db": 0,
+      "dialogue_duck_class": "foley",
+      "enabled": true
+    },
+    {
+      "id": 3,
+      "scene": "S02",
+      "name": "small_cloth_settle",
+      "type": "cloth",
+      "start_seconds": 8.7,
+      "duration_seconds": 0.8,
+      "end_seconds": 9.5,
+      "file": "events/03_S02_small_cloth_settle.wav",
+      "peak_dbfs": -28,
+      "pan": 0.15,
+      "mix_gain_db": 0,
+      "dialogue_duck_class": "foley",
+      "enabled": true
+    },
+    {
+      "id": 4,
+      "scene": "S03",
+      "name": "unfold_paper",
+      "type": "paper",
+      "start_seconds": 12.0,
+      "duration_seconds": 0.9,
+      "end_seconds": 12.9,
+      "file": "events/04_S03_unfold_paper.wav",
+      "peak_dbfs": -22,
+      "pan": -0.12,
+      "mix_gain_db": 0,
+      "dialogue_duck_class": "foley",
+      "enabled": true
+    },
+    {
+      "id": 5,
+      "scene": "S04",
+      "name": "small_paper_roll",
+      "type": "paper",
+      "start_seconds": 18.0,
+      "duration_seconds": 0.65,
+      "end_seconds": 18.65,
+      "file": "events/05_S04_small_paper_roll.wav",
+      "peak_dbfs": -24,
+      "pan": 0.22,
+      "mix_gain_db": 0,
+      "dialogue_duck_class": "foley",
+      "enabled": true
+    },
+    {
+      "id": 6,
+      "scene": "S05",
+      "name": "basket_rim_tap",
+      "type": "basket_tap",
+      "start_seconds": 22.2,
+      "duration_seconds": 0.5,
+      "end_seconds": 22.7,
+      "file": "events/06_S05_basket_rim_tap.wav",
+      "peak_dbfs": -20,
+      "pan": -0.25,
+      "mix_gain_db": -5,
+      "dialogue_duck_class": "foley",
+      "enabled": true,
+      "note": "Very soft rim touch at the end of the upward peek, not a landing."
+    },
+    {
+      "id": 7,
+      "scene": "S06",
+      "name": "sleeping_cat_purr",
+      "type": "purr",
+      "start_seconds": 25.1,
+      "duration_seconds": 3.9,
+      "end_seconds": 29.0,
+      "file": "events/07_S06_sleeping_cat_purr.wav",
+      "peak_dbfs": -27,
+      "pan": -0.35,
+      "mix_gain_db": 0,
+      "dialogue_duck_class": "ambience",
+      "enabled": true
+    },
+    {
+      "id": 8,
+      "scene": "S06",
+      "name": "soft_cloth_sneak",
+      "type": "cloth",
+      "start_seconds": 27.6,
+      "duration_seconds": 0.75,
+      "end_seconds": 28.35,
+      "file": "events/08_S06_soft_cloth_sneak.wav",
+      "peak_dbfs": -26,
+      "pan": 0.15,
+      "mix_gain_db": 0,
+      "dialogue_duck_class": "foley",
+      "enabled": true
+    },
+    {
+      "id": 9,
+      "scene": "S07",
+      "name": "slipper_detour_step_1",
+      "type": "cloth_step",
+      "start_seconds": 30.4,
+      "duration_seconds": 0.26,
+      "end_seconds": 30.66,
+      "file": "events/09_S07_slipper_detour_step_1.wav",
+      "peak_dbfs": -27.0,
+      "pan": -0.5,
+      "mix_gain_db": 0,
+      "dialogue_duck_class": "foley",
+      "enabled": true
+    },
+    {
+      "id": 10,
+      "scene": "S07",
+      "name": "slipper_detour_step_2",
+      "type": "cloth_step",
+      "start_seconds": 31.25,
+      "duration_seconds": 0.26,
+      "end_seconds": 31.51,
+      "file": "events/10_S07_slipper_detour_step_2.wav",
+      "peak_dbfs": -26.2,
+      "pan": -0.3,
+      "mix_gain_db": 0,
+      "dialogue_duck_class": "foley",
+      "enabled": true
+    },
+    {
+      "id": 11,
+      "scene": "S07",
+      "name": "slipper_detour_step_3",
+      "type": "cloth_step",
+      "start_seconds": 32.15,
+      "duration_seconds": 0.26,
+      "end_seconds": 32.41,
+      "file": "events/11_S07_slipper_detour_step_3.wav",
+      "peak_dbfs": -27.0,
+      "pan": -0.09999999999999998,
+      "mix_gain_db": 0,
+      "dialogue_duck_class": "foley",
+      "enabled": true
+    },
+    {
+      "id": 12,
+      "scene": "S07",
+      "name": "slipper_detour_step_4",
+      "type": "cloth_step",
+      "start_seconds": 33.0,
+      "duration_seconds": 0.26,
+      "end_seconds": 33.26,
+      "file": "events/12_S07_slipper_detour_step_4.wav",
+      "peak_dbfs": -26.2,
+      "pan": 0.10000000000000009,
+      "mix_gain_db": 0,
+      "dialogue_duck_class": "foley",
+      "enabled": true
+    },
+    {
+      "id": 13,
+      "scene": "S07",
+      "name": "slipper_detour_step_5",
+      "type": "cloth_step",
+      "start_seconds": 33.9,
+      "duration_seconds": 0.26,
+      "end_seconds": 34.16,
+      "file": "events/13_S07_slipper_detour_step_5.wav",
+      "peak_dbfs": -27.0,
+      "pan": 0.30000000000000004,
+      "mix_gain_db": 0,
+      "dialogue_duck_class": "foley",
+      "enabled": true
+    },
+    {
+      "id": 14,
+      "scene": "S08",
+      "name": "quiet_doorway_air",
+      "type": "air",
+      "start_seconds": 35.0,
+      "duration_seconds": 4.8,
+      "end_seconds": 39.8,
+      "file": "events/14_S08_quiet_doorway_air.wav",
+      "peak_dbfs": -39,
+      "pan": 0.1,
+      "mix_gain_db": 0,
+      "dialogue_duck_class": "ambience",
+      "enabled": true
+    },
+    {
+      "id": 15,
+      "scene": "S09",
+      "name": "happy_cloth_jump_1",
+      "type": "cloth_jump",
+      "start_seconds": 41.8,
+      "duration_seconds": 0.31,
+      "end_seconds": 42.11,
+      "file": "events/15_S09_happy_cloth_jump_1.wav",
+      "peak_dbfs": -27,
+      "pan": -0.45,
+      "mix_gain_db": 0,
+      "dialogue_duck_class": "foley",
+      "enabled": true
+    },
+    {
+      "id": 16,
+      "scene": "S09",
+      "name": "happy_cloth_jump_2",
+      "type": "cloth_jump",
+      "start_seconds": 41.86,
+      "duration_seconds": 0.31,
+      "end_seconds": 42.17,
+      "file": "events/16_S09_happy_cloth_jump_2.wav",
+      "peak_dbfs": -27,
+      "pan": -0.15000000000000002,
+      "mix_gain_db": 0,
+      "dialogue_duck_class": "foley",
+      "enabled": true
+    },
+    {
+      "id": 17,
+      "scene": "S09",
+      "name": "happy_cloth_jump_3",
+      "type": "cloth_jump",
+      "start_seconds": 41.919999999999995,
+      "duration_seconds": 0.31,
+      "end_seconds": 42.23,
+      "file": "events/17_S09_happy_cloth_jump_3.wav",
+      "peak_dbfs": -27,
+      "pan": 0.14999999999999997,
+      "mix_gain_db": 0,
+      "dialogue_duck_class": "foley",
+      "enabled": true
+    },
+    {
+      "id": 18,
+      "scene": "S09",
+      "name": "happy_cloth_jump_4",
+      "type": "cloth_jump",
+      "start_seconds": 41.98,
+      "duration_seconds": 0.31,
+      "end_seconds": 42.29,
+      "file": "events/18_S09_happy_cloth_jump_4.wav",
+      "peak_dbfs": -27,
+      "pan": 0.4499999999999999,
+      "mix_gain_db": 0,
+      "dialogue_duck_class": "foley",
+      "enabled": true
+    },
+    {
+      "id": 19,
+      "scene": "S10",
+      "name": "vest_settle",
+      "type": "cloth_seat",
+      "start_seconds": 48.0,
+      "duration_seconds": 0.45,
+      "end_seconds": 48.45,
+      "file": "events/19_S10_vest_settle.wav",
+      "peak_dbfs": -24,
+      "pan": -0.2,
+      "mix_gain_db": 0,
+      "dialogue_duck_class": "foley",
+      "enabled": false,
+      "note": "Static seated-in-drum shot; no fictional tugging, seat impact or landing."
+    },
+    {
+      "id": 20,
+      "scene": "S10",
+      "name": "bib_settle",
+      "type": "cloth_seat",
+      "start_seconds": 48.23,
+      "duration_seconds": 0.4,
+      "end_seconds": 48.629999999999995,
+      "file": "events/20_S10_bib_settle.wav",
+      "peak_dbfs": -26,
+      "pan": 0.2,
+      "mix_gain_db": 0,
+      "dialogue_duck_class": "foley",
+      "enabled": false,
+      "note": "Static seated-in-drum shot; no fictional tugging, seat impact or landing."
+    },
+    {
+      "id": 21,
+      "scene": "S11",
+      "name": "upper_door_latch",
+      "type": "door_click",
+      "start_seconds": 51.0,
+      "duration_seconds": 0.28,
+      "end_seconds": 51.28,
+      "file": "events/21_S11_upper_door_latch.wav",
+      "peak_dbfs": -20,
+      "pan": -0.1,
+      "mix_gain_db": 2,
+      "dialogue_duck_class": "foley",
+      "enabled": true,
+      "dialogue_duck_db": 4,
+      "note": "Latch synchronized to exact 51.00 s hard-cut closure; speech still takes priority."
+    },
+    {
+      "id": 22,
+      "scene": "S12",
+      "name": "sock_jump_left",
+      "type": "cloth_jump",
+      "start_seconds": 58.0,
+      "duration_seconds": 0.3,
+      "end_seconds": 58.3,
+      "file": "events/22_S12_sock_jump_left.wav",
+      "peak_dbfs": -24,
+      "pan": -0.2,
+      "mix_gain_db": 0,
+      "dialogue_duck_class": "foley",
+      "enabled": false,
+      "note": "Static seated-in-drum shot; no fictional tugging, seat impact or landing."
+    },
+    {
+      "id": 23,
+      "scene": "S12",
+      "name": "sock_jump_right",
+      "type": "cloth_jump",
+      "start_seconds": 58.25,
+      "duration_seconds": 0.3,
+      "end_seconds": 58.55,
+      "file": "events/23_S12_sock_jump_right.wav",
+      "peak_dbfs": -24,
+      "pan": 0.2,
+      "mix_gain_db": 0,
+      "dialogue_duck_class": "foley",
+      "enabled": false,
+      "note": "Static seated-in-drum shot; no fictional tugging, seat impact or landing."
+    },
+    {
+      "id": 24,
+      "scene": "S13",
+      "name": "gentle_steam",
+      "type": "steam",
+      "start_seconds": 60.0,
+      "duration_seconds": 4.7,
+      "end_seconds": 64.7,
+      "file": "events/24_S13_gentle_steam.wav",
+      "peak_dbfs": -28,
+      "pan": 0,
+      "mix_gain_db": 0,
+      "dialogue_duck_class": "ambience",
+      "enabled": true
+    },
+    {
+      "id": 25,
+      "scene": "S13",
+      "name": "warm_bubble_1",
+      "type": "bubble",
+      "start_seconds": 61.25,
+      "duration_seconds": 0.35,
+      "end_seconds": 61.6,
+      "file": "events/25_S13_warm_bubble_1.wav",
+      "peak_dbfs": -28,
+      "pan": -0.35,
+      "mix_gain_db": 0,
+      "dialogue_duck_class": "foley",
+      "enabled": true
+    },
+    {
+      "id": 26,
+      "scene": "S13",
+      "name": "warm_bubble_2",
+      "type": "bubble",
+      "start_seconds": 62.1,
+      "duration_seconds": 0.35,
+      "end_seconds": 62.45,
+      "file": "events/26_S13_warm_bubble_2.wav",
+      "peak_dbfs": -28,
+      "pan": -0.11999999999999997,
+      "mix_gain_db": 0,
+      "dialogue_duck_class": "foley",
+      "enabled": true
+    },
+    {
+      "id": 27,
+      "scene": "S13",
+      "name": "warm_bubble_3",
+      "type": "bubble",
+      "start_seconds": 63.2,
+      "duration_seconds": 0.35,
+      "end_seconds": 63.550000000000004,
+      "file": "events/27_S13_warm_bubble_3.wav",
+      "peak_dbfs": -28,
+      "pan": 0.11000000000000004,
+      "mix_gain_db": 0,
+      "dialogue_duck_class": "foley",
+      "enabled": true
+    },
+    {
+      "id": 28,
+      "scene": "S13",
+      "name": "warm_bubble_4",
+      "type": "bubble",
+      "start_seconds": 64.05,
+      "duration_seconds": 0.35,
+      "end_seconds": 64.39999999999999,
+      "file": "events/28_S13_warm_bubble_4.wav",
+      "peak_dbfs": -28,
+      "pan": 0.3400000000000001,
+      "mix_gain_db": 0,
+      "dialogue_duck_class": "foley",
+      "enabled": true
+    },
+    {
+      "id": 29,
+      "scene": "S14",
+      "name": "bubble_vanish_1",
+      "type": "bubble",
+      "start_seconds": 68.0,
+      "duration_seconds": 0.35,
+      "end_seconds": 68.35,
+      "file": "events/29_S14_bubble_vanish_1.wav",
+      "peak_dbfs": -25.0,
+      "pan": -0.4,
+      "mix_gain_db": 0,
+      "dialogue_duck_class": "foley",
+      "enabled": true
+    },
+    {
+      "id": 30,
+      "scene": "S14",
+      "name": "bubble_vanish_2",
+      "type": "bubble",
+      "start_seconds": 68.14,
+      "duration_seconds": 0.35,
+      "end_seconds": 68.49,
+      "file": "events/30_S14_bubble_vanish_2.wav",
+      "peak_dbfs": -25.7,
+      "pan": -0.2,
+      "mix_gain_db": 0,
+      "dialogue_duck_class": "foley",
+      "enabled": true
+    },
+    {
+      "id": 31,
+      "scene": "S14",
+      "name": "bubble_vanish_3",
+      "type": "bubble",
+      "start_seconds": 68.28,
+      "duration_seconds": 0.35,
+      "end_seconds": 68.63,
+      "file": "events/31_S14_bubble_vanish_3.wav",
+      "peak_dbfs": -26.4,
+      "pan": 0.0,
+      "mix_gain_db": 0,
+      "dialogue_duck_class": "foley",
+      "enabled": true
+    },
+    {
+      "id": 32,
+      "scene": "S14",
+      "name": "bubble_vanish_4",
+      "type": "bubble",
+      "start_seconds": 68.42,
+      "duration_seconds": 0.35,
+      "end_seconds": 68.77,
+      "file": "events/32_S14_bubble_vanish_4.wav",
+      "peak_dbfs": -27.1,
+      "pan": 0.20000000000000007,
+      "mix_gain_db": 0,
+      "dialogue_duck_class": "foley",
+      "enabled": true
+    },
+    {
+      "id": 33,
+      "scene": "S14",
+      "name": "bubble_vanish_5",
+      "type": "bubble",
+      "start_seconds": 68.56,
+      "duration_seconds": 0.35,
+      "end_seconds": 68.91,
+      "file": "events/33_S14_bubble_vanish_5.wav",
+      "peak_dbfs": -27.8,
+      "pan": 0.4,
+      "mix_gain_db": 0,
+      "dialogue_duck_class": "foley",
+      "enabled": true
+    },
+    {
+      "id": 34,
+      "scene": "S15",
+      "name": "balcony_breeze",
+      "type": "air",
+      "start_seconds": 70.0,
+      "duration_seconds": 4.8,
+      "end_seconds": 74.8,
+      "file": "events/34_S15_balcony_breeze.wav",
+      "peak_dbfs": -34,
+      "pan": 0.2,
+      "mix_gain_db": 0,
+      "dialogue_duck_class": "ambience",
+      "enabled": true
+    },
+    {
+      "id": 35,
+      "scene": "S15",
+      "name": "distant_windchime",
+      "type": "chime",
+      "start_seconds": 71.2,
+      "duration_seconds": 2.4,
+      "end_seconds": 73.60000000000001,
+      "file": "events/35_S15_distant_windchime.wav",
+      "peak_dbfs": -29,
+      "pan": 0.38,
+      "mix_gain_db": 0,
+      "dialogue_duck_class": "foley",
+      "enabled": true
+    },
+    {
+      "id": 36,
+      "scene": "S16",
+      "name": "washer_faraway",
+      "type": "machine_water",
+      "start_seconds": 75.0,
+      "duration_seconds": 4.0,
+      "end_seconds": 79.0,
+      "file": "events/36_S16_washer_faraway.wav",
+      "peak_dbfs": -34,
+      "pan": -0.45,
+      "mix_gain_db": 0,
+      "dialogue_duck_class": "ambience",
+      "enabled": true
+    },
+    {
+      "id": 37,
+      "scene": "S17",
+      "name": "quiet_room_tone",
+      "type": "air",
+      "start_seconds": 80.0,
+      "duration_seconds": 4.9,
+      "end_seconds": 84.9,
+      "file": "events/37_S17_quiet_room_tone.wav",
+      "peak_dbfs": -43,
+      "pan": 0.0,
+      "mix_gain_db": 0,
+      "dialogue_duck_class": "ambience",
+      "enabled": true
+    },
+    {
+      "id": 38,
+      "scene": "S17",
+      "name": "cloth_answer",
+      "type": "cloth",
+      "start_seconds": 82.5,
+      "duration_seconds": 0.65,
+      "end_seconds": 83.15,
+      "file": "events/38_S17_cloth_answer.wav",
+      "peak_dbfs": -30,
+      "pan": 0.1,
+      "mix_gain_db": 0,
+      "dialogue_duck_class": "foley",
+      "enabled": true
+    },
+    {
+      "id": 39,
+      "scene": "S18",
+      "name": "soft_final_tone",
+      "type": "resolve",
+      "start_seconds": 88.5,
+      "duration_seconds": 1.5,
+      "end_seconds": 90.0,
+      "file": "events/39_S18_soft_final_tone.wav",
+      "peak_dbfs": -24,
+      "pan": 0.05,
+      "mix_gain_db": 0,
+      "dialogue_duck_class": "foley",
+      "enabled": true
+    },
+    {
+      "id": 40,
+      "scene": "S05",
+      "name": "soft_cloth_rise",
+      "type": "cloth",
+      "start_seconds": 20.5,
+      "duration_seconds": 1.8,
+      "end_seconds": 22.3,
+      "file": "events/40_S05_soft_cloth_rise.wav",
+      "peak_dbfs": -26,
+      "pan": -0.2,
+      "mix_gain_db": 0,
+      "dialogue_duck_class": "foley",
+      "enabled": true,
+      "note": "Soft cloth motion from 20.5 to 22.3 s; no impact."
+    }
+  ],
+  "revision": "v2: synchronized to supervised 18-shot visual edit",
+  "previous_version": "/private/tmp/xiaoyifu-supervised-audio/timeplan.json"
+}

@@ -1,0 +1,76 @@
+{
+  "source": "/private/tmp/xiaoyifu_v3_mix_lead/MIX.wav",
+  "sha256": "3327288c19cce56897adb8b628662de08552f2e97bcddbee0e1b50391e088173",
+  "changed_from_prior_mix": true,
+  "source_hash_matches_mix_report": true,
+  "source_seconds": 45.0,
+  "checked_interval": [
+    41.5,
+    45.0
+  ],
+  "asr_pass_count": 1,
+  "asr_initial_prompt": "普通话动画对白，角色是小衣物和袜子，场景是洗衣房。请用简体中文记录。",
+  "target_main_line_not_prompted": true,
+  "asr_transcript": "请用简体中文记录。",
+  "segments": [
+    {
+      "relative_start": 0.0,
+      "relative_end": 3.0,
+      "absolute_start": 41.5,
+      "absolute_end": 44.5,
+      "text": "请用简体中文记录。",
+      "avg_logprob": -0.6240610948630742
+    }
+  ],
+  "model": "$HOME/Desktop/川科特视频剪辑/runtime/whisper-cache/hub/models--Systran--faster-whisper-small/snapshots/536b0662742c02347bc0e980a01041f333bce120",
+  "asr_elapsed_seconds": 4.281500000040978,
+  "full_mix_lufs_from_hash_matched_report": -16.01,
+  "full_mix_true_peak_from_hash_matched_report": -3.07,
+  "tail_independently_measured_true_peak_dbtp": -3.21,
+  "ending_lines": [
+    {
+      "id": "D24",
+      "text": "小件分开洗。",
+      "gain_db": 0.0,
+      "tempo": 1.0,
+      "actual_start": 42.95,
+      "actual_end": 44.36,
+      "actual_seconds": 1.41,
+      "caption_group": "final_chorus"
+    },
+    {
+      "id": "D25",
+      "text": "小件分开洗。",
+      "gain_db": -20.0,
+      "tempo": 1.148936170212766,
+      "actual_start": 42.95,
+      "actual_end": 44.3485625,
+      "actual_seconds": 1.3985625,
+      "caption_group": "final_chorus"
+    },
+    {
+      "id": "D26",
+      "text": "小件分开洗。",
+      "gain_db": -20.0,
+      "tempo": 1.0354609929078014,
+      "actual_start": 42.95,
+      "actual_end": 44.3565625,
+      "actual_seconds": 1.4065625,
+      "caption_group": "final_chorus"
+    },
+    {
+      "id": "D27",
+      "text": "小件分开洗。",
+      "gain_db": -20.0,
+      "tempo": 0.8794326241134752,
+      "actual_start": 42.95,
+      "actual_end": 44.33914583333333,
+      "actual_seconds": 1.3891458333333333,
+      "caption_group": "final_chorus"
+    }
+  ],
+  "caption_group_actual_start": 42.95,
+  "caption_group_actual_end": 44.36,
+  "human_listening_performed": false,
+  "scope": "One ASR pass on only 41.5–45.0s of the changed mix; no full-film ASR, no TTS, no source modification."
+}

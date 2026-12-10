@@ -1,0 +1,526 @@
+{
+ "source": "$HOME/Documents/ClaudeCodeProjects/川科特_3D_Commercial_Studio/build/kf_one/kf_full.blend",
+ "sourceSha256": "bb604751ac1916146cb56819f5d9fb102d6a727bdfe07efbf30d7c678d56337e",
+ "objects": [
+  {
+   "name": "KF_BRIEFS_HANG",
+   "verts": 67166,
+   "tris": 134336,
+   "material": {
+    "name": "KF_briefs_mix",
+    "baseLinear": [
+     0.86,
+     0.6,
+     0.65
+    ],
+    "roughness": 0.8,
+    "metallic": 0.0,
+    "sheen": 0.4,
+    "coat": 0.0
+   },
+   "bboxMin": [
+    -0.40939998626708984,
+    0.4805000126361847,
+    -0.30979999899864197
+   ],
+   "bboxMax": [
+    -0.2506999969482422,
+    0.5960000157356262,
+    -0.2680000066757202
+   ],
+   "mods": [
+    [
+     "thick",
+     "SOLIDIFY"
+    ],
+    [
+     "sub",
+     "SUBSURF"
+    ]
+   ],
+   "trim": true
+  },
+  {
+   "name": "KF_RAIL",
+   "verts": 64,
+   "tris": 124,
+   "material": {
+    "name": "KF_chrome",
+    "baseLinear": [
+     0.9,
+     0.9,
+     0.91
+    ],
+    "roughness": 0.12,
+    "metallic": 1.0,
+    "sheen": 0.0,
+    "coat": 0.0
+   },
+   "bboxMin": [
+    -0.41999998688697815,
+    0.6524999737739563,
+    -0.29249998927116394
+   ],
+   "bboxMax": [
+    0.800000011920929,
+    0.6675000190734863,
+    -0.2775000035762787
+   ],
+   "mods": []
+  },
+  {
+   "name": "KF_RAIL_POST0",
+   "verts": 64,
+   "tris": 124,
+   "material": {
+    "name": "KF_chrome",
+    "baseLinear": [
+     0.9,
+     0.9,
+     0.91
+    ],
+    "roughness": 0.12,
+    "metallic": 1.0,
+    "sheen": 0.0,
+    "coat": 0.0
+   },
+   "bboxMin": [
+    -0.3959999978542328,
+    0.6539999842643738,
+    -0.3199999928474426
+   ],
+   "bboxMax": [
+    -0.3840000033378601,
+    0.6660000085830688,
+    -0.2849999964237213
+   ],
+   "mods": []
+  },
+  {
+   "name": "KF_RAIL_POST1",
+   "verts": 64,
+   "tris": 124,
+   "material": {
+    "name": "KF_chrome",
+    "baseLinear": [
+     0.9,
+     0.9,
+     0.91
+    ],
+    "roughness": 0.12,
+    "metallic": 1.0,
+    "sheen": 0.0,
+    "coat": 0.0
+   },
+   "bboxMin": [
+    0.7639999985694885,
+    0.6539999842643738,
+    -0.3199999928474426
+   ],
+   "bboxMax": [
+    0.7760000228881836,
+    0.6660000085830688,
+    -0.2849999964237213
+   ],
+   "mods": []
+  },
+  {
+   "name": "KF_RAIL_ROSE0",
+   "verts": 64,
+   "tris": 124,
+   "material": {
+    "name": "KF_chrome",
+    "baseLinear": [
+     0.9,
+     0.9,
+     0.91
+    ],
+    "roughness": 0.12,
+    "metallic": 1.0,
+    "sheen": 0.0,
+    "coat": 0.0
+   },
+   "bboxMin": [
+    -0.4059999883174896,
+    0.6439999938011169,
+    -0.3199999928474426
+   ],
+   "bboxMax": [
+    -0.37400001287460327,
+    0.6759999990463257,
+    -0.3140000104904175
+   ],
+   "mods": []
+  },
+  {
+   "name": "KF_RAIL_ROSE1",
+   "verts": 64,
+   "tris": 124,
+   "material": {
+    "name": "KF_chrome",
+    "baseLinear": [
+     0.9,
+     0.9,
+     0.91
+    ],
+    "roughness": 0.12,
+    "metallic": 1.0,
+    "sheen": 0.0,
+    "coat": 0.0
+   },
+   "bboxMin": [
+    0.7540000081062317,
+    0.6439999938011169,
+    -0.3199999928474426
+   ],
+   "bboxMax": [
+    0.7860000133514404,
+    0.6759999990463257,
+    -0.3140000104904175
+   ],
+   "mods": []
+  },
+  {
+   "name": "KF_HANGER0_bar",
+   "verts": 96,
+   "tris": 188,
+   "material": {
+    "name": "KF_hanger_white",
+    "baseLinear": [
+     0.9,
+     0.9,
+     0.88
+    ],
+    "roughness": 0.38,
+    "metallic": 0.0,
+    "sheen": 0.0,
+    "coat": 0.1
+   },
+   "bboxMin": [
+    -0.414000004529953,
+    0.6191999912261963,
+    -0.28850001096725464
+   ],
+   "bboxMax": [
+    -0.2460000067949295,
+    0.6247000098228455,
+    -0.2815000116825104
+   ],
+   "mods": [
+    [
+     "bevel",
+     "BEVEL"
+    ]
+   ]
+  },
+  {
+   "name": "KF_HANGER0_clip-1_b",
+   "verts": 96,
+   "tris": 188,
+   "material": {
+    "name": "KF_hanger_white",
+    "baseLinear": [
+     0.9,
+     0.9,
+     0.88
+    ],
+    "roughness": 0.38,
+    "metallic": 0.0,
+    "sheen": 0.0,
+    "coat": 0.1
+   },
+   "bboxMin": [
+    -0.4104999899864197,
+    0.5860000252723694,
+    -0.29019999504089355
+   ],
+   "bboxMax": [
+    -0.39750000834465027,
+    0.6200000047683716,
+    -0.28679999709129333
+   ],
+   "mods": [
+    [
+     "bevel",
+     "BEVEL"
+    ]
+   ]
+  },
+  {
+   "name": "KF_HANGER0_clip-1_f",
+   "verts": 96,
+   "tris": 188,
+   "material": {
+    "name": "KF_hanger_white",
+    "baseLinear": [
+     0.9,
+     0.9,
+     0.88
+    ],
+    "roughness": 0.38,
+    "metallic": 0.0,
+    "sheen": 0.0,
+    "coat": 0.1
+   },
+   "bboxMin": [
+    -0.4104999899864197,
+    0.5860000252723694,
+    -0.2831999957561493
+   ],
+   "bboxMax": [
+    -0.39750000834465027,
+    0.6200000047683716,
+    -0.2797999978065491
+   ],
+   "mods": [
+    [
+     "bevel",
+     "BEVEL"
+    ]
+   ]
+  },
+  {
+   "name": "KF_HANGER0_clip-1_spring",
+   "verts": 64,
+   "tris": 124,
+   "material": {
+    "name": "KF_spring",
+    "baseLinear": [
+     0.55,
+     0.56,
+     0.58
+    ],
+    "roughness": 0.3,
+    "metallic": 1.0,
+    "sheen": 0.0,
+    "coat": 0.0
+   },
+   "bboxMin": [
+    -0.41200000047683716,
+    0.6028000116348267,
+    -0.2881999909877777
+   ],
+   "bboxMax": [
+    -0.3959999978542328,
+    0.6092000007629395,
+    -0.2818000018596649
+   ],
+   "mods": []
+  },
+  {
+   "name": "KF_HANGER0_clip1_b",
+   "verts": 96,
+   "tris": 188,
+   "material": {
+    "name": "KF_hanger_white",
+    "baseLinear": [
+     0.9,
+     0.9,
+     0.88
+    ],
+    "roughness": 0.38,
+    "metallic": 0.0,
+    "sheen": 0.0,
+    "coat": 0.1
+   },
+   "bboxMin": [
+    -0.26249998807907104,
+    0.5860000252723694,
+    -0.29019999504089355
+   ],
+   "bboxMax": [
+    -0.24950000643730164,
+    0.6200000047683716,
+    -0.28679999709129333
+   ],
+   "mods": [
+    [
+     "bevel",
+     "BEVEL"
+    ]
+   ]
+  },
+  {
+   "name": "KF_HANGER0_clip1_f",
+   "verts": 96,
+   "tris": 188,
+   "material": {
+    "name": "KF_hanger_white",
+    "baseLinear": [
+     0.9,
+     0.9,
+     0.88
+    ],
+    "roughness": 0.38,
+    "metallic": 0.0,
+    "sheen": 0.0,
+    "coat": 0.1
+   },
+   "bboxMin": [
+    -0.26249998807907104,
+    0.5860000252723694,
+    -0.2831999957561493
+   ],
+   "bboxMax": [
+    -0.24950000643730164,
+    0.6200000047683716,
+    -0.2797999978065491
+   ],
+   "mods": [
+    [
+     "bevel",
+     "BEVEL"
+    ]
+   ]
+  },
+  {
+   "name": "KF_HANGER0_clip1_spring",
+   "verts": 64,
+   "tris": 124,
+   "material": {
+    "name": "KF_spring",
+    "baseLinear": [
+     0.55,
+     0.56,
+     0.58
+    ],
+    "roughness": 0.3,
+    "metallic": 1.0,
+    "sheen": 0.0,
+    "coat": 0.0
+   },
+   "bboxMin": [
+    -0.2639999985694885,
+    0.6028000116348267,
+    -0.2881999909877777
+   ],
+   "bboxMax": [
+    -0.24799999594688416,
+    0.6092000007629395,
+    -0.2818000018596649
+   ],
+   "mods": []
+  },
+  {
+   "name": "KF_HANGER0_hook",
+   "verts": 756,
+   "tris": 1460,
+   "material": {
+    "name": "KF_hanger_white",
+    "baseLinear": [
+     0.9,
+     0.9,
+     0.88
+    ],
+    "roughness": 0.38,
+    "metallic": 0.0,
+    "sheen": 0.0,
+    "coat": 0.1
+   },
+   "bboxMin": [
+    -0.3321000039577484,
+    0.6270999908447266,
+    -0.30300000309944153
+   ],
+   "bboxMax": [
+    -0.3278999924659729,
+    0.6777999997138977,
+    -0.26989999413490295
+   ],
+   "mods": [
+    "curve"
+   ]
+  },
+  {
+   "name": "KF_HANGER0_hub",
+   "verts": 96,
+   "tris": 188,
+   "material": {
+    "name": "KF_hanger_white",
+    "baseLinear": [
+     0.9,
+     0.9,
+     0.88
+    ],
+    "roughness": 0.38,
+    "metallic": 0.0,
+    "sheen": 0.0,
+    "coat": 0.1
+   },
+   "bboxMin": [
+    -0.33899998664855957,
+    0.6200000047683716,
+    -0.28949999809265137
+   ],
+   "bboxMax": [
+    -0.32100000977516174,
+    0.6320000290870667,
+    -0.28049999475479126
+   ],
+   "mods": [
+    [
+     "bevel",
+     "BEVEL"
+    ]
+   ]
+  }
+ ],
+ "note": "坐标为产品坐标（米，Y 上，正面 +Z）；按物体自身修改器求值（内裤：加厚 0.9mm → 细分 2 级；衣架零件：倒角）",
+ "briefsMix": {
+  "ramp": [
+   [
+    0.45,
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   [
+    0.55,
+    [
+     1.0,
+     1.0,
+     1.0
+    ]
+   ]
+  ],
+  "interpolation": "LINEAR",
+  "pink": {
+   "name": "KF_briefs_pink",
+   "baseLinear": [
+    0.86,
+    0.6,
+    0.65
+   ],
+   "roughness": 0.8,
+   "metallic": 0.0,
+   "sheen": 0.4,
+   "coat": 0.0
+  },
+  "trim": {
+   "name": "KF_briefs_trim",
+   "baseLinear": [
+    0.72,
+    0.42,
+    0.5
+   ],
+   "roughness": 0.6,
+   "metallic": 0.0,
+   "sheen": 0.3,
+   "coat": 0.0
+  },
+  "mix": {
+   "name": "KF_briefs_mix",
+   "baseLinear": [
+    0.86,
+    0.6,
+    0.65
+   ],
+   "roughness": 0.8,
+   "metallic": 0.0,
+   "sheen": 0.4,
+   "coat": 0.0
+  }
+ }
+}

@@ -1,0 +1,605 @@
+{
+  "_doc": "A 现代洗衣区 · 写实版 realistic-v3（用户 10-20 二次审核后修订；v1/v2 预设保持不动，可回退）",
+  "sceneId": "room-a",
+  "look": "realistic-v3",
+  "version": "room-a@realistic-v3.0",
+  "renderer": "Blender 4.5 Cycles (Metal GPU)",
+  "product": {
+    "id": "07kg-xihong",
+    "glbDir": "$HOME/Documents/ClaudeCodeProjects/波轮洗衣机0.7kg_Blender广告/assets/glb",
+    "partsMap": "$HOME/Documents/ClaudeCodeProjects/波轮洗衣机0.7kg_Blender广告/config/parts_map.json",
+    "panelPrint": "$HOME/Documents/ClaudeCodeProjects/波轮洗衣机0.7kg_Blender广告/assets/tex/panel_print.png",
+    "diamondTex": "$HOME/Documents/ClaudeCodeProjects/波轮洗衣机0.7kg_Blender广告/assets/tex",
+    "colors": {
+      "bodyGraphite": "#6b6d71",
+      "trimGrey": "#d4d5d7",
+      "baseBlack": "#08090a"
+    },
+    "colorSource": "60 秒母版 variants.json 07kg_graphite（用户 10-19 第三张图确认的深石墨灰即此母版渲染）",
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "yawDeg": 0,
+    "bodyFinish": {
+      "mrcc": [
+        0.38,
+        0.36,
+        0.05,
+        0.3
+      ],
+      "_doc": "实拍对照校准（calib-photo 场景，同机位、近似办公室日光 + 纸板）：缎面金属漆，柔和但可辨的竖向高光带；v2 的 0.30/0.42 偏哑光塑料感。底色 #6b6d71 不变",
+      "calibration": "review/realistic/calib/_paint.png"
+    },
+    "panelCoat": 0.0,
+    "referencePhoto": "$HOME/Documents/Codex/产品资料库/0.7kg上开盖全自动洗衣机/原始资料/01_闭盖实拍.jpg",
+    "panelRough": 0.01,
+    "_panelDoc": "面板黑玻璃粗糙度 0.01：按实拍核对，真实玻璃盖反射清晰锐利（v1 为 0.04 偏缎面）"
+  },
+  "room": {
+    "floorY": -0.86,
+    "ceilingY": 1.64,
+    "counter": {
+      "x": [
+        -1.2,
+        0.85
+      ],
+      "z": [
+        -0.32,
+        0.3
+      ],
+      "thickness": 0.03,
+      "edgeBevel": 0.003
+    },
+    "window": {
+      "wall": "left",
+      "x": -1.2,
+      "z": [
+        -0.15,
+        0.65
+      ],
+      "y": [
+        0.22,
+        1.42
+      ],
+      "wallThickness": 0.2
+    },
+    "shelves": [
+      {
+        "x": [
+          -1.02,
+          -0.42
+        ],
+        "y": 0.5
+      },
+      {
+        "x": [
+          -1.02,
+          -0.42
+        ],
+        "y": 0.85
+      }
+    ],
+    "tallCabinet": {
+      "x": [
+        0.85,
+        1.45
+      ]
+    }
+  },
+  "materials": {
+    "_doc": "程序化 PBR + Poly Haven CC0 贴图（来源见 library/assets/SOURCES.json）。明度/色相分离：暖白墙 / 冷白釉面砖 / 灰米石英台面 / 浅灰褐柜门 / 中灰地砖 / 橡木",
+    "paint": {
+      "color": "#e8e3da",
+      "roughness": 0.88,
+      "normal": 0.15
+    },
+    "ceiling": "#ecebe7",
+    "wallTile": {
+      "size": [
+        0.3,
+        0.6
+      ],
+      "grout": 0.0022,
+      "colors": [
+        "#efefeb",
+        "#e8e7e2"
+      ],
+      "groutColor": "#c9c6bf",
+      "roughness": 0.2,
+      "tilt": 0.0012,
+      "roughVar": 0.12
+    },
+    "floorTile": {
+      "size": [
+        0.6,
+        0.6
+      ],
+      "grout": 0.002,
+      "colors": [
+        "#aaa69f",
+        "#a39f98"
+      ],
+      "groutColor": "#8f8b85",
+      "roughness": 0.42
+    },
+    "quartz": {
+      "color": "#d6d0c6",
+      "roughness": 0.24,
+      "vein": 0.035,
+      "speckle": 0.9,
+      "speckleScale": 1100.0
+    },
+    "lacquer": {
+      "color": "#c4bcb0",
+      "roughness": 0.48
+    },
+    "oak": {
+      "asset": "white_oak_veneer",
+      "tileM": 0.6,
+      "roughAdd": 0.05,
+      "endColor": "#a98a66"
+    },
+    "handle": "#2b2a28"
+  },
+  "light": {
+    "_doc": "磨砂窗：窗外大面积漫射发光面（天空 + 日光经磨砂玻璃漫射），对相机显示为磨砂玻璃；室内照明全部来自它与墙面间接反弹，另有相机侧门洞方向的弱暖色补光",
+    "window": {
+      "strength": 30,
+      "colorK": 6000,
+      "topBoost": 0.35
+    },
+    "fill": {
+      "strength": 10,
+      "colorK": 4800,
+      "size": [
+        2.4,
+        1.6
+      ],
+      "_doc": "相机身后房间方向的暖色漫射补光（真实公寓里的门洞/其它窗），不进入光泽反射"
+    },
+    "exposure": 1.5,
+    "view": "AgX",
+    "look": "AgX - Medium High Contrast",
+    "whiteBalanceK": 6000,
+    "mode": "hdri",
+    "hdri": {
+      "asset": "buikslotermeerplein",
+      "file": "buikslotermeerplein_2k.hdr",
+      "strength": 3.0,
+      "rotZ": 0,
+      "_doc": "Poly Haven CC0 实拍 HDRI（公寓楼与草坪、少云），窗外天光与反射都来自真实照片"
+    },
+    "sun": {
+      "elevation": 32,
+      "azimuth": -25,
+      "strength": 3.0,
+      "angle": 3.5,
+      "colorK": 5500,
+      "_doc": "太阳从左墙窗口斜射入室；azimuth 负值 = 偏向后墙，使光斑落在后墙与台面左侧而非产品正面"
+    }
+  },
+  "props": {
+    "towelsShelf": true,
+    "towelsCounter": true,
+    "basket": true,
+    "basketTowel": true,
+    "dispenser": true,
+    "plant": true,
+    "vase": false,
+    "_doc": "毛巾三种折法；扫描衣篮/芦荟（Poly Haven CC0）；无品牌陶瓷按压瓶替代 v1 棕色瓶"
+  },
+  "cameras": {
+    "_doc": "v2 重新构图：全景产品更大、减少天花与空墙；35/50/55mm 等效，竖线保持竖直（特写俯仰 ≤12°）",
+    "wide": {
+      "pos": [
+        0.55,
+        0.47,
+        1.6
+      ],
+      "target": [
+        -0.02,
+        0.47,
+        0
+      ],
+      "level": true,
+      "focal": 35,
+      "shiftX": 0,
+      "shiftY": -0.17,
+      "fstop": 8,
+      "focus": [
+        0,
+        0.17,
+        0
+      ]
+    },
+    "mid": {
+      "pos": [
+        0.55,
+        0.28,
+        1.25
+      ],
+      "target": [
+        0.0,
+        0.28,
+        0
+      ],
+      "level": true,
+      "focal": 50,
+      "shiftX": 0,
+      "shiftY": -0.07,
+      "fstop": 5.6,
+      "focus": [
+        0,
+        0.17,
+        0
+      ]
+    },
+    "close": {
+      "pos": [
+        0.4,
+        0.58,
+        1.1
+      ],
+      "target": [
+        0.03,
+        0.17,
+        0
+      ],
+      "level": false,
+      "pitchMax": 12,
+      "focal": 55,
+      "shiftX": 0,
+      "shiftY": -0.16,
+      "fstop": 4.5,
+      "focus": [
+        0,
+        0.3,
+        0.1
+      ]
+    }
+  },
+  "render": {
+    "samples": 128,
+    "adaptiveThreshold": 0.012,
+    "denoise": "OIDN (albedo+normal)",
+    "clampIndirect": 6,
+    "bounces": {
+      "total": 12,
+      "diffuse": 5,
+      "glossy": 6,
+      "transmission": 10
+    },
+    "animSamples": 32,
+    "animAdaptiveThreshold": 0.05,
+    "_animDoc": "动画：32 spp + 阈值 0.05（1080×1920 约 44 s/帧；对 128 spp PSNR 47.9 dB）；闪烁以实际相邻帧目检为准，不以 PSNR 代替",
+    "animTowelSubd": 1,
+    "_memDoc": "8GB 内存：动画（--camseq）时毛巾渲染细分 2→1；贴图上限与分块见 animTextureLimit/animTileSize",
+    "animTextureLimit": 1024,
+    "animTileSize": 1024
+  },
+  "sources": [
+    {
+      "item": "产品几何",
+      "source": "0.7kg 新版 OBJ → 按零件拆分 GLB（波轮洗衣机0.7kg_Blender广告/assets/glb），只读引用，不改顶点",
+      "license": "企业自有"
+    },
+    {
+      "item": "面板丝印贴图",
+      "source": "波轮洗衣机0.7kg_Blender广告/assets/tex/panel_print.png（UI 贴纸核对）",
+      "license": "企业自有"
+    },
+    {
+      "item": "场景几何与材质",
+      "source": "本脚本程序化生成（blender/realistic/*.py）",
+      "license": "自制"
+    },
+    {
+      "item": "外部资产",
+      "source": "Poly Haven（CC0）：white_oak_veneer、terry_cloth、waffle_pique_cotton、white_stucco、wicker_basket_02、potted_plant_04（另下载 terrazzo_tiles、ceramic_vase_02 未使用）",
+      "license": "CC0 1.0，登记见 library/assets/SOURCES.json"
+    }
+  ],
+  "refDims": {
+    "w": 0.319,
+    "d": 0.319,
+    "h": 0.3387,
+    "_doc": "机位按此产品尺寸设计；换产品时以包围半径与高度比例缩放相机偏移（sceneLibrary photo 机位）"
+  },
+  "shots": {
+    "_doc": "30 秒场景广告的场景机位（v2 构图）：带下方字幕的镜头 shiftY 更负（产品上移让出字幕区），竖线保持竖直",
+    "wide": {
+      "from": {
+        "pos": [
+          0.55,
+          0.47,
+          1.6
+        ],
+        "target": [
+          -0.02,
+          0.47,
+          0
+        ],
+        "level": true,
+        "focal": 35,
+        "shiftX": 0,
+        "shiftY": -0.17,
+        "fstop": 8,
+        "focus": [
+          0,
+          0.17,
+          0
+        ]
+      },
+      "to": {
+        "pos": [
+          0.5,
+          0.45,
+          1.42
+        ],
+        "target": [
+          -0.02,
+          0.45,
+          0
+        ],
+        "level": true,
+        "focal": 35,
+        "shiftX": 0,
+        "shiftY": -0.17,
+        "fstop": 8,
+        "focus": [
+          0,
+          0.17,
+          0
+        ]
+      },
+      "ease": "out"
+    },
+    "mid": {
+      "from": {
+        "pos": [
+          0.7,
+          0.28,
+          1.32
+        ],
+        "target": [
+          0.05,
+          0.28,
+          0
+        ],
+        "level": true,
+        "focal": 50,
+        "shiftX": 0,
+        "shiftY": -0.13,
+        "fstop": 5.6,
+        "focus": [
+          0,
+          0.17,
+          0
+        ]
+      },
+      "to": {
+        "pos": [
+          0.55,
+          0.28,
+          1.25
+        ],
+        "target": [
+          0.0,
+          0.28,
+          0
+        ],
+        "level": true,
+        "focal": 50,
+        "shiftX": 0,
+        "shiftY": -0.13,
+        "fstop": 5.6,
+        "focus": [
+          0,
+          0.17,
+          0
+        ]
+      },
+      "ease": "inOut"
+    },
+    "close": {
+      "from": {
+        "pos": [
+          0.4,
+          0.58,
+          1.1
+        ],
+        "target": [
+          0.03,
+          0.17,
+          0
+        ],
+        "level": false,
+        "focal": 55,
+        "shiftX": 0,
+        "shiftY": -0.25,
+        "fstop": 4.5,
+        "focus": [
+          0,
+          0.3,
+          0.1
+        ],
+        "pitchMax": 12
+      },
+      "to": {
+        "pos": [
+          0.36,
+          0.56,
+          1.0
+        ],
+        "target": [
+          0.03,
+          0.17,
+          0
+        ],
+        "level": false,
+        "focal": 55,
+        "shiftX": 0,
+        "shiftY": -0.25,
+        "fstop": 4.5,
+        "focus": [
+          0,
+          0.3,
+          0.1
+        ],
+        "pitchMax": 12
+      },
+      "ease": "linear"
+    },
+    "hero": {
+      "from": {
+        "pos": [
+          -0.32,
+          0.3,
+          1.55
+        ],
+        "target": [
+          0.0,
+          0.3,
+          0
+        ],
+        "level": true,
+        "focal": 45,
+        "shiftX": 0,
+        "shiftY": -0.12,
+        "fstop": 5.6,
+        "focus": [
+          0,
+          0.17,
+          0
+        ]
+      },
+      "to": {
+        "pos": [
+          -0.27,
+          0.3,
+          1.4
+        ],
+        "target": [
+          0.0,
+          0.3,
+          0
+        ],
+        "level": true,
+        "focal": 45,
+        "shiftX": 0,
+        "shiftY": -0.12,
+        "fstop": 5.6,
+        "focus": [
+          0,
+          0.17,
+          0
+        ]
+      },
+      "ease": "out"
+    },
+    "end": {
+      "from": {
+        "pos": [
+          0.25,
+          0.42,
+          1.85
+        ],
+        "target": [
+          0.0,
+          0.42,
+          0
+        ],
+        "level": true,
+        "focal": 45,
+        "shiftX": 0,
+        "shiftY": 0.0,
+        "fstop": 5.6,
+        "focus": [
+          0,
+          0.17,
+          0
+        ]
+      },
+      "to": {
+        "pos": [
+          0.22,
+          0.42,
+          1.68
+        ],
+        "target": [
+          0.0,
+          0.42,
+          0
+        ],
+        "level": true,
+        "focal": 45,
+        "shiftX": 0,
+        "shiftY": 0.0,
+        "fstop": 5.6,
+        "focus": [
+          0,
+          0.17,
+          0
+        ]
+      },
+      "ease": "out"
+    }
+  },
+  "push": {
+    "_doc": "5–8 秒缓推预览（无字幕）",
+    "duration": 6.0,
+    "fps": 30,
+    "ease": "inOut",
+    "from": {
+      "pos": [
+        0.66,
+        0.42,
+        1.95
+      ],
+      "target": [
+        0.0,
+        0.42,
+        0
+      ],
+      "level": true,
+      "focal": 40,
+      "shiftX": 0,
+      "shiftY": -0.14,
+      "fstop": 6.3,
+      "focus": [
+        0,
+        0.17,
+        0
+      ]
+    },
+    "to": {
+      "pos": [
+        0.5,
+        0.33,
+        1.35
+      ],
+      "target": [
+        0.0,
+        0.33,
+        0
+      ],
+      "level": true,
+      "focal": 45,
+      "shiftX": 0,
+      "shiftY": -0.09,
+      "fstop": 5.6,
+      "focus": [
+        0,
+        0.17,
+        0
+      ]
+    }
+  },
+  "panelGlowStrength": 3.0,
+  "builder": "room_a_v2",
+  "basketYaw": 12,
+  "towelStyle": "thin",
+  "towelFuzz": 60000
+}

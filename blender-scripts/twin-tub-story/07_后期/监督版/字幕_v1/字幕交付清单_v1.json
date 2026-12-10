@@ -1,0 +1,75 @@
+{
+  "output": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/08_成片/监督版/双桶_小衣服搬家记_90秒_可爱字幕版_v2.mp4",
+  "font": "Wawati SC / 娃娃体",
+  "captions": 21,
+  "source_dialogue_lines": 27,
+  "files": [
+    {
+      "path": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/08_成片/监督版/双桶_小衣服搬家记_90秒_可爱字幕版_v2.mp4",
+      "sha256": "2cdb18053533bdf6824a9871cd0735d4db7d35e88ab6229abce4858abc46b9b3",
+      "bytes": 23826913
+    },
+    {
+      "path": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/字幕_v1/小衣服搬家记_娃娃体字幕_v1.ass",
+      "sha256": "fbe1356277a228aac0f49ace5428731361e7a12835221d63f66098a66fbbc748",
+      "bytes": 2816
+    },
+    {
+      "path": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/字幕_v1/小衣服搬家记_字幕_v1.srt",
+      "sha256": "13a634c706b8fd8414d0b805bd7938b6df143f4850382037c062b7d9cd06a276",
+      "bytes": 1258
+    },
+    {
+      "path": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/字幕_v1/字幕时间与样式_v1.json",
+      "sha256": "b3a45dbfffb19b7c46218cc23e84456bed21f827c7f4f2d4f24d3a963d48a675",
+      "bytes": 7870
+    },
+    {
+      "path": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/字幕_v1/字幕版验证_v2.json",
+      "sha256": "e53185175b911f6bcd801854e8fa1e0b52a6c22fffe894611f28fafe2da5d44c",
+      "bytes": 1211
+    },
+    {
+      "path": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/字幕_v1/subtitle_xiaoyifu.py",
+      "sha256": "f43b5bf2772a3d669fea2b40860f8c0f227fc924c800aa4527e2c5e62f3c0cde",
+      "bytes": 4994
+    },
+    {
+      "path": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/字幕_v1/render_xiaoyifu_subtitles.py",
+      "sha256": "700ba3b6f5eb5f1bc3d6f3028a6a9e4202f8894437a4650628648197ac0e67cf",
+      "bytes": 2846
+    },
+    {
+      "path": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/字幕_v1/publish_xiaoyifu_subtitles.py",
+      "sha256": "e20b863967400ab372529cd4ce4a28249c5ad055ede8cec06eafe44cf8b7a28f",
+      "bytes": 1750
+    }
+  ],
+  "target_probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1080,
+        "height": 1920,
+        "r_frame_rate": "24/1",
+        "nb_frames": "2160"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "nb_frames": "4220"
+      }
+    ],
+    "format": {
+      "duration": "90.000000",
+      "size": "23826913"
+    }
+  },
+  "audio_bitstream_unchanged": true
+}

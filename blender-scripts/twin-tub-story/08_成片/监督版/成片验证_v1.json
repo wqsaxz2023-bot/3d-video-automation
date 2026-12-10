@@ -1,0 +1,47 @@
+{
+  "file": "/private/tmp/xiaoyifu_final/双桶_小衣服搬家记_90秒_监督版_v1.mp4",
+  "metadata": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1080,
+        "height": 1920,
+        "r_frame_rate": "24/1",
+        "nb_frames": "2160"
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "nb_frames": "4220"
+      }
+    ],
+    "format": {
+      "duration": "90.000000",
+      "size": "23649618"
+    }
+  },
+  "decode_errors": "",
+  "black_intervals": [],
+  "encoded_audio_loudness": {
+    "input_i": "-15.98",
+    "input_tp": "-1.59",
+    "input_lra": "4.80",
+    "input_thresh": "-26.14",
+    "output_i": "-16.18",
+    "output_tp": "-1.53",
+    "output_lra": "4.30",
+    "output_thresh": "-26.37",
+    "normalization_type": "dynamic",
+    "target_offset": "0.18"
+  },
+  "checks_pass": true,
+  "review_scope": "Container/decode/black-frame/audio levels; visual review separately sampled, five voice lines pending listening."
+}

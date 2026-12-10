@@ -1,0 +1,23 @@
+{
+  "id": "D27",
+  "file": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/dialogue/D27.wav",
+  "sha256": "fbabfd6ead6aa29de7eba3eb300876b057dc5828686d39a6249bda06b9987319",
+  "expected_text": "小件分开洗。",
+  "asr_transcript": "小剑分开写",
+  "normalized_match": false,
+  "asr_initial_prompt": "卡通角色的标准普通话对白，用简体中文逐字记录。",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.24,
+      "text": "小剑分开写",
+      "avg_logprob": -0.33518576323986055,
+      "no_speech_prob": 0.3942229449748993
+    }
+  ],
+  "seconds": 1.24,
+  "duration_target_met": true,
+  "voice": "youyou",
+  "reference": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/references/R04_右袜_v2.wav",
+  "voice_acceptance": "pending_human_listening"
+}

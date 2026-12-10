@@ -1,0 +1,533 @@
+{
+ "id": "pmveh5cag16tuvd",
+ "name": "[抽样] 0.7kg 洗烘版 · PTC 热风烘干原理 · 抖音 9:16 30s",
+ "productId": "07kg-xihong",
+ "templateId": "v04-ptc-drying",
+ "platformId": "douyin",
+ "aspect": "9:16",
+ "duration": 30,
+ "fps": 30,
+ "sceneId": "studio-dark",
+ "tracks": [
+  {
+   "id": "trk_camera",
+   "type": "camera",
+   "name": "镜头",
+   "clips": [
+    {
+     "id": "cmveh5cag076vr",
+     "start": 0,
+     "end": 3,
+     "kind": "heroLow",
+     "params": {
+      "transition": "fade",
+      "frame": "low"
+     },
+     "label": "开场推近"
+    },
+    {
+     "id": "cmveh5cag5k7qf",
+     "start": 3,
+     "end": 5.6,
+     "kind": "panelMacro",
+     "params": {
+      "transition": "cut"
+     },
+     "label": "控制面板特写"
+    },
+    {
+     "id": "cmveh5cag9ptus",
+     "start": 5.6,
+     "end": 11.6,
+     "kind": "dryerXray",
+     "params": {
+      "transition": "fade"
+     },
+     "label": "上盖透视"
+    },
+    {
+     "id": "cmveh5cagfaq84",
+     "start": 11.6,
+     "end": 16.2,
+     "kind": "dryerXraySide",
+     "params": {
+      "transition": "fade"
+     },
+     "label": "气流分流"
+    },
+    {
+     "id": "cmveh5cagl1l6e",
+     "start": 16.2,
+     "end": 19.8,
+     "kind": "topXray",
+     "params": {
+      "transition": "fade"
+     },
+     "label": "俯视透视"
+    },
+    {
+     "id": "cmveh5cags5d5l",
+     "start": 19.8,
+     "end": 22.4,
+     "kind": "panelMacro",
+     "params": {
+      "transition": "cut"
+     },
+     "label": "控制面板特写"
+    },
+    {
+     "id": "cmveh5cagwudyk",
+     "start": 22.4,
+     "end": 26.9,
+     "kind": "orbit",
+     "params": {
+      "transition": "fade",
+      "azFrom": 30,
+      "azTo": 120
+     },
+     "label": "环绕展示"
+    },
+    {
+     "id": "cmveh5cagz9tug",
+     "start": 26.9,
+     "end": 30,
+     "kind": "endHero",
+     "params": {
+      "transition": "fade",
+      "frame": "low"
+     },
+     "label": "收尾定格"
+    }
+   ]
+  },
+  {
+   "id": "trk_product",
+   "type": "product",
+   "name": "产品动画",
+   "clips": [
+    {
+     "id": "cmveh5cag1rojc",
+     "start": 0,
+     "end": 3,
+     "kind": "turntable",
+     "params": {
+      "from": -8,
+      "to": 4,
+      "ease": "out"
+     },
+     "label": "开场"
+    },
+    {
+     "id": "cmveh5cag6f0sb",
+     "start": 3,
+     "end": 5.6,
+     "kind": "panel",
+     "params": {
+      "program": "dry",
+      "digits": "2:30",
+      "prevProgram": null,
+      "tapAt": 0.6
+     },
+     "label": "面板 · 一键烘干"
+    },
+    {
+     "id": "cmveh5cagbhlaj",
+     "start": 5.6,
+     "end": 11.6,
+     "kind": "dryTumble",
+     "params": {},
+     "label": "热风路径"
+    },
+    {
+     "id": "cmveh5cagcwun3",
+     "start": 5.6,
+     "end": 11.6,
+     "kind": "panel",
+     "params": {
+      "program": "dry",
+      "digits": "2:30",
+      "tapAt": -1
+     },
+     "label": "热风路径"
+    },
+    {
+     "id": "cmveh5caghctm2",
+     "start": 11.6,
+     "end": 16.2,
+     "kind": "dryTumble",
+     "params": {},
+     "label": "排湿与循环"
+    },
+    {
+     "id": "cmveh5cagi2vsr",
+     "start": 11.6,
+     "end": 16.2,
+     "kind": "panel",
+     "params": {
+      "program": "dry",
+      "digits": "2:30",
+      "tapAt": -1
+     },
+     "label": "排湿与循环"
+    },
+    {
+     "id": "cmveh5cagodlf6",
+     "start": 16.2,
+     "end": 19.8,
+     "kind": "dryTumble",
+     "params": {},
+     "label": "内桶同步转动"
+    },
+    {
+     "id": "cmveh5cagpjl9u",
+     "start": 16.2,
+     "end": 19.8,
+     "kind": "panel",
+     "params": {
+      "program": "dry",
+      "digits": "2:30",
+      "tapAt": -1
+     },
+     "label": "内桶同步转动"
+    },
+    {
+     "id": "cmveh5cagtomnp",
+     "start": 19.8,
+     "end": 22.4,
+     "kind": "panel",
+     "params": {
+      "program": "std",
+      "digits": "0:35",
+      "prevProgram": null,
+      "tapAt": 0.6
+     },
+     "label": "面板 · 6 种程序都能加烘干"
+    },
+    {
+     "id": "cmveh5cagxdkjw",
+     "start": 22.4,
+     "end": 26.9,
+     "kind": "turntable",
+     "params": {
+      "from": 0,
+      "to": 0
+     },
+     "label": "产品展示"
+    },
+    {
+     "id": "cmveh5cag11dun5",
+     "start": 26.9,
+     "end": 30,
+     "kind": "turntable",
+     "params": {
+      "from": 6,
+      "to": 28,
+      "ease": "out"
+     },
+     "label": "收尾"
+    }
+   ]
+  },
+  {
+   "id": "trk_fx",
+   "type": "fx",
+   "name": "功能动画",
+   "clips": [
+    {
+     "id": "cmveh5cagac70m",
+     "start": 5.6,
+     "end": 11.6,
+     "kind": "drying",
+     "params": {
+      "exhaust": false,
+      "recirc": false
+     },
+     "label": "热风路径"
+    },
+    {
+     "id": "cmveh5caggl9co",
+     "start": 11.6,
+     "end": 16.2,
+     "kind": "drying",
+     "params": {
+      "branchAt": 0.6,
+      "labelSet": "branch"
+     },
+     "label": "排湿与循环"
+    },
+    {
+     "id": "cmveh5cagm5hwh",
+     "start": 16.2,
+     "end": 19.8,
+     "kind": "drying",
+     "params": {
+      "labels": false,
+      "branchAt": 0.2
+     },
+     "label": "内桶同步转动"
+    },
+    {
+     "id": "cmveh5cagnvk1f",
+     "start": 16.2,
+     "end": 19.8,
+     "kind": "xray",
+     "params": {
+      "focus": [
+       36,
+       34
+      ],
+      "mix": 1
+     },
+     "label": "内桶同步转动"
+    }
+   ]
+  },
+  {
+   "id": "trk_scene",
+   "type": "scene",
+   "name": "场景",
+   "clips": [
+    {
+     "id": "cmveh5cag10rrf4",
+     "start": 26.9,
+     "end": 30,
+     "kind": "scene",
+     "params": {
+      "sceneId": "studio-dark-stage"
+     },
+     "label": "展示台亮起"
+    }
+   ]
+  },
+  {
+   "id": "trk_light",
+   "type": "light",
+   "name": "灯光",
+   "clips": [
+    {
+     "id": "cmveh5cag3l6zh",
+     "start": 0.2,
+     "end": 2.2,
+     "kind": "sweep",
+     "params": {
+      "strength": 1,
+      "dir": "lr"
+     },
+     "label": "开场"
+    },
+    {
+     "id": "cmveh5cag13qg5h",
+     "start": 27.1,
+     "end": 28.9,
+     "kind": "sweep",
+     "params": {
+      "strength": 0.9,
+      "dir": "rl"
+     },
+     "label": "收尾"
+    }
+   ]
+  },
+  {
+   "id": "trk_caption",
+   "type": "caption",
+   "name": "字幕",
+   "clips": [
+    {
+     "id": "cmveh5cag2ilo7",
+     "start": 0.25,
+     "end": 2.9,
+     "kind": "hook",
+     "params": {
+      "text": "洗完直接烘",
+      "sub": "上盖内置 PTC 热风烘干"
+     },
+     "label": "开场"
+    },
+    {
+     "id": "cmveh5cag71436",
+     "start": 3.2,
+     "end": 5.5,
+     "kind": "lower",
+     "params": {
+      "text": "一键烘干",
+      "sub": "中央烘干键 · 2:30"
+     },
+     "label": "面板 · 一键烘干"
+    },
+    {
+     "id": "cmveh5cagdqo4n",
+     "start": 5.9,
+     "end": 11.5,
+     "kind": "lower",
+     "params": {
+      "text": "风机送风 → PTC 加热",
+      "sub": "热风经上盖出风口吹入内桶"
+     },
+     "label": "热风路径"
+    },
+    {
+     "id": "cmveh5cagjxr5i",
+     "start": 11.9,
+     "end": 16.1,
+     "kind": "lower",
+     "params": {
+      "text": "湿热空气 一部分侧方排出",
+      "sub": "一部分循环利用"
+     },
+     "label": "排湿与循环"
+    },
+    {
+     "id": "cmveh5cagqg0bn",
+     "start": 16.5,
+     "end": 19.7,
+     "kind": "lower",
+     "params": {
+      "text": "烘干时内桶同步转动",
+      "sub": "边转动边烘干"
+     },
+     "label": "内桶同步转动"
+    },
+    {
+     "id": "cmveh5cagu1dzb",
+     "start": 20,
+     "end": 22.3,
+     "kind": "lower",
+     "params": {
+      "text": "6 种程序都能加烘干",
+      "sub": "也可单独烘干"
+     },
+     "label": "面板 · 6 种程序都能加烘干"
+    },
+    {
+     "id": "cmveh5cagyrd4f",
+     "start": 22.7,
+     "end": 26.8,
+     "kind": "lower",
+     "params": {
+      "text": "0.7kg 洗烘一体",
+      "sub": "上开盖 · 不锈钢内桶"
+     },
+     "label": "产品展示"
+    },
+    {
+     "id": "cmveh5cag12kym5",
+     "start": 27.2,
+     "end": 30,
+     "kind": "end",
+     "params": {
+      "text": "0.7kg 洗烘一体",
+      "sub": "洗完直接烘 · 一键烘干"
+     },
+     "label": "收尾"
+    }
+   ]
+  },
+  {
+   "id": "trk_voice",
+   "type": "voice",
+   "name": "旁白",
+   "clips": []
+  },
+  {
+   "id": "trk_sfx",
+   "type": "sfx",
+   "name": "音效",
+   "clips": [
+    {
+     "id": "cmveh5cag4ctbe",
+     "start": 0,
+     "end": 0.8,
+     "kind": "whoosh",
+     "params": {
+      "gain": 0.7
+     },
+     "label": "开场"
+    },
+    {
+     "id": "cmveh5cag82n63",
+     "start": 3.6,
+     "end": 3.9,
+     "kind": "tap",
+     "params": {
+      "gain": 0.8
+     },
+     "label": "面板 · 一键烘干"
+    },
+    {
+     "id": "cmveh5cagewzlg",
+     "start": 5.6,
+     "end": 11.6,
+     "kind": "fan",
+     "params": {
+      "gain": 0.55
+     },
+     "label": "热风路径"
+    },
+    {
+     "id": "cmveh5cagk4fgq",
+     "start": 11.6,
+     "end": 16.2,
+     "kind": "fan",
+     "params": {
+      "gain": 0.5
+     },
+     "label": "排湿与循环"
+    },
+    {
+     "id": "cmveh5cagr4iqz",
+     "start": 16.2,
+     "end": 19.8,
+     "kind": "fan",
+     "params": {
+      "gain": 0.45
+     },
+     "label": "内桶同步转动"
+    },
+    {
+     "id": "cmveh5cagvxn8u",
+     "start": 20.4,
+     "end": 20.7,
+     "kind": "tap",
+     "params": {
+      "gain": 0.8
+     },
+     "label": "面板 · 6 种程序都能加烘干"
+    },
+    {
+     "id": "cmveh5cag14nv9i",
+     "start": 27.2,
+     "end": 28.7,
+     "kind": "chime",
+     "params": {
+      "gain": 0.6
+     },
+     "label": "收尾"
+    }
+   ]
+  },
+  {
+   "id": "trk_music",
+   "type": "music",
+   "name": "背景音乐",
+   "clips": [
+    {
+     "id": "cmveh5cag15a31d",
+     "start": 0,
+     "end": 30,
+     "kind": "music",
+     "params": {
+      "preset": "calm-tech",
+      "gain": 0.55,
+      "fadeIn": 0.6,
+      "fadeOut": 1.4
+     },
+     "label": "背景音乐"
+    }
+   ]
+  }
+ ],
+ "createdAt": "2026-10-18T23:46:31.672Z",
+ "updatedAt": "2026-10-18T23:46:31.676Z",
+ "rev": 1
+}

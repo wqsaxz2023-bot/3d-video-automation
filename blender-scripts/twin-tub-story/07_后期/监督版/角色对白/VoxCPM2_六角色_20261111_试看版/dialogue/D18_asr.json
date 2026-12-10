@@ -1,0 +1,22 @@
+{
+  "id": "D18",
+  "file": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/dialogue/D18.wav",
+  "sha256": "48ecdc92a4c7d26dc371984231f9d423f46274dcf6452ee57e75ad23e9a85565",
+  "expected_text": "哇，好干净！",
+  "asr_transcript": "哇 好干净",
+  "normalized_match": true,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "哇 好干净",
+      "avg_logprob": -0.40488430857658386,
+      "no_speech_prob": 0.08519040793180466
+    }
+  ],
+  "seconds": 1.86,
+  "duration_target_met": true,
+  "voice": "jinjin",
+  "reference": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/references/R02_黄巾.wav",
+  "voice_acceptance": "pending_human_listening"
+}

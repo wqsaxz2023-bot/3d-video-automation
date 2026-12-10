@@ -1,0 +1,205 @@
+{
+ "id": "pmvhv5id014kbuk",
+ "name": "引擎修复对照 修复前 15-16.5s · 预览 15–16.5s",
+ "productId": "07kg-xihong",
+ "templateId": "scene-ad",
+ "platformId": "douyin",
+ "aspect": "9:16",
+ "duration": 1.5,
+ "fps": 30,
+ "sceneId": "room-a",
+ "tracks": [
+  {
+   "id": "trk_camera",
+   "type": "camera",
+   "name": "镜头",
+   "clips": [
+    {
+     "id": "cmvhv5iczejtpn",
+     "start": -3,
+     "end": 1,
+     "kind": "heaterXray",
+     "params": {
+      "transition": "fade"
+     },
+     "label": "桶底透视"
+    },
+    {
+     "id": "cmvhv5iczln3go",
+     "start": 1,
+     "end": 3,
+     "kind": "panelMacro",
+     "params": {
+      "transition": "cut"
+     },
+     "label": "面板特写"
+    }
+   ]
+  },
+  {
+   "id": "trk_product",
+   "type": "product",
+   "name": "产品动画",
+   "clips": [
+    {
+     "id": "cmvhv5iczgqt22",
+     "start": -2.5999999999999996,
+     "end": 1,
+     "kind": "wash",
+     "params": {},
+     "label": "桶底加热（透视）"
+    },
+    {
+     "id": "cmvhv5iczh3h75",
+     "start": -3,
+     "end": 1,
+     "kind": "panel",
+     "params": {
+      "program": "heat45",
+      "digits": "0:45",
+      "tapAt": -1
+     },
+     "label": "桶底加热（透视）"
+    },
+    {
+     "id": "cmvhv5iczmtyi3",
+     "start": 1,
+     "end": 3,
+     "kind": "panel",
+     "params": {
+      "program": "dry",
+      "digits": "2:30",
+      "tapAt": 0.4,
+      "prevProgram": "heat45"
+     },
+     "label": "面板 · 一键烘干"
+    }
+   ]
+  },
+  {
+   "id": "trk_fx",
+   "type": "fx",
+   "name": "功能动画",
+   "clips": [
+    {
+     "id": "cmvhv5iczfoq6y",
+     "start": -3,
+     "end": 1,
+     "kind": "heat",
+     "params": {
+      "target": 45,
+      "from": 25
+     },
+     "label": "桶底加热（透视）"
+    }
+   ]
+  },
+  {
+   "id": "trk_scene",
+   "type": "scene",
+   "name": "场景",
+   "clips": []
+  },
+  {
+   "id": "trk_light",
+   "type": "light",
+   "name": "灯光",
+   "clips": []
+  },
+  {
+   "id": "trk_caption",
+   "type": "caption",
+   "name": "字幕",
+   "clips": [
+    {
+     "id": "cmvhv5icziv7oh",
+     "start": 0,
+     "end": 0.9,
+     "kind": "lower",
+     "params": {
+      "text": "桶底加热 洗涤水升温",
+      "sub": "水温升至约 45℃"
+     },
+     "label": "桶底加热（透视）"
+    },
+    {
+     "id": "cmvhv5icznehlu",
+     "start": 1.2,
+     "end": 1.5,
+     "kind": "lower",
+     "params": {
+      "text": "一键烘干",
+      "sub": "中央烘干键 · 2:30"
+     },
+     "label": "面板 · 一键烘干"
+    }
+   ]
+  },
+  {
+   "id": "trk_voice",
+   "type": "voice",
+   "name": "旁白",
+   "clips": []
+  },
+  {
+   "id": "trk_sfx",
+   "type": "sfx",
+   "name": "音效",
+   "clips": [
+    {
+     "id": "cmvhv5iczjees2",
+     "start": 0,
+     "end": 1,
+     "kind": "heat",
+     "params": {
+      "gain": 0.4
+     },
+     "label": "桶底加热（透视）"
+    },
+    {
+     "id": "cmvhv5iczk6smf",
+     "start": 0,
+     "end": 1,
+     "kind": "wash",
+     "params": {
+      "gain": 0.35
+     },
+     "label": "桶底加热（透视）"
+    },
+    {
+     "id": "cmvhv5iczo318b",
+     "start": 1.4,
+     "end": 1.5,
+     "kind": "tap",
+     "params": {
+      "gain": 0.8
+     },
+     "label": "面板 · 一键烘干"
+    }
+   ]
+  },
+  {
+   "id": "trk_music",
+   "type": "music",
+   "name": "背景音乐",
+   "clips": [
+    {
+     "id": "cmvhv5icz13b0rb",
+     "start": 0,
+     "end": 1.5,
+     "kind": "music",
+     "params": {
+      "preset": "calm-tech",
+      "gain": 0.55,
+      "fadeIn": 0.6,
+      "fadeOut": 1.4
+     },
+     "label": "背景音乐"
+    }
+   ]
+  }
+ ],
+ "createdAt": "2026-10-21T08:41:52.691Z",
+ "updatedAt": "2026-10-21T08:41:52.695Z",
+ "rev": 1
+}

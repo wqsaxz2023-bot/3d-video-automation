@@ -1,0 +1,382 @@
+{
+ "_doc": "外部资产登记：来源、许可、文件哈希。Poly Haven 全部资产为 CC0（https://polyhaven.com/license），可免费商用、无需署名。",
+ "assets": {
+  "white_oak_veneer": {
+   "source": "https://polyhaven.com/a/white_oak_veneer",
+   "name": "White Oak Veneer",
+   "authors": {
+    "Jenelle van Heerden": "All"
+   },
+   "license": "CC0 1.0（Poly Haven）",
+   "kind": "tex",
+   "resolution": "2k",
+   "downloaded": "2026-10-20",
+   "files": {
+    "white_oak_veneer_diff_2k.jpg": {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/white_oak_veneer/white_oak_veneer_diff_2k.jpg",
+     "sha256": "00e09e2f901fb76c6d206e7a0197f257f8a9d5f662d3cd863c2258c9b287131e",
+     "bytes": 2537257
+    },
+    "white_oak_veneer_nor_gl_2k.jpg": {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/white_oak_veneer/white_oak_veneer_nor_gl_2k.jpg",
+     "sha256": "262b2c0b9020e34abbba2f3d02a5d7184d5ef008f12499c5350187125929b053",
+     "bytes": 2840866
+    },
+    "white_oak_veneer_rough_2k.jpg": {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/white_oak_veneer/white_oak_veneer_rough_2k.jpg",
+     "sha256": "1e325ebc77729c09afb9a2c6ed3bf51b2f0b3f8c1731642dca39b197c79097f0",
+     "bytes": 2352922
+    },
+    "white_oak_veneer_ao_2k.jpg": {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/white_oak_veneer/white_oak_veneer_ao_2k.jpg",
+     "sha256": "901523349d23b2ee2985f5ced25c7af91965506e85f231483bded459c27e17e3",
+     "bytes": 2222868
+    },
+    "white_oak_veneer_disp_2k.jpg": {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/white_oak_veneer/white_oak_veneer_disp_2k.jpg",
+     "sha256": "1aafe38067013e2ec00ea9a2c4ea353b1e5b6a4f6f5e6c05f7e5dccf048709c4",
+     "bytes": 670460
+    }
+   }
+  },
+  "terry_cloth": {
+   "source": "https://polyhaven.com/a/terry_cloth",
+   "name": "Terry Cloth",
+   "authors": {
+    "colormass": "Photography",
+    "Rico Cilliers": "Processing"
+   },
+   "license": "CC0 1.0（Poly Haven）",
+   "kind": "tex",
+   "resolution": "2k",
+   "downloaded": "2026-10-20",
+   "files": {
+    "terry_cloth_diff_2k.jpg": {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/terry_cloth/terry_cloth_diff_2k.jpg",
+     "sha256": "de2d64c46dbd964b6028ec5ca905a43b8ee278f8ac5ef7fe084f796003681b5a",
+     "bytes": 3866360
+    },
+    "terry_cloth_nor_gl_2k.jpg": {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/terry_cloth/terry_cloth_nor_gl_2k.jpg",
+     "sha256": "cacba8fa0535d97e14e738d46042be78570ec8975cfe34709fa7869f274a76b0",
+     "bytes": 4114735
+    },
+    "terry_cloth_rough_2k.jpg": {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/terry_cloth/terry_cloth_rough_2k.jpg",
+     "sha256": "44ff3928e16d5d489d00ab05a28a0251d55ca9b8834ed88f611fad06c12c9478",
+     "bytes": 3629940
+    },
+    "terry_cloth_ao_2k.jpg": {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/terry_cloth/terry_cloth_ao_2k.jpg",
+     "sha256": "b802de0048a917d46bb13ea1af5b75aa45c836703f75598bbf33d5660ababc1b",
+     "bytes": 2989862
+    },
+    "terry_cloth_disp_2k.jpg": {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/terry_cloth/terry_cloth_disp_2k.jpg",
+     "sha256": "89ebb601e2952f5e487cb88286f5bdd9d8aac4b332fab8faf65fb59dbef18dc8",
+     "bytes": 2485915
+    }
+   }
+  },
+  "waffle_pique_cotton": {
+   "source": "https://polyhaven.com/a/waffle_pique_cotton",
+   "name": "Waffle Pique Cotton",
+   "authors": {
+    "colormass": "Photography",
+    "Rico Cilliers": "Processing"
+   },
+   "license": "CC0 1.0（Poly Haven）",
+   "kind": "tex",
+   "resolution": "2k",
+   "downloaded": "2026-10-20",
+   "files": {
+    "waffle_pique_cotton_diff_2k.jpg": {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/waffle_pique_cotton/waffle_pique_cotton_diff_2k.jpg",
+     "sha256": "c8bef053e5fa29c93e4d6cb4293729d8dd30f6806c77b53413e954071d20d699",
+     "bytes": 3263945
+    },
+    "waffle_pique_cotton_nor_gl_2k.jpg": {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/waffle_pique_cotton/waffle_pique_cotton_nor_gl_2k.jpg",
+     "sha256": "0cb3850eeb02bfe5b0acf45cdb99dc5d25c5765e6f24d9233b5ba05d5f0eecaa",
+     "bytes": 3420349
+    },
+    "waffle_pique_cotton_rough_2k.jpg": {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/waffle_pique_cotton/waffle_pique_cotton_rough_2k.jpg",
+     "sha256": "cd18e1504d1ed408073dee6aa39614092ded7b8e13fb0e3878e308a594217069",
+     "bytes": 3529029
+    },
+    "waffle_pique_cotton_ao_2k.jpg": {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/waffle_pique_cotton/waffle_pique_cotton_ao_2k.jpg",
+     "sha256": "97ac0b1c0e884b20b8e003a548171c67300f7e887e25cad47174a26e628e23e4",
+     "bytes": 2285953
+    },
+    "waffle_pique_cotton_disp_2k.jpg": {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/waffle_pique_cotton/waffle_pique_cotton_disp_2k.jpg",
+     "sha256": "3fb5c06fc08443b3976a3f89d2c53d8ea8b21b3e11fe174ad76e2000732137b2",
+     "bytes": 1766393
+    }
+   }
+  },
+  "white_stucco": {
+   "source": "https://polyhaven.com/a/white_stucco",
+   "name": "White Stucco",
+   "authors": {
+    "Amal Kumar": "All"
+   },
+   "license": "CC0 1.0（Poly Haven）",
+   "kind": "tex",
+   "resolution": "2k",
+   "downloaded": "2026-10-20",
+   "files": {
+    "white_stucco_diff_2k.jpg": {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/white_stucco/white_stucco_diff_2k.jpg",
+     "sha256": "a1cf9063e72d82306c5f3330cfaa56ed75ee365dc6a6eb875cde125395dbe4ea",
+     "bytes": 2326889
+    },
+    "white_stucco_nor_gl_2k.jpg": {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/white_stucco/white_stucco_nor_gl_2k.jpg",
+     "sha256": "d11eae11d09af20a1bd4e1262b1d35ad4259451a19651307a7fa8f6c0cadfc59",
+     "bytes": 4025312
+    },
+    "white_stucco_rough_2k.jpg": {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/white_stucco/white_stucco_rough_2k.jpg",
+     "sha256": "6c2aea6bd796d46c926066e48378563366661fffa255df2e82913eae68c1e2f8",
+     "bytes": 1348405
+    },
+    "white_stucco_ao_2k.jpg": {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/white_stucco/white_stucco_ao_2k.jpg",
+     "sha256": "7c77345981cf41abd02b6793db3088aec529fca2807871b09df9786c34c5e697",
+     "bytes": 1821323
+    },
+    "white_stucco_disp_2k.jpg": {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/white_stucco/white_stucco_disp_2k.jpg",
+     "sha256": "e7b970fb598d5c02f0603f4723b6fa600c15c6868eae01cc15898a861252b3d9",
+     "bytes": 2056092
+    }
+   }
+  },
+  "terrazzo_tiles": {
+   "source": "https://polyhaven.com/a/terrazzo_tiles",
+   "name": "Terrazzo Tiles",
+   "authors": {
+    "Amal Kumar": "All"
+   },
+   "license": "CC0 1.0（Poly Haven）",
+   "kind": "tex",
+   "resolution": "2k",
+   "downloaded": "2026-10-20",
+   "files": {
+    "terrazzo_tiles_diff_2k.jpg": {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/terrazzo_tiles/terrazzo_tiles_diff_2k.jpg",
+     "sha256": "26cc390c19e468de03fc9699198398590a7adc1ddd4972e6d6fb65d76403bb66",
+     "bytes": 4554044
+    },
+    "terrazzo_tiles_nor_gl_2k.jpg": {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/terrazzo_tiles/terrazzo_tiles_nor_gl_2k.jpg",
+     "sha256": "48f79a943f626c90cfeac4528b765d9f7df862883890a9d05ddf00a2209e0fa4",
+     "bytes": 509402
+    },
+    "terrazzo_tiles_rough_2k.jpg": {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/terrazzo_tiles/terrazzo_tiles_rough_2k.jpg",
+     "sha256": "23ee634b3550f8e0130406925671a35cc3ebae6be83ee1e543640a19283f64b5",
+     "bytes": 1841962
+    },
+    "terrazzo_tiles_ao_2k.jpg": {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/terrazzo_tiles/terrazzo_tiles_ao_2k.jpg",
+     "sha256": "38908abb9a4643ad43b7e1e25eb07d55137763442b63831d1fce3f5dd3584875",
+     "bytes": 1392120
+    },
+    "terrazzo_tiles_disp_2k.jpg": {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/terrazzo_tiles/terrazzo_tiles_disp_2k.jpg",
+     "sha256": "931edd8cef6e27c0591c26c9d044986db478631518e49a59592782785d470813",
+     "bytes": 358075
+    }
+   }
+  },
+  "wicker_basket_02": {
+   "source": "https://polyhaven.com/a/wicker_basket_02",
+   "name": "Wicker Basket 02",
+   "authors": {
+    "Kuutti Siitonen": "All"
+   },
+   "license": "CC0 1.0（Poly Haven）",
+   "kind": "model",
+   "resolution": "2k",
+   "downloaded": "2026-10-20",
+   "files": {
+    "wicker_basket_02_2k.gltf": {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/wicker_basket_02/wicker_basket_02_2k.gltf",
+     "sha256": "13187108ca221090b025a6924db5202e46a4672b5e58ccdc011280f61fc9ae3d",
+     "bytes": 4497
+    },
+    "textures/wicker_basket_02_diff_2k.jpg": {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/wicker_basket_02/wicker_basket_02_diff_2k.jpg",
+     "sha256": "909dea21d2662bd3e0331573ec576ea77f883478fa7a65a095e64361d0bdc293",
+     "bytes": 3228747
+    },
+    "textures/wicker_basket_02_nor_gl_2k.jpg": {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/wicker_basket_02/wicker_basket_02_nor_gl_2k.jpg",
+     "sha256": "8c75197b9d892e001bd6b6a7b2220892645cf4cbdf32481bd7979e9bece00106",
+     "bytes": 3858123
+    },
+    "wicker_basket_02.bin": {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/wicker_basket_02/wicker_basket_02.bin",
+     "sha256": "bd92d61a377879fa28c2bdb18fd0b0a42c42c7333c04e324f346b68689655fdb",
+     "bytes": 432572
+    },
+    "textures/wicker_basket_02_arm_2k.jpg": {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/wicker_basket_02/wicker_basket_02_arm_2k.jpg",
+     "sha256": "4db62f8fbb877fdfadd2f57c15ddbcfe7629d0383f66a3b0c81d8d983ce63c78",
+     "bytes": 2702823
+    }
+   },
+   "dimensions_mm": [
+    374.6650815010071,
+    270.6727311015129,
+    218.15226320177317
+   ]
+  },
+  "ceramic_vase_02": {
+   "source": "https://polyhaven.com/a/ceramic_vase_02",
+   "name": "Ceramic Vase 02",
+   "authors": {
+    "James Ray Cock": "All"
+   },
+   "license": "CC0 1.0（Poly Haven）",
+   "kind": "model",
+   "resolution": "2k",
+   "downloaded": "2026-10-20",
+   "files": {
+    "ceramic_vase_02_2k.gltf": {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/ceramic_vase_02/ceramic_vase_02_2k.gltf",
+     "sha256": "a9ceea3a2fd13b35919c9e7854ac1d71704734741fdf83a4bd846b33a13ea959",
+     "bytes": 2716
+    },
+    "textures/ceramic_vase_02_nor_gl_2k.jpg": {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/ceramic_vase_02/ceramic_vase_02_nor_gl_2k.jpg",
+     "sha256": "5a47333a3141f292d5d0847bb59b6144cb02a6abe6ccaeee381e483616acbc6a",
+     "bytes": 798697
+    },
+    "textures/ceramic_vase_02_rough_2k.jpg": {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/ceramic_vase_02/ceramic_vase_02_rough_2k.jpg",
+     "sha256": "f20dbcf1d1958b65ce4a969e07208ec0cf022fa9a7b5ac2e64830323b32fb558",
+     "bytes": 666816
+    },
+    "textures/ceramic_vase_02_diff_2k.jpg": {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/ceramic_vase_02/ceramic_vase_02_diff_2k.jpg",
+     "sha256": "ae92b846c8ecf1933f55068920ed1f35930f075191ec33eab19068cd92e2c2cb",
+     "bytes": 364783
+    },
+    "ceramic_vase_02.bin": {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/ceramic_vase_02/ceramic_vase_02.bin",
+     "sha256": "b8e13a9fc140b563526afd11bb233d3a838f03abc779824504d89186dfaacd3a",
+     "bytes": 293776
+    }
+   },
+   "dimensions_mm": [
+    219.83815729618073,
+    221.4527726173401,
+    309.2874630820006
+   ]
+  },
+  "potted_plant_04": {
+   "source": "https://polyhaven.com/a/potted_plant_04",
+   "name": "Potted Plant 04",
+   "authors": {
+    "James Ray Cock": "All"
+   },
+   "license": "CC0 1.0（Poly Haven）",
+   "kind": "model",
+   "resolution": "2k",
+   "downloaded": "2026-10-20",
+   "files": {
+    "potted_plant_04_2k.gltf": {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/potted_plant_04/potted_plant_04_2k.gltf",
+     "sha256": "3f9502718be285a6614622774a6b19fd9014e2d5e05e6a08f822321dd157e6d5",
+     "bytes": 7081
+    },
+    "textures/potted_plant_04_diff_2k.jpg": {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/potted_plant_04/potted_plant_04_diff_2k.jpg",
+     "sha256": "088004de42f405aaa5e14b22f9376e066d3b1ba58e957ad7a67a14697f086bcf",
+     "bytes": 1804144
+    },
+    "potted_plant_04.bin": {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/potted_plant_04/potted_plant_04.bin",
+     "sha256": "158c1d27503d4845eb3573f00c01ae3f4f77f1d6ca8754c67bf1762745946f7f",
+     "bytes": 241800
+    },
+    "textures/potted_plant_04_nor_gl_2k.jpg": {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/potted_plant_04/potted_plant_04_nor_gl_2k.jpg",
+     "sha256": "d4ba8dce3a46ab10bf95cf643838222f50778c718fe16acf0f95cba9b599b8a7",
+     "bytes": 2723926
+    },
+    "textures/potted_plant_04_arm_2k.jpg": {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/potted_plant_04/potted_plant_04_arm_2k.jpg",
+     "sha256": "95fed5f61ce04485b9233f81459fa4f2c7e51ed93a96f8e4470a0db75ce16288",
+     "bytes": 1480527
+    }
+   },
+   "dimensions_mm": [
+    170.27407884597778,
+    185.9453096985817,
+    267.5964875961654
+   ]
+  },
+  "buikslotermeerplein": {
+   "source": "https://polyhaven.com/a/buikslotermeerplein",
+   "name": "Buikslotermeerplein",
+   "authors": {
+    "Greg Zaal": "All"
+   },
+   "license": "CC0 1.0（Poly Haven）",
+   "kind": "hdri",
+   "resolution": "2k",
+   "downloaded": "2026-10-20",
+   "files": {
+    "buikslotermeerplein_2k.hdr": {
+     "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/buikslotermeerplein_2k.hdr",
+     "sha256": "4ac0d4965d404f3e5744b9d2252411008b75f31ccb954a6af5780e59ccbbd1bb",
+     "bytes": 6460786
+    }
+   }
+  },
+  "hotel_rooftop_balcony": {
+   "source": "https://polyhaven.com/a/hotel_rooftop_balcony",
+   "name": "Hotel Rooftop Balcony",
+   "authors": {
+    "Dimitrios Savva": "Photography",
+    "Jarod Guest": "Processing"
+   },
+   "license": "CC0 1.0（Poly Haven）",
+   "kind": "hdri",
+   "resolution": "2k",
+   "downloaded": "2026-10-20",
+   "files": {
+    "hotel_rooftop_balcony_2k.hdr": {
+     "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/hotel_rooftop_balcony_2k.hdr",
+     "sha256": "9bc3166a849ff74c40c3a4898eb0f86cc589f5094ca9e1961064b4dfff922dc3",
+     "bytes": 6365020
+    }
+   }
+  },
+  "empty_play_room": {
+   "source": "https://polyhaven.com/a/empty_play_room",
+   "name": "Empty Play Room",
+   "authors": {
+    "Greg Zaal": "Photography",
+    "Jarod Guest": "Processing"
+   },
+   "license": "CC0 1.0（Poly Haven）",
+   "kind": "hdri",
+   "resolution": "2k",
+   "downloaded": "2026-10-20",
+   "files": {
+    "empty_play_room_2k.hdr": {
+     "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/empty_play_room_2k.hdr",
+     "sha256": "9551d1cf18d9637bdbd599d286a8efa0051782031f2eda413f9afe9b607a17ed",
+     "bytes": 6479703
+    }
+   }
+  }
+ }
+}

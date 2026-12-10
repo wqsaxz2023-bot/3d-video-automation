@@ -1,0 +1,93 @@
+{
+  "schema": "t990_t880_reusable_asset_kit/v1",
+  "sanitized": true,
+  "products": {
+    "T-990": {
+      "label": "T-990 Flagship Green",
+      "primary_paint_scheme": "green_scheme_T990",
+      "power_spec": "12V 7Ah battery, dual 540 drive motors",
+      "dimensions_cm": [188, 65, 69],
+      "net_weight_kg": 16,
+      "main_rim_material": "rim_silver",
+      "trailer_hub_material": "rim_silver",
+      "headlight_style": "clear glass outer lens + chrome reflective inner bowl"
+    },
+    "T-880": {
+      "label": "T-880 Classic Red",
+      "primary_paint_scheme": "red_scheme_T880",
+      "power_spec": "12V 4.5Ah battery, dual 390 drive motors",
+      "dimensions_cm": [188, 65, 69],
+      "net_weight_kg": 16,
+      "main_rim_material": "rim_gunmetal",
+      "trailer_hub_material": "yellow_accent",
+      "headlight_style": "bright translucent lens"
+    }
+  },
+  "coordinate_system": {
+    "units": "meters",
+    "up_axis": "+Z (OBJ) / +Y (glTF GLB -> Blender +Z)",
+    "forward_axis": "+X",
+    "left_axis": "+Y",
+    "ground_plane_z": 0.0,
+    "ground_offset_applied_z": 0.348
+  },
+  "pbr_materials_blender_linear_rgb": {
+    "green_body": {"linear_rgb": [0.014, 0.20, 0.022], "srgb_hex": "#1E7B27", "metallic": 0.03, "roughness": 0.20, "coat_weight": 0.80, "coat_roughness": 0.08},
+    "red_body": {"linear_rgb": [0.42, 0.009, 0.009], "srgb_hex": "#AE1919", "metallic": 0.04, "roughness": 0.18, "coat_weight": 0.85, "coat_roughness": 0.08},
+    "charcoal": {"linear_rgb": [0.018, 0.019, 0.022], "srgb_hex": "#242528", "metallic": 0.02, "roughness": 0.46, "coat_weight": 0.06},
+    "tire_rubber": {"linear_rgb": [0.016, 0.017, 0.019], "srgb_hex": "#212225", "metallic": 0.0, "roughness": 0.75},
+    "rim_silver": {"linear_rgb": [0.40, 0.42, 0.46], "srgb_hex": "#AAAEB5", "metallic": 0.80, "roughness": 0.25, "coat_weight": 0.15},
+    "rim_gunmetal": {"linear_rgb": [0.18, 0.19, 0.21], "srgb_hex": "#75787E", "metallic": 0.78, "roughness": 0.26, "coat_weight": 0.15},
+    "step_grey": {"linear_rgb": [0.36, 0.38, 0.42], "srgb_hex": "#A2A6AE", "metallic": 0.30, "roughness": 0.40, "coat_weight": 0.08},
+    "yellow_accent": {"linear_rgb": [0.86, 0.58, 0.01], "srgb_hex": "#EECC19", "metallic": 0.0, "roughness": 0.28, "coat_weight": 0.45},
+    "headlight_glass": {"linear_rgb": [0.96, 0.98, 1.0], "srgb_hex": "#FBFDFE", "metallic": 0.0, "roughness": 0.04, "ior": 1.50, "transmission_weight": 0.90},
+    "chrome_reflector": {"linear_rgb": [0.88, 0.90, 0.92], "srgb_hex": "#F1F3F6", "metallic": 0.98, "roughness": 0.06, "emission_rgb": [0.95, 0.96, 1.0], "emission_strength": 1.4},
+    "headlight_t880": {"linear_rgb": [0.92, 0.95, 0.98], "srgb_hex": "#F6FAFD", "metallic": 0.10, "roughness": 0.08, "transmission_weight": 0.75, "emission_rgb": [0.95, 0.96, 1.0], "emission_strength": 2.5},
+    "amber_reflector": {"linear_rgb": [0.95, 0.38, 0.02], "srgb_hex": "#F9A526", "metallic": 0.0, "roughness": 0.15, "coat_weight": 0.60, "emission_rgb": [1.0, 0.45, 0.05], "emission_strength": 0.6},
+    "trim_chrome": {"linear_rgb": [0.80, 0.82, 0.85], "srgb_hex": "#E7EAEF", "metallic": 0.95, "roughness": 0.12}
+  },
+  "part_role_color_rules": {
+    "black_charcoal_both": ["body_lower_shell", "front_grille", "seat", "steering", "exhaust", "dashboard_console", "side_stripe_trim", "chassis_mech", "trailer_chassis"],
+    "primary_paint_t990_green_t880_red": ["hood", "rear_fender", "semicircle_side_panel", "semicircle_fender_arc", "front_counterweight", "trailer_bed"],
+    "grey_footboard_both": ["footboard"],
+    "yellow_accents_both": ["trailer_latch", "trailer_hitch"],
+    "trailer_wheels_procedural": {
+      "radius_m": 0.098,
+      "width_m": 0.068,
+      "hub_diameter_ratio": 0.62,
+      "tread_lugs": 14,
+      "hub_spokes": 6,
+      "hub_bolts": 6,
+      "positions_world": {
+        "FL": [-1.333, -0.148, 0.098],
+        "FR": [-1.333, 0.148, 0.098],
+        "RL": [-1.564, -0.148, 0.098],
+        "RR": [-1.564, 0.148, 0.098]
+      },
+      "t990_hub_material": "rim_silver",
+      "t880_hub_material": "yellow_accent"
+    }
+  },
+  "mechanics": {
+    "trailer_dump_action": {
+      "pivot_world": [-1.667, 0.0, 0.2535],
+      "axis": "Y",
+      "angle_deg": -28.0,
+      "direction": "rearward (-X)",
+      "tilt_roles": ["trailer_bed", "trailer_latch"]
+    },
+    "main_axles_world": {
+      "front_axle": [-0.213, 0.0, 0.135],
+      "rear_axle": [-0.833, 0.0, 0.184]
+    }
+  },
+  "studio_render_defaults": {
+    "blender_version": "4.2.3 LTS",
+    "engine": "CYCLES",
+    "device": "OPTIX",
+    "color_management": {"view_transform": "AgX", "look": "AgX - Medium High Contrast", "exposure": 0.0},
+    "resolution_9x16": [1080, 1920],
+    "fps": 30,
+    "audio_loudness_lufs": -14.0
+  }
+}

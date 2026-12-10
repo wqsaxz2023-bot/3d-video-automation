@@ -1,0 +1,9 @@
+{
+  "id": "D02",
+  "sha256": "706a499dd7f33e32d9a041683109bcf7f21127cfba706bb8658038298144e91d",
+  "expected_text": "嘘，我有张秘密地图。",
+  "asr_transcript": "虚 我有张秘密地图。",
+  "phonetic_equivalence_checked": true,
+  "basis": "嘘与虚均为 xu1。其余正文一致；这是ASR同音字书写差异，非人工听音验收。",
+  "voice_acceptance": "pending_human_listening"
+}

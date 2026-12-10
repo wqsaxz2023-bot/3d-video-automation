@@ -1,0 +1,8843 @@
+{
+ "schema": "parts_color_manifest/v1",
+ "coordinate_system": "Blender world after glTF import: Z-up, metres, ground plane z=0, front of tractor +X, left +Y",
+ "split_method": "cascadio.step_to_glb(merge_primitives=False) -> one primitive per BREP face; faces regrouped into their original STEP solids (MANIFOLD_SOLID_BREP / BREP_WITH_VOIDS) by exact order alignment (every solid boundary verified to cut zero shared mesh edges). One GLB node = one CAD solid. No coordinate-box face recolouring anywhere.",
+ "ground_offset_applied_z": 0.348,
+ "material_palette_linear_rgb": {
+  "green_body": {
+   "rgb": [
+    0.014,
+    0.2,
+    0.022
+   ],
+   "metallic": 0.03,
+   "roughness": 0.2
+  },
+  "red_body": {
+   "rgb": [
+    0.42,
+    0.009,
+    0.009
+   ],
+   "metallic": 0.04,
+   "roughness": 0.18
+  },
+  "charcoal": {
+   "rgb": [
+    0.018,
+    0.019,
+    0.022
+   ],
+   "metallic": 0.02,
+   "roughness": 0.46
+  },
+  "tire_rubber": {
+   "rgb": [
+    0.016,
+    0.017,
+    0.019
+   ],
+   "metallic": 0.0,
+   "roughness": 0.75
+  },
+  "rim_silver": {
+   "rgb": [
+    0.4,
+    0.42,
+    0.46
+   ],
+   "metallic": 0.8,
+   "roughness": 0.25
+  },
+  "rim_gunmetal": {
+   "rgb": [
+    0.18,
+    0.19,
+    0.21
+   ],
+   "metallic": 0.78,
+   "roughness": 0.26
+  },
+  "step_grey": {
+   "rgb": [
+    0.36,
+    0.38,
+    0.42
+   ],
+   "metallic": 0.3,
+   "roughness": 0.4
+  },
+  "yellow_accent": {
+   "rgb": [
+    0.86,
+    0.58,
+    0.01
+   ],
+   "metallic": 0.0,
+   "roughness": 0.28
+  },
+  "headlight_glass": {
+   "rgb": [
+    0.96,
+    0.98,
+    1.0
+   ],
+   "metallic": 0.0,
+   "roughness": 0.04
+  },
+  "chrome_reflector": {
+   "rgb": [
+    0.88,
+    0.9,
+    0.92
+   ],
+   "metallic": 0.98,
+   "roughness": 0.06
+  },
+  "headlight_t880": {
+   "rgb": [
+    0.92,
+    0.95,
+    0.98
+   ],
+   "metallic": 0.1,
+   "roughness": 0.08
+  },
+  "amber_reflector": {
+   "rgb": [
+    0.95,
+    0.38,
+    0.02
+   ],
+   "metallic": 0.0,
+   "roughness": 0.15
+  },
+  "trim_chrome": {
+   "rgb": [
+    0.8,
+    0.82,
+    0.85
+   ],
+   "metallic": 0.95,
+   "roughness": 0.12
+  }
+ },
+ "role_material": {
+  "hood": {
+   "green_scheme_T990": "green_body",
+   "red_scheme_T880": "red_body"
+  },
+  "rear_fender": {
+   "green_scheme_T990": "green_body",
+   "red_scheme_T880": "red_body"
+  },
+  "semicircle_side_panel": {
+   "green_scheme_T990": "green_body",
+   "red_scheme_T880": "red_body"
+  },
+  "semicircle_fender_arc": {
+   "green_scheme_T990": "green_body",
+   "red_scheme_T880": "red_body"
+  },
+  "front_counterweight": {
+   "green_scheme_T990": "green_body",
+   "red_scheme_T880": "red_body"
+  },
+  "trailer_bed": {
+   "green_scheme_T990": "green_body",
+   "red_scheme_T880": "red_body"
+  },
+  "body_lower_shell": {
+   "green_scheme_T990": "charcoal",
+   "red_scheme_T880": "charcoal"
+  },
+  "front_grille": {
+   "green_scheme_T990": "charcoal",
+   "red_scheme_T880": "charcoal"
+  },
+  "seat": {
+   "green_scheme_T990": "charcoal",
+   "red_scheme_T880": "charcoal"
+  },
+  "steering": {
+   "green_scheme_T990": "charcoal",
+   "red_scheme_T880": "charcoal"
+  },
+  "exhaust": {
+   "green_scheme_T990": "charcoal",
+   "red_scheme_T880": "charcoal"
+  },
+  "dashboard_console": {
+   "green_scheme_T990": "charcoal",
+   "red_scheme_T880": "charcoal"
+  },
+  "side_stripe_trim": {
+   "green_scheme_T990": "charcoal",
+   "red_scheme_T880": "charcoal"
+  },
+  "chassis_mech": {
+   "green_scheme_T990": "charcoal",
+   "red_scheme_T880": "charcoal"
+  },
+  "trailer_chassis": {
+   "green_scheme_T990": "charcoal",
+   "red_scheme_T880": "charcoal"
+  },
+  "footboard": {
+   "green_scheme_T990": "step_grey",
+   "red_scheme_T880": "step_grey"
+  },
+  "tire": {
+   "green_scheme_T990": "tire_rubber",
+   "red_scheme_T880": "tire_rubber"
+  },
+  "rim": {
+   "green_scheme_T990": "rim_silver",
+   "red_scheme_T880": "rim_gunmetal"
+  },
+  "headlight_lens": {
+   "green_scheme_T990": "headlight_glass",
+   "red_scheme_T880": "headlight_t880"
+  },
+  "headlight_reflector": {
+   "green_scheme_T990": "chrome_reflector",
+   "red_scheme_T880": "headlight_t880"
+  },
+  "headlight_lightbar": {
+   "green_scheme_T990": "headlight_t880",
+   "red_scheme_T880": "headlight_t880"
+  },
+  "hood_ornament": {
+   "green_scheme_T990": "trim_chrome",
+   "red_scheme_T880": "trim_chrome"
+  },
+  "fender_lamp": {
+   "green_scheme_T990": "amber_reflector",
+   "red_scheme_T880": "amber_reflector"
+  },
+  "trailer_latch": {
+   "green_scheme_T990": "yellow_accent",
+   "red_scheme_T880": "yellow_accent"
+  },
+  "trailer_hitch": {
+   "green_scheme_T990": "yellow_accent",
+   "red_scheme_T880": "yellow_accent"
+  }
+ },
+ "models": {
+  "t990": {
+   "glb": "t990.glb",
+   "glb_bytes": 64355972,
+   "cad_solids": 98,
+   "exported_nodes": 97,
+   "dropped": [
+    {
+     "step_solid_index": 9,
+     "reason": "DROP_degenerate"
+    }
+   ],
+   "alignment_all_cuts_zero_shared_edges": true,
+   "self_check_errors": [],
+   "self_check_notes": [
+    "T990_footboard_L01: topological genus 16 (through-holes), open edges 0",
+    "T990_footboard_R01: topological genus 13 (through-holes), open edges 0"
+   ],
+   "parts": [
+    {
+     "node": "T990_body_lower_shell_C01",
+     "role": "body_lower_shell",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 97,
+     "step_entity": 11970,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 5820,
+     "triangles": 372974,
+     "vertices": 286559,
+     "bbox_min": [
+      -0.9926,
+      -0.2259,
+      0.1011
+     ],
+     "bbox_max": [
+      -0.0303,
+      0.2259,
+      0.4951
+     ],
+     "center": [
+      -0.5115,
+      0.0,
+      0.2981
+     ],
+     "size": [
+      0.9623,
+      0.4518,
+      0.394
+     ],
+     "volume_m3": 0.0027163,
+     "area_m2": 2.17127,
+     "cad_rgb": [
+      [
+       82,
+       159,
+       100
+      ]
+     ],
+     "classified_by": "largest one-piece body solid (lower shell/footwell/console base)"
+    },
+    {
+     "node": "T990_chassis_mech_C01",
+     "role": "chassis_mech",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 76,
+     "step_entity": 11950,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 54,
+     "triangles": 1820,
+     "vertices": 1504,
+     "bbox_min": [
+      -0.1601,
+      -0.0256,
+      0.3191
+     ],
+     "bbox_max": [
+      -0.1452,
+      0.0256,
+      0.3401
+     ],
+     "center": [
+      -0.1527,
+      0.0,
+      0.3296
+     ],
+     "size": [
+      0.0149,
+      0.0512,
+      0.021
+     ],
+     "volume_m3": 3.955e-06,
+     "area_m2": 0.00583,
+     "cad_rgb": [
+      [
+       255,
+       206,
+       31
+      ]
+     ],
+     "classified_by": "default: internal/mechanical solid"
+    },
+    {
+     "node": "T990_chassis_mech_C02",
+     "role": "chassis_mech",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 74,
+     "step_entity": 11948,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 130,
+     "triangles": 3492,
+     "vertices": 3421,
+     "bbox_min": [
+      -0.1765,
+      -0.0352,
+      0.2199
+     ],
+     "bbox_max": [
+      -0.1289,
+      0.0352,
+      0.3257
+     ],
+     "center": [
+      -0.1527,
+      0.0,
+      0.2728
+     ],
+     "size": [
+      0.0476,
+      0.0704,
+      0.1058
+     ],
+     "volume_m3": 0.00032064,
+     "area_m2": 0.02914,
+     "cad_rgb": [
+      [
+       255,
+       81,
+       0
+      ]
+     ],
+     "classified_by": "default: internal/mechanical solid"
+    },
+    {
+     "node": "T990_chassis_mech_C03",
+     "role": "chassis_mech",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 52,
+     "step_entity": 11926,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 444,
+     "triangles": 21180,
+     "vertices": 17100,
+     "bbox_min": [
+      -0.2431,
+      -0.0865,
+      0.2384
+     ],
+     "bbox_max": [
+      -0.1044,
+      0.0865,
+      0.3438
+     ],
+     "center": [
+      -0.1737,
+      0.0,
+      0.2911
+     ],
+     "size": [
+      0.1387,
+      0.173,
+      0.1053
+     ],
+     "volume_m3": 5.625e-05,
+     "area_m2": 0.06077,
+     "cad_rgb": [
+      [
+       173,
+       255,
+       146
+      ]
+     ],
+     "classified_by": "default: internal/mechanical solid"
+    },
+    {
+     "node": "T990_chassis_mech_C04",
+     "role": "chassis_mech",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 32,
+     "step_entity": 11906,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 18,
+     "triangles": 508,
+     "vertices": 512,
+     "bbox_min": [
+      -0.2265,
+      -0.075,
+      0.2331
+     ],
+     "bbox_max": [
+      -0.1265,
+      0.075,
+      0.3331
+     ],
+     "center": [
+      -0.1765,
+      0.0,
+      0.2831
+     ],
+     "size": [
+      0.1,
+      0.15,
+      0.1
+     ],
+     "volume_m3": 0.0014995,
+     "area_m2": 0.07943,
+     "cad_rgb": [
+      [
+       0,
+       25,
+       5
+      ]
+     ],
+     "classified_by": "default: internal/mechanical solid"
+    },
+    {
+     "node": "T990_chassis_mech_C05",
+     "role": "chassis_mech",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 33,
+     "step_entity": 11907,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 18,
+     "triangles": 784,
+     "vertices": 608,
+     "bbox_min": [
+      -0.214,
+      -0.075,
+      0.2251
+     ],
+     "bbox_max": [
+      -0.149,
+      0.075,
+      0.3191
+     ],
+     "center": [
+      -0.1815,
+      0.0,
+      0.2721
+     ],
+     "size": [
+      0.065,
+      0.15,
+      0.094
+     ],
+     "volume_m3": 0.0009158,
+     "area_m2": 0.05922,
+     "cad_rgb": [
+      [
+       63,
+       127,
+       41
+      ]
+     ],
+     "classified_by": "default: internal/mechanical solid"
+    },
+    {
+     "node": "T990_chassis_mech_C06",
+     "role": "chassis_mech",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 70,
+     "step_entity": 11944,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 130,
+     "triangles": 3487,
+     "vertices": 3420,
+     "bbox_min": [
+      -0.2241,
+      -0.0352,
+      0.2199
+     ],
+     "bbox_max": [
+      -0.1765,
+      0.0352,
+      0.3257
+     ],
+     "center": [
+      -0.2003,
+      0.0,
+      0.2728
+     ],
+     "size": [
+      0.0476,
+      0.0704,
+      0.1058
+     ],
+     "volume_m3": 0.00032064,
+     "area_m2": 0.02914,
+     "cad_rgb": [
+      [
+       255,
+       81,
+       0
+      ]
+     ],
+     "classified_by": "default: internal/mechanical solid"
+    },
+    {
+     "node": "T990_chassis_mech_C07",
+     "role": "chassis_mech",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 75,
+     "step_entity": 11949,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 54,
+     "triangles": 1820,
+     "vertices": 1504,
+     "bbox_min": [
+      -0.2077,
+      -0.0256,
+      0.3191
+     ],
+     "bbox_max": [
+      -0.1928,
+      0.0256,
+      0.3401
+     ],
+     "center": [
+      -0.2003,
+      0.0,
+      0.3296
+     ],
+     "size": [
+      0.0149,
+      0.0512,
+      0.021
+     ],
+     "volume_m3": 3.955e-06,
+     "area_m2": 0.00583,
+     "cad_rgb": [
+      [
+       255,
+       206,
+       31
+      ]
+     ],
+     "classified_by": "default: internal/mechanical solid"
+    },
+    {
+     "node": "T990_chassis_mech_C08",
+     "role": "chassis_mech",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 10,
+     "step_entity": 11884,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 289,
+     "triangles": 18692,
+     "vertices": 13448,
+     "bbox_min": [
+      -0.3338,
+      -0.16,
+      0.1251
+     ],
+     "bbox_max": [
+      -0.2601,
+      0.16,
+      0.1635
+     ],
+     "center": [
+      -0.297,
+      0.0,
+      0.1443
+     ],
+     "size": [
+      0.0737,
+      0.3199,
+      0.0384
+     ],
+     "volume_m3": 9.5549e-05,
+     "area_m2": 0.07623,
+     "cad_rgb": [
+      [
+       8,
+       8,
+       8
+      ]
+     ],
+     "classified_by": "default: internal/mechanical solid"
+    },
+    {
+     "node": "T990_chassis_mech_C09",
+     "role": "chassis_mech",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 54,
+     "step_entity": 11928,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 38,
+     "triangles": 2464,
+     "vertices": 2248,
+     "bbox_min": [
+      -0.4395,
+      -0.17,
+      0.1313
+     ],
+     "bbox_max": [
+      -0.4195,
+      0.17,
+      0.1413
+     ],
+     "center": [
+      -0.4295,
+      0.0,
+      0.1363
+     ],
+     "size": [
+      0.02,
+      0.34,
+      0.01
+     ],
+     "volume_m3": 2.5764e-05,
+     "area_m2": 0.03489,
+     "cad_rgb": [
+      [
+       34,
+       8,
+       0
+      ]
+     ],
+     "classified_by": "default: internal/mechanical solid"
+    },
+    {
+     "node": "T990_chassis_mech_C10",
+     "role": "chassis_mech",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 47,
+     "step_entity": 11921,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 542,
+     "triangles": 31508,
+     "vertices": 25041,
+     "bbox_min": [
+      -0.642,
+      -0.1993,
+      0.1078
+     ],
+     "bbox_max": [
+      -0.2348,
+      0.1993,
+      0.2011
+     ],
+     "center": [
+      -0.4384,
+      0.0,
+      0.1545
+     ],
+     "size": [
+      0.4072,
+      0.3986,
+      0.0933
+     ],
+     "volume_m3": 0.00031613,
+     "area_m2": 0.30493,
+     "cad_rgb": [
+      [
+       81,
+       255,
+       151
+      ]
+     ],
+     "classified_by": "default: internal/mechanical solid"
+    },
+    {
+     "node": "T990_chassis_mech_C11",
+     "role": "chassis_mech",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 78,
+     "step_entity": 11952,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 54,
+     "triangles": 1820,
+     "vertices": 1504,
+     "bbox_min": [
+      -0.5041,
+      -0.0206,
+      0.2211
+     ],
+     "bbox_max": [
+      -0.4892,
+      0.0306,
+      0.2421
+     ],
+     "center": [
+      -0.4967,
+      0.005,
+      0.2316
+     ],
+     "size": [
+      0.0149,
+      0.0512,
+      0.021
+     ],
+     "volume_m3": 3.955e-06,
+     "area_m2": 0.00583,
+     "cad_rgb": [
+      [
+       255,
+       206,
+       31
+      ]
+     ],
+     "classified_by": "default: internal/mechanical solid"
+    },
+    {
+     "node": "T990_chassis_mech_C12",
+     "role": "chassis_mech",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 77,
+     "step_entity": 11951,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 444,
+     "triangles": 21182,
+     "vertices": 17101,
+     "bbox_min": [
+      -0.5871,
+      -0.0815,
+      0.1405
+     ],
+     "bbox_max": [
+      -0.4484,
+      0.0915,
+      0.2458
+     ],
+     "center": [
+      -0.5177,
+      0.005,
+      0.1932
+     ],
+     "size": [
+      0.1387,
+      0.173,
+      0.1053
+     ],
+     "volume_m3": 5.625e-05,
+     "area_m2": 0.06077,
+     "cad_rgb": [
+      [
+       173,
+       255,
+       146
+      ]
+     ],
+     "classified_by": "default: internal/mechanical solid"
+    },
+    {
+     "node": "T990_chassis_mech_C13",
+     "role": "chassis_mech",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 51,
+     "step_entity": 11925,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 18,
+     "triangles": 508,
+     "vertices": 512,
+     "bbox_min": [
+      -0.5705,
+      -0.07,
+      0.1351
+     ],
+     "bbox_max": [
+      -0.4705,
+      0.08,
+      0.2351
+     ],
+     "center": [
+      -0.5205,
+      0.005,
+      0.1851
+     ],
+     "size": [
+      0.1,
+      0.15,
+      0.1
+     ],
+     "volume_m3": 0.0014995,
+     "area_m2": 0.07943,
+     "cad_rgb": [
+      [
+       0,
+       25,
+       5
+      ]
+     ],
+     "classified_by": "default: internal/mechanical solid"
+    },
+    {
+     "node": "T990_chassis_mech_C14",
+     "role": "chassis_mech",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 50,
+     "step_entity": 11924,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 18,
+     "triangles": 784,
+     "vertices": 608,
+     "bbox_min": [
+      -0.558,
+      -0.07,
+      0.1271
+     ],
+     "bbox_max": [
+      -0.493,
+      0.08,
+      0.2211
+     ],
+     "center": [
+      -0.5255,
+      0.005,
+      0.1741
+     ],
+     "size": [
+      0.065,
+      0.15,
+      0.094
+     ],
+     "volume_m3": 0.00091581,
+     "area_m2": 0.05922,
+     "cad_rgb": [
+      [
+       63,
+       127,
+       41
+      ]
+     ],
+     "classified_by": "default: internal/mechanical solid"
+    },
+    {
+     "node": "T990_chassis_mech_C15",
+     "role": "chassis_mech",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 79,
+     "step_entity": 11953,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 54,
+     "triangles": 1820,
+     "vertices": 1504,
+     "bbox_min": [
+      -0.5517,
+      -0.0206,
+      0.2211
+     ],
+     "bbox_max": [
+      -0.5368,
+      0.0306,
+      0.2421
+     ],
+     "center": [
+      -0.5443,
+      0.005,
+      0.2316
+     ],
+     "size": [
+      0.0149,
+      0.0512,
+      0.021
+     ],
+     "volume_m3": 3.955e-06,
+     "area_m2": 0.00583,
+     "cad_rgb": [
+      [
+       255,
+       206,
+       31
+      ]
+     ],
+     "classified_by": "default: internal/mechanical solid"
+    },
+    {
+     "node": "T990_chassis_mech_C16",
+     "role": "chassis_mech",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 53,
+     "step_entity": 11927,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 38,
+     "triangles": 2464,
+     "vertices": 2248,
+     "bbox_min": [
+      -0.5835,
+      -0.17,
+      0.1313
+     ],
+     "bbox_max": [
+      -0.5635,
+      0.17,
+      0.1413
+     ],
+     "center": [
+      -0.5735,
+      0.0,
+      0.1363
+     ],
+     "size": [
+      0.02,
+      0.34,
+      0.01
+     ],
+     "volume_m3": 2.5764e-05,
+     "area_m2": 0.03489,
+     "cad_rgb": [
+      [
+       34,
+       8,
+       0
+      ]
+     ],
+     "classified_by": "default: internal/mechanical solid"
+    },
+    {
+     "node": "T990_chassis_mech_C17",
+     "role": "chassis_mech",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 11,
+     "step_entity": 11885,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 28,
+     "triangles": 4564,
+     "vertices": 2930,
+     "bbox_min": [
+      -0.6306,
+      -0.0175,
+      0.2886
+     ],
+     "bbox_max": [
+      -0.5907,
+      0.0175,
+      0.3929
+     ],
+     "center": [
+      -0.6107,
+      -0.0,
+      0.3408
+     ],
+     "size": [
+      0.0399,
+      0.035,
+      0.1042
+     ],
+     "volume_m3": 6.2196e-05,
+     "area_m2": 0.01176,
+     "cad_rgb": [
+      [
+       255,
+       11,
+       192
+      ]
+     ],
+     "classified_by": "default: internal/mechanical solid"
+    },
+    {
+     "node": "T990_chassis_mech_C18",
+     "role": "chassis_mech",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 31,
+     "step_entity": 11905,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 76,
+     "triangles": 3669,
+     "vertices": 2822,
+     "bbox_min": [
+      -0.8106,
+      -0.0365,
+      0.2316
+     ],
+     "bbox_max": [
+      -0.7246,
+      0.0365,
+      0.2616
+     ],
+     "center": [
+      -0.7676,
+      0.0,
+      0.2466
+     ],
+     "size": [
+      0.086,
+      0.073,
+      0.03
+     ],
+     "volume_m3": 0.00014333,
+     "area_m2": 0.01891,
+     "cad_rgb": [
+      [
+       255,
+       226,
+       58
+      ]
+     ],
+     "classified_by": "default: internal/mechanical solid"
+    },
+    {
+     "node": "T990_chassis_mech_C19",
+     "role": "chassis_mech",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 8,
+     "step_entity": 11882,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 42,
+     "triangles": 2227,
+     "vertices": 2220,
+     "bbox_min": [
+      -0.8755,
+      -0.2994,
+      0.1324
+     ],
+     "bbox_max": [
+      -0.8175,
+      0.2994,
+      0.1898
+     ],
+     "center": [
+      -0.8465,
+      0.0,
+      0.1611
+     ],
+     "size": [
+      0.058,
+      0.5988,
+      0.0574
+     ],
+     "volume_m3": 7.4379e-05,
+     "area_m2": 0.0277,
+     "cad_rgb": [
+      [
+       64,
+       119,
+       255
+      ]
+     ],
+     "classified_by": "default: internal/mechanical solid"
+    },
+    {
+     "node": "T990_chassis_mech_C20",
+     "role": "chassis_mech",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 63,
+     "step_entity": 11937,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 214,
+     "triangles": 14738,
+     "vertices": 11061,
+     "bbox_min": [
+      -0.9926,
+      -0.0371,
+      0.2115
+     ],
+     "bbox_max": [
+      -0.9112,
+      0.0371,
+      0.2357
+     ],
+     "center": [
+      -0.9519,
+      0.0,
+      0.2236
+     ],
+     "size": [
+      0.0814,
+      0.0743,
+      0.0242
+     ],
+     "volume_m3": 2.9236e-05,
+     "area_m2": 0.02661,
+     "cad_rgb": [
+      [
+       173,
+       255,
+       146
+      ]
+     ],
+     "classified_by": "default: internal/mechanical solid"
+    },
+    {
+     "node": "T990_chassis_mech_C21",
+     "role": "chassis_mech",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 68,
+     "step_entity": 11942,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 660,
+     "triangles": 43304,
+     "vertices": 30713,
+     "bbox_min": [
+      -0.9787,
+      -0.0429,
+      0.1462
+     ],
+     "bbox_max": [
+      -0.9458,
+      0.0429,
+      0.2851
+     ],
+     "center": [
+      -0.9622,
+      0.0,
+      0.2157
+     ],
+     "size": [
+      0.033,
+      0.0857,
+      0.1388
+     ],
+     "volume_m3": 2.3467e-05,
+     "area_m2": 0.02008,
+     "cad_rgb": [
+      [
+       17,
+       71,
+       37
+      ]
+     ],
+     "classified_by": "default: internal/mechanical solid"
+    },
+    {
+     "node": "T990_chassis_mech_L01",
+     "role": "chassis_mech",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 2,
+     "step_entity": 11877,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 8,
+     "triangles": 936,
+     "vertices": 875,
+     "bbox_min": [
+      -0.218,
+      0.1402,
+      0.1298
+     ],
+     "bbox_max": [
+      -0.208,
+      0.2709,
+      0.2267
+     ],
+     "center": [
+      -0.213,
+      0.2055,
+      0.1783
+     ],
+     "size": [
+      0.01,
+      0.1307,
+      0.0969
+     ],
+     "volume_m3": 1.6328e-05,
+     "area_m2": 0.00683,
+     "cad_rgb": [
+      [
+       46,
+       37,
+       78
+      ]
+     ],
+     "classified_by": "default: internal/mechanical solid"
+    },
+    {
+     "node": "T990_chassis_mech_L02",
+     "role": "chassis_mech",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 35,
+     "step_entity": 11909,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 30,
+     "triangles": 1742,
+     "vertices": 1381,
+     "bbox_min": [
+      -0.2239,
+      0.1329,
+      0.2099
+     ],
+     "bbox_max": [
+      -0.2021,
+      0.1574,
+      0.2312
+     ],
+     "center": [
+      -0.213,
+      0.1451,
+      0.2206
+     ],
+     "size": [
+      0.0218,
+      0.0245,
+      0.0213
+     ],
+     "volume_m3": 1.7639e-06,
+     "area_m2": 0.00237,
+     "cad_rgb": [
+      [
+       17,
+       44,
+       3
+      ]
+     ],
+     "classified_by": "default: internal/mechanical solid"
+    },
+    {
+     "node": "T990_chassis_mech_L03",
+     "role": "chassis_mech",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 48,
+     "step_entity": 11922,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 188,
+     "triangles": 5820,
+     "vertices": 4961,
+     "bbox_min": [
+      -0.2899,
+      0.1301,
+      0.1156
+     ],
+     "bbox_max": [
+      -0.193,
+      0.1883,
+      0.1606
+     ],
+     "center": [
+      -0.2414,
+      0.1592,
+      0.1381
+     ],
+     "size": [
+      0.097,
+      0.0581,
+      0.045
+     ],
+     "volume_m3": 3.4107e-05,
+     "area_m2": 0.02829,
+     "cad_rgb": [
+      [
+       0,
+       13,
+       29
+      ]
+     ],
+     "classified_by": "default: internal/mechanical solid"
+    },
+    {
+     "node": "T990_chassis_mech_L04",
+     "role": "chassis_mech",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 30,
+     "step_entity": 11904,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 24,
+     "triangles": 892,
+     "vertices": 930,
+     "bbox_min": [
+      -0.6236,
+      0.0445,
+      0.3091
+     ],
+     "bbox_max": [
+      -0.6041,
+      0.0675,
+      0.3266
+     ],
+     "center": [
+      -0.6139,
+      0.056,
+      0.3179
+     ],
+     "size": [
+      0.0195,
+      0.023,
+      0.0175
+     ],
+     "volume_m3": 3.7709e-06,
+     "area_m2": 0.00173,
+     "cad_rgb": [
+      [
+       255,
+       11,
+       192
+      ]
+     ],
+     "classified_by": "default: internal/mechanical solid"
+    },
+    {
+     "node": "T990_chassis_mech_L05",
+     "role": "chassis_mech",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 43,
+     "step_entity": 11917,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 20,
+     "triangles": 788,
+     "vertices": 820,
+     "bbox_min": [
+      -0.7733,
+      0.0389,
+      0.129
+     ],
+     "bbox_max": [
+      -0.702,
+      0.0509,
+      0.1454
+     ],
+     "center": [
+      -0.7377,
+      0.0449,
+      0.1372
+     ],
+     "size": [
+      0.0713,
+      0.012,
+      0.0163
+     ],
+     "volume_m3": 2.6478e-06,
+     "area_m2": 0.00247,
+     "cad_rgb": [
+      [
+       154,
+       8,
+       154
+      ]
+     ],
+     "classified_by": "default: internal/mechanical solid"
+    },
+    {
+     "node": "T990_chassis_mech_L06",
+     "role": "chassis_mech",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 42,
+     "step_entity": 11916,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 20,
+     "triangles": 2666,
+     "vertices": 2051,
+     "bbox_min": [
+      -0.8936,
+      -0.0264,
+      0.1138
+     ],
+     "bbox_max": [
+      -0.7142,
+      0.0906,
+      0.2083
+     ],
+     "center": [
+      -0.8039,
+      0.0321,
+      0.1611
+     ],
+     "size": [
+      0.1795,
+      0.1171,
+      0.0945
+     ],
+     "volume_m3": 0.00058536,
+     "area_m2": 0.05573,
+     "cad_rgb": [
+      [
+       154,
+       255,
+       8
+      ]
+     ],
+     "classified_by": "default: internal/mechanical solid"
+    },
+    {
+     "node": "T990_chassis_mech_L07",
+     "role": "chassis_mech",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 40,
+     "step_entity": 11914,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 15,
+     "triangles": 2156,
+     "vertices": 1540,
+     "bbox_min": [
+      -0.8932,
+      0.0909,
+      0.1239
+     ],
+     "bbox_max": [
+      -0.7235,
+      0.198,
+      0.2415
+     ],
+     "center": [
+      -0.8084,
+      0.1444,
+      0.1827
+     ],
+     "size": [
+      0.1698,
+      0.1071,
+      0.1176
+     ],
+     "volume_m3": 0.00058784,
+     "area_m2": 0.0503,
+     "cad_rgb": [
+      [
+       154,
+       255,
+       8
+      ]
+     ],
+     "classified_by": "default: internal/mechanical solid"
+    },
+    {
+     "node": "T990_chassis_mech_L08",
+     "role": "chassis_mech",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 7,
+     "step_entity": 11881,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 10,
+     "triangles": 700,
+     "vertices": 704,
+     "bbox_min": [
+      -0.869,
+      0.0587,
+      0.1511
+     ],
+     "bbox_max": [
+      -0.824,
+      0.1137,
+      0.1531
+     ],
+     "center": [
+      -0.8465,
+      0.0862,
+      0.1521
+     ],
+     "size": [
+      0.045,
+      0.055,
+      0.002
+     ],
+     "volume_m3": 4.8499e-06,
+     "area_m2": 0.00535,
+     "cad_rgb": [
+      [
+       8,
+       8,
+       8
+      ]
+     ],
+     "classified_by": "default: internal/mechanical solid"
+    },
+    {
+     "node": "T990_chassis_mech_R01",
+     "role": "chassis_mech",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 18,
+     "step_entity": 11892,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 8,
+     "triangles": 936,
+     "vertices": 875,
+     "bbox_min": [
+      -0.218,
+      -0.2709,
+      0.1298
+     ],
+     "bbox_max": [
+      -0.208,
+      -0.1402,
+      0.2267
+     ],
+     "center": [
+      -0.213,
+      -0.2055,
+      0.1783
+     ],
+     "size": [
+      0.01,
+      0.1307,
+      0.0969
+     ],
+     "volume_m3": 1.6328e-05,
+     "area_m2": 0.00683,
+     "cad_rgb": [
+      [
+       46,
+       37,
+       78
+      ]
+     ],
+     "classified_by": "default: internal/mechanical solid"
+    },
+    {
+     "node": "T990_chassis_mech_R02",
+     "role": "chassis_mech",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 19,
+     "step_entity": 11893,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 30,
+     "triangles": 1742,
+     "vertices": 1381,
+     "bbox_min": [
+      -0.2239,
+      -0.1574,
+      0.2099
+     ],
+     "bbox_max": [
+      -0.2021,
+      -0.1329,
+      0.2312
+     ],
+     "center": [
+      -0.213,
+      -0.1451,
+      0.2206
+     ],
+     "size": [
+      0.0218,
+      0.0245,
+      0.0213
+     ],
+     "volume_m3": 1.7639e-06,
+     "area_m2": 0.00237,
+     "cad_rgb": [
+      [
+       17,
+       44,
+       3
+      ]
+     ],
+     "classified_by": "default: internal/mechanical solid"
+    },
+    {
+     "node": "T990_chassis_mech_R03",
+     "role": "chassis_mech",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 17,
+     "step_entity": 11891,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 188,
+     "triangles": 5840,
+     "vertices": 4971,
+     "bbox_min": [
+      -0.2899,
+      -0.1883,
+      0.1156
+     ],
+     "bbox_max": [
+      -0.193,
+      -0.1301,
+      0.1606
+     ],
+     "center": [
+      -0.2414,
+      -0.1592,
+      0.1381
+     ],
+     "size": [
+      0.097,
+      0.0581,
+      0.045
+     ],
+     "volume_m3": 3.4108e-05,
+     "area_m2": 0.02829,
+     "cad_rgb": [
+      [
+       0,
+       13,
+       29
+      ]
+     ],
+     "classified_by": "default: internal/mechanical solid"
+    },
+    {
+     "node": "T990_chassis_mech_R04",
+     "role": "chassis_mech",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 20,
+     "step_entity": 11894,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 62,
+     "triangles": 1996,
+     "vertices": 1690,
+     "bbox_min": [
+      -0.5272,
+      -0.1691,
+      0.1387
+     ],
+     "bbox_max": [
+      -0.4487,
+      -0.1171,
+      0.1592
+     ],
+     "center": [
+      -0.488,
+      -0.1431,
+      0.149
+     ],
+     "size": [
+      0.0785,
+      0.052,
+      0.0205
+     ],
+     "volume_m3": 1.026e-05,
+     "area_m2": 0.01158,
+     "cad_rgb": [
+      [
+       0,
+       13,
+       29
+      ]
+     ],
+     "classified_by": "default: internal/mechanical solid"
+    },
+    {
+     "node": "T990_chassis_mech_R05",
+     "role": "chassis_mech",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 12,
+     "step_entity": 11886,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 58,
+     "triangles": 2846,
+     "vertices": 2263,
+     "bbox_min": [
+      -0.6208,
+      -0.0641,
+      0.3031
+     ],
+     "bbox_max": [
+      -0.5974,
+      -0.0411,
+      0.3324
+     ],
+     "center": [
+      -0.6091,
+      -0.0526,
+      0.3178
+     ],
+     "size": [
+      0.0234,
+      0.0229,
+      0.0293
+     ],
+     "volume_m3": 5.384e-06,
+     "area_m2": 0.00238,
+     "cad_rgb": [
+      [
+       255,
+       11,
+       192
+      ]
+     ],
+     "classified_by": "default: internal/mechanical solid"
+    },
+    {
+     "node": "T990_chassis_mech_R06",
+     "role": "chassis_mech",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 69,
+     "step_entity": 11943,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 5,
+     "triangles": 332,
+     "vertices": 340,
+     "bbox_min": [
+      -0.787,
+      -0.1033,
+      0.1581
+     ],
+     "bbox_max": [
+      -0.71,
+      -0.0265,
+      0.1831
+     ],
+     "center": [
+      -0.7485,
+      -0.0649,
+      0.1706
+     ],
+     "size": [
+      0.077,
+      0.0768,
+      0.025
+     ],
+     "volume_m3": 7.3215e-05,
+     "area_m2": 0.01391,
+     "cad_rgb": [
+      [
+       154,
+       255,
+       8
+      ]
+     ],
+     "classified_by": "default: internal/mechanical solid"
+    },
+    {
+     "node": "T990_chassis_mech_R07",
+     "role": "chassis_mech",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 41,
+     "step_entity": 11915,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 20,
+     "triangles": 2664,
+     "vertices": 2050,
+     "bbox_min": [
+      -0.8937,
+      -0.208,
+      0.1238
+     ],
+     "bbox_max": [
+      -0.724,
+      -0.0909,
+      0.2415
+     ],
+     "center": [
+      -0.8089,
+      -0.1494,
+      0.1827
+     ],
+     "size": [
+      0.1698,
+      0.1171,
+      0.1177
+     ],
+     "volume_m3": 0.00058536,
+     "area_m2": 0.05573,
+     "cad_rgb": [
+      [
+       154,
+       255,
+       8
+      ]
+     ],
+     "classified_by": "default: internal/mechanical solid"
+    },
+    {
+     "node": "T990_chassis_mech_R08",
+     "role": "chassis_mech",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 23,
+     "step_entity": 11897,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 10,
+     "triangles": 700,
+     "vertices": 704,
+     "bbox_min": [
+      -0.869,
+      -0.1137,
+      0.1511
+     ],
+     "bbox_max": [
+      -0.824,
+      -0.0587,
+      0.1531
+     ],
+     "center": [
+      -0.8465,
+      -0.0862,
+      0.1521
+     ],
+     "size": [
+      0.045,
+      0.055,
+      0.002
+     ],
+     "volume_m3": 4.8499e-06,
+     "area_m2": 0.00535,
+     "cad_rgb": [
+      [
+       8,
+       8,
+       8
+      ]
+     ],
+     "classified_by": "default: internal/mechanical solid"
+    },
+    {
+     "node": "T990_dashboard_console_C01",
+     "role": "dashboard_console",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 34,
+     "step_entity": 11908,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 145,
+     "triangles": 6102,
+     "vertices": 4762,
+     "bbox_min": [
+      -0.5507,
+      -0.0508,
+      0.3921
+     ],
+     "bbox_max": [
+      -0.4955,
+      0.0508,
+      0.4448
+     ],
+     "center": [
+      -0.5231,
+      0.0,
+      0.4184
+     ],
+     "size": [
+      0.0552,
+      0.1017,
+      0.0527
+     ],
+     "volume_m3": 1.2874e-05,
+     "area_m2": 0.01555,
+     "cad_rgb": [
+      [
+       210,
+       40,
+       96
+      ]
+     ],
+     "classified_by": "whole-solid bbox signature"
+    },
+    {
+     "node": "T990_dashboard_console_L01",
+     "role": "dashboard_console",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 44,
+     "step_entity": 11918,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 296,
+     "triangles": 15891,
+     "vertices": 12272,
+     "bbox_min": [
+      -0.46,
+      0.0641,
+      0.3046
+     ],
+     "bbox_max": [
+      -0.3593,
+      0.1008,
+      0.4822
+     ],
+     "center": [
+      -0.4097,
+      0.0825,
+      0.3934
+     ],
+     "size": [
+      0.1006,
+      0.0368,
+      0.1777
+     ],
+     "volume_m3": 3.7811e-05,
+     "area_m2": 0.04337,
+     "cad_rgb": [
+      [
+       0,
+       86,
+       177
+      ]
+     ],
+     "classified_by": "whole-solid bbox signature"
+    },
+    {
+     "node": "T990_dashboard_console_R01",
+     "role": "dashboard_console",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 45,
+     "step_entity": 11919,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 324,
+     "triangles": 18738,
+     "vertices": 14341,
+     "bbox_min": [
+      -0.46,
+      -0.1131,
+      0.3046
+     ],
+     "bbox_max": [
+      -0.3593,
+      -0.0641,
+      0.4822
+     ],
+     "center": [
+      -0.4097,
+      -0.0886,
+      0.3934
+     ],
+     "size": [
+      0.1006,
+      0.0491,
+      0.1777
+     ],
+     "volume_m3": 3.8393e-05,
+     "area_m2": 0.04398,
+     "cad_rgb": [
+      [
+       0,
+       86,
+       177
+      ]
+     ],
+     "classified_by": "whole-solid bbox signature"
+    },
+    {
+     "node": "T990_exhaust_R01",
+     "role": "exhaust",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 22,
+     "step_entity": 11896,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 188,
+     "triangles": 15472,
+     "vertices": 11130,
+     "bbox_min": [
+      -0.438,
+      -0.172,
+      0.3139
+     ],
+     "bbox_max": [
+      -0.3744,
+      -0.0901,
+      0.3724
+     ],
+     "center": [
+      -0.4062,
+      -0.1311,
+      0.3431
+     ],
+     "size": [
+      0.0636,
+      0.0819,
+      0.0585
+     ],
+     "volume_m3": 6.0058e-05,
+     "area_m2": 0.05339,
+     "cad_rgb": [
+      [
+       0,
+       34,
+       0
+      ]
+     ],
+     "classified_by": "whole-solid bbox signature"
+    },
+    {
+     "node": "T990_exhaust_R02",
+     "role": "exhaust",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 6,
+     "step_entity": 11880,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 168,
+     "triangles": 48420,
+     "vertices": 30579,
+     "bbox_min": [
+      -0.431,
+      -0.1958,
+      0.3212
+     ],
+     "bbox_max": [
+      -0.3815,
+      -0.1155,
+      0.6918
+     ],
+     "center": [
+      -0.4062,
+      -0.1557,
+      0.5065
+     ],
+     "size": [
+      0.0495,
+      0.0802,
+      0.3707
+     ],
+     "volume_m3": 0.00061164,
+     "area_m2": 0.06646,
+     "cad_rgb": [
+      [
+       8,
+       8,
+       8
+      ]
+     ],
+     "classified_by": "whole-solid bbox signature"
+    },
+    {
+     "node": "T990_fender_lamp_L01",
+     "role": "fender_lamp",
+     "material_green_scheme": "amber_reflector",
+     "material_red_scheme": "amber_reflector",
+     "step_solid_index": 28,
+     "step_entity": 11902,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 40,
+     "triangles": 1296,
+     "vertices": 990,
+     "bbox_min": [
+      -0.9024,
+      0.1729,
+      0.4071
+     ],
+     "bbox_max": [
+      -0.8396,
+      0.2159,
+      0.4216
+     ],
+     "center": [
+      -0.871,
+      0.1944,
+      0.4144
+     ],
+     "size": [
+      0.0628,
+      0.043,
+      0.0144
+     ],
+     "volume_m3": 5.1336e-06,
+     "area_m2": 0.00574,
+     "cad_rgb": [
+      [
+       8,
+       8,
+       8
+      ]
+     ],
+     "classified_by": "whole-solid bbox signature"
+    },
+    {
+     "node": "T990_fender_lamp_L02",
+     "role": "fender_lamp",
+     "material_green_scheme": "amber_reflector",
+     "material_red_scheme": "amber_reflector",
+     "step_solid_index": 29,
+     "step_entity": 11903,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 61,
+     "triangles": 3432,
+     "vertices": 2453,
+     "bbox_min": [
+      -0.953,
+      0.1869,
+      0.388
+     ],
+     "bbox_max": [
+      -0.915,
+      0.2365,
+      0.4148
+     ],
+     "center": [
+      -0.934,
+      0.2117,
+      0.4014
+     ],
+     "size": [
+      0.038,
+      0.0497,
+      0.0267
+     ],
+     "volume_m3": 4.1623e-06,
+     "area_m2": 0.00536,
+     "cad_rgb": [
+      [
+       210,
+       40,
+       96
+      ]
+     ],
+     "classified_by": "whole-solid bbox signature"
+    },
+    {
+     "node": "T990_fender_lamp_R01",
+     "role": "fender_lamp",
+     "material_green_scheme": "amber_reflector",
+     "material_red_scheme": "amber_reflector",
+     "step_solid_index": 66,
+     "step_entity": 11940,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 40,
+     "triangles": 1292,
+     "vertices": 988,
+     "bbox_min": [
+      -0.9024,
+      -0.2159,
+      0.4071
+     ],
+     "bbox_max": [
+      -0.8396,
+      -0.1729,
+      0.4216
+     ],
+     "center": [
+      -0.871,
+      -0.1944,
+      0.4144
+     ],
+     "size": [
+      0.0628,
+      0.043,
+      0.0144
+     ],
+     "volume_m3": 5.1336e-06,
+     "area_m2": 0.00575,
+     "cad_rgb": [
+      [
+       8,
+       8,
+       8
+      ]
+     ],
+     "classified_by": "whole-solid bbox signature"
+    },
+    {
+     "node": "T990_fender_lamp_R02",
+     "role": "fender_lamp",
+     "material_green_scheme": "amber_reflector",
+     "material_red_scheme": "amber_reflector",
+     "step_solid_index": 67,
+     "step_entity": 11941,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 61,
+     "triangles": 3464,
+     "vertices": 2469,
+     "bbox_min": [
+      -0.953,
+      -0.2365,
+      0.388
+     ],
+     "bbox_max": [
+      -0.915,
+      -0.1869,
+      0.4148
+     ],
+     "center": [
+      -0.934,
+      -0.2117,
+      0.4014
+     ],
+     "size": [
+      0.038,
+      0.0497,
+      0.0267
+     ],
+     "volume_m3": 4.1616e-06,
+     "area_m2": 0.00536,
+     "cad_rgb": [
+      [
+       210,
+       40,
+       96
+      ]
+     ],
+     "classified_by": "whole-solid bbox signature"
+    },
+    {
+     "node": "T990_footboard_L01",
+     "role": "footboard",
+     "material_green_scheme": "step_grey",
+     "material_red_scheme": "step_grey",
+     "step_solid_index": 1,
+     "step_entity": 11876,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 228,
+     "triangles": 27562,
+     "vertices": 20473,
+     "bbox_min": [
+      -0.6138,
+      0.1056,
+      0.1263
+     ],
+     "bbox_max": [
+      -0.4202,
+      0.2035,
+      0.1577
+     ],
+     "center": [
+      -0.517,
+      0.1545,
+      0.142
+     ],
+     "size": [
+      0.1935,
+      0.098,
+      0.0314
+     ],
+     "volume_m3": 3.5183e-05,
+     "area_m2": 0.04344,
+     "cad_rgb": [
+      [
+       107,
+       100,
+       168
+      ]
+     ],
+     "classified_by": "whole-solid bbox signature",
+     "genus_holes": 16
+    },
+    {
+     "node": "T990_footboard_R01",
+     "role": "footboard",
+     "material_green_scheme": "step_grey",
+     "material_red_scheme": "step_grey",
+     "step_solid_index": 61,
+     "step_entity": 11935,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 233,
+     "triangles": 21287,
+     "vertices": 15884,
+     "bbox_min": [
+      -0.6138,
+      -0.2035,
+      0.1263
+     ],
+     "bbox_max": [
+      -0.4202,
+      -0.1056,
+      0.1577
+     ],
+     "center": [
+      -0.517,
+      -0.1545,
+      0.142
+     ],
+     "size": [
+      0.1935,
+      0.098,
+      0.0314
+     ],
+     "volume_m3": 3.3892e-05,
+     "area_m2": 0.04199,
+     "cad_rgb": [
+      [
+       107,
+       100,
+       168
+      ]
+     ],
+     "classified_by": "whole-solid bbox signature",
+     "genus_holes": 13
+    },
+    {
+     "node": "T990_front_counterweight_C01",
+     "role": "front_counterweight",
+     "material_green_scheme": "green_body",
+     "material_red_scheme": "red_body",
+     "step_solid_index": 58,
+     "step_entity": 11932,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 1017,
+     "triangles": 32602,
+     "vertices": 28494,
+     "bbox_min": [
+      -0.118,
+      -0.1005,
+      0.1115
+     ],
+     "bbox_max": [
+      0.0551,
+      0.1005,
+      0.215
+     ],
+     "center": [
+      -0.0314,
+      0.0,
+      0.1633
+     ],
+     "size": [
+      0.1732,
+      0.2009,
+      0.1035
+     ],
+     "volume_m3": 0.0001481,
+     "area_m2": 0.14702,
+     "cad_rgb": [
+      [
+       64,
+       119,
+       255
+      ]
+     ],
+     "classified_by": "whole-solid bbox signature"
+    },
+    {
+     "node": "T990_front_grille_C01",
+     "role": "front_grille",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 37,
+     "step_entity": 11911,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 960,
+     "triangles": 58801,
+     "vertices": 42434,
+     "bbox_min": [
+      -0.1152,
+      -0.112,
+      0.2128
+     ],
+     "bbox_max": [
+      0.0056,
+      0.112,
+      0.3917
+     ],
+     "center": [
+      -0.0548,
+      0.0,
+      0.3023
+     ],
+     "size": [
+      0.1208,
+      0.2241,
+      0.1789
+     ],
+     "volume_m3": 0.00013894,
+     "area_m2": 0.11373,
+     "cad_rgb": [
+      [
+       8,
+       8,
+       8
+      ]
+     ],
+     "classified_by": "whole-solid bbox signature"
+    },
+    {
+     "node": "T990_headlight_lens_L01",
+     "role": "headlight_lens",
+     "material_green_scheme": "headlight_glass",
+     "material_red_scheme": "headlight_t880",
+     "step_solid_index": 25,
+     "step_entity": 11899,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 94,
+     "triangles": 1916,
+     "vertices": 1615,
+     "bbox_min": [
+      -0.056,
+      0.0202,
+      0.3313
+     ],
+     "bbox_max": [
+      0.0002,
+      0.101,
+      0.3715
+     ],
+     "center": [
+      -0.0279,
+      0.0606,
+      0.3514
+     ],
+     "size": [
+      0.0562,
+      0.0808,
+      0.0403
+     ],
+     "volume_m3": 7.673e-06,
+     "area_m2": 0.00868,
+     "cad_rgb": [
+      [
+       242,
+       173,
+       204
+      ]
+     ],
+     "classified_by": "whole-solid bbox signature"
+    },
+    {
+     "node": "T990_headlight_lens_R01",
+     "role": "headlight_lens",
+     "material_green_scheme": "headlight_glass",
+     "material_red_scheme": "headlight_t880",
+     "step_solid_index": 59,
+     "step_entity": 11933,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 93,
+     "triangles": 1890,
+     "vertices": 1587,
+     "bbox_min": [
+      -0.056,
+      -0.101,
+      0.3313
+     ],
+     "bbox_max": [
+      0.0002,
+      -0.0202,
+      0.3715
+     ],
+     "center": [
+      -0.0279,
+      -0.0606,
+      0.3514
+     ],
+     "size": [
+      0.0562,
+      0.0808,
+      0.0403
+     ],
+     "volume_m3": 8.4812e-06,
+     "area_m2": 0.0085,
+     "cad_rgb": [
+      [
+       242,
+       173,
+       204
+      ]
+     ],
+     "classified_by": "whole-solid bbox signature"
+    },
+    {
+     "node": "T990_headlight_reflector_L01",
+     "role": "headlight_reflector",
+     "material_green_scheme": "chrome_reflector",
+     "material_red_scheme": "headlight_t880",
+     "step_solid_index": 24,
+     "step_entity": 11898,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 342,
+     "triangles": 21058,
+     "vertices": 15907,
+     "bbox_min": [
+      -0.0495,
+      0.0204,
+      0.3329
+     ],
+     "bbox_max": [
+      -0.003,
+      0.0986,
+      0.3703
+     ],
+     "center": [
+      -0.0263,
+      0.0595,
+      0.3516
+     ],
+     "size": [
+      0.0465,
+      0.0782,
+      0.0374
+     ],
+     "volume_m3": 6.4943e-06,
+     "area_m2": 0.00854,
+     "cad_rgb": [
+      [
+       81,
+       81,
+       81
+      ]
+     ],
+     "classified_by": "whole-solid bbox signature"
+    },
+    {
+     "node": "T990_headlight_reflector_R01",
+     "role": "headlight_reflector",
+     "material_green_scheme": "chrome_reflector",
+     "material_red_scheme": "headlight_t880",
+     "step_solid_index": 60,
+     "step_entity": 11934,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 342,
+     "triangles": 21054,
+     "vertices": 15909,
+     "bbox_min": [
+      -0.0495,
+      -0.0986,
+      0.3329
+     ],
+     "bbox_max": [
+      -0.003,
+      -0.0204,
+      0.3703
+     ],
+     "center": [
+      -0.0263,
+      -0.0595,
+      0.3516
+     ],
+     "size": [
+      0.0465,
+      0.0782,
+      0.0374
+     ],
+     "volume_m3": 6.4443e-06,
+     "area_m2": 0.00854,
+     "cad_rgb": [
+      [
+       81,
+       81,
+       81
+      ]
+     ],
+     "classified_by": "whole-solid bbox signature"
+    },
+    {
+     "node": "T990_hood_C01",
+     "role": "hood",
+     "material_green_scheme": "green_body",
+     "material_red_scheme": "red_body",
+     "step_solid_index": 57,
+     "step_entity": 11931,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 1022,
+     "triangles": 49562,
+     "vertices": 38954,
+     "bbox_min": [
+      -0.4073,
+      -0.1138,
+      0.2033
+     ],
+     "bbox_max": [
+      0.0056,
+      0.1138,
+      0.4926
+     ],
+     "center": [
+      -0.2008,
+      0.0,
+      0.348
+     ],
+     "size": [
+      0.4129,
+      0.2276,
+      0.2893
+     ],
+     "volume_m3": 0.00049972,
+     "area_m2": 0.38173,
+     "cad_rgb": [
+      [
+       29,
+       60,
+       13
+      ]
+     ],
+     "classified_by": "whole-solid bbox signature"
+    },
+    {
+     "node": "T990_rear_fender_L01",
+     "role": "rear_fender",
+     "material_green_scheme": "green_body",
+     "material_red_scheme": "red_body",
+     "step_solid_index": 38,
+     "step_entity": 11912,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 305,
+     "triangles": 13381,
+     "vertices": 10193,
+     "bbox_min": [
+      -0.9638,
+      0.1642,
+      0.2771
+     ],
+     "bbox_max": [
+      -0.66,
+      0.256,
+      0.4198
+     ],
+     "center": [
+      -0.8119,
+      0.2101,
+      0.3484
+     ],
+     "size": [
+      0.3039,
+      0.0918,
+      0.1427
+     ],
+     "volume_m3": 0.00011269,
+     "area_m2": 0.1215,
+     "cad_rgb": [
+      [
+       29,
+       60,
+       13
+      ]
+     ],
+     "classified_by": "whole-solid bbox signature"
+    },
+    {
+     "node": "T990_rear_fender_L02",
+     "role": "rear_fender",
+     "material_green_scheme": "green_body",
+     "material_red_scheme": "red_body",
+     "step_solid_index": 39,
+     "step_entity": 11913,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 441,
+     "triangles": 25581,
+     "vertices": 19220,
+     "bbox_min": [
+      -0.9844,
+      0.1341,
+      0.2761
+     ],
+     "bbox_max": [
+      -0.666,
+      0.2807,
+      0.3898
+     ],
+     "center": [
+      -0.8252,
+      0.2074,
+      0.333
+     ],
+     "size": [
+      0.3184,
+      0.1467,
+      0.1137
+     ],
+     "volume_m3": 0.00042573,
+     "area_m2": 0.15067,
+     "cad_rgb": [
+      [
+       154,
+       255,
+       34
+      ]
+     ],
+     "classified_by": "whole-solid bbox signature"
+    },
+    {
+     "node": "T990_rear_fender_R01",
+     "role": "rear_fender",
+     "material_green_scheme": "green_body",
+     "material_red_scheme": "red_body",
+     "step_solid_index": 64,
+     "step_entity": 11938,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 305,
+     "triangles": 13403,
+     "vertices": 10208,
+     "bbox_min": [
+      -0.9638,
+      -0.256,
+      0.2771
+     ],
+     "bbox_max": [
+      -0.66,
+      -0.1642,
+      0.4198
+     ],
+     "center": [
+      -0.8119,
+      -0.2101,
+      0.3484
+     ],
+     "size": [
+      0.3039,
+      0.0918,
+      0.1427
+     ],
+     "volume_m3": 0.00011232,
+     "area_m2": 0.1215,
+     "cad_rgb": [
+      [
+       29,
+       60,
+       13
+      ]
+     ],
+     "classified_by": "whole-solid bbox signature"
+    },
+    {
+     "node": "T990_rear_fender_R02",
+     "role": "rear_fender",
+     "material_green_scheme": "green_body",
+     "material_red_scheme": "red_body",
+     "step_solid_index": 65,
+     "step_entity": 11939,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 441,
+     "triangles": 25511,
+     "vertices": 19185,
+     "bbox_min": [
+      -0.9844,
+      -0.2807,
+      0.2761
+     ],
+     "bbox_max": [
+      -0.666,
+      -0.1341,
+      0.3898
+     ],
+     "center": [
+      -0.8252,
+      -0.2074,
+      0.333
+     ],
+     "size": [
+      0.3184,
+      0.1467,
+      0.1137
+     ],
+     "volume_m3": 0.00042572,
+     "area_m2": 0.15067,
+     "cad_rgb": [
+      [
+       154,
+       255,
+       34
+      ]
+     ],
+     "classified_by": "whole-solid bbox signature"
+    },
+    {
+     "node": "T990_rim_F_L01",
+     "role": "rim",
+     "material_green_scheme": "rim_silver",
+     "material_red_scheme": "rim_gunmetal",
+     "step_solid_index": 81,
+     "step_entity": 11955,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 117,
+     "triangles": 10794,
+     "vertices": 8018,
+     "bbox_min": [
+      -0.2458,
+      0.1891,
+      0.1021
+     ],
+     "bbox_max": [
+      -0.1785,
+      0.2187,
+      0.1677
+     ],
+     "center": [
+      -0.2122,
+      0.2039,
+      0.1349
+     ],
+     "size": [
+      0.0673,
+      0.0296,
+      0.0656
+     ],
+     "volume_m3": 1.8957e-05,
+     "area_m2": 0.02134,
+     "cad_rgb": [
+      [
+       107,
+       100,
+       168
+      ]
+     ],
+     "classified_by": "front wheel axis, r_max=0.0346 vs tyre R=0.1335",
+     "wheel": "front",
+     "radial_max": 0.0346,
+     "radial_min": 0.0051
+    },
+    {
+     "node": "T990_rim_F_L02",
+     "role": "rim",
+     "material_green_scheme": "rim_silver",
+     "material_red_scheme": "rim_gunmetal",
+     "step_solid_index": 80,
+     "step_entity": 11954,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 1043,
+     "triangles": 44658,
+     "vertices": 35504,
+     "bbox_min": [
+      -0.2915,
+      0.2542,
+      0.0561
+     ],
+     "bbox_max": [
+      -0.1345,
+      0.2881,
+      0.2135
+     ],
+     "center": [
+      -0.213,
+      0.2711,
+      0.1348
+     ],
+     "size": [
+      0.157,
+      0.0339,
+      0.1574
+     ],
+     "volume_m3": 5.1138e-05,
+     "area_m2": 0.05948,
+     "cad_rgb": [
+      [
+       255,
+       151,
+       0
+      ]
+     ],
+     "classified_by": "front wheel axis, r_max=0.0789 vs tyre R=0.1335",
+     "wheel": "front",
+     "radial_max": 0.0789,
+     "radial_min": 0.0051
+    },
+    {
+     "node": "T990_rim_F_L03",
+     "role": "rim",
+     "material_green_scheme": "rim_silver",
+     "material_red_scheme": "rim_gunmetal",
+     "step_solid_index": 55,
+     "step_entity": 11929,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 81,
+     "triangles": 9900,
+     "vertices": 6878,
+     "bbox_min": [
+      -0.2379,
+      0.2666,
+      0.1078
+     ],
+     "bbox_max": [
+      -0.188,
+      0.2862,
+      0.1619
+     ],
+     "center": [
+      -0.213,
+      0.2764,
+      0.1348
+     ],
+     "size": [
+      0.0499,
+      0.0197,
+      0.0541
+     ],
+     "volume_m3": 7.3403e-06,
+     "area_m2": 0.00847,
+     "cad_rgb": [
+      [
+       81,
+       255,
+       34
+      ]
+     ],
+     "classified_by": "front wheel axis, r_max=0.0273 vs tyre R=0.1335",
+     "wheel": "front",
+     "radial_max": 0.0273,
+     "radial_min": 0.0087
+    },
+    {
+     "node": "T990_rim_F_R01",
+     "role": "rim",
+     "material_green_scheme": "rim_silver",
+     "material_red_scheme": "rim_gunmetal",
+     "step_solid_index": 90,
+     "step_entity": 11963,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 117,
+     "triangles": 10798,
+     "vertices": 8020,
+     "bbox_min": [
+      -0.2458,
+      -0.2187,
+      0.1021
+     ],
+     "bbox_max": [
+      -0.1785,
+      -0.1891,
+      0.1677
+     ],
+     "center": [
+      -0.2122,
+      -0.2039,
+      0.1349
+     ],
+     "size": [
+      0.0673,
+      0.0296,
+      0.0656
+     ],
+     "volume_m3": 1.8959e-05,
+     "area_m2": 0.02134,
+     "cad_rgb": [
+      [
+       107,
+       100,
+       168
+      ]
+     ],
+     "classified_by": "front wheel axis, r_max=0.0346 vs tyre R=0.1335",
+     "wheel": "front",
+     "radial_max": 0.0346,
+     "radial_min": 0.0051
+    },
+    {
+     "node": "T990_rim_F_R02",
+     "role": "rim",
+     "material_green_scheme": "rim_silver",
+     "material_red_scheme": "rim_gunmetal",
+     "step_solid_index": 89,
+     "step_entity": 11962,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 1043,
+     "triangles": 44122,
+     "vertices": 35236,
+     "bbox_min": [
+      -0.2915,
+      -0.2881,
+      0.0561
+     ],
+     "bbox_max": [
+      -0.1345,
+      -0.2542,
+      0.2135
+     ],
+     "center": [
+      -0.213,
+      -0.2711,
+      0.1348
+     ],
+     "size": [
+      0.157,
+      0.0339,
+      0.1574
+     ],
+     "volume_m3": 5.1109e-05,
+     "area_m2": 0.05947,
+     "cad_rgb": [
+      [
+       255,
+       151,
+       0
+      ]
+     ],
+     "classified_by": "front wheel axis, r_max=0.0789 vs tyre R=0.1335",
+     "wheel": "front",
+     "radial_max": 0.0789,
+     "radial_min": 0.0051
+    },
+    {
+     "node": "T990_rim_F_R03",
+     "role": "rim",
+     "material_green_scheme": "rim_silver",
+     "material_red_scheme": "rim_gunmetal",
+     "step_solid_index": 85,
+     "step_entity": 11959,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 81,
+     "triangles": 9904,
+     "vertices": 6880,
+     "bbox_min": [
+      -0.2379,
+      -0.2862,
+      0.1078
+     ],
+     "bbox_max": [
+      -0.188,
+      -0.2666,
+      0.1619
+     ],
+     "center": [
+      -0.213,
+      -0.2764,
+      0.1348
+     ],
+     "size": [
+      0.0499,
+      0.0197,
+      0.0541
+     ],
+     "volume_m3": 7.3403e-06,
+     "area_m2": 0.00847,
+     "cad_rgb": [
+      [
+       81,
+       255,
+       34
+      ]
+     ],
+     "classified_by": "front wheel axis, r_max=0.0273 vs tyre R=0.1335",
+     "wheel": "front",
+     "radial_max": 0.0273,
+     "radial_min": 0.0087
+    },
+    {
+     "node": "T990_rim_R_L04",
+     "role": "rim",
+     "material_green_scheme": "rim_silver",
+     "material_red_scheme": "rim_gunmetal",
+     "step_solid_index": 83,
+     "step_entity": 11957,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 1015,
+     "triangles": 47431,
+     "vertices": 37115,
+     "bbox_min": [
+      -0.9477,
+      0.2742,
+      0.0695
+     ],
+     "bbox_max": [
+      -0.7452,
+      0.3209,
+      0.2726
+     ],
+     "center": [
+      -0.8465,
+      0.2976,
+      0.1711
+     ],
+     "size": [
+      0.2025,
+      0.0467,
+      0.2031
+     ],
+     "volume_m3": 9.3891e-05,
+     "area_m2": 0.10672,
+     "cad_rgb": [
+      [
+       255,
+       151,
+       0
+      ]
+     ],
+     "classified_by": "rear wheel axis, r_max=0.1021 vs tyre R=0.17",
+     "wheel": "rear",
+     "radial_max": 0.1021,
+     "radial_min": 0.0056
+    },
+    {
+     "node": "T990_rim_R_L05",
+     "role": "rim",
+     "material_green_scheme": "rim_silver",
+     "material_red_scheme": "rim_gunmetal",
+     "step_solid_index": 82,
+     "step_entity": 11956,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 81,
+     "triangles": 9904,
+     "vertices": 6880,
+     "bbox_min": [
+      -0.8735,
+      0.2896,
+      0.1461
+     ],
+     "bbox_max": [
+      -0.8195,
+      0.3093,
+      0.196
+     ],
+     "center": [
+      -0.8465,
+      0.2994,
+      0.1711
+     ],
+     "size": [
+      0.0541,
+      0.0197,
+      0.0499
+     ],
+     "volume_m3": 7.3403e-06,
+     "area_m2": 0.00847,
+     "cad_rgb": [
+      [
+       81,
+       255,
+       34
+      ]
+     ],
+     "classified_by": "rear wheel axis, r_max=0.0276 vs tyre R=0.17",
+     "wheel": "rear",
+     "radial_max": 0.0276,
+     "radial_min": 0.0083
+    },
+    {
+     "node": "T990_rim_R_L06",
+     "role": "rim",
+     "material_green_scheme": "rim_silver",
+     "material_red_scheme": "rim_gunmetal",
+     "step_solid_index": 84,
+     "step_entity": 11958,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 221,
+     "triangles": 22852,
+     "vertices": 15453,
+     "bbox_min": [
+      -0.8796,
+      0.1934,
+      0.1358
+     ],
+     "bbox_max": [
+      -0.815,
+      0.2435,
+      0.2064
+     ],
+     "center": [
+      -0.8473,
+      0.2184,
+      0.1711
+     ],
+     "size": [
+      0.0646,
+      0.05,
+      0.0706
+     ],
+     "volume_m3": 3.2619e-05,
+     "area_m2": 0.03608,
+     "cad_rgb": [
+      [
+       154,
+       255,
+       8
+      ]
+     ],
+     "classified_by": "rear wheel axis, r_max=0.0358 vs tyre R=0.17",
+     "wheel": "rear",
+     "radial_max": 0.0358,
+     "radial_min": 0.0056
+    },
+    {
+     "node": "T990_rim_R_R04",
+     "role": "rim",
+     "material_green_scheme": "rim_silver",
+     "material_red_scheme": "rim_gunmetal",
+     "step_solid_index": 96,
+     "step_entity": 11969,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 81,
+     "triangles": 9904,
+     "vertices": 6880,
+     "bbox_min": [
+      -0.8735,
+      -0.3093,
+      0.1461
+     ],
+     "bbox_max": [
+      -0.8195,
+      -0.2896,
+      0.196
+     ],
+     "center": [
+      -0.8465,
+      -0.2994,
+      0.1711
+     ],
+     "size": [
+      0.0541,
+      0.0197,
+      0.0499
+     ],
+     "volume_m3": 7.3403e-06,
+     "area_m2": 0.00847,
+     "cad_rgb": [
+      [
+       81,
+       255,
+       34
+      ]
+     ],
+     "classified_by": "rear wheel axis, r_max=0.0276 vs tyre R=0.17",
+     "wheel": "rear",
+     "radial_max": 0.0276,
+     "radial_min": 0.0083
+    },
+    {
+     "node": "T990_rim_R_R05",
+     "role": "rim",
+     "material_green_scheme": "rim_silver",
+     "material_red_scheme": "rim_gunmetal",
+     "step_solid_index": 93,
+     "step_entity": 11966,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 1015,
+     "triangles": 47550,
+     "vertices": 37175,
+     "bbox_min": [
+      -0.9477,
+      -0.3209,
+      0.0695
+     ],
+     "bbox_max": [
+      -0.7452,
+      -0.2742,
+      0.2726
+     ],
+     "center": [
+      -0.8465,
+      -0.2976,
+      0.1711
+     ],
+     "size": [
+      0.2025,
+      0.0467,
+      0.2031
+     ],
+     "volume_m3": 9.3902e-05,
+     "area_m2": 0.10673,
+     "cad_rgb": [
+      [
+       255,
+       151,
+       0
+      ]
+     ],
+     "classified_by": "rear wheel axis, r_max=0.1021 vs tyre R=0.17",
+     "wheel": "rear",
+     "radial_max": 0.1021,
+     "radial_min": 0.0056
+    },
+    {
+     "node": "T990_rim_R_R06",
+     "role": "rim",
+     "material_green_scheme": "rim_silver",
+     "material_red_scheme": "rim_gunmetal",
+     "step_solid_index": 95,
+     "step_entity": 11968,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 221,
+     "triangles": 22962,
+     "vertices": 15509,
+     "bbox_min": [
+      -0.8796,
+      -0.2435,
+      0.1358
+     ],
+     "bbox_max": [
+      -0.815,
+      -0.1934,
+      0.2064
+     ],
+     "center": [
+      -0.8473,
+      -0.2184,
+      0.1711
+     ],
+     "size": [
+      0.0646,
+      0.05,
+      0.0706
+     ],
+     "volume_m3": 3.262e-05,
+     "area_m2": 0.03608,
+     "cad_rgb": [
+      [
+       154,
+       255,
+       8
+      ]
+     ],
+     "classified_by": "rear wheel axis, r_max=0.0358 vs tyre R=0.17",
+     "wheel": "rear",
+     "radial_max": 0.0358,
+     "radial_min": 0.0056
+    },
+    {
+     "node": "T990_seat_C01",
+     "role": "seat",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 62,
+     "step_entity": 11936,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 1220,
+     "triangles": 60356,
+     "vertices": 46360,
+     "bbox_min": [
+      -0.9589,
+      -0.1491,
+      0.3226
+     ],
+     "bbox_max": [
+      -0.6651,
+      0.1491,
+      0.6238
+     ],
+     "center": [
+      -0.812,
+      0.0,
+      0.4732
+     ],
+     "size": [
+      0.2938,
+      0.2982,
+      0.3012
+     ],
+     "volume_m3": 0.00047896,
+     "area_m2": 0.46335,
+     "cad_rgb": [
+      [
+       255,
+       151,
+       0
+      ]
+     ],
+     "classified_by": "whole-solid bbox signature"
+    },
+    {
+     "node": "T990_seat_C02",
+     "role": "seat",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 46,
+     "step_entity": 11920,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 748,
+     "triangles": 49129,
+     "vertices": 36137,
+     "bbox_min": [
+      -0.9638,
+      -0.1467,
+      0.3225
+     ],
+     "bbox_max": [
+      -0.8044,
+      0.1467,
+      0.6208
+     ],
+     "center": [
+      -0.8841,
+      0.0,
+      0.4717
+     ],
+     "size": [
+      0.1594,
+      0.2934,
+      0.2983
+     ],
+     "volume_m3": 0.00026598,
+     "area_m2": 0.26765,
+     "cad_rgb": [
+      [
+       255,
+       151,
+       0
+      ]
+     ],
+     "classified_by": "whole-solid bbox signature"
+    },
+    {
+     "node": "T990_semicircle_fender_arc_L01",
+     "role": "semicircle_fender_arc",
+     "material_green_scheme": "green_body",
+     "material_red_scheme": "red_body",
+     "step_solid_index": 36,
+     "step_entity": 11910,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 242,
+     "triangles": 16399,
+     "vertices": 12116,
+     "bbox_min": [
+      -0.3624,
+      0.1304,
+      0.1669
+     ],
+     "bbox_max": [
+      -0.1777,
+      0.26,
+      0.2912
+     ],
+     "center": [
+      -0.2701,
+      0.1952,
+      0.2291
+     ],
+     "size": [
+      0.1847,
+      0.1295,
+      0.1243
+     ],
+     "volume_m3": 6.4903e-05,
+     "area_m2": 0.06709,
+     "cad_rgb": [
+      [
+       255,
+       34,
+       34
+      ]
+     ],
+     "classified_by": "whole-solid bbox signature"
+    },
+    {
+     "node": "T990_semicircle_fender_arc_R01",
+     "role": "semicircle_fender_arc",
+     "material_green_scheme": "green_body",
+     "material_red_scheme": "red_body",
+     "step_solid_index": 16,
+     "step_entity": 11890,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 242,
+     "triangles": 16412,
+     "vertices": 12120,
+     "bbox_min": [
+      -0.3624,
+      -0.26,
+      0.1669
+     ],
+     "bbox_max": [
+      -0.1777,
+      -0.1304,
+      0.2912
+     ],
+     "center": [
+      -0.2701,
+      -0.1952,
+      0.2291
+     ],
+     "size": [
+      0.1847,
+      0.1295,
+      0.1243
+     ],
+     "volume_m3": 6.4929e-05,
+     "area_m2": 0.06709,
+     "cad_rgb": [
+      [
+       255,
+       34,
+       34
+      ]
+     ],
+     "classified_by": "whole-solid bbox signature"
+    },
+    {
+     "node": "T990_semicircle_side_panel_L01",
+     "role": "semicircle_side_panel",
+     "material_green_scheme": "green_body",
+     "material_red_scheme": "red_body",
+     "step_solid_index": 26,
+     "step_entity": 11900,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 839,
+     "triangles": 51198,
+     "vertices": 39255,
+     "bbox_min": [
+      -0.3684,
+      0.0785,
+      0.203
+     ],
+     "bbox_max": [
+      -0.0677,
+      0.1136,
+      0.3684
+     ],
+     "center": [
+      -0.218,
+      0.0961,
+      0.2857
+     ],
+     "size": [
+      0.3007,
+      0.035,
+      0.1654
+     ],
+     "volume_m3": 0.00010075,
+     "area_m2": 0.09185,
+     "cad_rgb": [
+      [
+       29,
+       60,
+       13
+      ]
+     ],
+     "classified_by": "whole-solid bbox signature"
+    },
+    {
+     "node": "T990_semicircle_side_panel_R01",
+     "role": "semicircle_side_panel",
+     "material_green_scheme": "green_body",
+     "material_red_scheme": "red_body",
+     "step_solid_index": 49,
+     "step_entity": 11923,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 786,
+     "triangles": 51884,
+     "vertices": 38668,
+     "bbox_min": [
+      -0.3684,
+      -0.1136,
+      0.203
+     ],
+     "bbox_max": [
+      -0.0677,
+      -0.0785,
+      0.3684
+     ],
+     "center": [
+      -0.218,
+      -0.0961,
+      0.2857
+     ],
+     "size": [
+      0.3007,
+      0.035,
+      0.1654
+     ],
+     "volume_m3": 9.8256e-05,
+     "area_m2": 0.08941,
+     "cad_rgb": [
+      [
+       242,
+       173,
+       204
+      ]
+     ],
+     "classified_by": "whole-solid bbox signature"
+    },
+    {
+     "node": "T990_side_stripe_trim_L01",
+     "role": "side_stripe_trim",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 15,
+     "step_entity": 11889,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 123,
+     "triangles": 6191,
+     "vertices": 4410,
+     "bbox_min": [
+      -0.4793,
+      0.0856,
+      0.1979
+     ],
+     "bbox_max": [
+      -0.3131,
+      0.1044,
+      0.2737
+     ],
+     "center": [
+      -0.3962,
+      0.095,
+      0.2358
+     ],
+     "size": [
+      0.1663,
+      0.0187,
+      0.0758
+     ],
+     "volume_m3": 1.4715e-05,
+     "area_m2": 0.01878,
+     "cad_rgb": [
+      [
+       29,
+       60,
+       13
+      ]
+     ],
+     "classified_by": "whole-solid bbox signature"
+    },
+    {
+     "node": "T990_side_stripe_trim_R01",
+     "role": "side_stripe_trim",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 0,
+     "step_entity": 11875,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 123,
+     "triangles": 6163,
+     "vertices": 4396,
+     "bbox_min": [
+      -0.4793,
+      -0.1044,
+      0.1979
+     ],
+     "bbox_max": [
+      -0.3131,
+      -0.0856,
+      0.2737
+     ],
+     "center": [
+      -0.3962,
+      -0.095,
+      0.2358
+     ],
+     "size": [
+      0.1663,
+      0.0187,
+      0.0758
+     ],
+     "volume_m3": 1.4716e-05,
+     "area_m2": 0.01878,
+     "cad_rgb": [
+      [
+       29,
+       60,
+       13
+      ]
+     ],
+     "classified_by": "whole-solid bbox signature"
+    },
+    {
+     "node": "T990_steering_C01",
+     "role": "steering",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 21,
+     "step_entity": 11895,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 11,
+     "triangles": 3038,
+     "vertices": 2152,
+     "bbox_min": [
+      -0.4696,
+      -0.005,
+      0.1113
+     ],
+     "bbox_max": [
+      -0.2901,
+      0.005,
+      0.4971
+     ],
+     "center": [
+      -0.3799,
+      0.0,
+      0.3042
+     ],
+     "size": [
+      0.1795,
+      0.01,
+      0.3858
+     ],
+     "volume_m3": 3.42e-05,
+     "area_m2": 0.01413,
+     "cad_rgb": [
+      [
+       210,
+       40,
+       96
+      ]
+     ],
+     "classified_by": "whole-solid bbox signature"
+    },
+    {
+     "node": "T990_steering_C02",
+     "role": "steering",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 27,
+     "step_entity": 11901,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 83,
+     "triangles": 5132,
+     "vertices": 3892,
+     "bbox_min": [
+      -0.391,
+      -0.01,
+      0.4587
+     ],
+     "bbox_max": [
+      -0.3709,
+      0.01,
+      0.4914
+     ],
+     "center": [
+      -0.3809,
+      0.0,
+      0.4751
+     ],
+     "size": [
+      0.02,
+      0.0199,
+      0.0327
+     ],
+     "volume_m3": 2.909e-06,
+     "area_m2": 0.00163,
+     "cad_rgb": [
+      [
+       8,
+       8,
+       8
+      ]
+     ],
+     "classified_by": "whole-solid bbox signature"
+    },
+    {
+     "node": "T990_steering_C03",
+     "role": "steering",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 5,
+     "step_entity": 11879,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 142,
+     "triangles": 9910,
+     "vertices": 6906,
+     "bbox_min": [
+      -0.5149,
+      -0.0419,
+      0.5219
+     ],
+     "bbox_max": [
+      -0.4655,
+      0.0419,
+      0.5573
+     ],
+     "center": [
+      -0.4902,
+      -0.0,
+      0.5396
+     ],
+     "size": [
+      0.0494,
+      0.0837,
+      0.0354
+     ],
+     "volume_m3": 9.3232e-06,
+     "area_m2": 0.01218,
+     "cad_rgb": [
+      [
+       226,
+       226,
+       226
+      ]
+     ],
+     "classified_by": "whole-solid bbox signature"
+    },
+    {
+     "node": "T990_steering_C04",
+     "role": "steering",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 14,
+     "step_entity": 11888,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 129,
+     "triangles": 17676,
+     "vertices": 12438,
+     "bbox_min": [
+      -0.5772,
+      -0.0977,
+      0.4906
+     ],
+     "bbox_max": [
+      -0.4035,
+      0.0977,
+      0.5913
+     ],
+     "center": [
+      -0.4903,
+      0.0,
+      0.5409
+     ],
+     "size": [
+      0.1737,
+      0.1953,
+      0.1007
+     ],
+     "volume_m3": 4.0621e-05,
+     "area_m2": 0.0362,
+     "cad_rgb": [
+      [
+       255,
+       34,
+       0
+      ]
+     ],
+     "classified_by": "whole-solid bbox signature"
+    },
+    {
+     "node": "T990_steering_C05",
+     "role": "steering",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 13,
+     "step_entity": 11887,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 633,
+     "triangles": 40320,
+     "vertices": 30558,
+     "bbox_min": [
+      -0.5827,
+      -0.0977,
+      0.4552
+     ],
+     "bbox_max": [
+      -0.4056,
+      0.0977,
+      0.6022
+     ],
+     "center": [
+      -0.4941,
+      0.0,
+      0.5287
+     ],
+     "size": [
+      0.1772,
+      0.1954,
+      0.147
+     ],
+     "volume_m3": 0.00014953,
+     "area_m2": 0.12226,
+     "cad_rgb": [
+      [
+       8,
+       8,
+       8
+      ]
+     ],
+     "classified_by": "whole-solid bbox signature"
+    },
+    {
+     "node": "T990_tire_F_L01",
+     "role": "tire",
+     "material_green_scheme": "tire_rubber",
+     "material_red_scheme": "tire_rubber",
+     "step_solid_index": 4,
+     "step_entity": 11878,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 1073,
+     "triangles": 56894,
+     "vertices": 44307,
+     "bbox_min": [
+      -0.3463,
+      0.1874,
+      0.0015
+     ],
+     "bbox_max": [
+      -0.0795,
+      0.2516,
+      0.2682
+     ],
+     "center": [
+      -0.2129,
+      0.2195,
+      0.1349
+     ],
+     "size": [
+      0.2667,
+      0.0642,
+      0.2667
+     ],
+     "volume_m3": 0.00026429,
+     "area_m2": 0.2936,
+     "cad_rgb": [
+      [
+       8,
+       8,
+       8
+      ]
+     ],
+     "classified_by": "front wheel axis, r_max=0.1336 vs tyre R=0.1335",
+     "wheel": "front",
+     "radial_max": 0.1336,
+     "radial_min": 0.0051
+    },
+    {
+     "node": "T990_tire_F_L02",
+     "role": "tire",
+     "material_green_scheme": "tire_rubber",
+     "material_red_scheme": "tire_rubber",
+     "step_solid_index": 3,
+     "step_entity": 36,
+     "step_type": "BREP_WITH_VOIDS",
+     "brep_faces": 1003,
+     "triangles": 47983,
+     "vertices": 38217,
+     "bbox_min": [
+      -0.3462,
+      0.2396,
+      0.0014
+     ],
+     "bbox_max": [
+      -0.0796,
+      0.292,
+      0.2682
+     ],
+     "center": [
+      -0.2129,
+      0.2658,
+      0.1348
+     ],
+     "size": [
+      0.2666,
+      0.0524,
+      0.2668
+     ],
+     "volume_m3": 0.00023905,
+     "area_m2": 0.26496,
+     "cad_rgb": [
+      [
+       8,
+       8,
+       8
+      ]
+     ],
+     "classified_by": "front wheel axis, r_max=0.1336 vs tyre R=0.1335",
+     "wheel": "front",
+     "radial_max": 0.1336,
+     "radial_min": 0.0051
+    },
+    {
+     "node": "T990_tire_F_L03",
+     "role": "tire",
+     "material_green_scheme": "tire_rubber",
+     "material_red_scheme": "tire_rubber",
+     "step_solid_index": 56,
+     "step_entity": 11930,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 283,
+     "triangles": 14168,
+     "vertices": 14730,
+     "bbox_min": [
+      -0.3479,
+      0.2302,
+      -0.0001
+     ],
+     "bbox_max": [
+      -0.078,
+      0.2492,
+      0.2697
+     ],
+     "center": [
+      -0.213,
+      0.2397,
+      0.1348
+     ],
+     "size": [
+      0.2698,
+      0.019,
+      0.2698
+     ],
+     "volume_m3": 4.4845e-05,
+     "area_m2": 0.04091,
+     "cad_rgb": [
+      [
+       255,
+       71,
+       71
+      ]
+     ],
+     "classified_by": "front wheel axis, r_max=0.1351 vs tyre R=0.1335",
+     "wheel": "front",
+     "radial_max": 0.1351,
+     "radial_min": 0.1312
+    },
+    {
+     "node": "T990_tire_F_R01",
+     "role": "tire",
+     "material_green_scheme": "tire_rubber",
+     "material_red_scheme": "tire_rubber",
+     "step_solid_index": 88,
+     "step_entity": 11961,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 1063,
+     "triangles": 56743,
+     "vertices": 44218,
+     "bbox_min": [
+      -0.3463,
+      -0.2507,
+      0.0015
+     ],
+     "bbox_max": [
+      -0.0795,
+      -0.1874,
+      0.2682
+     ],
+     "center": [
+      -0.2129,
+      -0.2191,
+      0.1349
+     ],
+     "size": [
+      0.2667,
+      0.0633,
+      0.2667
+     ],
+     "volume_m3": 0.00026427,
+     "area_m2": 0.2936,
+     "cad_rgb": [
+      [
+       8,
+       8,
+       8
+      ]
+     ],
+     "classified_by": "front wheel axis, r_max=0.1336 vs tyre R=0.1335",
+     "wheel": "front",
+     "radial_max": 0.1336,
+     "radial_min": 0.0051
+    },
+    {
+     "node": "T990_tire_F_R02",
+     "role": "tire",
+     "material_green_scheme": "tire_rubber",
+     "material_red_scheme": "tire_rubber",
+     "step_solid_index": 86,
+     "step_entity": 37,
+     "step_type": "BREP_WITH_VOIDS",
+     "brep_faces": 1010,
+     "triangles": 47893,
+     "vertices": 38145,
+     "bbox_min": [
+      -0.3462,
+      -0.292,
+      0.0014
+     ],
+     "bbox_max": [
+      -0.0796,
+      -0.2396,
+      0.2682
+     ],
+     "center": [
+      -0.2129,
+      -0.2658,
+      0.1348
+     ],
+     "size": [
+      0.2666,
+      0.0524,
+      0.2668
+     ],
+     "volume_m3": 0.00023914,
+     "area_m2": 0.26494,
+     "cad_rgb": [
+      [
+       8,
+       8,
+       8
+      ]
+     ],
+     "classified_by": "front wheel axis, r_max=0.1336 vs tyre R=0.1335",
+     "wheel": "front",
+     "radial_max": 0.1336,
+     "radial_min": 0.0051
+    },
+    {
+     "node": "T990_tire_F_R03",
+     "role": "tire",
+     "material_green_scheme": "tire_rubber",
+     "material_red_scheme": "tire_rubber",
+     "step_solid_index": 87,
+     "step_entity": 11960,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 283,
+     "triangles": 14168,
+     "vertices": 14730,
+     "bbox_min": [
+      -0.3479,
+      -0.2492,
+      -0.0001
+     ],
+     "bbox_max": [
+      -0.078,
+      -0.2302,
+      0.2697
+     ],
+     "center": [
+      -0.213,
+      -0.2397,
+      0.1348
+     ],
+     "size": [
+      0.2698,
+      0.019,
+      0.2698
+     ],
+     "volume_m3": 4.4845e-05,
+     "area_m2": 0.04091,
+     "cad_rgb": [
+      [
+       255,
+       71,
+       71
+      ]
+     ],
+     "classified_by": "front wheel axis, r_max=0.1351 vs tyre R=0.1335",
+     "wheel": "front",
+     "radial_max": 0.1351,
+     "radial_min": 0.1312
+    },
+    {
+     "node": "T990_tire_R_L04",
+     "role": "tire",
+     "material_green_scheme": "tire_rubber",
+     "material_red_scheme": "tire_rubber",
+     "step_solid_index": 71,
+     "step_entity": 11945,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 353,
+     "triangles": 17668,
+     "vertices": 18370,
+     "bbox_min": [
+      -1.0174,
+      0.2511,
+      0.0002
+     ],
+     "bbox_max": [
+      -0.6756,
+      0.2745,
+      0.3419
+     ],
+     "center": [
+      -0.8465,
+      0.2628,
+      0.1711
+     ],
+     "size": [
+      0.3418,
+      0.0234,
+      0.3418
+     ],
+     "volume_m3": 7.1636e-05,
+     "area_m2": 0.06267,
+     "cad_rgb": [
+      [
+       255,
+       71,
+       71
+      ]
+     ],
+     "classified_by": "rear wheel axis, r_max=0.1714 vs tyre R=0.17",
+     "wheel": "rear",
+     "radial_max": 0.1714,
+     "radial_min": 0.1669
+    },
+    {
+     "node": "T990_tire_R_L05",
+     "role": "tire",
+     "material_green_scheme": "tire_rubber",
+     "material_red_scheme": "tire_rubber",
+     "step_solid_index": 73,
+     "step_entity": 11947,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 1011,
+     "triangles": 38216,
+     "vertices": 32574,
+     "bbox_min": [
+      -1.0158,
+      0.2594,
+      0.0017
+     ],
+     "bbox_max": [
+      -0.6773,
+      0.3255,
+      0.3403
+     ],
+     "center": [
+      -0.8466,
+      0.2925,
+      0.171
+     ],
+     "size": [
+      0.3386,
+      0.0661,
+      0.3386
+     ],
+     "volume_m3": 0.00042874,
+     "area_m2": 0.42493,
+     "cad_rgb": [
+      [
+       64,
+       119,
+       255
+      ]
+     ],
+     "classified_by": "rear wheel axis, r_max=0.1699 vs tyre R=0.17",
+     "wheel": "rear",
+     "radial_max": 0.1699,
+     "radial_min": 0.0059
+    },
+    {
+     "node": "T990_tire_R_L06",
+     "role": "tire",
+     "material_green_scheme": "tire_rubber",
+     "material_red_scheme": "tire_rubber",
+     "step_solid_index": 72,
+     "step_entity": 11946,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 1196,
+     "triangles": 53880,
+     "vertices": 43487,
+     "bbox_min": [
+      -1.0158,
+      0.2001,
+      0.0018
+     ],
+     "bbox_max": [
+      -0.6774,
+      0.276,
+      0.3404
+     ],
+     "center": [
+      -0.8466,
+      0.238,
+      0.1711
+     ],
+     "size": [
+      0.3385,
+      0.0759,
+      0.3387
+     ],
+     "volume_m3": 0.00046415,
+     "area_m2": 0.47217,
+     "cad_rgb": [
+      [
+       64,
+       119,
+       255
+      ]
+     ],
+     "classified_by": "rear wheel axis, r_max=0.1699 vs tyre R=0.17",
+     "wheel": "rear",
+     "radial_max": 0.1699,
+     "radial_min": 0.0059
+    },
+    {
+     "node": "T990_tire_R_R04",
+     "role": "tire",
+     "material_green_scheme": "tire_rubber",
+     "material_red_scheme": "tire_rubber",
+     "step_solid_index": 94,
+     "step_entity": 11967,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 353,
+     "triangles": 17668,
+     "vertices": 18370,
+     "bbox_min": [
+      -1.0174,
+      -0.2745,
+      0.0002
+     ],
+     "bbox_max": [
+      -0.6756,
+      -0.2511,
+      0.3419
+     ],
+     "center": [
+      -0.8465,
+      -0.2628,
+      0.1711
+     ],
+     "size": [
+      0.3418,
+      0.0234,
+      0.3418
+     ],
+     "volume_m3": 7.1636e-05,
+     "area_m2": 0.06267,
+     "cad_rgb": [
+      [
+       255,
+       71,
+       71
+      ]
+     ],
+     "classified_by": "rear wheel axis, r_max=0.1714 vs tyre R=0.17",
+     "wheel": "rear",
+     "radial_max": 0.1714,
+     "radial_min": 0.1669
+    },
+    {
+     "node": "T990_tire_R_R05",
+     "role": "tire",
+     "material_green_scheme": "tire_rubber",
+     "material_red_scheme": "tire_rubber",
+     "step_solid_index": 92,
+     "step_entity": 11965,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 1011,
+     "triangles": 38552,
+     "vertices": 32724,
+     "bbox_min": [
+      -1.0158,
+      -0.3255,
+      0.0017
+     ],
+     "bbox_max": [
+      -0.6773,
+      -0.2594,
+      0.3403
+     ],
+     "center": [
+      -0.8466,
+      -0.2925,
+      0.171
+     ],
+     "size": [
+      0.3386,
+      0.0661,
+      0.3386
+     ],
+     "volume_m3": 0.0004274,
+     "area_m2": 0.42493,
+     "cad_rgb": [
+      [
+       8,
+       8,
+       8
+      ]
+     ],
+     "classified_by": "rear wheel axis, r_max=0.1699 vs tyre R=0.17",
+     "wheel": "rear",
+     "radial_max": 0.1699,
+     "radial_min": 0.0059
+    },
+    {
+     "node": "T990_tire_R_R06",
+     "role": "tire",
+     "material_green_scheme": "tire_rubber",
+     "material_red_scheme": "tire_rubber",
+     "step_solid_index": 91,
+     "step_entity": 11964,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 1196,
+     "triangles": 54308,
+     "vertices": 43719,
+     "bbox_min": [
+      -1.0158,
+      -0.276,
+      0.0018
+     ],
+     "bbox_max": [
+      -0.6774,
+      -0.2001,
+      0.3404
+     ],
+     "center": [
+      -0.8466,
+      -0.238,
+      0.1711
+     ],
+     "size": [
+      0.3385,
+      0.0759,
+      0.3387
+     ],
+     "volume_m3": 0.00046414,
+     "area_m2": 0.47217,
+     "cad_rgb": [
+      [
+       8,
+       8,
+       8
+      ]
+     ],
+     "classified_by": "rear wheel axis, r_max=0.1699 vs tyre R=0.17",
+     "wheel": "rear",
+     "radial_max": 0.1699,
+     "radial_min": 0.0059
+    },
+    {
+     "node": null,
+     "role": "DROP_degenerate",
+     "material_green_scheme": null,
+     "material_red_scheme": null,
+     "step_solid_index": 9,
+     "step_entity": 11883,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 2,
+     "triangles": 2,
+     "vertices": 6,
+     "bbox_min": [
+      -0.7447,
+      0.0695,
+      0.3652
+     ],
+     "bbox_max": [
+      -0.7447,
+      0.0695,
+      0.3652
+     ],
+     "center": [
+      -0.7447,
+      0.0695,
+      0.3652
+     ],
+     "size": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "volume_m3": 8.8233e-24,
+     "area_m2": 0.0,
+     "cad_rgb": [
+      [
+       255,
+       151,
+       0
+      ]
+     ],
+     "classified_by": "zero-area solid (healing artefact)"
+    }
+   ]
+  },
+  "t880": {
+   "glb": "t880.glb",
+   "glb_bytes": 59435820,
+   "cad_solids": 79,
+   "exported_nodes": 79,
+   "dropped": [],
+   "alignment_all_cuts_zero_shared_edges": true,
+   "self_check_errors": [],
+   "self_check_notes": [
+    "T880_footboard_L01: topological genus 16 (through-holes), open edges 0",
+    "T880_footboard_R01: topological genus 13 (through-holes), open edges 0"
+   ],
+   "parts": [
+    {
+     "node": "T880_body_lower_shell_C01",
+     "role": "body_lower_shell",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 57,
+     "step_entity": 77905,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 6546,
+     "triangles": 423338,
+     "vertices": 321296,
+     "bbox_min": [
+      -0.9926,
+      -0.2259,
+      0.1011
+     ],
+     "bbox_max": [
+      -0.0303,
+      0.2259,
+      0.4951
+     ],
+     "center": [
+      -0.5115,
+      0.0,
+      0.2981
+     ],
+     "size": [
+      0.9623,
+      0.4518,
+      0.394
+     ],
+     "volume_m3": 0.0027257,
+     "area_m2": 2.20288,
+     "cad_rgb": [
+      [
+       84,
+       71,
+       0
+      ]
+     ],
+     "classified_by": "largest one-piece body solid (lower shell/footwell/console base)"
+    },
+    {
+     "node": "T880_chassis_mech_C01",
+     "role": "chassis_mech",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 37,
+     "step_entity": 77885,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 54,
+     "triangles": 1820,
+     "vertices": 1504,
+     "bbox_min": [
+      -0.1601,
+      -0.0256,
+      0.3191
+     ],
+     "bbox_max": [
+      -0.1452,
+      0.0256,
+      0.3401
+     ],
+     "center": [
+      -0.1527,
+      0.0,
+      0.3296
+     ],
+     "size": [
+      0.0149,
+      0.0512,
+      0.021
+     ],
+     "volume_m3": 3.955e-06,
+     "area_m2": 0.00583,
+     "cad_rgb": [
+      [
+       34,
+       8,
+       154
+      ]
+     ],
+     "classified_by": "default: internal/mechanical solid"
+    },
+    {
+     "node": "T880_chassis_mech_C02",
+     "role": "chassis_mech",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 72,
+     "step_entity": 77919,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 512,
+     "triangles": 27846,
+     "vertices": 22395,
+     "bbox_min": [
+      -0.2501,
+      -0.0865,
+      0.2384
+     ],
+     "bbox_max": [
+      -0.1044,
+      0.0865,
+      0.3438
+     ],
+     "center": [
+      -0.1772,
+      0.0,
+      0.2911
+     ],
+     "size": [
+      0.1457,
+      0.173,
+      0.1053
+     ],
+     "volume_m3": 7.8123e-05,
+     "area_m2": 0.08296,
+     "cad_rgb": [
+      [
+       17,
+       44,
+       3
+      ]
+     ],
+     "classified_by": "default: internal/mechanical solid"
+    },
+    {
+     "node": "T880_chassis_mech_C03",
+     "role": "chassis_mech",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 53,
+     "step_entity": 77901,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 54,
+     "triangles": 1820,
+     "vertices": 1504,
+     "bbox_min": [
+      -0.2077,
+      -0.0256,
+      0.3191
+     ],
+     "bbox_max": [
+      -0.1928,
+      0.0256,
+      0.3401
+     ],
+     "center": [
+      -0.2003,
+      0.0,
+      0.3296
+     ],
+     "size": [
+      0.0149,
+      0.0512,
+      0.021
+     ],
+     "volume_m3": 3.955e-06,
+     "area_m2": 0.00583,
+     "cad_rgb": [
+      [
+       34,
+       8,
+       154
+      ]
+     ],
+     "classified_by": "default: internal/mechanical solid"
+    },
+    {
+     "node": "T880_chassis_mech_C04",
+     "role": "chassis_mech",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 44,
+     "step_entity": 77892,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 98,
+     "triangles": 6484,
+     "vertices": 5154,
+     "bbox_min": [
+      -0.3035,
+      -0.0526,
+      0.2477
+     ],
+     "bbox_max": [
+      -0.2894,
+      0.0526,
+      0.2706
+     ],
+     "center": [
+      -0.2964,
+      0.0,
+      0.2591
+     ],
+     "size": [
+      0.0141,
+      0.1052,
+      0.0229
+     ],
+     "volume_m3": 7.0776e-06,
+     "area_m2": 0.00692,
+     "cad_rgb": [
+      [
+       149,
+       79,
+       33
+      ]
+     ],
+     "classified_by": "default: internal/mechanical solid"
+    },
+    {
+     "node": "T880_chassis_mech_C05",
+     "role": "chassis_mech",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 56,
+     "step_entity": 77904,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 289,
+     "triangles": 18702,
+     "vertices": 13453,
+     "bbox_min": [
+      -0.3338,
+      -0.16,
+      0.1251
+     ],
+     "bbox_max": [
+      -0.2601,
+      0.16,
+      0.1635
+     ],
+     "center": [
+      -0.297,
+      0.0,
+      0.1443
+     ],
+     "size": [
+      0.0737,
+      0.3199,
+      0.0384
+     ],
+     "volume_m3": 9.5549e-05,
+     "area_m2": 0.07623,
+     "cad_rgb": [
+      [
+       8,
+       8,
+       8
+      ]
+     ],
+     "classified_by": "default: internal/mechanical solid"
+    },
+    {
+     "node": "T880_chassis_mech_C06",
+     "role": "chassis_mech",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 59,
+     "step_entity": 77907,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 38,
+     "triangles": 2464,
+     "vertices": 2248,
+     "bbox_min": [
+      -0.4395,
+      -0.17,
+      0.1313
+     ],
+     "bbox_max": [
+      -0.4195,
+      0.17,
+      0.1413
+     ],
+     "center": [
+      -0.4295,
+      0.0,
+      0.1363
+     ],
+     "size": [
+      0.02,
+      0.34,
+      0.01
+     ],
+     "volume_m3": 2.5764e-05,
+     "area_m2": 0.03489,
+     "cad_rgb": [
+      [
+       105,
+       10,
+       2
+      ]
+     ],
+     "classified_by": "default: internal/mechanical solid"
+    },
+    {
+     "node": "T880_chassis_mech_C07",
+     "role": "chassis_mech",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 58,
+     "step_entity": 77906,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 389,
+     "triangles": 20790,
+     "vertices": 16808,
+     "bbox_min": [
+      -0.642,
+      -0.1993,
+      0.1078
+     ],
+     "bbox_max": [
+      -0.2348,
+      0.1993,
+      0.2011
+     ],
+     "center": [
+      -0.4384,
+      0.0,
+      0.1545
+     ],
+     "size": [
+      0.4072,
+      0.3986,
+      0.0933
+     ],
+     "volume_m3": 0.00029903,
+     "area_m2": 0.28699,
+     "cad_rgb": [
+      [
+       10,
+       103,
+       63
+      ]
+     ],
+     "classified_by": "default: internal/mechanical solid"
+    },
+    {
+     "node": "T880_chassis_mech_C08",
+     "role": "chassis_mech",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 23,
+     "step_entity": 77871,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 38,
+     "triangles": 2462,
+     "vertices": 2247,
+     "bbox_min": [
+      -0.5835,
+      -0.17,
+      0.1313
+     ],
+     "bbox_max": [
+      -0.5635,
+      0.17,
+      0.1413
+     ],
+     "center": [
+      -0.5735,
+      0.0,
+      0.1363
+     ],
+     "size": [
+      0.02,
+      0.34,
+      0.01
+     ],
+     "volume_m3": 2.5764e-05,
+     "area_m2": 0.03489,
+     "cad_rgb": [
+      [
+       105,
+       10,
+       2
+      ]
+     ],
+     "classified_by": "default: internal/mechanical solid"
+    },
+    {
+     "node": "T880_chassis_mech_C09",
+     "role": "chassis_mech",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 51,
+     "step_entity": 77899,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 41,
+     "triangles": 2199,
+     "vertices": 2168,
+     "bbox_min": [
+      -0.8755,
+      -0.2994,
+      0.1324
+     ],
+     "bbox_max": [
+      -0.8175,
+      0.2994,
+      0.1898
+     ],
+     "center": [
+      -0.8465,
+      0.0,
+      0.1611
+     ],
+     "size": [
+      0.058,
+      0.5988,
+      0.0574
+     ],
+     "volume_m3": 7.4375e-05,
+     "area_m2": 0.0277,
+     "cad_rgb": [
+      [
+       24,
+       112,
+       255
+      ]
+     ],
+     "classified_by": "default: internal/mechanical solid"
+    },
+    {
+     "node": "T880_chassis_mech_C10",
+     "role": "chassis_mech",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 3,
+     "step_entity": 77851,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 242,
+     "triangles": 18620,
+     "vertices": 13672,
+     "bbox_min": [
+      -0.9926,
+      -0.0371,
+      0.2115
+     ],
+     "bbox_max": [
+      -0.9112,
+      0.0371,
+      0.2363
+     ],
+     "center": [
+      -0.9519,
+      0.0,
+      0.2239
+     ],
+     "size": [
+      0.0814,
+      0.0743,
+      0.0248
+     ],
+     "volume_m3": 2.9732e-05,
+     "area_m2": 0.0269,
+     "cad_rgb": [
+      [
+       17,
+       44,
+       3
+      ]
+     ],
+     "classified_by": "default: internal/mechanical solid"
+    },
+    {
+     "node": "T880_chassis_mech_C11",
+     "role": "chassis_mech",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 20,
+     "step_entity": 77868,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 660,
+     "triangles": 43296,
+     "vertices": 30709,
+     "bbox_min": [
+      -0.9787,
+      -0.0429,
+      0.1462
+     ],
+     "bbox_max": [
+      -0.9458,
+      0.0429,
+      0.2851
+     ],
+     "center": [
+      -0.9622,
+      0.0,
+      0.2157
+     ],
+     "size": [
+      0.033,
+      0.0857,
+      0.1388
+     ],
+     "volume_m3": 2.3467e-05,
+     "area_m2": 0.02008,
+     "cad_rgb": [
+      [
+       8,
+       81,
+       8
+      ]
+     ],
+     "classified_by": "default: internal/mechanical solid"
+    },
+    {
+     "node": "T880_chassis_mech_L01",
+     "role": "chassis_mech",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 17,
+     "step_entity": 77865,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 8,
+     "triangles": 936,
+     "vertices": 875,
+     "bbox_min": [
+      -0.218,
+      0.1402,
+      0.1298
+     ],
+     "bbox_max": [
+      -0.208,
+      0.2709,
+      0.2267
+     ],
+     "center": [
+      -0.213,
+      0.2055,
+      0.1783
+     ],
+     "size": [
+      0.01,
+      0.1307,
+      0.0969
+     ],
+     "volume_m3": 1.6328e-05,
+     "area_m2": 0.00683,
+     "cad_rgb": [
+      [
+       27,
+       17,
+       55
+      ]
+     ],
+     "classified_by": "default: internal/mechanical solid"
+    },
+    {
+     "node": "T880_chassis_mech_L02",
+     "role": "chassis_mech",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 38,
+     "step_entity": 77886,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 30,
+     "triangles": 1742,
+     "vertices": 1381,
+     "bbox_min": [
+      -0.2239,
+      0.1329,
+      0.2099
+     ],
+     "bbox_max": [
+      -0.2021,
+      0.1574,
+      0.2312
+     ],
+     "center": [
+      -0.213,
+      0.1451,
+      0.2206
+     ],
+     "size": [
+      0.0218,
+      0.0245,
+      0.0213
+     ],
+     "volume_m3": 1.7639e-06,
+     "area_m2": 0.00237,
+     "cad_rgb": [
+      [
+       19,
+       30,
+       0
+      ]
+     ],
+     "classified_by": "default: internal/mechanical solid"
+    },
+    {
+     "node": "T880_chassis_mech_L03",
+     "role": "chassis_mech",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 33,
+     "step_entity": 77881,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 188,
+     "triangles": 5820,
+     "vertices": 4961,
+     "bbox_min": [
+      -0.2899,
+      0.1301,
+      0.1156
+     ],
+     "bbox_max": [
+      -0.193,
+      0.1883,
+      0.1606
+     ],
+     "center": [
+      -0.2414,
+      0.1592,
+      0.1381
+     ],
+     "size": [
+      0.097,
+      0.0581,
+      0.045
+     ],
+     "volume_m3": 3.4107e-05,
+     "area_m2": 0.02829,
+     "cad_rgb": [
+      [
+       8,
+       34,
+       154
+      ]
+     ],
+     "classified_by": "default: internal/mechanical solid"
+    },
+    {
+     "node": "T880_chassis_mech_L04",
+     "role": "chassis_mech",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 1,
+     "step_entity": 77849,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 108,
+     "triangles": 6884,
+     "vertices": 4984,
+     "bbox_min": [
+      -0.7812,
+      0.0386,
+      0.1272
+     ],
+     "bbox_max": [
+      -0.6941,
+      0.0512,
+      0.1454
+     ],
+     "center": [
+      -0.7377,
+      0.0449,
+      0.1363
+     ],
+     "size": [
+      0.087,
+      0.0126,
+      0.0182
+     ],
+     "volume_m3": 3.3939e-06,
+     "area_m2": 0.00377,
+     "cad_rgb": [
+      [
+       24,
+       112,
+       255
+      ]
+     ],
+     "classified_by": "default: internal/mechanical solid"
+    },
+    {
+     "node": "T880_chassis_mech_L05",
+     "role": "chassis_mech",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 12,
+     "step_entity": 77860,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 20,
+     "triangles": 2666,
+     "vertices": 2051,
+     "bbox_min": [
+      -0.8936,
+      -0.0264,
+      0.1138
+     ],
+     "bbox_max": [
+      -0.7142,
+      0.0906,
+      0.2083
+     ],
+     "center": [
+      -0.8039,
+      0.0321,
+      0.1611
+     ],
+     "size": [
+      0.1795,
+      0.1171,
+      0.0945
+     ],
+     "volume_m3": 0.00058536,
+     "area_m2": 0.05573,
+     "cad_rgb": [
+      [
+       149,
+       79,
+       33
+      ]
+     ],
+     "classified_by": "default: internal/mechanical solid"
+    },
+    {
+     "node": "T880_chassis_mech_L06",
+     "role": "chassis_mech",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 62,
+     "step_entity": 77909,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 15,
+     "triangles": 2158,
+     "vertices": 1541,
+     "bbox_min": [
+      -0.8932,
+      0.0909,
+      0.1239
+     ],
+     "bbox_max": [
+      -0.7235,
+      0.198,
+      0.2415
+     ],
+     "center": [
+      -0.8084,
+      0.1444,
+      0.1827
+     ],
+     "size": [
+      0.1698,
+      0.1071,
+      0.1177
+     ],
+     "volume_m3": 0.00058784,
+     "area_m2": 0.0503,
+     "cad_rgb": [
+      [
+       149,
+       79,
+       33
+      ]
+     ],
+     "classified_by": "default: internal/mechanical solid"
+    },
+    {
+     "node": "T880_chassis_mech_R01",
+     "role": "chassis_mech",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 35,
+     "step_entity": 77883,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 8,
+     "triangles": 936,
+     "vertices": 875,
+     "bbox_min": [
+      -0.218,
+      -0.2709,
+      0.1298
+     ],
+     "bbox_max": [
+      -0.208,
+      -0.1402,
+      0.2267
+     ],
+     "center": [
+      -0.213,
+      -0.2055,
+      0.1783
+     ],
+     "size": [
+      0.01,
+      0.1307,
+      0.0969
+     ],
+     "volume_m3": 1.6328e-05,
+     "area_m2": 0.00683,
+     "cad_rgb": [
+      [
+       27,
+       17,
+       55
+      ]
+     ],
+     "classified_by": "default: internal/mechanical solid"
+    },
+    {
+     "node": "T880_chassis_mech_R02",
+     "role": "chassis_mech",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 13,
+     "step_entity": 77861,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 30,
+     "triangles": 1742,
+     "vertices": 1381,
+     "bbox_min": [
+      -0.2239,
+      -0.1574,
+      0.2099
+     ],
+     "bbox_max": [
+      -0.2021,
+      -0.1329,
+      0.2312
+     ],
+     "center": [
+      -0.213,
+      -0.1451,
+      0.2206
+     ],
+     "size": [
+      0.0218,
+      0.0245,
+      0.0213
+     ],
+     "volume_m3": 1.7639e-06,
+     "area_m2": 0.00237,
+     "cad_rgb": [
+      [
+       19,
+       30,
+       0
+      ]
+     ],
+     "classified_by": "default: internal/mechanical solid"
+    },
+    {
+     "node": "T880_chassis_mech_R03",
+     "role": "chassis_mech",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 9,
+     "step_entity": 77857,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 188,
+     "triangles": 5840,
+     "vertices": 4971,
+     "bbox_min": [
+      -0.2899,
+      -0.1883,
+      0.1156
+     ],
+     "bbox_max": [
+      -0.193,
+      -0.1301,
+      0.1606
+     ],
+     "center": [
+      -0.2414,
+      -0.1592,
+      0.1381
+     ],
+     "size": [
+      0.097,
+      0.0581,
+      0.045
+     ],
+     "volume_m3": 3.4108e-05,
+     "area_m2": 0.02829,
+     "cad_rgb": [
+      [
+       8,
+       34,
+       154
+      ]
+     ],
+     "classified_by": "default: internal/mechanical solid"
+    },
+    {
+     "node": "T880_chassis_mech_R04",
+     "role": "chassis_mech",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 34,
+     "step_entity": 77882,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 62,
+     "triangles": 1996,
+     "vertices": 1690,
+     "bbox_min": [
+      -0.5272,
+      -0.1691,
+      0.1387
+     ],
+     "bbox_max": [
+      -0.4487,
+      -0.1171,
+      0.1592
+     ],
+     "center": [
+      -0.488,
+      -0.1431,
+      0.149
+     ],
+     "size": [
+      0.0785,
+      0.052,
+      0.0205
+     ],
+     "volume_m3": 1.026e-05,
+     "area_m2": 0.01158,
+     "cad_rgb": [
+      [
+       8,
+       34,
+       154
+      ]
+     ],
+     "classified_by": "default: internal/mechanical solid"
+    },
+    {
+     "node": "T880_chassis_mech_R05",
+     "role": "chassis_mech",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 41,
+     "step_entity": 77889,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 20,
+     "triangles": 2664,
+     "vertices": 2050,
+     "bbox_min": [
+      -0.8937,
+      -0.208,
+      0.1238
+     ],
+     "bbox_max": [
+      -0.724,
+      -0.0909,
+      0.2415
+     ],
+     "center": [
+      -0.8089,
+      -0.1494,
+      0.1827
+     ],
+     "size": [
+      0.1698,
+      0.1171,
+      0.1177
+     ],
+     "volume_m3": 0.00058536,
+     "area_m2": 0.05573,
+     "cad_rgb": [
+      [
+       149,
+       79,
+       33
+      ]
+     ],
+     "classified_by": "default: internal/mechanical solid"
+    },
+    {
+     "node": "T880_chassis_mech_R06",
+     "role": "chassis_mech",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 15,
+     "step_entity": 77863,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 113,
+     "triangles": 14884,
+     "vertices": 9538,
+     "bbox_min": [
+      -0.8689,
+      -0.1136,
+      0.1461
+     ],
+     "bbox_max": [
+      -0.8241,
+      -0.0588,
+      0.155
+     ],
+     "center": [
+      -0.8465,
+      -0.0862,
+      0.1505
+     ],
+     "size": [
+      0.0448,
+      0.0548,
+      0.0089
+     ],
+     "volume_m3": 8.4429e-06,
+     "area_m2": 0.01006,
+     "cad_rgb": [
+      [
+       255,
+       0,
+       255
+      ]
+     ],
+     "classified_by": "default: internal/mechanical solid"
+    },
+    {
+     "node": "T880_chassis_mech_R07",
+     "role": "chassis_mech",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 42,
+     "step_entity": 77890,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 75,
+     "triangles": 4702,
+     "vertices": 3472,
+     "bbox_min": [
+      -0.8655,
+      -0.1012,
+      0.151
+     ],
+     "bbox_max": [
+      -0.8274,
+      -0.0711,
+      0.1801
+     ],
+     "center": [
+      -0.8465,
+      -0.0862,
+      0.1655
+     ],
+     "size": [
+      0.0381,
+      0.0301,
+      0.0291
+     ],
+     "volume_m3": 7.6664e-06,
+     "area_m2": 0.00736,
+     "cad_rgb": [
+      [
+       255,
+       0,
+       255
+      ]
+     ],
+     "classified_by": "default: internal/mechanical solid"
+    },
+    {
+     "node": "T880_dashboard_console_C01",
+     "role": "dashboard_console",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 8,
+     "step_entity": 77856,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 159,
+     "triangles": 3944,
+     "vertices": 3500,
+     "bbox_min": [
+      -0.5507,
+      -0.0508,
+      0.3921
+     ],
+     "bbox_max": [
+      -0.4955,
+      0.0508,
+      0.4448
+     ],
+     "center": [
+      -0.5231,
+      0.0,
+      0.4184
+     ],
+     "size": [
+      0.0552,
+      0.1017,
+      0.0527
+     ],
+     "volume_m3": 1.2841e-05,
+     "area_m2": 0.01618,
+     "cad_rgb": [
+      [
+       255,
+       8,
+       8
+      ]
+     ],
+     "classified_by": "whole-solid bbox signature"
+    },
+    {
+     "node": "T880_dashboard_console_L01",
+     "role": "dashboard_console",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 22,
+     "step_entity": 77870,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 336,
+     "triangles": 16649,
+     "vertices": 13061,
+     "bbox_min": [
+      -0.46,
+      0.0641,
+      0.3046
+     ],
+     "bbox_max": [
+      -0.3593,
+      0.1008,
+      0.4822
+     ],
+     "center": [
+      -0.4097,
+      0.0825,
+      0.3934
+     ],
+     "size": [
+      0.1006,
+      0.0368,
+      0.1777
+     ],
+     "volume_m3": 3.7998e-05,
+     "area_m2": 0.04378,
+     "cad_rgb": [
+      [
+       57,
+       119,
+       141
+      ]
+     ],
+     "classified_by": "whole-solid bbox signature"
+    },
+    {
+     "node": "T880_dashboard_console_R01",
+     "role": "dashboard_console",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 52,
+     "step_entity": 77900,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 376,
+     "triangles": 18429,
+     "vertices": 14324,
+     "bbox_min": [
+      -0.46,
+      -0.1064,
+      0.2934
+     ],
+     "bbox_max": [
+      -0.3593,
+      -0.0641,
+      0.4822
+     ],
+     "center": [
+      -0.4097,
+      -0.0852,
+      0.3878
+     ],
+     "size": [
+      0.1006,
+      0.0423,
+      0.1888
+     ],
+     "volume_m3": 3.9615e-05,
+     "area_m2": 0.04607,
+     "cad_rgb": [
+      [
+       154,
+       34,
+       81
+      ]
+     ],
+     "classified_by": "whole-solid bbox signature"
+    },
+    {
+     "node": "T880_exhaust_R01",
+     "role": "exhaust",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 48,
+     "step_entity": 77896,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 476,
+     "triangles": 34934,
+     "vertices": 25912,
+     "bbox_min": [
+      -0.405,
+      -0.1816,
+      0.3307
+     ],
+     "bbox_max": [
+      -0.3681,
+      -0.12,
+      0.6444
+     ],
+     "center": [
+      -0.3865,
+      -0.1508,
+      0.4875
+     ],
+     "size": [
+      0.0369,
+      0.0616,
+      0.3136
+     ],
+     "volume_m3": 4.9692e-05,
+     "area_m2": 0.05706,
+     "cad_rgb": [
+      [
+       255,
+       39,
+       255
+      ]
+     ],
+     "classified_by": "whole-solid bbox signature"
+    },
+    {
+     "node": "T880_exhaust_R02",
+     "role": "exhaust",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 60,
+     "step_entity": 77908,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 299,
+     "triangles": 19360,
+     "vertices": 14036,
+     "bbox_min": [
+      -0.4405,
+      -0.1822,
+      0.3285
+     ],
+     "bbox_max": [
+      -0.367,
+      -0.1002,
+      0.3737
+     ],
+     "center": [
+      -0.4037,
+      -0.1412,
+      0.3511
+     ],
+     "size": [
+      0.0735,
+      0.082,
+      0.0452
+     ],
+     "volume_m3": 5.4492e-05,
+     "area_m2": 0.04828,
+     "cad_rgb": [
+      [
+       255,
+       39,
+       255
+      ]
+     ],
+     "classified_by": "whole-solid bbox signature"
+    },
+    {
+     "node": "T880_exhaust_R03",
+     "role": "exhaust",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 28,
+     "step_entity": 77876,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 369,
+     "triangles": 26263,
+     "vertices": 19749,
+     "bbox_min": [
+      -0.4292,
+      -0.1829,
+      0.3307
+     ],
+     "bbox_max": [
+      -0.3911,
+      -0.1207,
+      0.6444
+     ],
+     "center": [
+      -0.4102,
+      -0.1518,
+      0.4875
+     ],
+     "size": [
+      0.0381,
+      0.0622,
+      0.3136
+     ],
+     "volume_m3": 4.4724e-05,
+     "area_m2": 0.05577,
+     "cad_rgb": [
+      [
+       255,
+       39,
+       255
+      ]
+     ],
+     "classified_by": "whole-solid bbox signature"
+    },
+    {
+     "node": "T880_footboard_L01",
+     "role": "footboard",
+     "material_green_scheme": "step_grey",
+     "material_red_scheme": "step_grey",
+     "step_solid_index": 7,
+     "step_entity": 77855,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 228,
+     "triangles": 27566,
+     "vertices": 20475,
+     "bbox_min": [
+      -0.6138,
+      0.1056,
+      0.1263
+     ],
+     "bbox_max": [
+      -0.4202,
+      0.2035,
+      0.1577
+     ],
+     "center": [
+      -0.517,
+      0.1545,
+      0.142
+     ],
+     "size": [
+      0.1935,
+      0.098,
+      0.0314
+     ],
+     "volume_m3": 3.5183e-05,
+     "area_m2": 0.04344,
+     "cad_rgb": [
+      [
+       50,
+       44,
+       118
+      ]
+     ],
+     "classified_by": "whole-solid bbox signature",
+     "genus_holes": 16
+    },
+    {
+     "node": "T880_footboard_R01",
+     "role": "footboard",
+     "material_green_scheme": "step_grey",
+     "material_red_scheme": "step_grey",
+     "step_solid_index": 25,
+     "step_entity": 77873,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 233,
+     "triangles": 21273,
+     "vertices": 15877,
+     "bbox_min": [
+      -0.6138,
+      -0.2035,
+      0.1263
+     ],
+     "bbox_max": [
+      -0.4202,
+      -0.1056,
+      0.1577
+     ],
+     "center": [
+      -0.517,
+      -0.1545,
+      0.142
+     ],
+     "size": [
+      0.1935,
+      0.098,
+      0.0314
+     ],
+     "volume_m3": 3.3892e-05,
+     "area_m2": 0.04199,
+     "cad_rgb": [
+      [
+       50,
+       44,
+       118
+      ]
+     ],
+     "classified_by": "whole-solid bbox signature",
+     "genus_holes": 13
+    },
+    {
+     "node": "T880_front_counterweight_C01",
+     "role": "front_counterweight",
+     "material_green_scheme": "green_body",
+     "material_red_scheme": "red_body",
+     "step_solid_index": 2,
+     "step_entity": 77850,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 1659,
+     "triangles": 56566,
+     "vertices": 48680,
+     "bbox_min": [
+      -0.118,
+      -0.1005,
+      0.1115
+     ],
+     "bbox_max": [
+      0.0551,
+      0.1005,
+      0.215
+     ],
+     "center": [
+      -0.0314,
+      0.0,
+      0.1633
+     ],
+     "size": [
+      0.1732,
+      0.2009,
+      0.1035
+     ],
+     "volume_m3": 0.00014673,
+     "area_m2": 0.1435,
+     "cad_rgb": [
+      [
+       24,
+       112,
+       255
+      ]
+     ],
+     "classified_by": "whole-solid bbox signature"
+    },
+    {
+     "node": "T880_front_grille_C01",
+     "role": "front_grille",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 78,
+     "step_entity": 77925,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 997,
+     "triangles": 47654,
+     "vertices": 35190,
+     "bbox_min": [
+      -0.1526,
+      -0.1055,
+      0.223
+     ],
+     "bbox_max": [
+      -0.0354,
+      0.1055,
+      0.4076
+     ],
+     "center": [
+      -0.094,
+      0.0,
+      0.3153
+     ],
+     "size": [
+      0.1172,
+      0.211,
+      0.1846
+     ],
+     "volume_m3": 0.00014042,
+     "area_m2": 0.11929,
+     "cad_rgb": [
+      [
+       18,
+       18,
+       18
+      ]
+     ],
+     "classified_by": "whole-solid bbox signature"
+    },
+    {
+     "node": "T880_headlight_lens_L01",
+     "role": "headlight_lens",
+     "material_green_scheme": "headlight_glass",
+     "material_red_scheme": "headlight_t880",
+     "step_solid_index": 69,
+     "step_entity": 77916,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 87,
+     "triangles": 2256,
+     "vertices": 1877,
+     "bbox_min": [
+      -0.0956,
+      0.0172,
+      0.3383
+     ],
+     "bbox_max": [
+      -0.0453,
+      0.0968,
+      0.3857
+     ],
+     "center": [
+      -0.0704,
+      0.057,
+      0.362
+     ],
+     "size": [
+      0.0503,
+      0.0796,
+      0.0473
+     ],
+     "volume_m3": 9.2462e-06,
+     "area_m2": 0.0106,
+     "cad_rgb": [
+      [
+       188,
+       188,
+       188
+      ],
+      [
+       255,
+       255,
+       255
+      ]
+     ],
+     "classified_by": "whole-solid bbox signature"
+    },
+    {
+     "node": "T880_headlight_lens_R01",
+     "role": "headlight_lens",
+     "material_green_scheme": "headlight_glass",
+     "material_red_scheme": "headlight_t880",
+     "step_solid_index": 75,
+     "step_entity": 77922,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 87,
+     "triangles": 2260,
+     "vertices": 1879,
+     "bbox_min": [
+      -0.0956,
+      -0.0968,
+      0.3383
+     ],
+     "bbox_max": [
+      -0.0453,
+      -0.0172,
+      0.3857
+     ],
+     "center": [
+      -0.0704,
+      -0.057,
+      0.362
+     ],
+     "size": [
+      0.0503,
+      0.0796,
+      0.0473
+     ],
+     "volume_m3": 9.2455e-06,
+     "area_m2": 0.0106,
+     "cad_rgb": [
+      [
+       188,
+       188,
+       188
+      ],
+      [
+       255,
+       255,
+       255
+      ]
+     ],
+     "classified_by": "whole-solid bbox signature"
+    },
+    {
+     "node": "T880_headlight_lightbar_C01",
+     "role": "headlight_lightbar",
+     "material_green_scheme": "headlight_t880",
+     "material_red_scheme": "headlight_t880",
+     "step_solid_index": 67,
+     "step_entity": 77914,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 608,
+     "triangles": 19488,
+     "vertices": 15559,
+     "bbox_min": [
+      -0.0971,
+      -0.1005,
+      0.2316
+     ],
+     "bbox_max": [
+      -0.0473,
+      0.1005,
+      0.2694
+     ],
+     "center": [
+      -0.0722,
+      0.0,
+      0.2505
+     ],
+     "size": [
+      0.0498,
+      0.2009,
+      0.0378
+     ],
+     "volume_m3": 1.4515e-05,
+     "area_m2": 0.0211,
+     "cad_rgb": [
+      [
+       154,
+       154,
+       154
+      ]
+     ],
+     "classified_by": "whole-solid bbox signature"
+    },
+    {
+     "node": "T880_headlight_reflector_L01",
+     "role": "headlight_reflector",
+     "material_green_scheme": "chrome_reflector",
+     "material_red_scheme": "headlight_t880",
+     "step_solid_index": 70,
+     "step_entity": 77917,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 658,
+     "triangles": 31241,
+     "vertices": 23425,
+     "bbox_min": [
+      -0.0905,
+      0.0173,
+      0.3399
+     ],
+     "bbox_max": [
+      -0.0483,
+      0.0944,
+      0.3841
+     ],
+     "center": [
+      -0.0694,
+      0.0559,
+      0.362
+     ],
+     "size": [
+      0.0422,
+      0.0772,
+      0.0441
+     ],
+     "volume_m3": 3.8756e-06,
+     "area_m2": 0.01215,
+     "cad_rgb": [
+      [
+       188,
+       188,
+       188
+      ]
+     ],
+     "classified_by": "whole-solid bbox signature"
+    },
+    {
+     "node": "T880_headlight_reflector_R01",
+     "role": "headlight_reflector",
+     "material_green_scheme": "chrome_reflector",
+     "material_red_scheme": "headlight_t880",
+     "step_solid_index": 76,
+     "step_entity": 77923,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 670,
+     "triangles": 31246,
+     "vertices": 23406,
+     "bbox_min": [
+      -0.0905,
+      -0.0944,
+      0.3399
+     ],
+     "bbox_max": [
+      -0.0483,
+      -0.0173,
+      0.3841
+     ],
+     "center": [
+      -0.0694,
+      -0.0559,
+      0.362
+     ],
+     "size": [
+      0.0422,
+      0.0772,
+      0.0441
+     ],
+     "volume_m3": 9.7753e-06,
+     "area_m2": 0.01234,
+     "cad_rgb": [
+      [
+       188,
+       188,
+       188
+      ]
+     ],
+     "classified_by": "whole-solid bbox signature"
+    },
+    {
+     "node": "T880_hood_C01",
+     "role": "hood",
+     "material_green_scheme": "green_body",
+     "material_red_scheme": "red_body",
+     "step_solid_index": 73,
+     "step_entity": 77920,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 892,
+     "triangles": 29569,
+     "vertices": 23589,
+     "bbox_min": [
+      -0.408,
+      -0.1075,
+      0.2033
+     ],
+     "bbox_max": [
+      -0.0384,
+      0.1075,
+      0.4936
+     ],
+     "center": [
+      -0.2232,
+      0.0,
+      0.3484
+     ],
+     "size": [
+      0.3697,
+      0.2151,
+      0.2903
+     ],
+     "volume_m3": 0.00030123,
+     "area_m2": 0.26246,
+     "cad_rgb": [
+      [
+       154,
+       8,
+       8
+      ]
+     ],
+     "classified_by": "whole-solid bbox signature"
+    },
+    {
+     "node": "T880_hood_ornament_C01",
+     "role": "hood_ornament",
+     "material_green_scheme": "trim_chrome",
+     "material_red_scheme": "trim_chrome",
+     "step_solid_index": 68,
+     "step_entity": 77915,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 122,
+     "triangles": 2410,
+     "vertices": 2190,
+     "bbox_min": [
+      -0.1078,
+      -0.0112,
+      0.4162
+     ],
+     "bbox_max": [
+      -0.0528,
+      0.0112,
+      0.441
+     ],
+     "center": [
+      -0.0803,
+      0.0,
+      0.4286
+     ],
+     "size": [
+      0.055,
+      0.0223,
+      0.0248
+     ],
+     "volume_m3": 3.5429e-06,
+     "area_m2": 0.00474,
+     "cad_rgb": [
+      [
+       154,
+       154,
+       154
+      ]
+     ],
+     "classified_by": "whole-solid bbox signature"
+    },
+    {
+     "node": "T880_rear_fender_L01",
+     "role": "rear_fender",
+     "material_green_scheme": "green_body",
+     "material_red_scheme": "red_body",
+     "step_solid_index": 71,
+     "step_entity": 77918,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 347,
+     "triangles": 26076,
+     "vertices": 18333,
+     "bbox_min": [
+      -1.0006,
+      0.1311,
+      0.2761
+     ],
+     "bbox_max": [
+      -0.6656,
+      0.2835,
+      0.4193
+     ],
+     "center": [
+      -0.8331,
+      0.2073,
+      0.3477
+     ],
+     "size": [
+      0.3349,
+      0.1524,
+      0.1432
+     ],
+     "volume_m3": 0.00020556,
+     "area_m2": 0.18718,
+     "cad_rgb": [
+      [
+       81,
+       34,
+       8
+      ],
+      [
+       255,
+       81,
+       0
+      ]
+     ],
+     "classified_by": "whole-solid bbox signature"
+    },
+    {
+     "node": "T880_rear_fender_R01",
+     "role": "rear_fender",
+     "material_green_scheme": "green_body",
+     "material_red_scheme": "red_body",
+     "step_solid_index": 66,
+     "step_entity": 77913,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 347,
+     "triangles": 26132,
+     "vertices": 18339,
+     "bbox_min": [
+      -1.0006,
+      -0.2835,
+      0.2761
+     ],
+     "bbox_max": [
+      -0.6656,
+      -0.1311,
+      0.4193
+     ],
+     "center": [
+      -0.8331,
+      -0.2073,
+      0.3477
+     ],
+     "size": [
+      0.3349,
+      0.1524,
+      0.1432
+     ],
+     "volume_m3": 0.00020571,
+     "area_m2": 0.18714,
+     "cad_rgb": [
+      [
+       81,
+       34,
+       8
+      ],
+      [
+       255,
+       81,
+       0
+      ]
+     ],
+     "classified_by": "whole-solid bbox signature"
+    },
+    {
+     "node": "T880_rim_F_L01",
+     "role": "rim",
+     "material_green_scheme": "rim_silver",
+     "material_red_scheme": "rim_gunmetal",
+     "step_solid_index": 14,
+     "step_entity": 77862,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 1072,
+     "triangles": 45481,
+     "vertices": 36363,
+     "bbox_min": [
+      -0.2915,
+      0.2579,
+      0.0561
+     ],
+     "bbox_max": [
+      -0.1345,
+      0.2881,
+      0.2135
+     ],
+     "center": [
+      -0.213,
+      0.273,
+      0.1348
+     ],
+     "size": [
+      0.157,
+      0.0302,
+      0.1574
+     ],
+     "volume_m3": 5.4938e-05,
+     "area_m2": 0.06325,
+     "cad_rgb": [
+      [
+       255,
+       255,
+       0
+      ]
+     ],
+     "classified_by": "front wheel axis, r_max=0.0789 vs tyre R=0.1335",
+     "wheel": "front",
+     "radial_max": 0.0789,
+     "radial_min": 0.0051
+    },
+    {
+     "node": "T880_rim_F_L02",
+     "role": "rim",
+     "material_green_scheme": "rim_silver",
+     "material_red_scheme": "rim_gunmetal",
+     "step_solid_index": 40,
+     "step_entity": 77888,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 119,
+     "triangles": 10414,
+     "vertices": 7617,
+     "bbox_min": [
+      -0.2424,
+      0.1888,
+      0.1017
+     ],
+     "bbox_max": [
+      -0.1836,
+      0.2216,
+      0.168
+     ],
+     "center": [
+      -0.213,
+      0.2052,
+      0.1348
+     ],
+     "size": [
+      0.0588,
+      0.0328,
+      0.0663
+     ],
+     "volume_m3": 2.3231e-05,
+     "area_m2": 0.0237,
+     "cad_rgb": [
+      [
+       0,
+       156,
+       61
+      ]
+     ],
+     "classified_by": "front wheel axis, r_max=0.0334 vs tyre R=0.1335",
+     "wheel": "front",
+     "radial_max": 0.0334,
+     "radial_min": 0.0051
+    },
+    {
+     "node": "T880_rim_F_L03",
+     "role": "rim",
+     "material_green_scheme": "rim_silver",
+     "material_red_scheme": "rim_gunmetal",
+     "step_solid_index": 31,
+     "step_entity": 77879,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 81,
+     "triangles": 9902,
+     "vertices": 6879,
+     "bbox_min": [
+      -0.2379,
+      0.2666,
+      0.1078
+     ],
+     "bbox_max": [
+      -0.188,
+      0.2862,
+      0.1619
+     ],
+     "center": [
+      -0.213,
+      0.2764,
+      0.1348
+     ],
+     "size": [
+      0.0499,
+      0.0197,
+      0.0541
+     ],
+     "volume_m3": 7.3403e-06,
+     "area_m2": 0.00847,
+     "cad_rgb": [
+      [
+       8,
+       255,
+       8
+      ]
+     ],
+     "classified_by": "front wheel axis, r_max=0.0273 vs tyre R=0.1335",
+     "wheel": "front",
+     "radial_max": 0.0273,
+     "radial_min": 0.0087
+    },
+    {
+     "node": "T880_rim_F_R01",
+     "role": "rim",
+     "material_green_scheme": "rim_silver",
+     "material_red_scheme": "rim_gunmetal",
+     "step_solid_index": 29,
+     "step_entity": 77877,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 1043,
+     "triangles": 45354,
+     "vertices": 35876,
+     "bbox_min": [
+      -0.2915,
+      -0.2881,
+      0.0561
+     ],
+     "bbox_max": [
+      -0.1345,
+      -0.2472,
+      0.2135
+     ],
+     "center": [
+      -0.213,
+      -0.2676,
+      0.1348
+     ],
+     "size": [
+      0.157,
+      0.0409,
+      0.1574
+     ],
+     "volume_m3": 5.4562e-05,
+     "area_m2": 0.06358,
+     "cad_rgb": [
+      [
+       255,
+       255,
+       0
+      ]
+     ],
+     "classified_by": "front wheel axis, r_max=0.0789 vs tyre R=0.1335",
+     "wheel": "front",
+     "radial_max": 0.0789,
+     "radial_min": 0.006
+    },
+    {
+     "node": "T880_rim_F_R02",
+     "role": "rim",
+     "material_green_scheme": "rim_silver",
+     "material_red_scheme": "rim_gunmetal",
+     "step_solid_index": 55,
+     "step_entity": 77903,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 81,
+     "triangles": 9902,
+     "vertices": 6879,
+     "bbox_min": [
+      -0.2379,
+      -0.2822,
+      0.1078
+     ],
+     "bbox_max": [
+      -0.188,
+      -0.2626,
+      0.1619
+     ],
+     "center": [
+      -0.213,
+      -0.2724,
+      0.1348
+     ],
+     "size": [
+      0.0499,
+      0.0197,
+      0.0541
+     ],
+     "volume_m3": 7.3403e-06,
+     "area_m2": 0.00847,
+     "cad_rgb": [
+      [
+       8,
+       255,
+       8
+      ]
+     ],
+     "classified_by": "front wheel axis, r_max=0.0273 vs tyre R=0.1335",
+     "wheel": "front",
+     "radial_max": 0.0273,
+     "radial_min": 0.0087
+    },
+    {
+     "node": "T880_rim_R_L04",
+     "role": "rim",
+     "material_green_scheme": "rim_silver",
+     "material_red_scheme": "rim_gunmetal",
+     "step_solid_index": 39,
+     "step_entity": 77887,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 81,
+     "triangles": 9904,
+     "vertices": 6880,
+     "bbox_min": [
+      -0.8715,
+      0.2926,
+      0.144
+     ],
+     "bbox_max": [
+      -0.8215,
+      0.3123,
+      0.1981
+     ],
+     "center": [
+      -0.8465,
+      0.3024,
+      0.1711
+     ],
+     "size": [
+      0.0499,
+      0.0197,
+      0.0541
+     ],
+     "volume_m3": 7.3403e-06,
+     "area_m2": 0.00847,
+     "cad_rgb": [
+      [
+       8,
+       255,
+       8
+      ]
+     ],
+     "classified_by": "rear wheel axis, r_max=0.0273 vs tyre R=0.17",
+     "wheel": "rear",
+     "radial_max": 0.0273,
+     "radial_min": 0.0084
+    },
+    {
+     "node": "T880_rim_R_L05",
+     "role": "rim",
+     "material_green_scheme": "rim_silver",
+     "material_red_scheme": "rim_gunmetal",
+     "step_solid_index": 30,
+     "step_entity": 77878,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 1091,
+     "triangles": 49871,
+     "vertices": 39396,
+     "bbox_min": [
+      -0.9477,
+      0.2747,
+      0.0695
+     ],
+     "bbox_max": [
+      -0.7452,
+      0.3209,
+      0.2726
+     ],
+     "center": [
+      -0.8465,
+      0.2978,
+      0.1711
+     ],
+     "size": [
+      0.2025,
+      0.0462,
+      0.2031
+     ],
+     "volume_m3": 0.00010547,
+     "area_m2": 0.11655,
+     "cad_rgb": [
+      [
+       255,
+       255,
+       0
+      ]
+     ],
+     "classified_by": "rear wheel axis, r_max=0.1021 vs tyre R=0.17",
+     "wheel": "rear",
+     "radial_max": 0.1021,
+     "radial_min": 0.0058
+    },
+    {
+     "node": "T880_rim_R_L06",
+     "role": "rim",
+     "material_green_scheme": "rim_silver",
+     "material_red_scheme": "rim_gunmetal",
+     "step_solid_index": 11,
+     "step_entity": 77859,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 236,
+     "triangles": 28813,
+     "vertices": 19060,
+     "bbox_min": [
+      -0.8815,
+      0.1934,
+      0.1319
+     ],
+     "bbox_max": [
+      -0.8115,
+      0.2524,
+      0.2102
+     ],
+     "center": [
+      -0.8465,
+      0.2229,
+      0.1711
+     ],
+     "size": [
+      0.07,
+      0.0589,
+      0.0783
+     ],
+     "volume_m3": 5.7211e-05,
+     "area_m2": 0.05482,
+     "cad_rgb": [
+      [
+       255,
+       34,
+       0
+      ]
+     ],
+     "classified_by": "rear wheel axis, r_max=0.0397 vs tyre R=0.17",
+     "wheel": "rear",
+     "radial_max": 0.0397,
+     "radial_min": 0.0057
+    },
+    {
+     "node": "T880_rim_R_R03",
+     "role": "rim",
+     "material_green_scheme": "rim_silver",
+     "material_red_scheme": "rim_gunmetal",
+     "step_solid_index": 27,
+     "step_entity": 77875,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 81,
+     "triangles": 9904,
+     "vertices": 6880,
+     "bbox_min": [
+      -0.8715,
+      -0.3093,
+      0.144
+     ],
+     "bbox_max": [
+      -0.8215,
+      -0.2896,
+      0.1981
+     ],
+     "center": [
+      -0.8465,
+      -0.2994,
+      0.1711
+     ],
+     "size": [
+      0.0499,
+      0.0197,
+      0.0541
+     ],
+     "volume_m3": 7.3403e-06,
+     "area_m2": 0.00847,
+     "cad_rgb": [
+      [
+       8,
+       255,
+       8
+      ]
+     ],
+     "classified_by": "rear wheel axis, r_max=0.0273 vs tyre R=0.17",
+     "wheel": "rear",
+     "radial_max": 0.0273,
+     "radial_min": 0.0084
+    },
+    {
+     "node": "T880_rim_R_R04",
+     "role": "rim",
+     "material_green_scheme": "rim_silver",
+     "material_red_scheme": "rim_gunmetal",
+     "step_solid_index": 64,
+     "step_entity": 77911,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 1015,
+     "triangles": 46838,
+     "vertices": 36767,
+     "bbox_min": [
+      -0.9477,
+      -0.3209,
+      0.0695
+     ],
+     "bbox_max": [
+      -0.7452,
+      -0.2742,
+      0.2726
+     ],
+     "center": [
+      -0.8465,
+      -0.2976,
+      0.1711
+     ],
+     "size": [
+      0.2025,
+      0.0467,
+      0.2031
+     ],
+     "volume_m3": 9.3898e-05,
+     "area_m2": 0.1068,
+     "cad_rgb": [
+      [
+       255,
+       255,
+       0
+      ]
+     ],
+     "classified_by": "rear wheel axis, r_max=0.1021 vs tyre R=0.17",
+     "wheel": "rear",
+     "radial_max": 0.1021,
+     "radial_min": 0.0056
+    },
+    {
+     "node": "T880_seat_C01",
+     "role": "seat",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 45,
+     "step_entity": 77893,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 1470,
+     "triangles": 64265,
+     "vertices": 50800,
+     "bbox_min": [
+      -0.9585,
+      -0.1674,
+      0.3226
+     ],
+     "bbox_max": [
+      -0.665,
+      0.1674,
+      0.6238
+     ],
+     "center": [
+      -0.8117,
+      0.0,
+      0.4732
+     ],
+     "size": [
+      0.2935,
+      0.3348,
+      0.3011
+     ],
+     "volume_m3": 0.0004801,
+     "area_m2": 0.47194,
+     "cad_rgb": [
+      [
+       46,
+       37,
+       78
+      ]
+     ],
+     "classified_by": "whole-solid bbox signature"
+    },
+    {
+     "node": "T880_seat_C02",
+     "role": "seat",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 49,
+     "step_entity": 77897,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 988,
+     "triangles": 59806,
+     "vertices": 45333,
+     "bbox_min": [
+      -0.9636,
+      -0.1674,
+      0.3225
+     ],
+     "bbox_max": [
+      -0.8036,
+      0.1674,
+      0.6204
+     ],
+     "center": [
+      -0.8836,
+      0.0,
+      0.4715
+     ],
+     "size": [
+      0.1601,
+      0.3348,
+      0.2979
+     ],
+     "volume_m3": 0.00026821,
+     "area_m2": 0.28156,
+     "cad_rgb": [
+      [
+       84,
+       71,
+       0
+      ]
+     ],
+     "classified_by": "whole-solid bbox signature"
+    },
+    {
+     "node": "T880_seat_L01",
+     "role": "seat",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 0,
+     "step_entity": 77848,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 154,
+     "triangles": 12952,
+     "vertices": 9412,
+     "bbox_min": [
+      -0.9299,
+      0.1414,
+      0.4521
+     ],
+     "bbox_max": [
+      -0.795,
+      0.152,
+      0.5072
+     ],
+     "center": [
+      -0.8624,
+      0.1467,
+      0.4797
+     ],
+     "size": [
+      0.1349,
+      0.0106,
+      0.0551
+     ],
+     "volume_m3": 9.108e-06,
+     "area_m2": 0.01522,
+     "cad_rgb": [
+      [
+       18,
+       18,
+       18
+      ]
+     ],
+     "classified_by": "whole-solid bbox signature"
+    },
+    {
+     "node": "T880_seat_L02",
+     "role": "seat",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 43,
+     "step_entity": 77891,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 109,
+     "triangles": 7700,
+     "vertices": 5886,
+     "bbox_min": [
+      -0.9299,
+      0.149,
+      0.4521
+     ],
+     "bbox_max": [
+      -0.795,
+      0.1627,
+      0.5072
+     ],
+     "center": [
+      -0.8624,
+      0.1559,
+      0.4797
+     ],
+     "size": [
+      0.1349,
+      0.0137,
+      0.055
+     ],
+     "volume_m3": 1.2686e-05,
+     "area_m2": 0.01457,
+     "cad_rgb": [
+      [
+       18,
+       18,
+       18
+      ]
+     ],
+     "classified_by": "whole-solid bbox signature"
+    },
+    {
+     "node": "T880_seat_R01",
+     "role": "seat",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 54,
+     "step_entity": 77902,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 154,
+     "triangles": 12981,
+     "vertices": 9425,
+     "bbox_min": [
+      -0.9299,
+      -0.152,
+      0.4521
+     ],
+     "bbox_max": [
+      -0.795,
+      -0.1414,
+      0.5072
+     ],
+     "center": [
+      -0.8624,
+      -0.1467,
+      0.4797
+     ],
+     "size": [
+      0.1349,
+      0.0106,
+      0.0551
+     ],
+     "volume_m3": 8.7926e-06,
+     "area_m2": 0.01519,
+     "cad_rgb": [
+      [
+       18,
+       18,
+       18
+      ]
+     ],
+     "classified_by": "whole-solid bbox signature"
+    },
+    {
+     "node": "T880_seat_R02",
+     "role": "seat",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 24,
+     "step_entity": 77872,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 109,
+     "triangles": 7828,
+     "vertices": 5956,
+     "bbox_min": [
+      -0.9299,
+      -0.1627,
+      0.4521
+     ],
+     "bbox_max": [
+      -0.795,
+      -0.149,
+      0.5072
+     ],
+     "center": [
+      -0.8624,
+      -0.1559,
+      0.4797
+     ],
+     "size": [
+      0.1349,
+      0.0137,
+      0.055
+     ],
+     "volume_m3": 1.2686e-05,
+     "area_m2": 0.01457,
+     "cad_rgb": [
+      [
+       18,
+       18,
+       18
+      ]
+     ],
+     "classified_by": "whole-solid bbox signature"
+    },
+    {
+     "node": "T880_semicircle_fender_arc_L01",
+     "role": "semicircle_fender_arc",
+     "material_green_scheme": "green_body",
+     "material_red_scheme": "red_body",
+     "step_solid_index": 10,
+     "step_entity": 77858,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 249,
+     "triangles": 17293,
+     "vertices": 12704,
+     "bbox_min": [
+      -0.3624,
+      0.1304,
+      0.1669
+     ],
+     "bbox_max": [
+      -0.1777,
+      0.26,
+      0.2912
+     ],
+     "center": [
+      -0.2701,
+      0.1952,
+      0.2291
+     ],
+     "size": [
+      0.1847,
+      0.1295,
+      0.1243
+     ],
+     "volume_m3": 6.4819e-05,
+     "area_m2": 0.06701,
+     "cad_rgb": [
+      [
+       255,
+       34,
+       34
+      ]
+     ],
+     "classified_by": "whole-solid bbox signature"
+    },
+    {
+     "node": "T880_semicircle_fender_arc_R01",
+     "role": "semicircle_fender_arc",
+     "material_green_scheme": "green_body",
+     "material_red_scheme": "red_body",
+     "step_solid_index": 36,
+     "step_entity": 77884,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 249,
+     "triangles": 17292,
+     "vertices": 12701,
+     "bbox_min": [
+      -0.3624,
+      -0.26,
+      0.1669
+     ],
+     "bbox_max": [
+      -0.1777,
+      -0.1304,
+      0.2912
+     ],
+     "center": [
+      -0.2701,
+      -0.1952,
+      0.2291
+     ],
+     "size": [
+      0.1847,
+      0.1295,
+      0.1243
+     ],
+     "volume_m3": 6.4833e-05,
+     "area_m2": 0.06701,
+     "cad_rgb": [
+      [
+       255,
+       34,
+       34
+      ]
+     ],
+     "classified_by": "whole-solid bbox signature"
+    },
+    {
+     "node": "T880_semicircle_side_panel_L01",
+     "role": "semicircle_side_panel",
+     "material_green_scheme": "green_body",
+     "material_red_scheme": "red_body",
+     "step_solid_index": 74,
+     "step_entity": 77921,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 334,
+     "triangles": 15720,
+     "vertices": 11798,
+     "bbox_min": [
+      -0.3687,
+      0.0785,
+      0.203
+     ],
+     "bbox_max": [
+      -0.0604,
+      0.1079,
+      0.3837
+     ],
+     "center": [
+      -0.2145,
+      0.0932,
+      0.2934
+     ],
+     "size": [
+      0.3084,
+      0.0294,
+      0.1807
+     ],
+     "volume_m3": 9.327e-05,
+     "area_m2": 0.08784,
+     "cad_rgb": [
+      [
+       81,
+       34,
+       8
+      ]
+     ],
+     "classified_by": "whole-solid bbox signature"
+    },
+    {
+     "node": "T880_semicircle_side_panel_R01",
+     "role": "semicircle_side_panel",
+     "material_green_scheme": "green_body",
+     "material_red_scheme": "red_body",
+     "step_solid_index": 77,
+     "step_entity": 77924,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 334,
+     "triangles": 15660,
+     "vertices": 11766,
+     "bbox_min": [
+      -0.3687,
+      -0.1079,
+      0.203
+     ],
+     "bbox_max": [
+      -0.0604,
+      -0.0785,
+      0.3837
+     ],
+     "center": [
+      -0.2145,
+      -0.0932,
+      0.2934
+     ],
+     "size": [
+      0.3084,
+      0.0294,
+      0.1807
+     ],
+     "volume_m3": 9.313e-05,
+     "area_m2": 0.08782,
+     "cad_rgb": [
+      [
+       154,
+       8,
+       8
+      ]
+     ],
+     "classified_by": "whole-solid bbox signature"
+    },
+    {
+     "node": "T880_side_stripe_trim_L01",
+     "role": "side_stripe_trim",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 32,
+     "step_entity": 77880,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 123,
+     "triangles": 6185,
+     "vertices": 4407,
+     "bbox_min": [
+      -0.4793,
+      0.0856,
+      0.1979
+     ],
+     "bbox_max": [
+      -0.3131,
+      0.1044,
+      0.2737
+     ],
+     "center": [
+      -0.3962,
+      0.095,
+      0.2358
+     ],
+     "size": [
+      0.1663,
+      0.0187,
+      0.0758
+     ],
+     "volume_m3": 1.4715e-05,
+     "area_m2": 0.01878,
+     "cad_rgb": [
+      [
+       8,
+       81,
+       8
+      ]
+     ],
+     "classified_by": "whole-solid bbox signature"
+    },
+    {
+     "node": "T880_side_stripe_trim_R01",
+     "role": "side_stripe_trim",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 6,
+     "step_entity": 77854,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 123,
+     "triangles": 6161,
+     "vertices": 4395,
+     "bbox_min": [
+      -0.4793,
+      -0.1044,
+      0.1979
+     ],
+     "bbox_max": [
+      -0.3131,
+      -0.0856,
+      0.2737
+     ],
+     "center": [
+      -0.3962,
+      -0.095,
+      0.2358
+     ],
+     "size": [
+      0.1663,
+      0.0187,
+      0.0758
+     ],
+     "volume_m3": 1.4715e-05,
+     "area_m2": 0.01878,
+     "cad_rgb": [
+      [
+       8,
+       81,
+       8
+      ]
+     ],
+     "classified_by": "whole-solid bbox signature"
+    },
+    {
+     "node": "T880_steering_C01",
+     "role": "steering",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 4,
+     "step_entity": 77852,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 10,
+     "triangles": 2778,
+     "vertices": 1892,
+     "bbox_min": [
+      -0.4696,
+      -0.005,
+      0.1113
+     ],
+     "bbox_max": [
+      -0.2901,
+      0.005,
+      0.4971
+     ],
+     "center": [
+      -0.3799,
+      0.0,
+      0.3042
+     ],
+     "size": [
+      0.1795,
+      0.01,
+      0.3858
+     ],
+     "volume_m3": 3.4313e-05,
+     "area_m2": 0.01403,
+     "cad_rgb": [
+      [
+       255,
+       8,
+       8
+      ]
+     ],
+     "classified_by": "whole-solid bbox signature"
+    },
+    {
+     "node": "T880_steering_C02",
+     "role": "steering",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 65,
+     "step_entity": 77912,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 83,
+     "triangles": 5120,
+     "vertices": 3792,
+     "bbox_min": [
+      -0.3915,
+      -0.0107,
+      0.4594
+     ],
+     "bbox_max": [
+      -0.37,
+      0.0107,
+      0.4907
+     ],
+     "center": [
+      -0.3808,
+      -0.0,
+      0.4751
+     ],
+     "size": [
+      0.0216,
+      0.0215,
+      0.0312
+     ],
+     "volume_m3": 2.752e-06,
+     "area_m2": 0.00163,
+     "cad_rgb": [
+      [
+       81,
+       34,
+       8
+      ]
+     ],
+     "classified_by": "whole-solid bbox signature"
+    },
+    {
+     "node": "T880_steering_C03",
+     "role": "steering",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 19,
+     "step_entity": 77867,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 142,
+     "triangles": 9910,
+     "vertices": 6906,
+     "bbox_min": [
+      -0.5149,
+      -0.0419,
+      0.5219
+     ],
+     "bbox_max": [
+      -0.4655,
+      0.0419,
+      0.5573
+     ],
+     "center": [
+      -0.4902,
+      -0.0,
+      0.5396
+     ],
+     "size": [
+      0.0494,
+      0.0837,
+      0.0354
+     ],
+     "volume_m3": 9.3261e-06,
+     "area_m2": 0.01218,
+     "cad_rgb": [
+      [
+       34,
+       34,
+       34
+      ]
+     ],
+     "classified_by": "whole-solid bbox signature"
+    },
+    {
+     "node": "T880_steering_C04",
+     "role": "steering",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 47,
+     "step_entity": 77895,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 129,
+     "triangles": 17686,
+     "vertices": 12443,
+     "bbox_min": [
+      -0.5772,
+      -0.0977,
+      0.4906
+     ],
+     "bbox_max": [
+      -0.4035,
+      0.0977,
+      0.5913
+     ],
+     "center": [
+      -0.4903,
+      0.0,
+      0.5409
+     ],
+     "size": [
+      0.1737,
+      0.1953,
+      0.1007
+     ],
+     "volume_m3": 4.0618e-05,
+     "area_m2": 0.0362,
+     "cad_rgb": [
+      [
+       255,
+       34,
+       0
+      ]
+     ],
+     "classified_by": "whole-solid bbox signature"
+    },
+    {
+     "node": "T880_steering_C05",
+     "role": "steering",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 18,
+     "step_entity": 77866,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 634,
+     "triangles": 40388,
+     "vertices": 30636,
+     "bbox_min": [
+      -0.5827,
+      -0.0977,
+      0.4552
+     ],
+     "bbox_max": [
+      -0.4056,
+      0.0977,
+      0.6022
+     ],
+     "center": [
+      -0.4941,
+      0.0,
+      0.5287
+     ],
+     "size": [
+      0.1772,
+      0.1954,
+      0.147
+     ],
+     "volume_m3": 0.00014951,
+     "area_m2": 0.12224,
+     "cad_rgb": [
+      [
+       8,
+       8,
+       8
+      ]
+     ],
+     "classified_by": "whole-solid bbox signature"
+    },
+    {
+     "node": "T880_tire_F_L01",
+     "role": "tire",
+     "material_green_scheme": "tire_rubber",
+     "material_red_scheme": "tire_rubber",
+     "step_solid_index": 16,
+     "step_entity": 77864,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 534,
+     "triangles": 25858,
+     "vertices": 21429,
+     "bbox_min": [
+      -0.3465,
+      0.1875,
+      0.0012
+     ],
+     "bbox_max": [
+      -0.0794,
+      0.292,
+      0.2684
+     ],
+     "center": [
+      -0.213,
+      0.2397,
+      0.1348
+     ],
+     "size": [
+      0.2671,
+      0.1045,
+      0.2671
+     ],
+     "volume_m3": 0.0044214,
+     "area_m2": 0.19615,
+     "cad_rgb": [
+      [
+       34,
+       34,
+       34
+      ]
+     ],
+     "classified_by": "front wheel axis, r_max=0.1338 vs tyre R=0.1335",
+     "wheel": "front",
+     "radial_max": 0.1338,
+     "radial_min": 0.0051
+    },
+    {
+     "node": "T880_tire_F_R01",
+     "role": "tire",
+     "material_green_scheme": "tire_rubber",
+     "material_red_scheme": "tire_rubber",
+     "step_solid_index": 26,
+     "step_entity": 77874,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 1000,
+     "triangles": 46601,
+     "vertices": 37427,
+     "bbox_min": [
+      -0.3463,
+      -0.2507,
+      0.0015
+     ],
+     "bbox_max": [
+      -0.0795,
+      -0.1874,
+      0.2682
+     ],
+     "center": [
+      -0.2129,
+      -0.2191,
+      0.1349
+     ],
+     "size": [
+      0.2667,
+      0.0633,
+      0.2667
+     ],
+     "volume_m3": 0.00026277,
+     "area_m2": 0.29651,
+     "cad_rgb": [
+      [
+       8,
+       8,
+       8
+      ]
+     ],
+     "classified_by": "front wheel axis, r_max=0.1336 vs tyre R=0.1335",
+     "wheel": "front",
+     "radial_max": 0.1336,
+     "radial_min": 0.0051
+    },
+    {
+     "node": "T880_tire_F_R02",
+     "role": "tire",
+     "material_green_scheme": "tire_rubber",
+     "material_red_scheme": "tire_rubber",
+     "step_solid_index": 61,
+     "step_entity": 101,
+     "step_type": "BREP_WITH_VOIDS",
+     "brep_faces": 992,
+     "triangles": 52423,
+     "vertices": 40357,
+     "bbox_min": [
+      -0.3462,
+      -0.292,
+      0.0014
+     ],
+     "bbox_max": [
+      -0.0796,
+      -0.232,
+      0.2682
+     ],
+     "center": [
+      -0.2129,
+      -0.262,
+      0.1348
+     ],
+     "size": [
+      0.2666,
+      0.06,
+      0.2668
+     ],
+     "volume_m3": 0.00023864,
+     "area_m2": 0.26334,
+     "cad_rgb": [
+      [
+       8,
+       8,
+       8
+      ]
+     ],
+     "classified_by": "front wheel axis, r_max=0.1336 vs tyre R=0.1335",
+     "wheel": "front",
+     "radial_max": 0.1336,
+     "radial_min": 0.0051
+    },
+    {
+     "node": "T880_tire_F_R03",
+     "role": "tire",
+     "material_green_scheme": "tire_rubber",
+     "material_red_scheme": "tire_rubber",
+     "step_solid_index": 63,
+     "step_entity": 77910,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 283,
+     "triangles": 14168,
+     "vertices": 14730,
+     "bbox_min": [
+      -0.3479,
+      -0.2492,
+      -0.0001
+     ],
+     "bbox_max": [
+      -0.078,
+      -0.2302,
+      0.2697
+     ],
+     "center": [
+      -0.213,
+      -0.2397,
+      0.1348
+     ],
+     "size": [
+      0.2698,
+      0.019,
+      0.2698
+     ],
+     "volume_m3": 4.4845e-05,
+     "area_m2": 0.04091,
+     "cad_rgb": [
+      [
+       81,
+       81,
+       81
+      ]
+     ],
+     "classified_by": "front wheel axis, r_max=0.1351 vs tyre R=0.1335",
+     "wheel": "front",
+     "radial_max": 0.1351,
+     "radial_min": 0.1312
+    },
+    {
+     "node": "T880_tire_R_L02",
+     "role": "tire",
+     "material_green_scheme": "tire_rubber",
+     "material_red_scheme": "tire_rubber",
+     "step_solid_index": 5,
+     "step_entity": 77853,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 793,
+     "triangles": 37406,
+     "vertices": 30000,
+     "bbox_min": [
+      -1.0161,
+      0.2001,
+      0.0014
+     ],
+     "bbox_max": [
+      -0.6769,
+      0.3255,
+      0.3407
+     ],
+     "center": [
+      -0.8465,
+      0.2628,
+      0.1711
+     ],
+     "size": [
+      0.3393,
+      0.1255,
+      0.3393
+     ],
+     "volume_m3": 0.0084956,
+     "area_m2": 0.31587,
+     "cad_rgb": [
+      [
+       34,
+       34,
+       34
+      ]
+     ],
+     "classified_by": "rear wheel axis, r_max=0.1701 vs tyre R=0.17",
+     "wheel": "rear",
+     "radial_max": 0.1701,
+     "radial_min": 0.0058
+    },
+    {
+     "node": "T880_tire_R_R04",
+     "role": "tire",
+     "material_green_scheme": "tire_rubber",
+     "material_red_scheme": "tire_rubber",
+     "step_solid_index": 46,
+     "step_entity": 77894,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 353,
+     "triangles": 17668,
+     "vertices": 18370,
+     "bbox_min": [
+      -1.0174,
+      -0.2745,
+      0.0002
+     ],
+     "bbox_max": [
+      -0.6756,
+      -0.2511,
+      0.3419
+     ],
+     "center": [
+      -0.8465,
+      -0.2628,
+      0.1711
+     ],
+     "size": [
+      0.3418,
+      0.0234,
+      0.3418
+     ],
+     "volume_m3": 7.1636e-05,
+     "area_m2": 0.06267,
+     "cad_rgb": [
+      [
+       81,
+       81,
+       81
+      ]
+     ],
+     "classified_by": "rear wheel axis, r_max=0.1714 vs tyre R=0.17",
+     "wheel": "rear",
+     "radial_max": 0.1714,
+     "radial_min": 0.1669
+    },
+    {
+     "node": "T880_tire_R_R05",
+     "role": "tire",
+     "material_green_scheme": "tire_rubber",
+     "material_red_scheme": "tire_rubber",
+     "step_solid_index": 21,
+     "step_entity": 77869,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 959,
+     "triangles": 44906,
+     "vertices": 35570,
+     "bbox_min": [
+      -1.0158,
+      -0.3255,
+      0.0017
+     ],
+     "bbox_max": [
+      -0.6773,
+      -0.2393,
+      0.3403
+     ],
+     "center": [
+      -0.8466,
+      -0.2824,
+      0.171
+     ],
+     "size": [
+      0.3386,
+      0.0862,
+      0.3386
+     ],
+     "volume_m3": 0.00043514,
+     "area_m2": 0.43208,
+     "cad_rgb": [
+      [
+       8,
+       8,
+       8
+      ]
+     ],
+     "classified_by": "rear wheel axis, r_max=0.1699 vs tyre R=0.17",
+     "wheel": "rear",
+     "radial_max": 0.1699,
+     "radial_min": 0.0057
+    },
+    {
+     "node": "T880_tire_R_R06",
+     "role": "tire",
+     "material_green_scheme": "tire_rubber",
+     "material_red_scheme": "tire_rubber",
+     "step_solid_index": 50,
+     "step_entity": 77898,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 998,
+     "triangles": 59782,
+     "vertices": 45192,
+     "bbox_min": [
+      -1.0158,
+      -0.276,
+      0.0018
+     ],
+     "bbox_max": [
+      -0.6774,
+      -0.1924,
+      0.3404
+     ],
+     "center": [
+      -0.8466,
+      -0.2342,
+      0.1711
+     ],
+     "size": [
+      0.3385,
+      0.0836,
+      0.3387
+     ],
+     "volume_m3": 0.00045829,
+     "area_m2": 0.47071,
+     "cad_rgb": [
+      [
+       8,
+       8,
+       8
+      ]
+     ],
+     "classified_by": "rear wheel axis, r_max=0.1699 vs tyre R=0.17",
+     "wheel": "rear",
+     "radial_max": 0.1699,
+     "radial_min": 0.0057
+    }
+   ]
+  },
+  "trailer": {
+   "glb": "trailer.glb",
+   "glb_bytes": 9604292,
+   "cad_solids": 21,
+   "exported_nodes": 17,
+   "dropped": [
+    {
+     "step_solid_index": 6,
+     "reason": "DROP_placeholder_wheel"
+    },
+    {
+     "step_solid_index": 7,
+     "reason": "DROP_placeholder_wheel"
+    },
+    {
+     "step_solid_index": 8,
+     "reason": "DROP_placeholder_wheel"
+    },
+    {
+     "step_solid_index": 9,
+     "reason": "DROP_placeholder_wheel"
+    }
+   ],
+   "alignment_all_cuts_zero_shared_edges": true,
+   "self_check_errors": [],
+   "self_check_notes": [],
+   "parts": [
+    {
+     "node": "TRL_trailer_bed_C01",
+     "role": "trailer_bed",
+     "material_green_scheme": "green_body",
+     "material_red_scheme": "red_body",
+     "step_solid_index": 0,
+     "step_entity": 134522,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 625,
+     "triangles": 27775,
+     "vertices": 21363,
+     "bbox_min": [
+      -1.1662,
+      -0.1874,
+      0.2347
+     ],
+     "bbox_max": [
+      -1.1412,
+      0.1874,
+      0.4839
+     ],
+     "center": [
+      -1.1537,
+      0.0,
+      0.3593
+     ],
+     "size": [
+      0.025,
+      0.3748,
+      0.2492
+     ],
+     "volume_m3": 0.00022234,
+     "area_m2": 0.24563,
+     "cad_rgb": [
+      [
+       8,
+       34,
+       154
+      ]
+     ],
+     "classified_by": "whole-solid bbox signature"
+    },
+    {
+     "node": "TRL_trailer_bed_C02",
+     "role": "trailer_bed",
+     "material_green_scheme": "green_body",
+     "material_red_scheme": "red_body",
+     "step_solid_index": 20,
+     "step_entity": 134542,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 1730,
+     "triangles": 78330,
+     "vertices": 60819,
+     "bbox_min": [
+      -1.6916,
+      -0.1854,
+      0.2118
+     ],
+     "bbox_max": [
+      -1.1409,
+      0.1854,
+      0.2593
+     ],
+     "center": [
+      -1.4162,
+      0.0,
+      0.2356
+     ],
+     "size": [
+      0.5507,
+      0.3707,
+      0.0475
+     ],
+     "volume_m3": 0.00064992,
+     "area_m2": 0.71103,
+     "cad_rgb": [
+      [
+       255,
+       0,
+       0
+      ],
+      [
+       24,
+       112,
+       255
+      ]
+     ],
+     "classified_by": "whole-solid bbox signature"
+    },
+    {
+     "node": "TRL_trailer_bed_C03",
+     "role": "trailer_bed",
+     "material_green_scheme": "green_body",
+     "material_red_scheme": "red_body",
+     "step_solid_index": 1,
+     "step_entity": 134523,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 625,
+     "triangles": 27767,
+     "vertices": 21362,
+     "bbox_min": [
+      -1.6912,
+      -0.1874,
+      0.2347
+     ],
+     "bbox_max": [
+      -1.6662,
+      0.1874,
+      0.4839
+     ],
+     "center": [
+      -1.6787,
+      0.0,
+      0.3593
+     ],
+     "size": [
+      0.025,
+      0.3748,
+      0.2492
+     ],
+     "volume_m3": 0.0002225,
+     "area_m2": 0.24563,
+     "cad_rgb": [
+      [
+       8,
+       34,
+       154
+      ]
+     ],
+     "classified_by": "whole-solid bbox signature"
+    },
+    {
+     "node": "TRL_trailer_bed_L01",
+     "role": "trailer_bed",
+     "material_green_scheme": "green_body",
+     "material_red_scheme": "red_body",
+     "step_solid_index": 15,
+     "step_entity": 134537,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 585,
+     "triangles": 25532,
+     "vertices": 19946,
+     "bbox_min": [
+      -1.6759,
+      0.16,
+      0.2343
+     ],
+     "bbox_max": [
+      -1.1566,
+      0.185,
+      0.4912
+     ],
+     "center": [
+      -1.4162,
+      0.1725,
+      0.3628
+     ],
+     "size": [
+      0.5193,
+      0.025,
+      0.2569
+     ],
+     "volume_m3": 0.00030959,
+     "area_m2": 0.34463,
+     "cad_rgb": [
+      [
+       118,
+       118,
+       255
+      ]
+     ],
+     "classified_by": "whole-solid bbox signature"
+    },
+    {
+     "node": "TRL_trailer_bed_R01",
+     "role": "trailer_bed",
+     "material_green_scheme": "green_body",
+     "material_red_scheme": "red_body",
+     "step_solid_index": 14,
+     "step_entity": 134536,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 585,
+     "triangles": 25496,
+     "vertices": 19928,
+     "bbox_min": [
+      -1.6759,
+      -0.185,
+      0.2343
+     ],
+     "bbox_max": [
+      -1.1566,
+      -0.16,
+      0.4912
+     ],
+     "center": [
+      -1.4162,
+      -0.1725,
+      0.3628
+     ],
+     "size": [
+      0.5193,
+      0.025,
+      0.2569
+     ],
+     "volume_m3": 0.00030959,
+     "area_m2": 0.34463,
+     "cad_rgb": [
+      [
+       118,
+       118,
+       255
+      ]
+     ],
+     "classified_by": "whole-solid bbox signature"
+    },
+    {
+     "node": "TRL_trailer_chassis_C01",
+     "role": "trailer_chassis",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 19,
+     "step_entity": 134541,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 3,
+     "triangles": 164,
+     "vertices": 170,
+     "bbox_min": [
+      -1.3105,
+      -0.121,
+      0.0982
+     ],
+     "bbox_max": [
+      -1.3015,
+      0.121,
+      0.1072
+     ],
+     "center": [
+      -1.306,
+      0.0,
+      0.1027
+     ],
+     "size": [
+      0.009,
+      0.242,
+      0.009
+     ],
+     "volume_m3": 1.5338e-05,
+     "area_m2": 0.00696,
+     "cad_rgb": [
+      [
+       255,
+       0,
+       255
+      ]
+     ],
+     "classified_by": "whole-solid bbox signature"
+    },
+    {
+     "node": "TRL_trailer_chassis_C02",
+     "role": "trailer_chassis",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 3,
+     "step_entity": 134525,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 1539,
+     "triangles": 77986,
+     "vertices": 61922,
+     "bbox_min": [
+      -1.681,
+      -0.1858,
+      0.0855
+     ],
+     "bbox_max": [
+      -0.9336,
+      0.1858,
+      0.257
+     ],
+     "center": [
+      -1.3073,
+      0.0,
+      0.1713
+     ],
+     "size": [
+      0.7474,
+      0.3715,
+      0.1715
+     ],
+     "volume_m3": 0.001105,
+     "area_m2": 1.16013,
+     "cad_rgb": [
+      [
+       183,
+       196,
+       82
+      ],
+      [
+       255,
+       0,
+       0
+      ]
+     ],
+     "classified_by": "whole-solid bbox signature"
+    },
+    {
+     "node": "TRL_trailer_chassis_L01",
+     "role": "trailer_chassis",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 17,
+     "step_entity": 134539,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 42,
+     "triangles": 1818,
+     "vertices": 1369,
+     "bbox_min": [
+      -1.3848,
+      0.0395,
+      0.25
+     ],
+     "bbox_max": [
+      -1.3409,
+      0.0803,
+      0.2593
+     ],
+     "center": [
+      -1.3628,
+      0.0599,
+      0.2547
+     ],
+     "size": [
+      0.0439,
+      0.0407,
+      0.0093
+     ],
+     "volume_m3": 3.2628e-06,
+     "area_m2": 0.00431,
+     "cad_rgb": [
+      [
+       79,
+       77,
+       142
+      ]
+     ],
+     "classified_by": "whole-solid bbox signature"
+    },
+    {
+     "node": "TRL_trailer_chassis_L02",
+     "role": "trailer_chassis",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 5,
+     "step_entity": 134527,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 42,
+     "triangles": 1812,
+     "vertices": 1365,
+     "bbox_min": [
+      -1.689,
+      0.0963,
+      0.249
+     ],
+     "bbox_max": [
+      -1.6451,
+      0.137,
+      0.2583
+     ],
+     "center": [
+      -1.667,
+      0.1166,
+      0.2537
+     ],
+     "size": [
+      0.0439,
+      0.0407,
+      0.0093
+     ],
+     "volume_m3": 3.2626e-06,
+     "area_m2": 0.00431,
+     "cad_rgb": [
+      [
+       0,
+       255,
+       255
+      ]
+     ],
+     "classified_by": "whole-solid bbox signature"
+    },
+    {
+     "node": "TRL_trailer_chassis_R01",
+     "role": "trailer_chassis",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 16,
+     "step_entity": 134538,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 42,
+     "triangles": 1818,
+     "vertices": 1369,
+     "bbox_min": [
+      -1.3848,
+      -0.0803,
+      0.25
+     ],
+     "bbox_max": [
+      -1.3409,
+      -0.0395,
+      0.2593
+     ],
+     "center": [
+      -1.3628,
+      -0.0599,
+      0.2547
+     ],
+     "size": [
+      0.0439,
+      0.0407,
+      0.0093
+     ],
+     "volume_m3": 3.2628e-06,
+     "area_m2": 0.00431,
+     "cad_rgb": [
+      [
+       79,
+       77,
+       142
+      ]
+     ],
+     "classified_by": "whole-solid bbox signature"
+    },
+    {
+     "node": "TRL_trailer_chassis_R02",
+     "role": "trailer_chassis",
+     "material_green_scheme": "charcoal",
+     "material_red_scheme": "charcoal",
+     "step_solid_index": 4,
+     "step_entity": 134526,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 42,
+     "triangles": 1804,
+     "vertices": 1361,
+     "bbox_min": [
+      -1.689,
+      -0.137,
+      0.249
+     ],
+     "bbox_max": [
+      -1.6451,
+      -0.0963,
+      0.2583
+     ],
+     "center": [
+      -1.667,
+      -0.1166,
+      0.2537
+     ],
+     "size": [
+      0.0439,
+      0.0407,
+      0.0093
+     ],
+     "volume_m3": 3.2625e-06,
+     "area_m2": 0.00431,
+     "cad_rgb": [
+      [
+       0,
+       255,
+       255
+      ]
+     ],
+     "classified_by": "whole-solid bbox signature"
+    },
+    {
+     "node": "TRL_trailer_hitch_C01",
+     "role": "trailer_hitch",
+     "material_green_scheme": "yellow_accent",
+     "material_red_scheme": "yellow_accent",
+     "step_solid_index": 2,
+     "step_entity": 134524,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 201,
+     "triangles": 9870,
+     "vertices": 7706,
+     "bbox_min": [
+      -1.1408,
+      -0.0282,
+      0.2368
+     ],
+     "bbox_max": [
+      -1.055,
+      0.0282,
+      0.2642
+     ],
+     "center": [
+      -1.0979,
+      0.0,
+      0.2505
+     ],
+     "size": [
+      0.0858,
+      0.0565,
+      0.0274
+     ],
+     "volume_m3": 1.5686e-05,
+     "area_m2": 0.01956,
+     "cad_rgb": [
+      [
+       149,
+       79,
+       33
+      ]
+     ],
+     "classified_by": "whole-solid bbox signature"
+    },
+    {
+     "node": "TRL_trailer_hitch_C02",
+     "role": "trailer_hitch",
+     "material_green_scheme": "yellow_accent",
+     "material_red_scheme": "yellow_accent",
+     "step_solid_index": 18,
+     "step_entity": 134540,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 135,
+     "triangles": 6448,
+     "vertices": 5057,
+     "bbox_min": [
+      -1.1508,
+      -0.0173,
+      0.2365
+     ],
+     "bbox_max": [
+      -1.0881,
+      0.0173,
+      0.2712
+     ],
+     "center": [
+      -1.1195,
+      0.0,
+      0.2539
+     ],
+     "size": [
+      0.0626,
+      0.0345,
+      0.0347
+     ],
+     "volume_m3": 9.8168e-06,
+     "area_m2": 0.01175,
+     "cad_rgb": [
+      [
+       46,
+       37,
+       78
+      ]
+     ],
+     "classified_by": "whole-solid bbox signature"
+    },
+    {
+     "node": "TRL_trailer_latch_L01",
+     "role": "trailer_latch",
+     "material_green_scheme": "yellow_accent",
+     "material_red_scheme": "yellow_accent",
+     "step_solid_index": 13,
+     "step_entity": 134535,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 116,
+     "triangles": 6520,
+     "vertices": 4877,
+     "bbox_min": [
+      -1.1834,
+      0.1726,
+      0.4712
+     ],
+     "bbox_max": [
+      -1.1341,
+      0.1845,
+      0.4894
+     ],
+     "center": [
+      -1.1588,
+      0.1785,
+      0.4803
+     ],
+     "size": [
+      0.0494,
+      0.0119,
+      0.0182
+     ],
+     "volume_m3": 4.0894e-06,
+     "area_m2": 0.00451,
+     "cad_rgb": [
+      [
+       0,
+       156,
+       61
+      ]
+     ],
+     "classified_by": "whole-solid bbox signature"
+    },
+    {
+     "node": "TRL_trailer_latch_L02",
+     "role": "trailer_latch",
+     "material_green_scheme": "yellow_accent",
+     "material_red_scheme": "yellow_accent",
+     "step_solid_index": 12,
+     "step_entity": 134534,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 116,
+     "triangles": 6520,
+     "vertices": 4877,
+     "bbox_min": [
+      -1.6984,
+      0.1726,
+      0.4712
+     ],
+     "bbox_max": [
+      -1.649,
+      0.1845,
+      0.4894
+     ],
+     "center": [
+      -1.6737,
+      0.1785,
+      0.4803
+     ],
+     "size": [
+      0.0494,
+      0.0119,
+      0.0182
+     ],
+     "volume_m3": 4.0893e-06,
+     "area_m2": 0.00451,
+     "cad_rgb": [
+      [
+       0,
+       156,
+       61
+      ]
+     ],
+     "classified_by": "whole-solid bbox signature"
+    },
+    {
+     "node": "TRL_trailer_latch_R01",
+     "role": "trailer_latch",
+     "material_green_scheme": "yellow_accent",
+     "material_red_scheme": "yellow_accent",
+     "step_solid_index": 10,
+     "step_entity": 134532,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 116,
+     "triangles": 6518,
+     "vertices": 4876,
+     "bbox_min": [
+      -1.1834,
+      -0.1845,
+      0.4712
+     ],
+     "bbox_max": [
+      -1.1341,
+      -0.1726,
+      0.4894
+     ],
+     "center": [
+      -1.1588,
+      -0.1785,
+      0.4803
+     ],
+     "size": [
+      0.0494,
+      0.0119,
+      0.0182
+     ],
+     "volume_m3": 4.0893e-06,
+     "area_m2": 0.00451,
+     "cad_rgb": [
+      [
+       0,
+       156,
+       61
+      ]
+     ],
+     "classified_by": "whole-solid bbox signature"
+    },
+    {
+     "node": "TRL_trailer_latch_R02",
+     "role": "trailer_latch",
+     "material_green_scheme": "yellow_accent",
+     "material_red_scheme": "yellow_accent",
+     "step_solid_index": 11,
+     "step_entity": 134533,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 116,
+     "triangles": 6520,
+     "vertices": 4877,
+     "bbox_min": [
+      -1.6984,
+      -0.1845,
+      0.4712
+     ],
+     "bbox_max": [
+      -1.649,
+      -0.1726,
+      0.4894
+     ],
+     "center": [
+      -1.6737,
+      -0.1785,
+      0.4803
+     ],
+     "size": [
+      0.0494,
+      0.0119,
+      0.0182
+     ],
+     "volume_m3": 4.0893e-06,
+     "area_m2": 0.00451,
+     "cad_rgb": [
+      [
+       0,
+       156,
+       61
+      ]
+     ],
+     "classified_by": "whole-solid bbox signature"
+    },
+    {
+     "node": null,
+     "role": "DROP_placeholder_wheel",
+     "material_green_scheme": null,
+     "material_red_scheme": null,
+     "step_solid_index": 6,
+     "step_entity": 134528,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 5,
+     "triangles": 1422,
+     "vertices": 917,
+     "bbox_min": [
+      -1.4082,
+      -0.182,
+      0.0002
+     ],
+     "bbox_max": [
+      -1.2038,
+      -0.102,
+      0.2052
+     ],
+     "center": [
+      -1.306,
+      -0.142,
+      0.1027
+     ],
+     "size": [
+      0.2044,
+      0.08,
+      0.205
+     ],
+     "volume_m3": 0.0025096,
+     "area_m2": 0.1052,
+     "cad_rgb": [
+      [
+       0,
+       255,
+       255
+      ]
+     ],
+     "classified_by": "flat 5-face placeholder wheel (replaced by procedural wheels)"
+    },
+    {
+     "node": null,
+     "role": "DROP_placeholder_wheel",
+     "material_green_scheme": null,
+     "material_red_scheme": null,
+     "step_solid_index": 7,
+     "step_entity": 134529,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 5,
+     "triangles": 1422,
+     "vertices": 917,
+     "bbox_min": [
+      -1.6932,
+      -0.182,
+      0.0002
+     ],
+     "bbox_max": [
+      -1.4888,
+      -0.102,
+      0.2052
+     ],
+     "center": [
+      -1.591,
+      -0.142,
+      0.1027
+     ],
+     "size": [
+      0.2044,
+      0.08,
+      0.205
+     ],
+     "volume_m3": 0.0025096,
+     "area_m2": 0.1052,
+     "cad_rgb": [
+      [
+       0,
+       255,
+       255
+      ]
+     ],
+     "classified_by": "flat 5-face placeholder wheel (replaced by procedural wheels)"
+    },
+    {
+     "node": null,
+     "role": "DROP_placeholder_wheel",
+     "material_green_scheme": null,
+     "material_red_scheme": null,
+     "step_solid_index": 8,
+     "step_entity": 134530,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 5,
+     "triangles": 1422,
+     "vertices": 917,
+     "bbox_min": [
+      -1.6932,
+      0.102,
+      0.0002
+     ],
+     "bbox_max": [
+      -1.4888,
+      0.182,
+      0.2052
+     ],
+     "center": [
+      -1.591,
+      0.142,
+      0.1027
+     ],
+     "size": [
+      0.2044,
+      0.08,
+      0.205
+     ],
+     "volume_m3": 0.0025096,
+     "area_m2": 0.1052,
+     "cad_rgb": [
+      [
+       0,
+       255,
+       255
+      ]
+     ],
+     "classified_by": "flat 5-face placeholder wheel (replaced by procedural wheels)"
+    },
+    {
+     "node": null,
+     "role": "DROP_placeholder_wheel",
+     "material_green_scheme": null,
+     "material_red_scheme": null,
+     "step_solid_index": 9,
+     "step_entity": 134531,
+     "step_type": "MANIFOLD_SOLID_BREP",
+     "brep_faces": 5,
+     "triangles": 1422,
+     "vertices": 917,
+     "bbox_min": [
+      -1.4082,
+      0.102,
+      0.0002
+     ],
+     "bbox_max": [
+      -1.2038,
+      0.182,
+      0.2052
+     ],
+     "center": [
+      -1.306,
+      0.142,
+      0.1027
+     ],
+     "size": [
+      0.2044,
+      0.08,
+      0.205
+     ],
+     "volume_m3": 0.0025096,
+     "area_m2": 0.1052,
+     "cad_rgb": [
+      [
+       0,
+       255,
+       255
+      ]
+     ],
+     "classified_by": "flat 5-face placeholder wheel (replaced by procedural wheels)"
+    }
+   ],
+   "dump": {
+    "tilt_nodes": [
+     "TRL_trailer_bed_C01",
+     "TRL_trailer_bed_C02",
+     "TRL_trailer_bed_C03",
+     "TRL_trailer_bed_L01",
+     "TRL_trailer_bed_R01",
+     "TRL_trailer_latch_L01",
+     "TRL_trailer_latch_L02",
+     "TRL_trailer_latch_R01",
+     "TRL_trailer_latch_R02"
+    ],
+    "pivot_world": [
+     -1.667,
+     0.0,
+     0.2537
+    ],
+    "axis": "Y",
+    "tilt_deg_toward_minus_x": 28.0,
+    "pivot_source": "centre of the two rear dump-hinge solids"
+   },
+   "procedural_wheels": {
+    "note": "flat placeholder wheels deleted from GLB; render script builds 4 hollow treaded tyres + 6-spoke dish hubs",
+    "positions_world": {
+     "FL": [
+      -1.333,
+      -0.148,
+      0.098
+     ],
+     "FR": [
+      -1.333,
+      0.148,
+      0.098
+     ],
+     "RL": [
+      -1.564,
+      -0.148,
+      0.098
+     ],
+     "RR": [
+      -1.564,
+      0.148,
+      0.098
+     ]
+    },
+    "radius": 0.098,
+    "width": 0.068,
+    "hub_material": {
+     "green_scheme": "rim_silver",
+     "red_scheme": "yellow_accent"
+    },
+    "deleted_placeholder_centers_world": [
+     [
+      -1.306,
+      -0.142,
+      0.1027
+     ],
+     [
+      -1.591,
+      -0.142,
+      0.1027
+     ],
+     [
+      -1.591,
+      0.142,
+      0.1027
+     ],
+     [
+      -1.306,
+      0.142,
+      0.1027
+     ]
+    ]
+   }
+  }
+ }
+}

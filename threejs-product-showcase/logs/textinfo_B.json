@@ -1,0 +1,332 @@
+[
+ {
+  "frame": 55,
+  "shot": "B1",
+  "style": "title",
+  "value": "0.9kg 小件专洗",
+  "tone": null,
+  "plate": false,
+  "color": "rgb(38, 40, 43)",
+  "rect": [
+   320.234375,
+   1549,
+   445.125,
+   84
+  ]
+ },
+ {
+  "frame": 166,
+  "shot": "B2",
+  "style": "title",
+  "value": "长按开机 程序切换",
+  "tone": "plate",
+  "plate": true,
+  "color": "rgb(242, 243, 244)",
+  "rect": [
+   231.671875,
+   1536,
+   622.265625,
+   124.015625
+  ]
+ },
+ {
+  "frame": 315,
+  "shot": "B3",
+  "style": "title",
+  "value": "圆角机身",
+  "tone": null,
+  "plate": false,
+  "color": "rgb(38, 40, 43)",
+  "rect": [
+   410.609375,
+   1539,
+   264.390625,
+   84
+  ]
+ },
+ {
+  "frame": 477,
+  "shot": "B4",
+  "style": "tag",
+  "value": "结构示意",
+  "tone": null,
+  "plate": true,
+  "color": "rgb(74, 78, 83)",
+  "rect": [
+   75.59375,
+   138.234375,
+   170.46875,
+   62.4375
+  ]
+ },
+ {
+  "frame": 477,
+  "shot": "B4",
+  "style": "title",
+  "value": "不锈钢内桶",
+  "tone": null,
+  "plate": false,
+  "color": "rgb(38, 40, 43)",
+  "rect": [
+   377.5625,
+   1539,
+   330.484375,
+   84
+  ]
+ },
+ {
+  "frame": 475,
+  "shot": "B4",
+  "style": "tag",
+  "value": "结构示意",
+  "tone": null,
+  "plate": true,
+  "color": "rgb(74, 78, 83)",
+  "rect": [
+   75.59375,
+   138.234375,
+   170.46875,
+   62.4375
+  ]
+ },
+ {
+  "frame": 475,
+  "shot": "B4",
+  "style": "title",
+  "value": "不锈钢内桶",
+  "tone": null,
+  "plate": false,
+  "color": "rgb(38, 40, 43)",
+  "rect": [
+   377.5625,
+   1539,
+   330.484375,
+   84
+  ]
+ },
+ {
+  "frame": 615,
+  "shot": "B5",
+  "style": "tag",
+  "value": "结构示意",
+  "tone": null,
+  "plate": true,
+  "color": "rgb(74, 78, 83)",
+  "rect": [
+   75.59375,
+   138.234375,
+   170.46875,
+   62.4375
+  ]
+ },
+ {
+  "frame": 615,
+  "shot": "B5",
+  "style": "title",
+  "value": "专属小件洗护",
+  "tone": null,
+  "plate": false,
+  "color": "rgb(38, 40, 43)",
+  "rect": [
+   344.515625,
+   1539,
+   396.578125,
+   84
+  ]
+ },
+ {
+  "frame": 765,
+  "shot": "B6",
+  "style": "tag",
+  "value": "结构示意",
+  "tone": null,
+  "plate": true,
+  "color": "rgb(74, 78, 83)",
+  "rect": [
+   75.59375,
+   138.234375,
+   170.46875,
+   62.4375
+  ]
+ },
+ {
+  "frame": 765,
+  "shot": "B6",
+  "style": "title",
+  "value": "洗涤 / 独立脱水",
+  "tone": null,
+  "plate": false,
+  "color": "rgb(38, 40, 43)",
+  "rect": [
+   309.984375,
+   1539,
+   465.640625,
+   84
+  ]
+ },
+ {
+  "frame": 915,
+  "shot": "B7",
+  "style": "tag",
+  "value": "原理示意",
+  "tone": null,
+  "plate": true,
+  "color": "rgb(74, 78, 83)",
+  "rect": [
+   75.59375,
+   138.234375,
+   170.46875,
+   62.4375
+  ]
+ },
+ {
+  "frame": 915,
+  "shot": "B7",
+  "style": "title",
+  "value": "热风烘干",
+  "tone": null,
+  "plate": false,
+  "color": "rgb(38, 40, 43)",
+  "rect": [
+   410.609375,
+   1539,
+   264.390625,
+   84
+  ]
+ },
+ {
+  "frame": 916,
+  "shot": "B7",
+  "style": "tag",
+  "value": "原理示意",
+  "tone": null,
+  "plate": true,
+  "color": "rgb(74, 78, 83)",
+  "rect": [
+   75.59375,
+   138.234375,
+   170.46875,
+   62.4375
+  ]
+ },
+ {
+  "frame": 916,
+  "shot": "B7",
+  "style": "title",
+  "value": "热风烘干",
+  "tone": null,
+  "plate": false,
+  "color": "rgb(38, 40, 43)",
+  "rect": [
+   410.609375,
+   1539,
+   264.390625,
+   84
+  ]
+ },
+ {
+  "frame": 1066,
+  "shot": "B8",
+  "style": "title",
+  "value": "0.9kg 小件专洗",
+  "tone": null,
+  "plate": false,
+  "color": "rgb(38, 40, 43)",
+  "rect": [
+   320.234375,
+   1549,
+   445.125,
+   84
+  ]
+ },
+ {
+  "frame": 1192,
+  "shot": "B9",
+  "style": "tag",
+  "value": "白色",
+  "tone": null,
+  "plate": true,
+  "color": "rgb(74, 78, 83)",
+  "rect": [
+   75.59375,
+   138.234375,
+   125.546875,
+   73.59375
+  ]
+ },
+ {
+  "frame": 1192,
+  "shot": "B9",
+  "style": "title",
+  "value": "白色 / 灰色 可选",
+  "tone": null,
+  "plate": false,
+  "color": "rgb(38, 40, 43)",
+  "rect": [
+   298.78125,
+   1539,
+   488.03125,
+   84
+  ]
+ },
+ {
+  "frame": 1297,
+  "shot": "B9",
+  "style": "tag",
+  "value": "灰色",
+  "tone": null,
+  "plate": true,
+  "color": "rgb(74, 78, 83)",
+  "rect": [
+   75.59375,
+   138.234375,
+   125.546875,
+   73.59375
+  ]
+ },
+ {
+  "frame": 1297,
+  "shot": "B9",
+  "style": "title",
+  "value": "白色 / 灰色 可选",
+  "tone": null,
+  "plate": false,
+  "color": "rgb(38, 40, 43)",
+  "rect": [
+   298.78125,
+   1539,
+   488.03125,
+   84
+  ]
+ },
+ {
+  "frame": 1251,
+  "shot": "B9",
+  "style": "tag",
+  "value": "灰色",
+  "tone": null,
+  "plate": true,
+  "color": "rgb(74, 78, 83)",
+  "rect": [
+   75.59375,
+   138.234375,
+   125.546875,
+   73.59375
+  ]
+ },
+ {
+  "frame": 1251,
+  "shot": "B9",
+  "style": "title",
+  "value": "白色 / 灰色 可选",
+  "tone": null,
+  "plate": false,
+  "color": "rgb(38, 40, 43)",
+  "rect": [
+   298.78125,
+   1539,
+   488.03125,
+   84
+  ]
+ }
+]

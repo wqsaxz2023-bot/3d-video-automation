@@ -1,0 +1,9 @@
+{
+  "purpose": "动画重制v3新增固定声线对白",
+  "lines": [
+    {"id":"V31","shot":"v3_addition","voice":"jinjin","role":"黄巾","text":"两间房，住得下我们四个？"},
+    {"id":"V32","shot":"v3_addition","voice":"youyou","role":"右袜","text":"等等，我回来接你！"},
+    {"id":"V33","shot":"v3_addition","voice":"youyou","role":"右袜","text":"我们俩住一间呀！"},
+    {"id":"V34","shot":"v3_addition","voice":"jinjin","role":"黄巾","text":"抓稳，别着急。"}
+  ]
+}

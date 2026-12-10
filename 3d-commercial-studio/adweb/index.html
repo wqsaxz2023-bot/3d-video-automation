@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 16 16%22%3E%3Crect width=%2216%22 height=%2216%22 rx=%224%22 fill=%22%236b6d71%22/%3E%3C/svg%3E" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>家居洗护短片</title>
+    <style>
+      /* 字卡字体：Noto Sans SC 可变字重（OFL 1.1，library/fonts/noto_sans_sc/SOURCE.md） */
+      @font-face { font-family: 'AdSans'; src: url('/library/fonts/noto_sans_sc/NotoSansSC-wght.ttf') format('truetype'); font-weight: 100 900; }
+      html, body { margin: 0; background: #000; overflow: hidden; }
+      #stage { position: relative; overflow: hidden; background: #000; }
+      #stage canvas { display: block; position: absolute; left: 0; top: 0; }
+      #caps { position: absolute; inset: 0; pointer-events: none; }
+      .cap { position: absolute; left: 0; right: 0; text-align: center; will-change: opacity, transform; }
+      .cap .main { font-family: 'AdSans', sans-serif; font-weight: 800; letter-spacing: 0.06em; line-height: 1.35; }
+      .cap .sub { font-family: 'AdSans', sans-serif; font-weight: 500; letter-spacing: 0.08em; margin-top: 0.55em; opacity: 0.88; }
+      /* 字卡底衬：柔边椭圆渐变，保证手机小屏上任何背景的对比度（深字配浅底衬，浅字配深底衬） */
+      .cap .plate { display: inline-block; padding: 0.5em 1.4em 0.55em; border-radius: 2em; }
+      .cap.dark { color: #24221f; text-shadow: 0 0 0.4em rgba(255, 252, 246, 0.7); }
+      .cap.dark .plate { background: radial-gradient(closest-side, rgba(250, 247, 241, 0.72), rgba(250, 247, 241, 0.45) 60%, rgba(250, 247, 241, 0)); }
+      .cap.light { color: #fbfaf7; text-shadow: 0 0.05em 0.5em rgba(0, 0, 0, 0.5); }
+      .cap.light .plate { background: radial-gradient(closest-side, rgba(24, 24, 26, 0.55), rgba(24, 24, 26, 0.32) 60%, rgba(24, 24, 26, 0)); }
+      #hud { position: fixed; left: 8px; bottom: 8px; color: #ccc; font: 12px/1.4 -apple-system, sans-serif; }
+    </style>
+  </head>
+  <body>
+    <div id="stage"><div id="caps"></div></div>
+    <div id="hud"></div>
+    <script type="module" src="/adweb/src/main.ts"></script>
+  </body>
+</html>

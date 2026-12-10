@@ -1,0 +1,17 @@
+{
+  "duration_s": 53.3,
+  "frames": 1599,
+  "has_vo": false,
+  "loudness": {
+    "input_i": "-14.00",
+    "input_tp": "-4.39",
+    "input_lra": "1.70",
+    "input_thresh": "-24.07",
+    "output_i": "-15.06",
+    "output_tp": "-5.58",
+    "output_lra": "1.60",
+    "output_thresh": "-25.11",
+    "normalization_type": "dynamic",
+    "target_offset": "0.06"
+  }
+}

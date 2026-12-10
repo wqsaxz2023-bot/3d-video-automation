@@ -1,0 +1,502 @@
+{
+ "segments": [
+  {
+   "name": "C01a_1",
+   "src": "{POST}/stills/C01a_1.mp4",
+   "in": 0,
+   "out": 0.45,
+   "kind": "still"
+  },
+  {
+   "name": "C01a_2",
+   "src": "{POST}/stills/C01a_2.mp4",
+   "in": 0,
+   "out": 0.45,
+   "kind": "still"
+  },
+  {
+   "name": "C01a_3",
+   "src": "{POST}/stills/C01a_3.mp4",
+   "in": 0,
+   "out": 0.45,
+   "kind": "still"
+  },
+  {
+   "name": "C01a_4",
+   "src": "{POST}/stills/C01a_4.mp4",
+   "in": 0,
+   "out": 0.5,
+   "kind": "still"
+  },
+  {
+   "name": "C01b",
+   "src": "{CLIPS}/C01b/C01b_v1.mp4",
+   "in": 3.3,
+   "out": 5.0,
+   "audio": true
+  },
+  {
+   "name": "C02",
+   "src": "{POST}/stills/C02.mp4",
+   "in": 0,
+   "out": 1.2,
+   "kind": "still"
+  },
+  {
+   "name": "C03",
+   "src": "{CLIPS}/C03/C03_v1.mp4",
+   "in": 0,
+   "out": 1.9
+  },
+  {
+   "name": "C04",
+   "src": "{CLIPS}/C04/C04_v1.mp4",
+   "in": 0.0,
+   "out": 4.6,
+   "audio": true
+  },
+  {
+   "name": "C05",
+   "src": "{CLIPS}/C05/C05_v1.mp4",
+   "in": 0.5,
+   "out": 5.0,
+   "audio": true
+  },
+  {
+   "name": "C07",
+   "src": "{CLIPS}/C07/C07_v1.mp4",
+   "in": 0.3,
+   "out": 5.0,
+   "audio": true
+  },
+  {
+   "name": "C08",
+   "src": "{POST}/stills/C08.mp4",
+   "in": 1.0,
+   "out": 2.2,
+   "kind": "still"
+  },
+  {
+   "name": "C08b",
+   "src": "{CLIPS}/C08b/C08b_v1.mp4",
+   "in": 0.6,
+   "out": 4.3,
+   "audio": true
+  },
+  {
+   "name": "C09a",
+   "src": "{CLIPS}/C09a/C09a_v1.mp4",
+   "in": 2.6,
+   "out": 5.0
+  },
+  {
+   "name": "C10n",
+   "src": "{CLIPS}/C10/C10_v2.mp4",
+   "in": 0.0,
+   "out": 4.4,
+   "audio": true
+  },
+  {
+   "name": "C11",
+   "src": "{CLIPS}/C11/C11_v1.mp4",
+   "in": 1.8,
+   "out": 5.0,
+   "audio": true
+  },
+  {
+   "name": "C12",
+   "src": "{CLIPS}/C12/C12_v1.mp4",
+   "in": 1.0,
+   "out": 5.0,
+   "audio": true
+  },
+  {
+   "name": "C12b",
+   "src": "{POST}/stills/C12b.mp4",
+   "in": 0,
+   "out": 0.9,
+   "kind": "still"
+  },
+  {
+   "name": "C13",
+   "src": "{CLIPS}/C13/C13_v1.mp4",
+   "in": 2.0,
+   "out": 4.6
+  },
+  {
+   "name": "C14a",
+   "src": "{CLIPS}/C14/C14_v2.mp4",
+   "in": 0,
+   "out": 3.4,
+   "audio": true
+  },
+  {
+   "name": "R1",
+   "src": "{POST}/real/R1n.mp4",
+   "in": 0.0,
+   "out": 2.3,
+   "kind": "real"
+  },
+  {
+   "name": "C14b",
+   "src": "{CLIPS}/C14/C14_v2.mp4",
+   "in": 5.7,
+   "out": 7.2,
+   "audio": true
+  },
+  {
+   "name": "R2",
+   "src": "{POST}/real/R2.mp4",
+   "in": 0.2,
+   "out": 2.4,
+   "kind": "real"
+  },
+  {
+   "name": "C14c",
+   "src": "{CLIPS}/C14/C14_v2.mp4",
+   "in": 9.4,
+   "out": 10.0,
+   "audio": true
+  },
+  {
+   "name": "C16",
+   "src": "{CLIPS}/C16/C16_v1.mp4",
+   "in": 2.5,
+   "out": 5.0
+  },
+  {
+   "name": "C17",
+   "src": "{CLIPS}/C17/C17_v1.mp4",
+   "in": 0.6,
+   "out": 5.0,
+   "audio": true
+  },
+  {
+   "name": "C18",
+   "src": "{CLIPS}/C18/C18_v1.mp4",
+   "in": 1.0,
+   "out": 3.6,
+   "audio": true
+  },
+  {
+   "name": "C18b",
+   "src": "{CLIPS}/C18b/C18b_v1.mp4",
+   "in": 0.2,
+   "out": 3.9,
+   "audio": true
+  },
+  {
+   "name": "C19",
+   "src": "{POST}/stills/C19.mp4",
+   "in": 0.5,
+   "out": 1.5,
+   "kind": "still"
+  },
+  {
+   "name": "R0",
+   "src": "{POST}/real/R0.mp4",
+   "in": 0,
+   "out": 1.2,
+   "kind": "real"
+  },
+  {
+   "name": "R3",
+   "src": "{POST}/real/R3.mp4",
+   "in": 0.8,
+   "out": 4.3,
+   "kind": "real"
+  },
+  {
+   "name": "R5",
+   "src": "{POST}/real/R5.mp4",
+   "in": 2.4,
+   "out": 5.4,
+   "kind": "real"
+  },
+  {
+   "name": "C21",
+   "src": "{CLIPS}/C21/C21_v1.mp4",
+   "in": 1.6,
+   "out": 4.8,
+   "audio": true
+  },
+  {
+   "name": "C22v2",
+   "src": "{CLIPS}/C22v2/C22v2_v1.mp4",
+   "in": 0.2,
+   "out": 4.0,
+   "audio": true
+  },
+  {
+   "name": "C21t",
+   "src": "{CLIPS}/C21/C21_v1.mp4",
+   "in": 6.0,
+   "out": 7.8
+  },
+  {
+   "name": "C23",
+   "src": "{CLIPS}/C23vo/C23vo_v1.mp4",
+   "in": 0.5,
+   "out": 3.2,
+   "audio": true
+  },
+  {
+   "name": "R6",
+   "src": "{POST}/real/R6b.mp4",
+   "in": 0,
+   "out": 3.2,
+   "kind": "real"
+  }
+ ],
+ "audio": [
+  {
+   "file": "{POST}/sfx/thud.wav",
+   "at": "C01a_1",
+   "gain": -4
+  },
+  {
+   "file": "{POST}/sfx/thud.wav",
+   "at": "C01a_2",
+   "gain": -4
+  },
+  {
+   "file": "{POST}/sfx/thud.wav",
+   "at": "C01a_3",
+   "gain": -4
+  },
+  {
+   "file": "{POST}/sfx/thud.wav",
+   "at": "C01a_4",
+   "gain": -4
+  },
+  {
+   "file": "{POST}/sfx/game.wav",
+   "at": "C02",
+   "offset": 0.2,
+   "gain": -10,
+   "in": 0,
+   "out": 2.5
+  },
+  {
+   "file": "{POST}/sfx/thud.wav",
+   "at": "C12b",
+   "gain": -8
+  },
+  {
+   "file": "{CLIPS}/C14/C14_v2.mp4",
+   "at": "R1",
+   "gain": 0,
+   "in": 3.4,
+   "out": 5.7
+  },
+  {
+   "file": "{CLIPS}/C14/C14_v2.mp4",
+   "at": "R2",
+   "gain": 0,
+   "in": 7.2,
+   "out": 9.4
+  },
+  {
+   "file": "{POST}/sfx/beep.wav",
+   "at": "R5",
+   "offset": 0.8,
+   "gain": -4
+  },
+  {
+   "file": "{POST}/sfx/beep.wav",
+   "at": "R6",
+   "offset": 2.6,
+   "gain": -10
+  },
+  {
+   "file": "{CLIPS}/C09b/C09b_v1.mp4",
+   "at": "C10n",
+   "offset": 0.15,
+   "gain": 1,
+   "in": 1.2,
+   "out": 1.75
+  },
+  {
+   "file": "{CLIPS}/C09b/C09b_v1.mp4",
+   "at": "C10n",
+   "offset": 0.65,
+   "gain": 1,
+   "in": 3.0,
+   "out": 3.9
+  },
+  {
+   "file": "{POST}/sfx/doorbell.wav",
+   "at": "C08",
+   "offset": 0.4,
+   "gain": -6
+  }
+ ],
+ "subs": [
+  {
+   "at": "C01a_1",
+   "offset": 0,
+   "dur": 0.45,
+   "text": "1",
+   "style": "big"
+  },
+  {
+   "at": "C01a_2",
+   "offset": 0,
+   "dur": 0.45,
+   "text": "2",
+   "style": "big"
+  },
+  {
+   "at": "C01a_3",
+   "offset": 0,
+   "dur": 0.45,
+   "text": "3",
+   "style": "big"
+  },
+  {
+   "at": "C01a_4",
+   "offset": 0,
+   "dur": 0.5,
+   "text": "4",
+   "style": "big"
+  },
+  {
+   "at": "C01b",
+   "offset": 0.3,
+   "dur": 1.4,
+   "text": "……第五双。"
+  },
+  {
+   "at": "C04",
+   "offset": 0.3,
+   "dur": 2.2,
+   "text": "说了多少次袜子别乱扔！"
+  },
+  {
+   "at": "C04",
+   "offset": 2.5,
+   "dur": 2.1,
+   "text": "五双了，等我给你搓呢？"
+  },
+  {
+   "at": "C05",
+   "offset": 0.2,
+   "dur": 2.2,
+   "text": "内裤不能混着洗，得手洗！"
+  },
+  {
+   "at": "C05",
+   "offset": 2.4,
+   "dur": 2.1,
+   "text": "我也上了一天班！"
+  },
+  {
+   "at": "C07",
+   "offset": 0.2,
+   "dur": 2.3,
+   "text": "谁不是上一天班？"
+  },
+  {
+   "at": "C07",
+   "offset": 2.5,
+   "dur": 2.2,
+   "text": "我刚坐下，你就叨叨！"
+  },
+  {
+   "at": "C11",
+   "offset": 1.1,
+   "dur": 2.1,
+   "text": "哎哟，沉。"
+  },
+  {
+   "at": "C12",
+   "offset": 0.2,
+   "dur": 3.8,
+   "text": "又是你吧？从小就乱扔！"
+  },
+  {
+   "at": "C14a",
+   "offset": 0.1,
+   "dur": 3.3,
+   "text": "上回就瞅见了！"
+  },
+  {
+   "at": "R1",
+   "offset": 0,
+   "dur": 2.3,
+   "text": "这个专洗内裤袜子，"
+  },
+  {
+   "at": "R1",
+   "offset": 0.2,
+   "dur": 2.1,
+   "text": "内裤袜子  单独洗",
+   "style": "label"
+  },
+  {
+   "at": "C14b",
+   "offset": 0,
+   "dur": 1.5,
+   "text": "九十五度高温，"
+  },
+  {
+   "at": "R2",
+   "offset": 0,
+   "dur": 2.2,
+   "text": "还能烘干！"
+  },
+  {
+   "at": "R2",
+   "offset": 0.2,
+   "dur": 2.0,
+   "text": "95℃高温洗 · 烘干",
+   "style": "label"
+  },
+  {
+   "at": "C17",
+   "offset": 0.6,
+   "dur": 3.8,
+   "text": "放阳台，管子一接就能用。你手巧，你装。"
+  },
+  {
+   "at": "C18",
+   "offset": 0.6,
+   "dur": 2.0,
+   "text": "……我装。"
+  },
+  {
+   "at": "C21",
+   "offset": 1.2,
+   "dur": 2.0,
+   "text": "那以后袜子归你。"
+  },
+  {
+   "at": "C10n",
+   "offset": 0.1,
+   "dur": 1.4,
+   "text": "妈？您怎么来了？"
+  },
+  {
+   "at": "C10n",
+   "offset": 2.1,
+   "dur": 2.2,
+   "text": "看妈给你们买啥了！"
+  },
+  {
+   "at": "C22v2",
+   "offset": 0.3,
+   "dur": 3.3,
+   "text": "归我。你歇着去。"
+  },
+  {
+   "at": "C23",
+   "offset": 0.4,
+   "dur": 1.6,
+   "text": "这才像话。"
+  }
+ ],
+ "slogan": {
+  "at": "R6",
+  "offset": 1.0
+ }
+}

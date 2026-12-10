@@ -1,0 +1,91 @@
+{
+ "at": "2026-10-19T05:07:09.728Z",
+ "results": [
+  {
+   "name": "真实 OBJ 加载",
+   "ok": true,
+   "detail": "377741 顶点 / 757854 面 / 92 分量，耗时 6.5s {\"download\":135.2999999821186,\"parse\":221.7000000178814,\"components\":37.5,\"geometry\":693}"
+  },
+  {
+   "name": "部件映射核对",
+   "ok": true,
+   "detail": "92/92"
+  },
+  {
+   "name": "功能标注投影",
+   "ok": true,
+   "detail": "当前帧标注：无"
+  },
+  {
+   "name": "播放/暂停",
+   "ok": true,
+   "detail": "播放 1.5s 后 t=1.75"
+  },
+  {
+   "name": "拖动片段",
+   "ok": true,
+   "detail": "12s → 13.2s"
+  },
+  {
+   "name": "选中片段 → 属性面板",
+   "ok": true,
+   "detail": "片段属性"
+  },
+  {
+   "name": "撤销",
+   "ok": true,
+   "detail": "撤销后 12s"
+  },
+  {
+   "name": "重做",
+   "ok": true,
+   "detail": "重做后 13.2s"
+  },
+  {
+   "name": "拆分片段",
+   "ok": true,
+   "detail": "2 → 3"
+  },
+  {
+   "name": "素材插入（角标字幕）",
+   "ok": true,
+   "detail": "9 → 10"
+  },
+  {
+   "name": "画面比例切换",
+   "ok": true,
+   "detail": "9:16"
+  },
+  {
+   "name": "审核着色模式",
+   "ok": true,
+   "detail": "真实材质 / 零件角色 / MTL 历史色"
+  },
+  {
+   "name": "零件列表",
+   "ok": true,
+   "detail": "92 个零件"
+  },
+  {
+   "name": "导出对话框",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "一键多平台预览",
+   "ok": true,
+   "detail": "12 个组合，10 个将生成"
+  },
+  {
+   "name": "开发中按钮已禁用",
+   "ok": true,
+   "detail": "导入新模型 开发中 / 爆炸结构图 开发中 / 透明剖面 开发中"
+  },
+  {
+   "name": "浏览器无报错",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "errors": []
+}

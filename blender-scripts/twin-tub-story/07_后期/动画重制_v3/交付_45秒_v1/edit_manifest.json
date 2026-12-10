@@ -1,0 +1,139 @@
+{
+  "duration": 45.0,
+  "shots": [
+    {
+      "id": "01_basket",
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/06_视频片段/动画重制_v3/批次B/B01_basket_v1.mp4",
+      "in": 0.5,
+      "out": 4.5,
+      "timeline_start": 0,
+      "timeline_end": 4.0,
+      "rendered": "/private/tmp/xiaoyifu_v3_render/segments/01_basket_a89d37cd6d.mp4",
+      "source_sha256": "44336426e30a67b817520328527800f7472dd8981a470b21f177a6569dbbd6fc",
+      "real_motion_source": true
+    },
+    {
+      "id": "02_map",
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/06_视频片段/动画重制_v3/试片/T01_map_v1.mp4",
+      "in": 0.5,
+      "out": 3.5,
+      "timeline_start": 4.0,
+      "timeline_end": 7.0,
+      "rendered": "/private/tmp/xiaoyifu_v3_render/segments/02_map_24e5b0600f.mp4",
+      "source_sha256": "137c87bc8bd0d271f2610aac39e7510e7ead736a5b8aeac29b33b107b5e5d3f0",
+      "real_motion_source": true
+    },
+    {
+      "id": "03_question",
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/06_视频片段/动画重制_v3/批次B/B02_bib_reaction_v1.mp4",
+      "in": 0,
+      "out": 2.75,
+      "timeline_start": 7.0,
+      "timeline_end": 9.75,
+      "rendered": "/private/tmp/xiaoyifu_v3_render/segments/03_question_18d58230ca.mp4",
+      "source_sha256": "5bfbea58ef2896d5aa9468b53e93ff4ef72f3ab7879f042763f71306d1c93f7c",
+      "real_motion_source": true
+    },
+    {
+      "id": "04_rescue",
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/06_视频片段/动画重制_v3/批次C/C01_rescue_v1.mp4",
+      "in": 0,
+      "out": 5,
+      "timeline_start": 9.75,
+      "timeline_end": 14.75,
+      "rendered": "/private/tmp/xiaoyifu_v3_render/segments/04_rescue_3dae5885b0.mp4",
+      "source_sha256": "af0ada0d604ceb9e4d16995f25ebf77279b55ba44c9676d2a0d657b2105b495c",
+      "real_motion_source": true
+    },
+    {
+      "id": "05_steps",
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/06_视频片段/动画重制_v3/批次D/D02_steps_close_v1.mp4",
+      "in": 2.5,
+      "out": 7.5,
+      "timeline_start": 14.75,
+      "timeline_end": 19.75,
+      "rendered": "/private/tmp/xiaoyifu_v3_render/segments/05_steps_b7ba8a39b0.mp4",
+      "source_sha256": "5e8d1697d78b4f573577733edb56e4bad0a44384f2216cd2a78ad395106550f6",
+      "real_motion_source": true
+    },
+    {
+      "id": "06_lower_wait",
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/06_视频片段/动画重制_v3/批次C/C05_lower_entry_v2.mp4",
+      "in": 0,
+      "out": 2,
+      "timeline_start": 19.75,
+      "timeline_end": 21.75,
+      "rendered": "/private/tmp/xiaoyifu_v3_render/segments/06_lower_wait_3b26ee0351.mp4",
+      "source_sha256": "fea169775e1bfa23e4bc59680e7635d27bead988dd0d0485a8a01c14016b5184",
+      "real_motion_source": true
+    },
+    {
+      "id": "07_upper",
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/06_视频片段/动画重制_v3/批次D/D01_upper_settle_v1.mp4",
+      "in": 0,
+      "out": 5,
+      "timeline_start": 21.75,
+      "timeline_end": 26.75,
+      "rendered": "/private/tmp/xiaoyifu_v3_render/segments/07_upper_5e644370a8.mp4",
+      "source_sha256": "ad958e3c8b1ccf8ddc8bb04d6b9d7a11e6067e0912581bc375e7d5fd783089ca",
+      "real_motion_source": true
+    },
+    {
+      "id": "08_lower_jump",
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/06_视频片段/动画重制_v3/批次C/C05_lower_entry_v2.mp4",
+      "in": 3.75,
+      "out": 5.75,
+      "crop": "440:782:210:170",
+      "timeline_start": 26.75,
+      "timeline_end": 28.75,
+      "rendered": "/private/tmp/xiaoyifu_v3_render/segments/08_lower_jump_b6d56ff8cd.mp4",
+      "source_sha256": "fea169775e1bfa23e4bc59680e7635d27bead988dd0d0485a8a01c14016b5184",
+      "real_motion_source": true
+    },
+    {
+      "id": "08_bubbles",
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/06_视频片段/动画重制_v3/批次B/B05_bubble_team_v1.mp4",
+      "in": 0.5,
+      "out": 4.5,
+      "timeline_start": 28.75,
+      "timeline_end": 32.75,
+      "rendered": "/private/tmp/xiaoyifu_v3_render/segments/08_bubbles_120f376ac7.mp4",
+      "source_sha256": "a6e20dd85b52a952ee56613053c5b041e38d251cfe7bf3689cf4d5f7ab696c15",
+      "real_motion_source": true
+    },
+    {
+      "id": "09_dry",
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/06_视频片段/动画重制_v3/批次C/C03_dry_wind_v1.mp4",
+      "in": 0,
+      "out": 5,
+      "timeline_start": 32.75,
+      "timeline_end": 37.75,
+      "rendered": "/private/tmp/xiaoyifu_v3_render/segments/09_dry_4f0923fbd2.mp4",
+      "source_sha256": "18420cd0c3b8db28802156593c162715fb85eed00d9eef29da9fa65db78f6e20",
+      "real_motion_source": true
+    },
+    {
+      "id": "10_shoe",
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/06_视频片段/搬家记/S01_v2.mp4",
+      "in": 0.5,
+      "out": 3.5,
+      "timeline_start": 37.75,
+      "timeline_end": 40.75,
+      "rendered": "/private/tmp/xiaoyifu_v3_render/segments/10_shoe_246d589b5c.mp4",
+      "source_sha256": "e5f892e3ff9b54881b9a596a3241e759c5b4e6ff3013f8fa41d0251120d67c05",
+      "real_motion_source": true
+    },
+    {
+      "id": "11_final",
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/06_视频片段/动画重制_v3/修复/C06_final_productlocked_v1.mp4",
+      "in": 0.25,
+      "out": 4.5,
+      "timeline_start": 40.75,
+      "timeline_end": 45.0,
+      "rendered": "/private/tmp/xiaoyifu_v3_render/segments/11_final_559e3225d9.mp4",
+      "source_sha256": "bf3efc71285e092b2cc900379820120bcb0d5186aa7d5c56fbce7ce6f9c098a5",
+      "real_motion_source": true
+    }
+  ],
+  "note": "All cuts use consecutive source frames; no loops, still substitutions, reverse or image-plane translation."
+}

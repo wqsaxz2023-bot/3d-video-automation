@@ -1,0 +1,184 @@
+{
+ "id": "pmvi67wzw14kv07",
+ "name": "引擎修复对照 修复后v3 17-19s · 预览 17–19s",
+ "productId": "07kg-xihong",
+ "templateId": "scene-ad",
+ "platformId": "douyin",
+ "aspect": "9:16",
+ "duration": 2,
+ "fps": 30,
+ "sceneId": "room-a",
+ "tracks": [
+  {
+   "id": "trk_camera",
+   "type": "camera",
+   "name": "镜头",
+   "clips": [
+    {
+     "id": "cmvi67wzvlj0ik",
+     "start": -1,
+     "end": 1,
+     "kind": "panelMacro",
+     "params": {
+      "transition": "cut"
+     },
+     "label": "面板特写"
+    },
+    {
+     "id": "cmvi67wzvpo6pg",
+     "start": 1,
+     "end": 5,
+     "kind": "dryerXray",
+     "params": {
+      "transition": "fade"
+     },
+     "label": "上盖透视"
+    }
+   ]
+  },
+  {
+   "id": "trk_product",
+   "type": "product",
+   "name": "产品动画",
+   "clips": [
+    {
+     "id": "cmvi67wzvm6yrt",
+     "start": -1,
+     "end": 1,
+     "kind": "panel",
+     "params": {
+      "program": "dry",
+      "digits": "2:30",
+      "tapAt": 0.4,
+      "prevProgram": "heat45"
+     },
+     "label": "面板 · 一键烘干"
+    },
+    {
+     "id": "cmvi67wzvre4ld",
+     "start": 1,
+     "end": 5,
+     "kind": "dryTumble",
+     "params": {},
+     "label": "热风烘干（透视）"
+    },
+    {
+     "id": "cmvi67wzvsm6ve",
+     "start": 1,
+     "end": 5,
+     "kind": "panel",
+     "params": {
+      "program": "dry",
+      "digits": "2:30",
+      "tapAt": -1
+     },
+     "label": "热风烘干（透视）"
+    }
+   ]
+  },
+  {
+   "id": "trk_fx",
+   "type": "fx",
+   "name": "功能动画",
+   "clips": [
+    {
+     "id": "cmvi67wzvq2ddz",
+     "start": 1,
+     "end": 5,
+     "kind": "drying",
+     "params": {
+      "branchAt": 2
+     },
+     "label": "热风烘干（透视）"
+    }
+   ]
+  },
+  {
+   "id": "trk_scene",
+   "type": "scene",
+   "name": "场景",
+   "clips": []
+  },
+  {
+   "id": "trk_light",
+   "type": "light",
+   "name": "灯光",
+   "clips": []
+  },
+  {
+   "id": "trk_caption",
+   "type": "caption",
+   "name": "字幕",
+   "clips": [
+    {
+     "id": "cmvi67wzvnpl8w",
+     "start": 0,
+     "end": 0.9,
+     "kind": "lower",
+     "params": {
+      "text": "一键烘干",
+      "sub": "中央烘干键 · 2:30"
+     },
+     "label": "面板 · 一键烘干"
+    },
+    {
+     "id": "cmvi67wzvtt8rm",
+     "start": 1.3,
+     "end": 2,
+     "kind": "lower",
+     "params": {
+      "text": "风机送风 → PTC 加热",
+      "sub": "湿热空气一部分侧方排出"
+     },
+     "label": "热风烘干（透视）"
+    }
+   ]
+  },
+  {
+   "id": "trk_voice",
+   "type": "voice",
+   "name": "旁白",
+   "clips": []
+  },
+  {
+   "id": "trk_sfx",
+   "type": "sfx",
+   "name": "音效",
+   "clips": [
+    {
+     "id": "cmvi67wzvut7pu",
+     "start": 1,
+     "end": 2,
+     "kind": "fan",
+     "params": {
+      "gain": 0.45
+     },
+     "label": "热风烘干（透视）"
+    }
+   ]
+  },
+  {
+   "id": "trk_music",
+   "type": "music",
+   "name": "背景音乐",
+   "clips": [
+    {
+     "id": "cmvi67wzv13zvzy",
+     "start": 0,
+     "end": 2,
+     "kind": "music",
+     "params": {
+      "preset": "calm-tech",
+      "gain": 0.55,
+      "fadeIn": 0.6,
+      "fadeOut": 1.4
+     },
+     "label": "背景音乐"
+    }
+   ]
+  }
+ ],
+ "createdAt": "2026-10-21T13:51:40.747Z",
+ "updatedAt": "2026-10-21T13:51:40.750Z",
+ "rev": 1
+}

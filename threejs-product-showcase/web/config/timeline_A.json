@@ -1,0 +1,1733 @@
+{
+ "schemaVersion": "director-timeline-1.0",
+ "product": {
+  "id": "07kg-xihong",
+  "label": "0.7kg 顶开盖波轮机",
+  "assets": "web/assets/A/base0-2.glb（新版 OBJ 派生，92 零件）",
+  "partMapPath": "$HOME/Documents/ClaudeCodeProjects/波轮洗衣机0.7kg_电商图/web/config/parts_map.json",
+  "sourceReadOnly": true,
+  "semanticMappingStatus": "verified-at-load (web/js/products.js; asset_mapping.json)"
+ },
+ "fps": 30,
+ "timelineDurationFrames": 1350,
+ "durationSeconds": 45,
+ "fadeInFrames": 12,
+ "fadeOutFrames": 12,
+ "formats": {
+  "v916": {
+   "preview": [
+    1080,
+    1920
+   ],
+   "final": [
+    2160,
+    3840
+   ],
+   "status": "preview-rendered-this-round"
+  },
+  "h169": {
+   "preview": [
+    1920,
+    1080
+   ],
+   "final": [
+    3840,
+    2160
+   ],
+   "status": "config-only: 字幕锚点 positionH169 已留；逐镜横版机位 camera.h169 尚未校准，本轮不出横版片"
+  }
+ },
+ "audio": {
+  "sampleRate": 48000,
+  "channels": 2,
+  "bpm": 80,
+  "voiceover": false,
+  "note": "A 偏冷：D 小调延音 + 稀疏脉冲 + 玻璃泛音",
+  "isProductNoiseEvidence": false
+ },
+ "variants": "白色 / 灰色 可选（用户确认，导演补丁 08）；颜色的精确色值与部件范围为预览示意，尚未按实物色卡校准",
+ "renderBackend": "Three.js r180 WebGLRenderer (rasterization, PMREM environment, shadow maps, MSAA+2x supersampling); not ray tracing",
+ "shots": [
+  {
+   "schemaVersion": "director-shot-1.0",
+   "id": "A1",
+   "start": 0,
+   "end": 90,
+   "durationFrames": 90,
+   "startSeconds": 0.0,
+   "endSeconds": 3.0,
+   "camera": {
+    "projection": "perspective",
+    "focalLengthMm": 50,
+    "filmGaugeMm": 36,
+    "coordinateConvention": "meters-y-up-front-positive-z",
+    "positionDefinition": "orbit(az,el,dist) around target; calibrated on real model bounds",
+    "easing": "linear",
+    "keyframes": [
+     {
+      "frame": 0,
+      "az": 30,
+      "el": 13,
+      "dist": 1.46,
+      "target": [
+       0,
+       0.185,
+       0
+      ]
+     },
+     {
+      "frame": 89,
+      "az": 25,
+      "el": 13,
+      "dist": 1.32,
+      "target": [
+       0,
+       0.185,
+       0
+      ]
+     }
+    ]
+   },
+   "view": "real",
+   "actions": [
+    {
+     "channel": "lookKey",
+     "easing": "smoothstep",
+     "keyframes": [
+      {
+       "frame": 0,
+       "value": 0.12
+      },
+      {
+       "frame": 44,
+       "value": 1.0
+      }
+     ]
+    },
+    {
+     "channel": "lookEnv",
+     "easing": "smoothstep",
+     "keyframes": [
+      {
+       "frame": 0,
+       "value": 0.22
+      },
+      {
+       "frame": 48,
+       "value": 1.0
+      }
+     ]
+    },
+    {
+     "channel": "lookRim",
+     "easing": "smoothstep",
+     "keyframes": [
+      {
+       "frame": 0,
+       "value": 1.9
+      },
+      {
+       "frame": 60,
+       "value": 1.0
+      }
+     ]
+    },
+    {
+     "channel": "lookFill",
+     "easing": "smoothstep",
+     "keyframes": [
+      {
+       "frame": 0,
+       "value": 0.3
+      },
+      {
+       "frame": 44,
+       "value": 1.0
+      }
+     ]
+    }
+   ],
+   "text": [
+    {
+     "style": "title",
+     "value": "0.7kg 小件专洗",
+     "startFrame": 24,
+     "endFrame": 86,
+     "positionNormalized": [
+      0.5,
+      0.8
+     ],
+     "positionH169": [
+      0.5,
+      0.84
+     ],
+     "maxWidthNormalized": 0.84,
+     "animation": "opacity-only",
+     "fadeFrames": 6
+    }
+   ],
+   "audio": {
+    "voiceover": false,
+    "isProductNoiseEvidence": false,
+    "bgm": {
+     "trackId": "A-theme",
+     "continuousAcrossShots": true,
+     "note": "冷色延音渐入"
+    },
+    "cues": [
+     {
+      "id": "a1-rise",
+      "sfx": "riser",
+      "startFrame": 0,
+      "endFrame": 60,
+      "type": "designed-sfx",
+      "gainDb": -20,
+      "sourcePath": null,
+      "source": "tools/make_audio.py 代码合成"
+     },
+     {
+      "id": "a1-ping",
+      "sfx": "glassPing",
+      "startFrame": 40,
+      "endFrame": 80,
+      "type": "designed-sfx",
+      "gainDb": -19,
+      "sourcePath": null,
+      "source": "tools/make_audio.py 代码合成"
+     }
+    ]
+   },
+   "transition": {
+    "in": {
+     "type": "fade-from-background",
+     "durationFrames": 12
+    },
+    "out": {
+     "type": "cut",
+     "durationFrames": 0
+    },
+    "addsTimelineFrames": false
+   },
+   "evidence": [
+    {
+     "path": "$HOME/Documents/ClaudeCodeProjects/川科特_3D_Commercial_Studio/library/products/07kg-xihong/product.json",
+     "locator": "capacity, structure, features, model",
+     "type": "local-product-record"
+    }
+   ],
+   "acceptance": [
+    "3 秒内整机清楚可见",
+    "内桶静止",
+    "灰机身/黑玻璃盖/黑底座"
+   ],
+   "substitution": null
+  },
+  {
+   "schemaVersion": "director-shot-1.0",
+   "id": "A2",
+   "start": 90,
+   "end": 210,
+   "durationFrames": 120,
+   "startSeconds": 3.0,
+   "endSeconds": 7.0,
+   "camera": {
+    "projection": "perspective",
+    "focalLengthMm": 85,
+    "filmGaugeMm": 36,
+    "coordinateConvention": "meters-y-up-front-positive-z",
+    "positionDefinition": "orbit(az,el,dist) around target; calibrated on real model bounds",
+    "easing": "linear",
+    "keyframes": [
+     {
+      "frame": 0,
+      "az": -20,
+      "el": 30,
+      "dist": 0.86,
+      "target": [
+       0.0,
+       0.305,
+       0.105
+      ]
+     },
+     {
+      "frame": 119,
+      "az": 13,
+      "el": 25,
+      "dist": 0.82,
+      "target": [
+       0.0,
+       0.305,
+       0.105
+      ]
+     }
+    ]
+   },
+   "view": "real",
+   "actions": [
+    {
+     "channel": "lookEnvRot",
+     "easing": "linear",
+     "keyframes": [
+      {
+       "frame": 0,
+       "value": -18
+      },
+      {
+       "frame": 119,
+       "value": 14
+      }
+     ]
+    },
+    {
+     "channel": "lookKey",
+     "easing": "linear",
+     "keyframes": [
+      {
+       "frame": 0,
+       "value": 0.42
+      },
+      {
+       "frame": 119,
+       "value": 0.42
+      }
+     ]
+    },
+    {
+     "channel": "lookEnv",
+     "easing": "linear",
+     "keyframes": [
+      {
+       "frame": 0,
+       "value": 0.7
+      },
+      {
+       "frame": 119,
+       "value": 0.7
+      }
+     ]
+    },
+    {
+     "channel": "lookExposure",
+     "easing": "linear",
+     "keyframes": [
+      {
+       "frame": 0,
+       "value": 0.8
+      },
+      {
+       "frame": 119,
+       "value": 0.8
+      }
+     ]
+    }
+   ],
+   "text": [
+    {
+     "style": "title",
+     "value": "精巧结构",
+     "startFrame": 12,
+     "endFrame": 110,
+     "positionNormalized": [
+      0.5,
+      0.8
+     ],
+     "positionH169": [
+      0.5,
+      0.84
+     ],
+     "maxWidthNormalized": 0.84,
+     "animation": "opacity-only",
+     "fadeFrames": 6
+    }
+   ],
+   "audio": {
+    "voiceover": false,
+    "isProductNoiseEvidence": false,
+    "bgm": {
+     "trackId": "A-theme",
+     "continuousAcrossShots": true,
+     "note": "加入稀疏 80BPM 脉冲"
+    },
+    "cues": [
+     {
+      "id": "a2-ping",
+      "sfx": "glassPing",
+      "startFrame": 52,
+      "endFrame": 92,
+      "type": "designed-sfx",
+      "gainDb": -20,
+      "sourcePath": null,
+      "source": "tools/make_audio.py 代码合成"
+     }
+    ]
+   },
+   "transition": {
+    "in": {
+     "type": "cut",
+     "durationFrames": 0
+    },
+    "out": {
+     "type": "cut",
+     "durationFrames": 0
+    },
+    "addsTimelineFrames": false
+   },
+   "evidence": [
+    {
+     "path": "$HOME/Documents/ClaudeCodeProjects/川科特_3D_Commercial_Studio/library/products/07kg-xihong/product.json",
+     "locator": "capacity, structure, features, model",
+     "type": "local-product-record"
+    }
+   ],
+   "acceptance": [
+    "浅灰口沿不是镀铬",
+    "机身不是黑玻璃"
+   ],
+   "substitution": null,
+   "directorNote": "85mm 微距弧移；未做景深模拟（预览版局限），焦点转移以构图重心从 V 形凹口移向玻璃盖表示"
+  },
+  {
+   "schemaVersion": "director-shot-1.0",
+   "id": "A3",
+   "start": 210,
+   "end": 360,
+   "durationFrames": 150,
+   "startSeconds": 7.0,
+   "endSeconds": 12.0,
+   "camera": {
+    "projection": "perspective",
+    "focalLengthMm": 50,
+    "filmGaugeMm": 36,
+    "coordinateConvention": "meters-y-up-front-positive-z",
+    "positionDefinition": "orbit(az,el,dist) around target; calibrated on real model bounds",
+    "easing": "smootherstep",
+    "keyframes": [
+     {
+      "frame": 0,
+      "az": 22.5,
+      "el": 19,
+      "dist": 1.6,
+      "target": [
+       0,
+       0.285,
+       -0.02
+      ]
+     },
+     {
+      "frame": 149,
+      "az": 37.5,
+      "el": 19,
+      "dist": 1.6,
+      "target": [
+       0,
+       0.285,
+       -0.02
+      ]
+     }
+    ]
+   },
+   "view": "real",
+   "actions": [
+    {
+     "channel": "lidDeg",
+     "easing": "smootherstep",
+     "keyframes": [
+      {
+       "frame": 0,
+       "value": 0
+      },
+      {
+       "frame": 6,
+       "value": 0
+      },
+      {
+       "frame": 54,
+       "value": 95
+      },
+      {
+       "frame": 98,
+       "value": 95
+      },
+      {
+       "frame": 144,
+       "value": 0
+      }
+     ],
+     "note": "后铰链 parts_map.doors.lid.hinge；开至约 95°"
+    },
+    {
+     "channel": "lookFill",
+     "easing": "smoothstep",
+     "keyframes": [
+      {
+       "frame": 0,
+       "value": 1
+      },
+      {
+       "frame": 54,
+       "value": 1.5
+      },
+      {
+       "frame": 98,
+       "value": 1.5
+      },
+      {
+       "frame": 144,
+       "value": 1
+      }
+     ]
+    }
+   ],
+   "text": [
+    {
+     "style": "title",
+     "value": "无内盖 投取方便",
+     "startFrame": 9,
+     "endFrame": 141,
+     "positionNormalized": [
+      0.5,
+      0.8
+     ],
+     "positionH169": [
+      0.5,
+      0.84
+     ],
+     "maxWidthNormalized": 0.84,
+     "animation": "opacity-only",
+     "fadeFrames": 6
+    }
+   ],
+   "audio": {
+    "voiceover": false,
+    "isProductNoiseEvidence": false,
+    "bgm": {
+     "trackId": "A-theme",
+     "continuousAcrossShots": true,
+     "note": "脉冲保持"
+    },
+    "cues": [
+     {
+      "id": "a3-open",
+      "sfx": "lidOpen",
+      "startFrame": 6,
+      "endFrame": 54,
+      "type": "designed-sfx",
+      "gainDb": -18,
+      "sourcePath": null,
+      "source": "tools/make_audio.py 代码合成"
+     },
+     {
+      "id": "a3-close",
+      "sfx": "lidClose",
+      "startFrame": 140,
+      "endFrame": 150,
+      "type": "designed-sfx",
+      "gainDb": -16,
+      "sourcePath": null,
+      "source": "tools/make_audio.py 代码合成"
+     }
+    ]
+   },
+   "transition": {
+    "in": {
+     "type": "cut",
+     "durationFrames": 0
+    },
+    "out": {
+     "type": "cut",
+     "durationFrames": 0
+    },
+    "addsTimelineFrames": false
+   },
+   "evidence": [
+    {
+     "path": "$HOME/Documents/ClaudeCodeProjects/川科特_3D_Commercial_Studio/library/products/07kg-xihong/product.json",
+     "locator": "capacity, structure, features, model",
+     "type": "local-product-record"
+    },
+    {
+     "path": "$HOME/Documents/ClaudeCodeProjects/波轮洗衣机0.7kg_电商图/web/config/parts_map.json",
+     "locator": "doors.lid, drums.basket, functions_geometry",
+     "type": "verified-part-map"
+    },
+    {
+     "path": "$HOME/Documents/ClaudeCodeProjects/波轮洗衣机0.7kg_电商图/reference/实拍_上盖内侧.png",
+     "locator": "whole-image",
+     "type": "product-photo"
+    }
+   ],
+   "acceptance": [
+    "停机开盖，内桶全程静止",
+    "尾帧回到闭合",
+    "盖内无外露导线（g81/g82 按原配置隐藏）"
+   ],
+   "substitution": null
+  },
+  {
+   "schemaVersion": "director-shot-1.0",
+   "id": "A4",
+   "start": 360,
+   "end": 540,
+   "durationFrames": 180,
+   "startSeconds": 12.0,
+   "endSeconds": 18.0,
+   "camera": {
+    "projection": "perspective",
+    "focalLengthMm": 40,
+    "filmGaugeMm": 36,
+    "coordinateConvention": "meters-y-up-front-positive-z",
+    "positionDefinition": "orbit(az,el,dist) around target; calibrated on real model bounds",
+    "easing": "smoothstep",
+    "keyframes": [
+     {
+      "frame": 0,
+      "az": 16,
+      "el": 46,
+      "dist": 1.12,
+      "target": [
+       0,
+       0.215,
+       0
+      ]
+     },
+     {
+      "frame": 179,
+      "az": 4,
+      "el": 56,
+      "dist": 0.86,
+      "target": [
+       0,
+       0.215,
+       0
+      ]
+     }
+    ]
+   },
+   "view": "basket",
+   "actions": [
+    {
+     "channel": "basketRpm",
+     "easing": "linear",
+     "keyframes": [
+      {
+       "frame": 0,
+       "value": 0
+      },
+      {
+       "frame": 6,
+       "value": 0
+      },
+      {
+       "frame": 20,
+       "value": 40
+      },
+      {
+       "frame": 84,
+       "value": 40
+      },
+      {
+       "frame": 98,
+       "value": 0
+      },
+      {
+       "frame": 104,
+       "value": 0
+      },
+      {
+       "frame": 118,
+       "value": -40
+      },
+      {
+       "frame": 170,
+       "value": -40
+      },
+      {
+       "frame": 179,
+       "value": 0
+      }
+     ],
+     "note": "整个内桶正反转（无独立波轮）；约 3 秒换向为历史记录，画面不标转速"
+    },
+    {
+     "channel": "water",
+     "easing": "linear",
+     "keyframes": [
+      {
+       "frame": 0,
+       "value": 0.42
+      },
+      {
+       "frame": 179,
+       "value": 0.42
+      }
+     ]
+    }
+   ],
+   "text": [
+    {
+     "style": "tag",
+     "value": "结构示意",
+     "startFrame": 0,
+     "endFrame": 180,
+     "positionNormalized": [
+      0.07,
+      0.072
+     ],
+     "positionH169": [
+      0.06,
+      0.09
+     ],
+     "animation": "opacity-only",
+     "fadeFrames": 4
+    },
+    {
+     "style": "title",
+     "value": "不锈钢菱形压纹",
+     "startFrame": 12,
+     "endFrame": 170,
+     "positionNormalized": [
+      0.5,
+      0.8
+     ],
+     "positionH169": [
+      0.5,
+      0.84
+     ],
+     "maxWidthNormalized": 0.84,
+     "animation": "opacity-only",
+     "fadeFrames": 6
+    }
+   ],
+   "audio": {
+    "voiceover": false,
+    "isProductNoiseEvidence": false,
+    "bgm": {
+     "trackId": "A-theme",
+     "continuousAcrossShots": true,
+     "note": "增加细节律动"
+    },
+    "cues": [
+     {
+      "id": "a4-water",
+      "sfx": "water",
+      "startFrame": 6,
+      "endFrame": 178,
+      "type": "designed-sfx",
+      "gainDb": -24,
+      "sourcePath": null,
+      "source": "tools/make_audio.py 代码合成"
+     },
+     {
+      "id": "a4-tick1",
+      "sfx": "tick",
+      "startFrame": 98,
+      "endFrame": 108,
+      "type": "designed-sfx",
+      "gainDb": -22,
+      "sourcePath": null,
+      "source": "tools/make_audio.py 代码合成"
+     },
+     {
+      "id": "a4-tick2",
+      "sfx": "tick",
+      "startFrame": 172,
+      "endFrame": 180,
+      "type": "designed-sfx",
+      "gainDb": -22,
+      "sourcePath": null,
+      "source": "tools/make_audio.py 代码合成"
+     }
+    ]
+   },
+   "transition": {
+    "in": {
+     "type": "cut",
+     "durationFrames": 0
+    },
+    "out": {
+     "type": "cut",
+     "durationFrames": 0
+    },
+    "addsTimelineFrames": false
+   },
+   "evidence": [
+    {
+     "path": "$HOME/Documents/ClaudeCodeProjects/川科特_3D_Commercial_Studio/library/products/07kg-xihong/product.json",
+     "locator": "capacity, structure, features, model",
+     "type": "local-product-record"
+    },
+    {
+     "path": "$HOME/Documents/ClaudeCodeProjects/波轮洗衣机0.7kg_电商图/web/config/parts_map.json",
+     "locator": "doors.lid, drums.basket, functions_geometry",
+     "type": "verified-part-map"
+    }
+   ],
+   "acceptance": [
+    "不穿过未透明化实体",
+    "无独立小波轮",
+    "换向含平滑减速"
+   ],
+   "substitution": null,
+   "directorNote": "外壳/上盖/外桶以菲涅尔轮廓示意，内桶为真实实体；水面为后期示意层"
+  },
+  {
+   "schemaVersion": "director-shot-1.0",
+   "id": "A5",
+   "start": 540,
+   "end": 690,
+   "durationFrames": 150,
+   "startSeconds": 18.0,
+   "endSeconds": 23.0,
+   "camera": {
+    "projection": "perspective",
+    "focalLengthMm": 65,
+    "filmGaugeMm": 36,
+    "coordinateConvention": "meters-y-up-front-positive-z",
+    "positionDefinition": "orbit(az,el,dist) around target; calibrated on real model bounds",
+    "easing": "linear",
+    "keyframes": [
+     {
+      "frame": 0,
+      "az": 52,
+      "el": 5,
+      "dist": 1.42,
+      "target": [
+       0.01,
+       0.15,
+       0
+      ]
+     },
+     {
+      "frame": 149,
+      "az": 52,
+      "el": 5,
+      "dist": 1.42,
+      "target": [
+       0.01,
+       0.15,
+       0
+      ]
+     }
+    ]
+   },
+   "view": "heat",
+   "actions": [
+    {
+     "channel": "basketRpm",
+     "easing": "linear",
+     "keyframes": [
+      {
+       "frame": 0,
+       "value": 0
+      },
+      {
+       "frame": 10,
+       "value": 0
+      },
+      {
+       "frame": 24,
+       "value": 30
+      },
+      {
+       "frame": 70,
+       "value": 30
+      },
+      {
+       "frame": 84,
+       "value": 0
+      },
+      {
+       "frame": 92,
+       "value": 0
+      },
+      {
+       "frame": 106,
+       "value": -30
+      },
+      {
+       "frame": 140,
+       "value": -30
+      },
+      {
+       "frame": 149,
+       "value": 0
+      }
+     ]
+    },
+    {
+     "channel": "water",
+     "easing": "linear",
+     "keyframes": [
+      {
+       "frame": 0,
+       "value": 0.42
+      },
+      {
+       "frame": 149,
+       "value": 0.42
+      }
+     ]
+    },
+    {
+     "channel": "heatGlow",
+     "easing": "smoothstep",
+     "keyframes": [
+      {
+       "frame": 0,
+       "value": 0
+      },
+      {
+       "frame": 12,
+       "value": 0
+      },
+      {
+       "frame": 48,
+       "value": 1
+      },
+      {
+       "frame": 149,
+       "value": 1
+      }
+     ],
+     "note": "桶底加热件 g3；小范围暖色"
+    }
+   ],
+   "text": [
+    {
+     "style": "tag",
+     "value": "结构示意",
+     "startFrame": 0,
+     "endFrame": 150,
+     "positionNormalized": [
+      0.07,
+      0.072
+     ],
+     "positionH169": [
+      0.06,
+      0.09
+     ],
+     "animation": "opacity-only",
+     "fadeFrames": 4
+    },
+    {
+     "style": "card",
+     "big": "45",
+     "unit": "℃",
+     "value": "加热洗",
+     "startFrame": 16,
+     "endFrame": 144,
+     "positionNormalized": [
+      0.29,
+      0.705
+     ],
+     "positionH169": [
+      0.36,
+      0.72
+     ],
+     "fadeFrames": 6
+    },
+    {
+     "style": "card",
+     "big": "95",
+     "unit": "℃",
+     "value": "高温洗",
+     "startFrame": 46,
+     "endFrame": 144,
+     "positionNormalized": [
+      0.71,
+      0.705
+     ],
+     "positionH169": [
+      0.64,
+      0.72
+     ],
+     "fadeFrames": 6
+    },
+    {
+     "style": "note",
+     "value": "两个独立程序",
+     "startFrame": 60,
+     "endFrame": 144,
+     "positionNormalized": [
+      0.5,
+      0.868
+     ],
+     "positionH169": [
+      0.5,
+      0.92
+     ],
+     "fadeFrames": 6
+    }
+   ],
+   "audio": {
+    "voiceover": false,
+    "isProductNoiseEvidence": false,
+    "bgm": {
+     "trackId": "A-theme",
+     "continuousAcrossShots": true,
+     "note": "和声缓慢变暖"
+    },
+    "cues": [
+     {
+      "id": "a5-card45",
+      "sfx": "chime",
+      "startFrame": 16,
+      "endFrame": 46,
+      "type": "designed-sfx",
+      "gainDb": -19,
+      "sourcePath": null,
+      "source": "tools/make_audio.py 代码合成"
+     },
+     {
+      "id": "a5-card95",
+      "sfx": "chime2",
+      "startFrame": 46,
+      "endFrame": 76,
+      "type": "designed-sfx",
+      "gainDb": -19,
+      "sourcePath": null,
+      "source": "tools/make_audio.py 代码合成"
+     },
+     {
+      "id": "a5-water",
+      "sfx": "water",
+      "startFrame": 10,
+      "endFrame": 148,
+      "type": "designed-sfx",
+      "gainDb": -27,
+      "sourcePath": null,
+      "source": "tools/make_audio.py 代码合成"
+     }
+    ]
+   },
+   "transition": {
+    "in": {
+     "type": "cut",
+     "durationFrames": 0
+    },
+    "out": {
+     "type": "cut",
+     "durationFrames": 0
+    },
+    "addsTimelineFrames": false
+   },
+   "evidence": [
+    {
+     "path": "$HOME/Documents/ClaudeCodeProjects/川科特_3D_Commercial_Studio/library/products/07kg-xihong/product.json",
+     "locator": "capacity, structure, features, model",
+     "type": "local-product-record"
+    },
+    {
+     "path": "$HOME/Documents/ClaudeCodeProjects/波轮洗衣机0.7kg_电商图/web/config/parts_map.json",
+     "locator": "doors.lid, drums.basket, functions_geometry",
+     "type": "verified-part-map"
+    }
+   ],
+   "acceptance": [
+    "两张字卡并列，不画 45→95 升温",
+    "无顶部热风同时工作",
+    "温度属于水洗程序"
+   ],
+   "substitution": null
+  },
+  {
+   "schemaVersion": "director-shot-1.0",
+   "id": "A6",
+   "start": 690,
+   "end": 840,
+   "durationFrames": 150,
+   "startSeconds": 23.0,
+   "endSeconds": 28.0,
+   "camera": {
+    "projection": "perspective",
+    "focalLengthMm": 40,
+    "filmGaugeMm": 36,
+    "coordinateConvention": "meters-y-up-front-positive-z",
+    "positionDefinition": "orbit(az,el,dist) around target; calibrated on real model bounds",
+    "easing": "smoothstep",
+    "keyframes": [
+     {
+      "frame": 0,
+      "az": 38,
+      "el": 42,
+      "dist": 0.62,
+      "target": [
+       0,
+       0.292,
+       0.0
+      ]
+     },
+     {
+      "frame": 149,
+      "az": 22,
+      "el": 36,
+      "dist": 0.54,
+      "target": [
+       0,
+       0.292,
+       0.0
+      ]
+     }
+    ]
+   },
+   "view": "dryLid",
+   "actions": [
+    {
+     "channel": "airflow",
+     "easing": "smoothstep",
+     "keyframes": [
+      {
+       "frame": 0,
+       "value": 0
+      },
+      {
+       "frame": 10,
+       "value": 0
+      },
+      {
+       "frame": 50,
+       "value": 1
+      },
+      {
+       "frame": 149,
+       "value": 1
+      }
+     ]
+    }
+   ],
+   "text": [
+    {
+     "style": "tag",
+     "value": "原理示意",
+     "startFrame": 0,
+     "endFrame": 150,
+     "positionNormalized": [
+      0.07,
+      0.072
+     ],
+     "positionH169": [
+      0.06,
+      0.09
+     ],
+     "animation": "opacity-only",
+     "fadeFrames": 4
+    },
+    {
+     "style": "title",
+     "value": "盖内热风烘干",
+     "startFrame": 12,
+     "endFrame": 141,
+     "positionNormalized": [
+      0.5,
+      0.8
+     ],
+     "positionH169": [
+      0.5,
+      0.84
+     ],
+     "maxWidthNormalized": 0.84,
+     "animation": "opacity-only",
+     "fadeFrames": 6
+    }
+   ],
+   "audio": {
+    "voiceover": false,
+    "isProductNoiseEvidence": false,
+    "bgm": {
+     "trackId": "A-theme",
+     "continuousAcrossShots": true,
+     "note": "暖色延音替换水洗动机"
+    },
+    "cues": [
+     {
+      "id": "a6-air",
+      "sfx": "air",
+      "startFrame": 10,
+      "endFrame": 150,
+      "type": "designed-sfx",
+      "gainDb": -22,
+      "sourcePath": null,
+      "source": "tools/make_audio.py 代码合成"
+     }
+    ]
+   },
+   "transition": {
+    "in": {
+     "type": "cut",
+     "durationFrames": 0
+    },
+    "out": {
+     "type": "cut",
+     "durationFrames": 0
+    },
+    "addsTimelineFrames": false
+   },
+   "evidence": [
+    {
+     "path": "$HOME/Documents/ClaudeCodeProjects/川科特_3D_Commercial_Studio/library/products/07kg-xihong/product.json",
+     "locator": "capacity, structure, features, model",
+     "type": "local-product-record"
+    },
+    {
+     "path": "$HOME/Documents/ClaudeCodeProjects/波轮洗衣机0.7kg_电商图/web/config/parts_map.json",
+     "locator": "doors.lid, drums.basket, functions_geometry",
+     "type": "verified-part-map"
+    },
+    {
+     "path": "$HOME/Documents/ClaudeCodeProjects/波轮洗衣机0.7kg_电商图/reference/实拍_上盖内侧.png",
+     "locator": "whole-image",
+     "type": "product-photo"
+    }
+   ],
+   "acceptance": [
+    "风机→PTC→出风口→内桶，仅沿已知路径",
+    "桶底加热停用",
+    "盖保持闭合"
+   ],
+   "substitution": null,
+   "directorNote": "盖外壳以轮廓示意（局部去壳），风机 g80 / PTC g82 / 罩 g84 g85 / 挡片 g83 g86 为真实零件"
+  },
+  {
+   "schemaVersion": "director-shot-1.0",
+   "id": "A7",
+   "start": 840,
+   "end": 990,
+   "durationFrames": 150,
+   "startSeconds": 28.0,
+   "endSeconds": 33.0,
+   "camera": {
+    "projection": "perspective",
+    "focalLengthMm": 50,
+    "filmGaugeMm": 36,
+    "coordinateConvention": "meters-y-up-front-positive-z",
+    "positionDefinition": "orbit(az,el,dist) around target; calibrated on real model bounds",
+    "easing": "linear",
+    "keyframes": [
+     {
+      "frame": 0,
+      "az": 22,
+      "el": 34,
+      "dist": 0.98,
+      "target": [
+       0,
+       0.235,
+       0
+      ]
+     },
+     {
+      "frame": 149,
+      "az": 14,
+      "el": 30,
+      "dist": 1.1,
+      "target": [
+       0,
+       0.235,
+       0
+      ]
+     }
+    ]
+   },
+   "view": "dryLid",
+   "actions": [
+    {
+     "channel": "airflow",
+     "easing": "smoothstep",
+     "keyframes": [
+      {
+       "frame": 0,
+       "value": 1
+      },
+      {
+       "frame": 40,
+       "value": 0.78
+      },
+      {
+       "frame": 149,
+       "value": 0.78
+      }
+     ],
+     "note": "降低示意亮度"
+    },
+    {
+     "channel": "basketRpm",
+     "easing": "linear",
+     "keyframes": [
+      {
+       "frame": 0,
+       "value": 14
+      },
+      {
+       "frame": 149,
+       "value": 14
+      }
+     ],
+     "note": "烘干时内桶低速转动"
+    }
+   ],
+   "text": [
+    {
+     "style": "tag",
+     "value": "原理示意",
+     "startFrame": 0,
+     "endFrame": 150,
+     "positionNormalized": [
+      0.07,
+      0.072
+     ],
+     "positionH169": [
+      0.06,
+      0.09
+     ],
+     "animation": "opacity-only",
+     "fadeFrames": 4
+    },
+    {
+     "style": "title",
+     "value": "盖内热风烘干",
+     "startFrame": 0,
+     "endFrame": 141,
+     "positionNormalized": [
+      0.5,
+      0.8
+     ],
+     "positionH169": [
+      0.5,
+      0.84
+     ],
+     "maxWidthNormalized": 0.84,
+     "animation": "opacity-only",
+     "fadeFrames": 6
+    }
+   ],
+   "audio": {
+    "voiceover": false,
+    "isProductNoiseEvidence": false,
+    "bgm": {
+     "trackId": "A-theme",
+     "continuousAcrossShots": true,
+     "note": "不再加层"
+    },
+    "cues": [
+     {
+      "id": "a7-air",
+      "sfx": "air",
+      "startFrame": 0,
+      "endFrame": 150,
+      "type": "designed-sfx",
+      "gainDb": -24,
+      "sourcePath": null,
+      "source": "tools/make_audio.py 代码合成"
+     }
+    ]
+   },
+   "transition": {
+    "in": {
+     "type": "cut",
+     "durationFrames": 0
+    },
+    "out": {
+     "type": "cut",
+     "durationFrames": 0
+    },
+    "addsTimelineFrames": false
+   },
+   "evidence": [
+    {
+     "path": "$HOME/Documents/ClaudeCodeProjects/川科特_3D_Commercial_Studio/library/products/07kg-xihong/product.json",
+     "locator": "capacity, structure, features, model",
+     "type": "local-product-record"
+    },
+    {
+     "path": "$HOME/Documents/ClaudeCodeProjects/波轮洗衣机0.7kg_电商图/web/config/parts_map.json",
+     "locator": "doors.lid, drums.basket, functions_geometry",
+     "type": "verified-part-map"
+    }
+   ],
+   "acceptance": [
+    "无回风管/排湿口",
+    "无温度/效率/均匀承诺",
+    "单向气流进入内桶"
+   ],
+   "substitution": null
+  },
+  {
+   "schemaVersion": "director-shot-1.0",
+   "id": "A8",
+   "start": 990,
+   "end": 1140,
+   "durationFrames": 150,
+   "startSeconds": 33.0,
+   "endSeconds": 38.0,
+   "camera": {
+    "projection": "perspective",
+    "focalLengthMm": 35,
+    "filmGaugeMm": 36,
+    "coordinateConvention": "meters-y-up-front-positive-z",
+    "positionDefinition": "orbit(az,el,dist) around target; calibrated on real model bounds",
+    "easing": "easeOutSoft",
+    "keyframes": [
+     {
+      "frame": 0,
+      "az": 204,
+      "el": 15,
+      "dist": 1.02,
+      "target": [
+       0,
+       0.14,
+       0
+      ]
+     },
+     {
+      "frame": 149,
+      "az": 192,
+      "el": 11,
+      "dist": 1.36,
+      "target": [
+       0,
+       0.14,
+       0
+      ]
+     }
+    ]
+   },
+   "view": "real",
+   "actions": [
+    {
+     "channel": "lookRim",
+     "easing": "linear",
+     "keyframes": [
+      {
+       "frame": 0,
+       "value": 0.35
+      },
+      {
+       "frame": 149,
+       "value": 0.35
+      }
+     ]
+    },
+    {
+     "channel": "lookEnvRot",
+     "easing": "linear",
+     "keyframes": [
+      {
+       "frame": 0,
+       "value": 180
+      },
+      {
+       "frame": 149,
+       "value": 180
+      }
+     ],
+     "note": "背面机位：把柔光箱环境转到背面，接口受光清楚"
+    }
+   ],
+   "text": [
+    {
+     "style": "title",
+     "value": "小件专洗",
+     "startFrame": 12,
+     "endFrame": 141,
+     "positionNormalized": [
+      0.5,
+      0.8
+     ],
+     "positionH169": [
+      0.5,
+      0.84
+     ],
+     "maxWidthNormalized": 0.84,
+     "animation": "opacity-only",
+     "fadeFrames": 6
+    },
+    {
+     "style": "pin",
+     "value": "排水口",
+     "anchor": "drain",
+     "offset": [
+      -0.19,
+      0.075
+     ],
+     "pad": 7.5,
+     "startFrame": 30,
+     "endFrame": 141,
+     "fadeFrames": 6
+    },
+    {
+     "style": "pin",
+     "value": "电源线",
+     "anchor": "power",
+     "offset": [
+      0.0,
+      0.105
+     ],
+     "pad": 3.2,
+     "startFrame": 40,
+     "endFrame": 141,
+     "fadeFrames": 6
+    },
+    {
+     "style": "pin",
+     "value": "进水口",
+     "anchor": "inlet",
+     "offset": [
+      0.19,
+      0.075
+     ],
+     "pad": 7.5,
+     "startFrame": 50,
+     "endFrame": 141,
+     "fadeFrames": 6
+    }
+   ],
+   "audio": {
+    "voiceover": false,
+    "isProductNoiseEvidence": false,
+    "bgm": {
+     "trackId": "A-theme",
+     "continuousAcrossShots": true,
+     "note": "减少脉冲，保留和声"
+    },
+    "cues": [
+     {
+      "id": "a8-sweep",
+      "sfx": "sweep",
+      "startFrame": 0,
+      "endFrame": 40,
+      "type": "designed-sfx",
+      "gainDb": -22,
+      "sourcePath": null,
+      "source": "tools/make_audio.py 代码合成"
+     }
+    ]
+   },
+   "transition": {
+    "in": {
+     "type": "cut",
+     "durationFrames": 0
+    },
+    "out": {
+     "type": "cut",
+     "durationFrames": 0
+    },
+    "addsTimelineFrames": false
+   },
+   "evidence": [
+    {
+     "path": "$HOME/Documents/ClaudeCodeProjects/川科特_3D_Commercial_Studio/library/products/07kg-xihong/product.json",
+     "locator": "capacity, structure, features, model",
+     "type": "local-product-record"
+    },
+    {
+     "path": "$HOME/Documents/ClaudeCodeProjects/波轮洗衣机0.7kg_电商图/web/config/parts_map.json",
+     "locator": "doors.lid, drums.basket, functions_geometry",
+     "type": "verified-part-map"
+    }
+   ],
+   "acceptance": [
+    "不暗示免接水",
+    "不虚构水管接头",
+    "接口位置取自真实零件 g32 / g23 g24 / g27"
+   ],
+   "substitution": null,
+   "directorNote": "CAD 中没有外接进水管、排水管延伸段与电源线实体，本镜按真实背面接口加标注，不建模外接管线（见降级记录）"
+  },
+  {
+   "schemaVersion": "director-shot-1.0",
+   "id": "A9",
+   "start": 1140,
+   "end": 1350,
+   "durationFrames": 210,
+   "startSeconds": 38.0,
+   "endSeconds": 45.0,
+   "camera": {
+    "projection": "perspective",
+    "focalLengthMm": 50,
+    "filmGaugeMm": 36,
+    "coordinateConvention": "meters-y-up-front-positive-z",
+    "positionDefinition": "orbit(az,el,dist) around target; calibrated on real model bounds",
+    "easing": "linear",
+    "keyframes": [
+     {
+      "frame": 0,
+      "az": 46,
+      "el": 12,
+      "dist": 1.38,
+      "target": [
+       0,
+       0.185,
+       0
+      ]
+     },
+     {
+      "frame": 209,
+      "az": 38,
+      "el": 11,
+      "dist": 1.26,
+      "target": [
+       0,
+       0.185,
+       0
+      ]
+     }
+    ]
+   },
+   "view": "real",
+   "actions": [
+    {
+     "channel": "lookEnvRot",
+     "easing": "linear",
+     "keyframes": [
+      {
+       "frame": 0,
+       "value": 0
+      },
+      {
+       "frame": 209,
+       "value": 26
+      }
+     ]
+    },
+    {
+     "channel": "colorAlt",
+     "easing": "linear",
+     "keyframes": [
+      {
+       "frame": 0,
+       "value": 0
+      },
+      {
+       "frame": 104,
+       "value": 0
+      },
+      {
+       "frame": 105,
+       "value": 1
+      },
+      {
+       "frame": 209,
+       "value": 1
+      }
+     ],
+     "note": "0=灰色（默认，g61 实拍哑光中灰塑料）；1=白色（只换 g61 的材质副本）。第 105 帧硬切，相机与背景连续"
+    }
+   ],
+   "text": [
+    {
+     "style": "tag",
+     "value": "灰色",
+     "startFrame": 0,
+     "endFrame": 105,
+     "positionNormalized": [
+      0.07,
+      0.072
+     ],
+     "positionH169": [
+      0.06,
+      0.09
+     ],
+     "animation": "opacity-only",
+     "fadeFrames": 4,
+     "kind": "variant"
+    },
+    {
+     "style": "tag",
+     "value": "白色",
+     "startFrame": 105,
+     "endFrame": 210,
+     "positionNormalized": [
+      0.07,
+      0.072
+     ],
+     "positionH169": [
+      0.06,
+      0.09
+     ],
+     "animation": "opacity-only",
+     "fadeFrames": 0,
+     "kind": "variant"
+    },
+    {
+     "style": "title",
+     "value": "白色 / 灰色 可选",
+     "startFrame": 12,
+     "endFrame": 210,
+     "positionNormalized": [
+      0.5,
+      0.8
+     ],
+     "positionH169": [
+      0.5,
+      0.84
+     ],
+     "maxWidthNormalized": 0.84,
+     "animation": "opacity-only",
+     "fadeFrames": 6
+    }
+   ],
+   "audio": {
+    "voiceover": false,
+    "isProductNoiseEvidence": false,
+    "bgm": {
+     "trackId": "A-theme",
+     "continuousAcrossShots": true,
+     "note": "主题自然收束，末 30 帧渐出"
+    },
+    "cues": [
+     {
+      "id": "a9-ping",
+      "sfx": "glassPing",
+      "startFrame": 0,
+      "endFrame": 40,
+      "type": "designed-sfx",
+      "gainDb": -20,
+      "sourcePath": null,
+      "source": "tools/make_audio.py 代码合成"
+     },
+     {
+      "id": "a9-color",
+      "sfx": "chime",
+      "startFrame": 105,
+      "endFrame": 135,
+      "type": "designed-sfx",
+      "gainDb": -21,
+      "sourcePath": null,
+      "source": "tools/make_audio.py 代码合成"
+     }
+    ]
+   },
+   "transition": {
+    "in": {
+     "type": "cut",
+     "durationFrames": 0
+    },
+    "out": {
+     "type": "cut",
+     "durationFrames": 0
+    },
+    "addsTimelineFrames": false
+   },
+   "evidence": [
+    {
+     "path": "$HOME/Documents/ClaudeCodeProjects/川科特_3D_Commercial_Studio/library/products/07kg-xihong/product.json",
+     "locator": "capacity, structure, features, model",
+     "type": "local-product-record"
+    },
+    {
+     "path": "$HOME/Documents/Codex/2026-11-13/洗衣机_千问导演交付/08_白灰双色与双桶横版_导演执行补丁.md",
+     "locator": "镜头时间表 / 配色实现与证据边界 / C横版资产与装配",
+     "type": "director-patch (用户确认：三款白/灰可选，双桶横/竖可选)"
+    }
+   ],
+   "acceptance": [
+    "完整轮廓",
+    "[1140,1245) 灰色 / [1245,1350) 白色，同机位匹配剪辑",
+    "只换机壳 g61；口沿/黑玻璃盖/盖沿/底座不变",
+    "盖闭合、内桶静止、无示意特效",
+    "末 12 帧回到底色"
+   ],
+   "substitution": null,
+   "directorNote": "白色版的精确部件范围与实物白色尚未校色：配色示意待实物校色（写入 QA，不上画面）"
+  }
+ ]
+}

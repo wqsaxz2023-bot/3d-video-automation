@@ -1,0 +1,22 @@
+{
+  "id": "D11",
+  "file": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/dialogue/D11.wav",
+  "sha256": "ce3bf33014963051983bfe13776a653008eae3813e61c01b85173ca529679c22",
+  "expected_text": "贴身的，住楼上。",
+  "asr_transcript": "贴身的 住楼上",
+  "normalized_match": true,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "贴身的 住楼上",
+      "avg_logprob": -0.2940223067998886,
+      "no_speech_prob": 0.12022409588098526
+    }
+  ],
+  "seconds": 1.885,
+  "duration_target_met": true,
+  "voice": "xinxin",
+  "reference": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/references/R01_白背心.wav",
+  "voice_acceptance": "pending_human_listening"
+}

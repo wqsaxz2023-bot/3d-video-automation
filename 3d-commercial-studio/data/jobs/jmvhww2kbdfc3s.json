@@ -1,0 +1,363 @@
+{
+ "id": "jmvhww2kbdfc3s",
+ "name": "0.7kg洗烘版_S1_家居场景商业广告_抖音_9x16_2s_1080p",
+ "status": "done",
+ "stage": "done",
+ "progress": 1,
+ "stageProgress": 1,
+ "message": "完成 · 质检通过（待人工审核）",
+ "project": {
+  "id": "pmvhww2k5141zfx",
+  "name": "引擎修复对照 修复后v2 11-13s · 预览 11–13s",
+  "productId": "07kg-xihong",
+  "templateId": "scene-ad",
+  "platformId": "douyin",
+  "aspect": "9:16",
+  "duration": 2,
+  "fps": 30,
+  "sceneId": "room-a",
+  "tracks": [
+   {
+    "id": "trk_camera",
+    "type": "camera",
+    "name": "镜头",
+    "clips": [
+     {
+      "id": "cmvhww2k5aua61",
+      "start": -1,
+      "end": 1,
+      "kind": "panelMacro",
+      "params": {
+       "transition": "cut"
+      },
+      "label": "面板特写"
+     },
+     {
+      "id": "cmvhww2k5e3pex",
+      "start": 1,
+      "end": 5,
+      "kind": "heaterXray",
+      "params": {
+       "transition": "fade"
+      },
+      "label": "桶底透视"
+     }
+    ]
+   },
+   {
+    "id": "trk_product",
+    "type": "product",
+    "name": "产品动画",
+    "clips": [
+     {
+      "id": "cmvhww2k5bhdzl",
+      "start": -1,
+      "end": 1,
+      "kind": "panel",
+      "params": {
+       "program": "heat45",
+       "digits": "0:45",
+       "tapAt": 0.4
+      },
+      "label": "面板 · 加热洗 45℃"
+     },
+     {
+      "id": "cmvhww2k5gmre6",
+      "start": 1.4000000000000004,
+      "end": 5,
+      "kind": "wash",
+      "params": {},
+      "label": "桶底加热（透视）"
+     },
+     {
+      "id": "cmvhww2k5h4mgy",
+      "start": 1,
+      "end": 5,
+      "kind": "panel",
+      "params": {
+       "program": "heat45",
+       "digits": "0:45",
+       "tapAt": -1
+      },
+      "label": "桶底加热（透视）"
+     }
+    ]
+   },
+   {
+    "id": "trk_fx",
+    "type": "fx",
+    "name": "功能动画",
+    "clips": [
+     {
+      "id": "cmvhww2k5f0jqd",
+      "start": 1,
+      "end": 5,
+      "kind": "heat",
+      "params": {
+       "target": 45,
+       "from": 25
+      },
+      "label": "桶底加热（透视）"
+     }
+    ]
+   },
+   {
+    "id": "trk_scene",
+    "type": "scene",
+    "name": "场景",
+    "clips": []
+   },
+   {
+    "id": "trk_light",
+    "type": "light",
+    "name": "灯光",
+    "clips": []
+   },
+   {
+    "id": "trk_caption",
+    "type": "caption",
+    "name": "字幕",
+    "clips": [
+     {
+      "id": "cmvhww2k5c9vm7",
+      "start": 0,
+      "end": 0.9,
+      "kind": "lower",
+      "params": {
+       "text": "加热洗 45℃",
+       "sub": "分解污渍"
+      },
+      "label": "面板 · 加热洗 45℃"
+     },
+     {
+      "id": "cmvhww2k5i2qek",
+      "start": 1.3,
+      "end": 2,
+      "kind": "lower",
+      "params": {
+       "text": "桶底加热 洗涤水升温",
+       "sub": "水温升至约 45℃"
+      },
+      "label": "桶底加热（透视）"
+     }
+    ]
+   },
+   {
+    "id": "trk_voice",
+    "type": "voice",
+    "name": "旁白",
+    "clips": []
+   },
+   {
+    "id": "trk_sfx",
+    "type": "sfx",
+    "name": "音效",
+    "clips": [
+     {
+      "id": "cmvhww2k5jl31w",
+      "start": 1.6,
+      "end": 2,
+      "kind": "heat",
+      "params": {
+       "gain": 0.4
+      },
+      "label": "桶底加热（透视）"
+     },
+     {
+      "id": "cmvhww2k5kmapo",
+      "start": 1.4,
+      "end": 2,
+      "kind": "wash",
+      "params": {
+       "gain": 0.35
+      },
+      "label": "桶底加热（透视）"
+     }
+    ]
+   },
+   {
+    "id": "trk_music",
+    "type": "music",
+    "name": "背景音乐",
+    "clips": [
+     {
+      "id": "cmvhww2k513idr8",
+      "start": 0,
+      "end": 2,
+      "kind": "music",
+      "params": {
+       "preset": "calm-tech",
+       "gain": 0.55,
+       "fadeIn": 0.6,
+       "fadeOut": 1.4
+      },
+      "label": "背景音乐"
+     }
+    ]
+   }
+  ],
+  "createdAt": "2026-10-21T09:30:31.541Z",
+  "updatedAt": "2026-10-21T09:30:31.541Z",
+  "rev": 0
+ },
+ "settings": {
+  "resolution": "1080p",
+  "fps": 30,
+  "codec": "h264",
+  "quality": "high",
+  "crf": 18,
+  "outDir": "场景版_待审核/引擎修复_X光渐变与转场串帧/修复后v2/11-13s"
+ },
+ "attempts": 1,
+ "createdAt": "2026-10-21T09:30:31.547Z",
+ "log": [
+  "[17:30:31] 创建任务：引擎修复对照 修复后v2 11-13s · 预览 11–13s → 1080×1920 30fps h264",
+  "[17:30:31] 开始第 1 次渲染",
+  "[17:30:31] 编排：2 个镜头，1 个交叉淡化转场；缓存命中 0",
+  "[17:30:31] 三维逐帧渲染（无头 Chromium · 确定性时间驱动）",
+  "[17:30:33] 打开渲染页 http://127.0.0.1:5273/render.html?job=jmvhww2kbdfc3s&w=1080&h=1920&quality=high",
+  "[17:30:34] 模型：377741 顶点 / 757854 面 / 92 分量；部件映射 逐项一致",
+  "[17:30:43] 镜头 1（Three.js）：42 帧完成（9s）→ deebcaca66a6bced035d.mp4",
+  "[17:30:51] 镜头 2（Three.js）：30 帧完成（8s）→ 16ddb70eeacfa916029d.mp4",
+  "[17:30:51] 合成背景音乐与音效（无旁白）",
+  "[17:30:51] 音频：jmvhww2kbdfc3s.wav",
+  "[17:30:51] Remotion 合成字幕 / 标注 / 转场 / 音频",
+  "[17:30:52] Remotion 合成 1080×1920 30fps 60 帧 · H264 CRF 18",
+  "[17:30:56] 封装：BT.709 色彩标记 + 快速起播",
+  "[17:30:56] 质量检测",
+  "[17:30:57] 输出 output/场景版_待审核/引擎修复_X光渐变与转场串帧/修复后v2/11-13s/0.7kg洗烘版_S1_家居场景商业广告_抖音_9x16_2s_1080p_v1.mp4"
+ ],
+ "warnings": [
+  "2s 不在 抖音 推荐时长 6/15/20/30s 内"
+ ],
+ "trace": {
+  "productSha": "01f13a196b95da09dcfa0edd32a68fbc8596ce913aae2f3f94d823a96748c008",
+  "gitCommit": "be28850",
+  "engine": "studio-engine-0.1.0"
+ },
+ "startedAt": "2026-10-21T09:30:31.618Z",
+ "platePlan": [
+  {
+   "shotId": "cmvhww2k5aua61",
+   "key": "deebcaca66a6bced035d",
+   "cached": false
+  },
+  {
+   "shotId": "cmvhww2k5e3pex",
+   "key": "16ddb70eeacfa916029d",
+   "cached": false
+  }
+ ],
+ "output": "场景版_待审核/引擎修复_X光渐变与转场串帧/修复后v2/11-13s/0.7kg洗烘版_S1_家居场景商业广告_抖音_9x16_2s_1080p_v1.mp4",
+ "outputUrl": "/output/%E5%9C%BA%E6%99%AF%E7%89%88_%E5%BE%85%E5%AE%A1%E6%A0%B8/%E5%BC%95%E6%93%8E%E4%BF%AE%E5%A4%8D_X%E5%85%89%E6%B8%90%E5%8F%98%E4%B8%8E%E8%BD%AC%E5%9C%BA%E4%B8%B2%E5%B8%A7/%E4%BF%AE%E5%A4%8D%E5%90%8Ev2/11-13s/0.7kg%E6%B4%97%E7%83%98%E7%89%88_S1_%E5%AE%B6%E5%B1%85%E5%9C%BA%E6%99%AF%E5%95%86%E4%B8%9A%E5%B9%BF%E5%91%8A_%E6%8A%96%E9%9F%B3_9x16_2s_1080p_v1.mp4",
+ "qc": {
+  "ok": true,
+  "checks": [
+   {
+    "name": "文件",
+    "ok": true,
+    "level": "info",
+    "detail": "1.3 MB"
+   },
+   {
+    "name": "分辨率",
+    "ok": true,
+    "level": "info",
+    "detail": "1080×1920（期望 1080×1920）"
+   },
+   {
+    "name": "帧率",
+    "ok": true,
+    "level": "info",
+    "detail": "30.000 fps（期望 30）"
+   },
+   {
+    "name": "时长",
+    "ok": true,
+    "level": "info",
+    "detail": "2.000 s（期望 2 s）"
+   },
+   {
+    "name": "编码",
+    "ok": true,
+    "level": "info",
+    "detail": "h264 100 yuv420p"
+   },
+   {
+    "name": "色彩标记",
+    "ok": true,
+    "level": "info",
+    "detail": "bt709/bt709/bt709"
+   },
+   {
+    "name": "音频",
+    "ok": true,
+    "level": "info",
+    "detail": "aac 48000Hz 2ch"
+   },
+   {
+    "name": "音画时长",
+    "ok": true,
+    "level": "info",
+    "detail": "音频 2.005 s / 视频 2.000 s"
+   },
+   {
+    "name": "帧数",
+    "ok": true,
+    "level": "info",
+    "detail": "解码 60 帧（期望 60）"
+   },
+   {
+    "name": "黑屏",
+    "ok": true,
+    "level": "info",
+    "detail": "无"
+   },
+   {
+    "name": "冻帧",
+    "ok": true,
+    "level": "info",
+    "detail": "无"
+   },
+   {
+    "name": "字幕安全区",
+    "ok": true,
+    "level": "info",
+    "detail": "全部在平台安全区内"
+   },
+   {
+    "name": "文案规则",
+    "ok": true,
+    "level": "info",
+    "detail": "无品牌词 / 无“内衣” / 无转速与未核验数据"
+   },
+   {
+    "name": "模型核验",
+    "ok": true,
+    "level": "info",
+    "detail": "0.7kg 洗烘版 OBJ SHA256 01f13a196b95…，部件映射逐项一致"
+   }
+  ],
+  "probe": {
+   "width": 1080,
+   "height": 1920,
+   "fps": 30,
+   "duration": 2,
+   "codec": "h264",
+   "audio": "aac",
+   "size": 1265778
+  },
+  "contactSheet": "/output/%E5%9C%BA%E6%99%AF%E7%89%88_%E5%BE%85%E5%AE%A1%E6%A0%B8/%E5%BC%95%E6%93%8E%E4%BF%AE%E5%A4%8D_X%E5%85%89%E6%B8%90%E5%8F%98%E4%B8%8E%E8%BD%AC%E5%9C%BA%E4%B8%B2%E5%B8%A7/%E4%BF%AE%E5%A4%8D%E5%90%8Ev2/11-13s/0.7kg%E6%B4%97%E7%83%98%E7%89%88_S1_%E5%AE%B6%E5%B1%85%E5%9C%BA%E6%99%AF%E5%95%86%E4%B8%9A%E5%B9%BF%E5%91%8A_%E6%8A%96%E9%9F%B3_9x16_2s_1080p_v1_%E6%8A%BD%E6%A0%B7.png",
+  "samples": [
+   "0.13",
+   "0.38",
+   "0.63",
+   "0.88",
+   "1.13",
+   "1.38",
+   "1.63",
+   "1.88"
+  ]
+ },
+ "finishedAt": "2026-10-21T09:30:57.277Z"
+}

@@ -1,0 +1,401 @@
+{
+  "video": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/08_成片/监督版/双桶_小衣服搬家记_90秒_监督版_v1.mp4",
+  "video_metadata": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1080,
+        "height": 1920,
+        "r_frame_rate": "24/1",
+        "nb_frames": "2160"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "nb_frames": "4220"
+      }
+    ],
+    "format": {
+      "duration": "90.000000",
+      "size": "23649618"
+    }
+  },
+  "shots": [
+    {
+      "shot": "S01",
+      "start": 0,
+      "end": 5,
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/06_视频片段/监督版/剪辑修复/S01_editorial.mp4",
+      "source_sha256": "4d1f916967da3d6722dee287d96214aff610f2f18f214ff1dcd3d372643592d4",
+      "method": "Muse generated reusable clip",
+      "delivered_clip": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/06_视频片段/监督版/入选定稿/S01.mp4"
+    },
+    {
+      "shot": "S02",
+      "start": 5,
+      "end": 10,
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/06_视频片段/监督版/剪辑修复/S02_control.mp4",
+      "source_sha256": "c87cb79ecfce07b1413197de474a92837a9238cd3c299adc04b511964debe2c3",
+      "method": "Muse stable prefix + reverse and hold",
+      "delivered_clip": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/06_视频片段/监督版/入选定稿/S02.mp4"
+    },
+    {
+      "shot": "S03",
+      "start": 10,
+      "end": 15,
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/06_视频片段/监督版/剪辑修复/S03_editorial.mp4",
+      "source_sha256": "2c47acd2177316a1ba74755bc439d6ec1b602c01b70faa8f09fc7a74cc71c589",
+      "method": "Intentional map still dialogue shot",
+      "delivered_clip": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/06_视频片段/监督版/入选定稿/S03.mp4"
+    },
+    {
+      "shot": "S04",
+      "start": 15,
+      "end": 20,
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/06_视频片段/监督版/剪辑修复/S04_editorial.mp4",
+      "source_sha256": "632ae9b7fba93655515e341d07d031b46a06dab2a7897d5b26569ab045a6117e",
+      "method": "Muse generated reusable map clip",
+      "delivered_clip": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/06_视频片段/监督版/入选定稿/S04.mp4"
+    },
+    {
+      "shot": "S05",
+      "start": 20,
+      "end": 25,
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/06_视频片段/监督版/受控合成/S05_control.mp4",
+      "source_sha256": "9dd7f3e0a08a28369ab0b12d4bfe91bc3c4081497098d98a45dbaeffc46a79b1",
+      "method": "Muse controlled garment-layer rise",
+      "delivered_clip": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/06_视频片段/监督版/入选定稿/S05.mp4"
+    },
+    {
+      "shot": "S06",
+      "start": 25,
+      "end": 30,
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/06_视频片段/监督版/剪辑修复/S06_editorial.mp4",
+      "source_sha256": "7aef33bb75fde49d5c353e507cbd481f6d3a5d5bb124ddee29370b30fe1ff5d3",
+      "method": "Muse generated reusable cat clip",
+      "delivered_clip": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/06_视频片段/监督版/入选定稿/S06.mp4"
+    },
+    {
+      "shot": "S07",
+      "start": 30,
+      "end": 35,
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/06_视频片段/监督版/剪辑修复/S07_control.mp4",
+      "source_sha256": "5ece3ff826dcb9f18c2b8637f2691b5b24d45c4b29edfb880c4a23935bb5aa19",
+      "method": "Imagegen alpha layers + rigid travel",
+      "delivered_clip": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/06_视频片段/监督版/入选定稿/S07.mp4"
+    },
+    {
+      "shot": "S08",
+      "start": 35,
+      "end": 40,
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/06_视频片段/监督版/剪辑修复/S08_editorial.mp4",
+      "source_sha256": "3986450c4bc04a80b5857f3deb4b274be4fe3f4eb06d3e349a7762d2b58e4e1c",
+      "method": "Approved still focus dissolve",
+      "delivered_clip": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/06_视频片段/监督版/入选定稿/S08.mp4"
+    },
+    {
+      "shot": "S09",
+      "start": 40,
+      "end": 45,
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/06_视频片段/监督版/剪辑修复/S09_editorial.mp4",
+      "source_sha256": "6eecdcb6af84727af6babab0440c66b9c2ff008bae58665d38a2325bd9ea9c58",
+      "method": "Muse stable prefix + reverse return",
+      "delivered_clip": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/06_视频片段/监督版/入选定稿/S09.mp4"
+    },
+    {
+      "shot": "S10",
+      "start": 45,
+      "end": 50,
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/06_视频片段/监督版/受控合成/S10_control.mp4",
+      "source_sha256": "b96dae24091ca6e6b8fcf0ec34939907b04221b4cfea63a86a43f00264b431d3",
+      "method": "Approved upper-drum still",
+      "delivered_clip": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/06_视频片段/监督版/入选定稿/S10.mp4"
+    },
+    {
+      "shot": "S11",
+      "start": 50,
+      "end": 55,
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/06_视频片段/监督版/受控合成/S11_control.mp4",
+      "source_sha256": "f3ebd4a6e50608367c02d2f8737372bf4388c189fb327cdc479a06047e11e5a9",
+      "method": "Approved open/closed hard cut at 51.0s",
+      "delivered_clip": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/06_视频片段/监督版/入选定稿/S11.mp4"
+    },
+    {
+      "shot": "S12",
+      "start": 55,
+      "end": 60,
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/06_视频片段/监督版/剪辑修复/S12_control.mp4",
+      "source_sha256": "c411f5fd293c7c25eca88189c9e250ed06d768d48937b7c5b73513abeb77e459",
+      "method": "Approved lower-drum still",
+      "delivered_clip": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/06_视频片段/监督版/入选定稿/S12.mp4"
+    },
+    {
+      "shot": "S13",
+      "start": 60,
+      "end": 65,
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/06_视频片段/监督版/受控合成/S13_control.mp4",
+      "source_sha256": "84dce09e60b5d54eccc76d92cb53eae782a0dab93c8ed26df0c534d13734d0ca",
+      "method": "Muse controlled steam overlay",
+      "delivered_clip": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/06_视频片段/监督版/入选定稿/S13.mp4"
+    },
+    {
+      "shot": "S14",
+      "start": 65,
+      "end": 70,
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/06_视频片段/监督版/受控合成/S14_control.mp4",
+      "source_sha256": "55267624e00293b5f1ef7cc2f7e588d625caa90c9a9239d5ec4f70b0ee7f604a",
+      "method": "Muse controlled bubble overlay",
+      "delivered_clip": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/06_视频片段/监督版/入选定稿/S14.mp4"
+    },
+    {
+      "shot": "S15",
+      "start": 70,
+      "end": 75,
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/06_视频片段/监督版/剪辑修复/S15_breeze_v4.mp4",
+      "source_sha256": "403c87474f5997a6d857159aebfacce599f77ede538636a4bdfa7ff572a414ba",
+      "method": "Rigid breeze alpha animation",
+      "delivered_clip": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/06_视频片段/监督版/入选定稿/S15.mp4"
+    },
+    {
+      "shot": "S16",
+      "start": 75,
+      "end": 80,
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/06_视频片段/监督版/剪辑修复/S16_editorial.mp4",
+      "source_sha256": "4d1f916967da3d6722dee287d96214aff610f2f18f214ff1dcd3d372643592d4",
+      "method": "Muse opening callback",
+      "delivered_clip": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/06_视频片段/监督版/入选定稿/S16.mp4"
+    },
+    {
+      "shot": "S17",
+      "start": 80,
+      "end": 85,
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/06_视频片段/监督版/剪辑修复/S17_editorial.mp4",
+      "source_sha256": "7e426bc8a24ad7099732dd45363826fabb2e431e23cc0ee84a47a7902e36973d",
+      "method": "Approved product still",
+      "delivered_clip": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/06_视频片段/监督版/入选定稿/S17.mp4"
+    },
+    {
+      "shot": "S18",
+      "start": 85,
+      "end": 90,
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/06_视频片段/监督版/剪辑修复/S18_control.mp4",
+      "source_sha256": "8ce57fd0acbaf795a8c328dea39e0df75cdbfbe08847603b81d5bec7dcc24afa",
+      "method": "Approved closing product still",
+      "delivered_clip": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/06_视频片段/监督版/入选定稿/S18.mp4"
+    }
+  ],
+  "copied_files": [
+    {
+      "path": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/06_视频片段/监督版/入选定稿/S01.mp4",
+      "sha256": "9cf0f9c62e64427336f793cc059061efbc935997aebd2fcce41d828c1fa40b88",
+      "bytes": 1607240
+    },
+    {
+      "path": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/06_视频片段/监督版/剪辑修复/S01_editorial.mp4",
+      "sha256": "4d1f916967da3d6722dee287d96214aff610f2f18f214ff1dcd3d372643592d4",
+      "bytes": 1633206
+    },
+    {
+      "path": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/06_视频片段/监督版/入选定稿/S02.mp4",
+      "sha256": "bbc61b6d33a336af4437182f608ad30b1295f55c3c82f3a614a2b54200061cd4",
+      "bytes": 537880
+    },
+    {
+      "path": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/06_视频片段/监督版/剪辑修复/S02_control.mp4",
+      "sha256": "c87cb79ecfce07b1413197de474a92837a9238cd3c299adc04b511964debe2c3",
+      "bytes": 546537
+    },
+    {
+      "path": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/06_视频片段/监督版/入选定稿/S03.mp4",
+      "sha256": "965949039c51234e3d5cf4fb9f0cff3d9e83f436ea15ec5e7776fa21b66308dd",
+      "bytes": 216496
+    },
+    {
+      "path": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/06_视频片段/监督版/剪辑修复/S03_editorial.mp4",
+      "sha256": "2c47acd2177316a1ba74755bc439d6ec1b602c01b70faa8f09fc7a74cc71c589",
+      "bytes": 221051
+    },
+    {
+      "path": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/06_视频片段/监督版/入选定稿/S04.mp4",
+      "sha256": "6b0a231f9e9b2eb2558cce438cf137ffeb94ae1fd66d2240400b636f19af6026",
+      "bytes": 1295756
+    },
+    {
+      "path": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/06_视频片段/监督版/剪辑修复/S04_editorial.mp4",
+      "sha256": "632ae9b7fba93655515e341d07d031b46a06dab2a7897d5b26569ab045a6117e",
+      "bytes": 1306373
+    },
+    {
+      "path": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/06_视频片段/监督版/入选定稿/S05.mp4",
+      "sha256": "671537bdac453f890498da31b6760c35a464d3508df89b7c4b9ee7d28e166d95",
+      "bytes": 398762
+    },
+    {
+      "path": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/06_视频片段/监督版/入选定稿/S06.mp4",
+      "sha256": "bbcc94e2f8d833c7f5caecf38616a26bff07a6678ca4aa8a0aad3866b9baa891",
+      "bytes": 1387379
+    },
+    {
+      "path": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/06_视频片段/监督版/剪辑修复/S06_editorial.mp4",
+      "sha256": "7aef33bb75fde49d5c353e507cbd481f6d3a5d5bb124ddee29370b30fe1ff5d3",
+      "bytes": 1389860
+    },
+    {
+      "path": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/06_视频片段/监督版/入选定稿/S07.mp4",
+      "sha256": "61508cf3df2dec1d31563732f9873efaf7c3d83ac08fd3403300090320564edb",
+      "bytes": 398686
+    },
+    {
+      "path": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/06_视频片段/监督版/剪辑修复/S07_control.mp4",
+      "sha256": "5ece3ff826dcb9f18c2b8637f2691b5b24d45c4b29edfb880c4a23935bb5aa19",
+      "bytes": 425560
+    },
+    {
+      "path": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/06_视频片段/监督版/入选定稿/S08.mp4",
+      "sha256": "19ce098745b14cff32a35e0c1910a1772b060215bc8dad59d25f45e337b464fd",
+      "bytes": 697662
+    },
+    {
+      "path": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/06_视频片段/监督版/剪辑修复/S08_editorial.mp4",
+      "sha256": "3986450c4bc04a80b5857f3deb4b274be4fe3f4eb06d3e349a7762d2b58e4e1c",
+      "bytes": 687627
+    },
+    {
+      "path": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/06_视频片段/监督版/入选定稿/S09.mp4",
+      "sha256": "28af065ae0b2f45f0648bf37845bce9a28cf7a0028b8d0ce62bf43c2f22688ed",
+      "bytes": 474944
+    },
+    {
+      "path": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/06_视频片段/监督版/剪辑修复/S09_editorial.mp4",
+      "sha256": "6eecdcb6af84727af6babab0440c66b9c2ff008bae58665d38a2325bd9ea9c58",
+      "bytes": 477468
+    },
+    {
+      "path": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/06_视频片段/监督版/入选定稿/S10.mp4",
+      "sha256": "e959410ae8f342d785410ef16e104a2f95b85e0dde10825b704a3fa25a8208ab",
+      "bytes": 191456
+    },
+    {
+      "path": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/06_视频片段/监督版/入选定稿/S11.mp4",
+      "sha256": "0a48bfbd161353a06172ff21cc8f341edbcb195f7ddde1a2e9c2f3ea87224c7f",
+      "bytes": 298278
+    },
+    {
+      "path": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/06_视频片段/监督版/入选定稿/S12.mp4",
+      "sha256": "2560651a5f261892dbc0aaedfd1146cecb2062865581569d716a5ccea4b52b4e",
+      "bytes": 196346
+    },
+    {
+      "path": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/06_视频片段/监督版/剪辑修复/S12_control.mp4",
+      "sha256": "c411f5fd293c7c25eca88189c9e250ed06d768d48937b7c5b73513abeb77e459",
+      "bytes": 205876
+    },
+    {
+      "path": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/06_视频片段/监督版/入选定稿/S13.mp4",
+      "sha256": "6b662c144ebbef233f4060326bd0449549b8e87c4a192cdce3da339e0a291070",
+      "bytes": 331077
+    },
+    {
+      "path": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/06_视频片段/监督版/入选定稿/S14.mp4",
+      "sha256": "f82e0b9e263e8c84fa888c128e086ddd7e363f508cd4431a65ad64b22ccfcb39",
+      "bytes": 391735
+    },
+    {
+      "path": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/06_视频片段/监督版/入选定稿/S15.mp4",
+      "sha256": "d29c5dc6b3b55d9fd17b7826fb247f96f7e8d43055f6574725bd070ebc1add6a",
+      "bytes": 438172
+    },
+    {
+      "path": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/06_视频片段/监督版/剪辑修复/S15_breeze_v4.mp4",
+      "sha256": "403c87474f5997a6d857159aebfacce599f77ede538636a4bdfa7ff572a414ba",
+      "bytes": 436689
+    },
+    {
+      "path": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/06_视频片段/监督版/入选定稿/S16.mp4",
+      "sha256": "9cf0f9c62e64427336f793cc059061efbc935997aebd2fcce41d828c1fa40b88",
+      "bytes": 1607240
+    },
+    {
+      "path": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/06_视频片段/监督版/剪辑修复/S16_editorial.mp4",
+      "sha256": "4d1f916967da3d6722dee287d96214aff610f2f18f214ff1dcd3d372643592d4",
+      "bytes": 1633206
+    },
+    {
+      "path": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/06_视频片段/监督版/入选定稿/S17.mp4",
+      "sha256": "b1267aa84b83fdf505254c4fa6429a29ce632e7c53f8843c40481a68f90a687c",
+      "bytes": 162034
+    },
+    {
+      "path": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/06_视频片段/监督版/剪辑修复/S17_editorial.mp4",
+      "sha256": "7e426bc8a24ad7099732dd45363826fabb2e431e23cc0ee84a47a7902e36973d",
+      "bytes": 173197
+    },
+    {
+      "path": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/06_视频片段/监督版/入选定稿/S18.mp4",
+      "sha256": "95dd6c6bdad36936d0c17dd8057359f1fe40c6403e6066b70ab797dc01be7d22",
+      "bytes": 161870
+    },
+    {
+      "path": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/06_视频片段/监督版/剪辑修复/S18_control.mp4",
+      "sha256": "8ce57fd0acbaf795a8c328dea39e0df75cdbfbe08847603b81d5bec7dcc24afa",
+      "bytes": 173594
+    },
+    {
+      "path": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/08_成片/监督版/双桶_小衣服搬家记_90秒_监督版_v1.mp4",
+      "sha256": "e4c5c68e6d47a907b76945c7e402f4b8ed1abfcb6c2d08af727d658b5244b640",
+      "bytes": 23649618
+    },
+    {
+      "path": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/08_成片/监督版/画面无声_90秒_v1.mp4",
+      "sha256": "56ef5214812964c9cbe677c25064645155e908a097c33526832c99d5e536f0f2",
+      "bytes": 10779006
+    },
+    {
+      "path": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/制作脚本/render_xiaoyifu_editorial.py",
+      "sha256": "7b609f92c6bf2a4e395e9f4f106642a8b96c1b6779add822909c34244f727674",
+      "bytes": 2840
+    },
+    {
+      "path": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/制作脚本/render_xiaoyifu_control.py",
+      "sha256": "58e8c9515cbe6553d06371d9a22bab3ab91dc45db367387b84effa7fb86309db",
+      "bytes": 2674
+    },
+    {
+      "path": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/制作脚本/render_xiaoyifu_breeze.py",
+      "sha256": "03b6cd08ef72b1fde9cbaddab7fb2685565923566206cbd455471b695f6e5654",
+      "bytes": 997
+    },
+    {
+      "path": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/制作脚本/assemble_xiaoyifu_supervised.py",
+      "sha256": "6c2ffa8166ef0b61ae0b2b46112d0ecab8acbe0e7efebdb84228feeaed21e1fe",
+      "bytes": 4172
+    },
+    {
+      "path": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/制作脚本/publish_xiaoyifu_supervised.py",
+      "sha256": "b5afd02fd3b9f8aff60100e9edbb4d3f60fab53271199caa864719625f5720f8",
+      "bytes": 2603
+    },
+    {
+      "path": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/制作脚本/verify_xiaoyifu_final.py",
+      "sha256": "9e814bac8694c42bf5580d75a3504c64ce0ed75c0761639cc2257b1ee14b167d",
+      "bytes": 2298
+    },
+    {
+      "path": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/00_剧本/监督版/制作记录_v1.md",
+      "sha256": "5a276ea0570fefb011ce4802c8aa9d07a188e12242fd69b00b9e1c49c4af933d",
+      "bytes": 5222
+    },
+    {
+      "path": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/08_成片/监督版/成片验证_v1.json",
+      "sha256": "8ae13cf7c5fefad909abc1a34d41ce29d82e00de045c0e1fedce0ccbd4481848",
+      "bytes": 1194
+    }
+  ],
+  "status": "监督试看版；见制作记录的动作简化和听感验收边界"
+}

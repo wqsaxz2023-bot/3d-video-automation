@@ -1,0 +1,22 @@
+{
+  "id": "D08",
+  "file": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/dialogue/D08.wav",
+  "sha256": "7f45b28688c3631253e3f08bcdb54acce8a3fed3a8d5e1aee1b93591ee11bad6",
+  "expected_text": "拖鞋山？绕过去！",
+  "asr_transcript": "拖鞋衫 绕过去",
+  "normalized_match": false,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "拖鞋衫 绕过去",
+      "avg_logprob": -0.43869131008783974,
+      "no_speech_prob": 0.4385465383529663
+    }
+  ],
+  "seconds": 1.88,
+  "duration_target_met": true,
+  "voice": "youyou",
+  "reference": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/references/R04_右袜_v2.wav",
+  "voice_acceptance": "pending_human_listening"
+}

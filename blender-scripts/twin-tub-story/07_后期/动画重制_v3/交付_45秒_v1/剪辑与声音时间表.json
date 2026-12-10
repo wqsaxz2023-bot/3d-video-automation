@@ -1,0 +1,354 @@
+{
+  "duration": 45.0,
+  "shots": [
+    {
+      "id": "01_basket",
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/06_视频片段/动画重制_v3/批次B/B01_basket_v1.mp4",
+      "in": 0.5,
+      "out": 4.5
+    },
+    {
+      "id": "02_map",
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/06_视频片段/动画重制_v3/试片/T01_map_v1.mp4",
+      "in": 0.5,
+      "out": 3.5
+    },
+    {
+      "id": "03_question",
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/06_视频片段/动画重制_v3/批次B/B02_bib_reaction_v1.mp4",
+      "in": 0,
+      "out": 2.75
+    },
+    {
+      "id": "04_rescue",
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/06_视频片段/动画重制_v3/批次C/C01_rescue_v1.mp4",
+      "in": 0,
+      "out": 5
+    },
+    {
+      "id": "05_steps",
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/06_视频片段/动画重制_v3/批次D/D02_steps_close_v1.mp4",
+      "in": 2.5,
+      "out": 7.5
+    },
+    {
+      "id": "06_lower_wait",
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/06_视频片段/动画重制_v3/批次C/C05_lower_entry_v2.mp4",
+      "in": 0,
+      "out": 2
+    },
+    {
+      "id": "07_upper",
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/06_视频片段/动画重制_v3/批次D/D01_upper_settle_v1.mp4",
+      "in": 0,
+      "out": 5
+    },
+    {
+      "id": "08_lower_jump",
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/06_视频片段/动画重制_v3/批次C/C05_lower_entry_v2.mp4",
+      "in": 3.75,
+      "out": 5.75,
+      "crop": "440:782:210:170"
+    },
+    {
+      "id": "08_bubbles",
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/06_视频片段/动画重制_v3/批次B/B05_bubble_team_v1.mp4",
+      "in": 0.5,
+      "out": 4.5
+    },
+    {
+      "id": "09_dry",
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/06_视频片段/动画重制_v3/批次C/C03_dry_wind_v1.mp4",
+      "in": 0,
+      "out": 5
+    },
+    {
+      "id": "10_shoe",
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/06_视频片段/搬家记/S01_v2.mp4",
+      "in": 0.5,
+      "out": 3.5
+    },
+    {
+      "id": "11_final",
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/06_视频片段/动画重制_v3/修复/C06_final_productlocked_v1.mp4",
+      "in": 0.25,
+      "out": 4.5
+    }
+  ],
+  "lines": [
+    {
+      "id": "D01",
+      "start": 0.2,
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/dialogue/D01.wav",
+      "text": "又……要跟臭球鞋一起洗啦……",
+      "voice": "zuozuo",
+      "tempo": 1,
+      "caption_y": 1715
+    },
+    {
+      "id": "D02",
+      "start": 4.2,
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/dialogue/D02.wav",
+      "text": "嘘，我有张秘密地图。",
+      "voice": "xinxin",
+      "tempo": 1,
+      "caption_y": 1715
+    },
+    {
+      "id": "V31",
+      "start": 7.1,
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/动画重制_v3/新增对白/V31.wav",
+      "text": "两间房，住得下我们四个？",
+      "voice": "jinjin",
+      "tempo": 1,
+      "caption_y": 1715
+    },
+    {
+      "id": "V32",
+      "start": 9.65,
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/动画重制_v3/新增对白/V32.wav",
+      "text": "等等，我回来接你！",
+      "voice": "youyou",
+      "tempo": 1,
+      "caption_y": 1715
+    },
+    {
+      "id": "V34",
+      "start": 11.2,
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/动画重制_v3/新增对白/V34.wav",
+      "text": "抓稳，别着急。",
+      "voice": "jinjin",
+      "tempo": 1,
+      "caption_y": 1715
+    },
+    {
+      "id": "D09",
+      "start": 15.05,
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/dialogue/D09.wav",
+      "text": "那是……小房子？",
+      "voice": "zuozuo",
+      "tempo": 1,
+      "caption_y": 1715
+    },
+    {
+      "id": "D11",
+      "start": 21.9,
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/dialogue/D11.wav",
+      "text": "贴身的，住楼上。",
+      "voice": "xinxin",
+      "tempo": 1,
+      "caption_y": 1715
+    },
+    {
+      "id": "D12",
+      "start": 24.1,
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/dialogue/D12.wav",
+      "text": "嗯……这才像话。",
+      "voice": "jinjin",
+      "tempo": 1,
+      "caption_y": 1715
+    },
+    {
+      "id": "V33",
+      "start": 19.9,
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/动画重制_v3/新增对白/V33.wav",
+      "text": "我们俩住一间呀！",
+      "voice": "youyou",
+      "tempo": 1,
+      "caption_y": 1715
+    },
+    {
+      "id": "D13",
+      "start": 26.8,
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/dialogue/D13.wav",
+      "text": "袜子，住下边！",
+      "voice": "youyou",
+      "tempo": 1,
+      "caption_y": 1715
+    },
+    {
+      "id": "D15",
+      "start": 28.8,
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/dialogue/D15.wav",
+      "text": "开工咯，把脏东西赶跑！",
+      "voice": "foreman",
+      "tempo": 1,
+      "caption_y": 1715
+    },
+    {
+      "id": "D16",
+      "start": 31.05,
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/dialogue/D16.wav",
+      "text": "再见啦，小灰灰。",
+      "voice": "zuozuo",
+      "tempo": 1,
+      "caption_y": 1715
+    },
+    {
+      "id": "D19",
+      "start": 33.25,
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/dialogue/D19.wav",
+      "text": "哇，好干净！",
+      "voice": "zuozuo",
+      "tempo": 1,
+      "caption_y": 1715
+    },
+    {
+      "id": "D21",
+      "start": 37.85,
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/dialogue/D21.wav",
+      "text": "我也想……单独洗！",
+      "voice": "shoe",
+      "tempo": 1,
+      "caption_y": 1715
+    },
+    {
+      "id": "D22",
+      "start": 40.9,
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/dialogue/D22.wav",
+      "text": "你有你的大房间呀。",
+      "voice": "xinxin",
+      "tempo": 1,
+      "caption_y": 1715
+    },
+    {
+      "id": "D24",
+      "start": 42.95,
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/dialogue/D24.wav",
+      "text": "小件分开洗。",
+      "voice": "xinxin",
+      "tempo": 1.0,
+      "caption_y": 1715,
+      "caption_group": "final_chorus",
+      "gain_db": 0
+    },
+    {
+      "id": "D25",
+      "start": 42.95,
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/dialogue/D25.wav",
+      "text": "小件分开洗。",
+      "voice": "jinjin",
+      "tempo": 1.148936170212766,
+      "caption_y": 1715,
+      "caption_group": "final_chorus",
+      "gain_db": -20
+    },
+    {
+      "id": "D26",
+      "start": 42.95,
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/dialogue/D26.wav",
+      "text": "小件分开洗。",
+      "voice": "zuozuo",
+      "tempo": 1.0354609929078014,
+      "caption_y": 1715,
+      "caption_group": "final_chorus",
+      "gain_db": -20
+    },
+    {
+      "id": "D27",
+      "start": 42.95,
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/dialogue/D27.wav",
+      "text": "小件分开洗。",
+      "voice": "youyou",
+      "tempo": 0.8794326241134752,
+      "caption_y": 1715,
+      "caption_group": "final_chorus",
+      "gain_db": -20
+    }
+  ],
+  "sfx": [
+    {
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/音乐音效_v2/events/02_S02_basket_cloth_rustle.wav",
+      "start": 0.55,
+      "gain_db": -6,
+      "event_id": 2
+    },
+    {
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/音乐音效_v2/events/04_S03_unfold_paper.wav",
+      "start": 4.65,
+      "gain_db": -3,
+      "event_id": 4
+    },
+    {
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/音乐音效_v2/events/06_S05_basket_rim_tap.wav",
+      "start": 10.95,
+      "gain_db": -5,
+      "event_id": 6
+    },
+    {
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/音乐音效_v2/events/22_S12_sock_jump_left.wav",
+      "start": 11.6,
+      "gain_db": -3,
+      "event_id": 22
+    },
+    {
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/音乐音效_v2/events/08_S06_soft_cloth_sneak.wav",
+      "start": 13.25,
+      "gain_db": -5,
+      "event_id": 8
+    },
+    {
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/音乐音效_v2/events/19_S10_vest_settle.wav",
+      "start": 16.5,
+      "gain_db": -4,
+      "event_id": 19
+    },
+    {
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/音乐音效_v2/events/14_S08_quiet_doorway_air.wav",
+      "start": 19.75,
+      "gain_db": -8,
+      "event_id": 14
+    },
+    {
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/音乐音效_v2/events/20_S10_bib_settle.wav",
+      "start": 23.75,
+      "gain_db": -5,
+      "event_id": 20
+    },
+    {
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/音乐音效_v2/events/23_S12_sock_jump_right.wav",
+      "start": 28.0,
+      "gain_db": -3,
+      "event_id": 23
+    },
+    {
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/音乐音效_v2/events/25_S13_warm_bubble_1.wav",
+      "start": 30.65,
+      "gain_db": -5,
+      "event_id": 25
+    },
+    {
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/音乐音效_v2/events/26_S13_warm_bubble_2.wav",
+      "start": 31.25,
+      "gain_db": -5,
+      "event_id": 26
+    },
+    {
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/音乐音效_v2/events/29_S14_bubble_vanish_1.wav",
+      "start": 32.15,
+      "gain_db": -5,
+      "event_id": 29
+    },
+    {
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/音乐音效_v2/events/34_S15_balcony_breeze.wav",
+      "start": 32.75,
+      "gain_db": -5,
+      "event_id": 34
+    },
+    {
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/音乐音效_v2/events/35_S15_distant_windchime.wav",
+      "start": 34.5,
+      "gain_db": -9,
+      "event_id": 35
+    },
+    {
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/音乐音效_v2/events/39_S18_soft_final_tone.wav",
+      "start": 43.5,
+      "gain_db": -5,
+      "event_id": 39
+    }
+  ],
+  "music_source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/音乐音效_v2/BGM.wav",
+  "status": "source_ranges_visually_reviewed",
+  "editorial_note": "Actual cloth animation. Upper threshold and second sock entry omitted by explicit cuts; native C05 teleport frames excluded. C06 rigid product restoration preserves moving cloth foreground. D01 has minor internal steel texture drift, without exterior geometric changes."
+}

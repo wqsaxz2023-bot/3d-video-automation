@@ -1,0 +1,11 @@
+{
+  "source_driver": "/private/tmp/小衣服监督版配音/generate_dialogue.py",
+  "source_driver_sha256": "0e5313a8224b47645f07e6cd5678ee57cca4d88c2c16d36acc10560de16a86a9",
+  "reference_directory": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/references",
+  "original_environment_modified": false,
+  "mode": "fixed_reference_continuation_serial",
+  "memory_cache_limit_bytes": 134217728,
+  "edge_silence_requirement_seconds": 0.2,
+  "driver_edge_limit_seconds": 0.15,
+  "voice_listening_status": "not_auditioned"
+}

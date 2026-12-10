@@ -1,0 +1,14 @@
+{
+  "id": "R02",
+  "expected_ref_text": "我可不是害怕，我只是想先问清楚。前面的小房子真的能住下我们吗？等我把事情弄明白，就和大家一起出发。",
+  "asr_transcript": "我可不是害怕我只是想先问清楚前面的小房子真的能住下我们吗等我把事情弄明白就和大家一起出发",
+  "normalized_match": true,
+  "acoustic_summary": {
+    "median_f0_hz": 355.55555555555554,
+    "f0_p10_hz": 262.2950819672131,
+    "f0_p90_hz": 484.8484848484849,
+    "voiced_frames": 370,
+    "note": "Pitch supports comparison only; does not establish child timbre or speaker identity."
+  },
+  "status": "asr_checked_pending_subjective_voice_acceptance"
+}

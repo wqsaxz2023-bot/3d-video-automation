@@ -1,0 +1,28 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "washer-preview",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "8765",
+        "--bind",
+        "127.0.0.1",
+        "--directory",
+        "$HOME/Documents/ClaudeCodeProjects/双桶洗衣机_功能演示/web"
+      ],
+      "port": 8765
+    },
+    {
+      "name": "twin-commercial-studio",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-c",
+        "cd '$HOME/Desktop/川科特视频剪辑/OpenMontage/projects/tute-twin-3d-commercial-30s-20261018' && exec node_modules/.bin/remotion studio src/index.ts --port=3123 --no-open"
+      ],
+      "port": 3123
+    }
+  ]
+}

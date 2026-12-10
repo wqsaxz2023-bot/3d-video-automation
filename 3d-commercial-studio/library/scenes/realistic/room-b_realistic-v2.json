@@ -1,0 +1,545 @@
+{
+  "_doc": "B 公寓封闭阳台 · 写实版 realistic-v2（用户 10-20 二次审核：压低抢眼窗景、增强产品分离与占比、修正盖板反白、毛巾）；v1 预设保留可回退",
+  "sceneId": "room-b",
+  "look": "realistic-v2",
+  "version": "room-b@realistic-v2.0",
+  "builder": "room_b_v1",
+  "renderer": "Blender 4.5 Cycles (Metal GPU)",
+  "product": {
+    "id": "07kg-xihong",
+    "glbDir": "$HOME/Documents/ClaudeCodeProjects/波轮洗衣机0.7kg_Blender广告/assets/glb",
+    "partsMap": "$HOME/Documents/ClaudeCodeProjects/波轮洗衣机0.7kg_Blender广告/config/parts_map.json",
+    "panelPrint": "$HOME/Documents/ClaudeCodeProjects/波轮洗衣机0.7kg_Blender广告/assets/tex/panel_print.png",
+    "diamondTex": "$HOME/Documents/ClaudeCodeProjects/波轮洗衣机0.7kg_Blender广告/assets/tex",
+    "colors": {
+      "bodyGraphite": "#6b6d71",
+      "trimGrey": "#d4d5d7",
+      "baseBlack": "#08090a"
+    },
+    "colorSource": "60 秒母版 variants.json 07kg_graphite（用户 10-19 第三张图确认的深石墨灰即此母版渲染）",
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "yawDeg": 0,
+    "bodyFinish": {
+      "mrcc": [
+        0.38,
+        0.36,
+        0.05,
+        0.3
+      ],
+      "_doc": "同 A v3 实拍校准"
+    },
+    "panelCoat": 0.0,
+    "referencePhoto": "$HOME/Documents/Codex/产品资料库/0.7kg上开盖全自动洗衣机/原始资料/01_闭盖实拍.jpg",
+    "panelRough": 0.01,
+    "_panelDoc": "面板黑玻璃粗糙度 0.01：按实拍核对，真实玻璃盖反射清晰锐利（v1 为 0.04 偏缎面）"
+  },
+  "refDims": {
+    "w": 0.319,
+    "d": 0.319,
+    "h": 0.3387,
+    "_doc": "机位按此产品尺寸设计；换产品时以包围半径与高度比例缩放相机偏移（sceneLibrary photo 机位）"
+  },
+  "room": {
+    "floorY": -0.86,
+    "ceilingY": 1.64,
+    "parapetTop": 0.12,
+    "windowTop": 1.48,
+    "counter": {
+      "x": [
+        -0.86,
+        0.86
+      ],
+      "depth": 0.6
+    }
+  },
+  "materials": {
+    "paint": {
+      "color": "#ebe7e0",
+      "roughness": 0.88,
+      "normal": 0.15
+    },
+    "ceiling": "#efede9",
+    "floorTile": {
+      "size": [
+        0.6,
+        0.6
+      ],
+      "grout": 0.002,
+      "colors": [
+        "#cbc7c0",
+        "#c4c0b9"
+      ],
+      "groutColor": "#a9a49c",
+      "roughness": 0.4
+    },
+    "quartz": {
+      "color": "#e7e4de",
+      "roughness": 0.22,
+      "vein": 0.025
+    },
+    "lacquer": {
+      "color": "#efede8",
+      "roughness": 0.45
+    },
+    "frame": "#3a3c3f",
+    "handle": "#2b2a28"
+  },
+  "light": {
+    "mode": "hdri",
+    "hdri": {
+      "asset": "hotel_rooftop_balcony",
+      "file": "hotel_rooftop_balcony_2k.hdr",
+      "strength": 2.4,
+      "rotZ": 125,
+      "_doc": "Poly Haven CC0 高层屋顶实拍（城市与海平线、无行人）；替换 buikslotermeerplein（其草坪上有远处行人，违反“无人物”）"
+    },
+    "sun": {
+      "dir": [
+        0.35,
+        -0.72,
+        -0.6
+      ],
+      "strength": 1.6,
+      "angle": 8.0,
+      "colorK": 5600,
+      "_doc": "阴天薄云：弱、软的太阳"
+    },
+    "fill": {
+      "strength": 6,
+      "colorK": 4200,
+      "size": [
+        1.6,
+        1.2
+      ]
+    },
+    "exposure": 0.85,
+    "view": "AgX",
+    "look": "AgX - Medium High Contrast",
+    "whiteBalanceK": 6700
+  },
+  "props": {
+    "towels": true,
+    "dispenser": true,
+    "basket": true,
+    "plant": true,
+    "hangers": true
+  },
+  "cameras": {
+    "wide": {
+      "pos": [
+        0.44,
+        0.4,
+        1.32
+      ],
+      "target": [
+        0.0,
+        0.4,
+        0
+      ],
+      "level": true,
+      "focal": 35,
+      "shiftX": 0,
+      "shiftY": -0.1,
+      "fstop": 6.3,
+      "focus": [
+        0,
+        0.17,
+        0
+      ]
+    },
+    "mid": {
+      "pos": [
+        0.46,
+        0.3,
+        1.1
+      ],
+      "target": [
+        0.02,
+        0.3,
+        0
+      ],
+      "level": true,
+      "focal": 50,
+      "shiftX": 0,
+      "shiftY": -0.06,
+      "fstop": 5.0,
+      "focus": [
+        0,
+        0.17,
+        0
+      ]
+    },
+    "close": {
+      "pos": [
+        0.4,
+        0.36,
+        0.95
+      ],
+      "target": [
+        0.0,
+        0.36,
+        0
+      ],
+      "level": true,
+      "focal": 55,
+      "shiftX": 0,
+      "shiftY": -0.1,
+      "fstop": 4.0,
+      "focus": [
+        0,
+        0.2,
+        0.12
+      ]
+    }
+  },
+  "render": {
+    "samples": 128,
+    "adaptiveThreshold": 0.012,
+    "denoise": "OIDN (albedo+normal)",
+    "clampIndirect": 6,
+    "bounces": {
+      "total": 12,
+      "diffuse": 5,
+      "glossy": 6,
+      "transmission": 10
+    },
+    "animSamples": 32,
+    "animAdaptiveThreshold": 0.05,
+    "_animDoc": "动画：32 spp + 阈值 0.05（1080×1920 约 44 s/帧；对 128 spp PSNR 47.9 dB）；闪烁以实际相邻帧目检为准，不以 PSNR 代替",
+    "animTowelSubd": 1,
+    "_memDoc": "8GB 内存：动画（--camseq）时毛巾渲染细分 2→1；贴图上限与分块见 animTextureLimit/animTileSize",
+    "animTextureLimit": 1024,
+    "animTileSize": 1024
+  },
+  "sources": [
+    {
+      "item": "产品几何/面板丝印",
+      "source": "同 A（企业自有，只读引用）",
+      "license": "企业自有"
+    },
+    {
+      "item": "场景几何与材质",
+      "source": "blender/realistic/room_b_v1.py + components.py（程序化）",
+      "license": "自制"
+    },
+    {
+      "item": "外部资产",
+      "source": "Poly Haven CC0：hotel_rooftop_balcony（HDRI）、terry_cloth、waffle_pique_cotton、white_stucco、wicker_basket_02、potted_plant_04",
+      "license": "CC0 1.0，见 library/assets/SOURCES.json"
+    }
+  ],
+  "push": {
+    "_doc": "3 秒短镜头",
+    "duration": 3.0,
+    "fps": 30,
+    "ease": "inOut",
+    "from": {
+      "pos": [
+        0.5,
+        0.42,
+        1.5
+      ],
+      "target": [
+        0.0,
+        0.4,
+        0
+      ],
+      "level": true,
+      "focal": 35,
+      "shiftX": 0,
+      "shiftY": -0.1,
+      "fstop": 7.1,
+      "focus": [
+        0,
+        0.17,
+        0
+      ]
+    },
+    "to": {
+      "pos": [
+        0.4,
+        0.37,
+        1.18
+      ],
+      "target": [
+        0.0,
+        0.4,
+        0
+      ],
+      "level": true,
+      "focal": 38,
+      "shiftX": 0,
+      "shiftY": -0.1,
+      "fstop": 5.6,
+      "focus": [
+        0,
+        0.17,
+        0
+      ]
+    }
+  },
+  "shots": {
+    "_doc": "场景广告机位（与 A v2 同一套字幕安全构图规则）",
+    "wide": {
+      "from": {
+        "pos": [
+          0.5,
+          0.5,
+          1.55
+        ],
+        "target": [
+          0.0,
+          0.5,
+          0
+        ],
+        "level": true,
+        "focal": 35,
+        "shiftX": 0,
+        "shiftY": -0.2,
+        "fstop": 8,
+        "focus": [
+          0,
+          0.17,
+          0
+        ]
+      },
+      "to": {
+        "pos": [
+          0.45,
+          0.48,
+          1.35
+        ],
+        "target": [
+          0.0,
+          0.5,
+          0
+        ],
+        "level": true,
+        "focal": 35,
+        "shiftX": 0,
+        "shiftY": -0.2,
+        "fstop": 8,
+        "focus": [
+          0,
+          0.17,
+          0
+        ]
+      },
+      "ease": "out"
+    },
+    "mid": {
+      "from": {
+        "pos": [
+          0.7,
+          0.28,
+          1.32
+        ],
+        "target": [
+          0.05,
+          0.28,
+          0
+        ],
+        "level": true,
+        "focal": 50,
+        "shiftX": 0,
+        "shiftY": -0.13,
+        "fstop": 5.6,
+        "focus": [
+          0,
+          0.17,
+          0
+        ]
+      },
+      "to": {
+        "pos": [
+          0.55,
+          0.28,
+          1.25
+        ],
+        "target": [
+          0.0,
+          0.28,
+          0
+        ],
+        "level": true,
+        "focal": 50,
+        "shiftX": 0,
+        "shiftY": -0.13,
+        "fstop": 5.6,
+        "focus": [
+          0,
+          0.17,
+          0
+        ]
+      },
+      "ease": "inOut"
+    },
+    "close": {
+      "from": {
+        "pos": [
+          0.4,
+          0.58,
+          1.1
+        ],
+        "target": [
+          0.03,
+          0.17,
+          0
+        ],
+        "level": false,
+        "focal": 55,
+        "shiftX": 0,
+        "shiftY": -0.25,
+        "fstop": 4.5,
+        "focus": [
+          0,
+          0.17,
+          0
+        ],
+        "pitchMax": 12
+      },
+      "to": {
+        "pos": [
+          0.36,
+          0.56,
+          1.0
+        ],
+        "target": [
+          0.03,
+          0.17,
+          0
+        ],
+        "level": false,
+        "focal": 55,
+        "shiftX": 0,
+        "shiftY": -0.25,
+        "fstop": 4.5,
+        "focus": [
+          0,
+          0.17,
+          0
+        ],
+        "pitchMax": 12
+      },
+      "ease": "linear"
+    },
+    "hero": {
+      "from": {
+        "pos": [
+          -0.32,
+          0.3,
+          1.55
+        ],
+        "target": [
+          0.0,
+          0.3,
+          0
+        ],
+        "level": true,
+        "focal": 45,
+        "shiftX": 0,
+        "shiftY": -0.12,
+        "fstop": 5.6,
+        "focus": [
+          0,
+          0.17,
+          0
+        ]
+      },
+      "to": {
+        "pos": [
+          -0.27,
+          0.3,
+          1.4
+        ],
+        "target": [
+          0.0,
+          0.3,
+          0
+        ],
+        "level": true,
+        "focal": 45,
+        "shiftX": 0,
+        "shiftY": -0.12,
+        "fstop": 5.6,
+        "focus": [
+          0,
+          0.17,
+          0
+        ]
+      },
+      "ease": "out"
+    },
+    "end": {
+      "from": {
+        "pos": [
+          0.25,
+          0.42,
+          1.85
+        ],
+        "target": [
+          0.0,
+          0.42,
+          0
+        ],
+        "level": true,
+        "focal": 45,
+        "shiftX": 0,
+        "shiftY": 0.0,
+        "fstop": 5.6,
+        "focus": [
+          0,
+          0.17,
+          0
+        ]
+      },
+      "to": {
+        "pos": [
+          0.22,
+          0.42,
+          1.68
+        ],
+        "target": [
+          0.0,
+          0.42,
+          0
+        ],
+        "level": true,
+        "focal": 45,
+        "shiftX": 0,
+        "shiftY": 0.0,
+        "fstop": 5.6,
+        "focus": [
+          0,
+          0.17,
+          0
+        ]
+      },
+      "ease": "out"
+    }
+  },
+  "towelStyle": "thin",
+  "towelFuzz": 60000,
+  "curtain": {
+    "panels": [
+      [
+        -1.45,
+        -0.55
+      ],
+      [
+        -0.5,
+        0.42
+      ]
+    ],
+    "y": 0.4,
+    "opacity": 0.72,
+    "pleat": 0.12,
+    "amp": 0.03,
+    "color": "#f3f1ec",
+    "_doc": "白色纱帘遮住左侧与产品身后窗扇，右侧留一扇看城市/海景"
+  }
+}

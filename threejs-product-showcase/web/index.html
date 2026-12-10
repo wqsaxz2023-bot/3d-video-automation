@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>洗衣机产品展示 · 逐帧渲染入口</title>
+<link rel="stylesheet" href="css/style.css">
+<script type="importmap">
+{ "imports": { "three": "./vendor/three/three.module.js", "three/addons/": "./vendor/three/addons/" } }
+</script>
+</head>
+<body>
+<!-- #stage 的像素尺寸由 URL 参数 w/h 决定；WebGL 画布与 HTML 字幕层在同一容器内，被同一张截图捕获 -->
+<div id="stage">
+  <canvas id="gl"></canvas>
+  <div id="grade"></div>
+  <div id="overlay"></div>
+  <div id="fade"></div>
+</div>
+<div id="status">loading…</div>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,445 @@
+{
+ "_doc": "母版 P：开盖即停。透明上盖下内桶在转 → 掀盖 → 内桶约 0.4 秒内停住",
+ "name": "0.7kg 波轮 · 250 转正反转洗涤（洗涤段）",
+ "fps": 30,
+ "duration": 3.5,
+ "shots": [
+  {
+   "t0": 0,
+   "t1": 2.6,
+   "name": "放入衣物"
+  },
+  {
+   "t0": 2.6,
+   "t1": 4.2,
+   "name": "关盖·透明"
+  },
+  {
+   "t0": 4.2,
+   "t1": 10,
+   "name": "进水·洗涤翻滚"
+  }
+ ],
+ "camera": {
+  "keys": [
+   {
+    "t": 0,
+    "pos": [
+     0.0,
+     0.8,
+     0.26
+    ],
+    "target": [
+     0,
+     0.22,
+     0.0
+    ],
+    "lens": 36
+   },
+   {
+    "t": 3.5,
+    "pos": [
+     0.0,
+     0.78,
+     0.24
+    ],
+    "target": [
+     0,
+     0.23,
+     0.0
+    ],
+    "lens": 36
+   }
+  ]
+ },
+ "lid": [
+  [
+   0,
+   0
+  ],
+  [
+   1.05,
+   0
+  ],
+  [
+   1.95,
+   85
+  ],
+  [
+   3.5,
+   85
+  ]
+ ],
+ "basket_rpm": [
+  [
+   0,
+   60
+  ],
+  [
+   1.05,
+   60
+  ],
+  [
+   1.45,
+   0
+  ],
+  [
+   3.5,
+   0
+  ]
+ ],
+ "product_drop": [
+  [
+   0,
+   0
+  ],
+  [
+   3.5,
+   0
+  ]
+ ],
+ "lights": {
+  "rim_l": [
+   [
+    0,
+    1
+   ],
+   [
+    7.5,
+    1
+   ]
+  ],
+  "rim_r": [
+   [
+    0,
+    1
+   ],
+   [
+    7.5,
+    1
+   ]
+  ],
+  "top": [
+   [
+    0,
+    1
+   ],
+   [
+    7.5,
+    1
+   ]
+  ],
+  "key": [
+   [
+    0,
+    1
+   ],
+   [
+    7.5,
+    1
+   ]
+  ],
+  "fill": [
+   [
+    0,
+    1
+   ],
+   [
+    7.5,
+    1
+   ]
+  ],
+  "streak": [
+   [
+    0,
+    0
+   ],
+   [
+    7.5,
+    0
+   ]
+  ],
+  "inner": [
+   [
+    0,
+    0
+   ],
+   [
+    7.5,
+    0
+   ]
+  ],
+  "stage": [
+   [
+    0,
+    0.6
+   ],
+   [
+    7.5,
+    0.6
+   ]
+  ],
+  "world": [
+   [
+    0,
+    0
+   ],
+   [
+    7.5,
+    0
+   ]
+  ]
+ },
+ "streak_path": {
+  "_doc": "盖面扫光：细长条灯从左后掠到右前",
+  "t0": 6.0,
+  "t1": 7.5,
+  "from": [
+   -0.45,
+   0.62,
+   -0.25
+  ],
+  "to": [
+   0.45,
+   0.62,
+   0.35
+  ]
+ },
+ "panel": {
+  "power_on": -1,
+  "fade_in": 0.2,
+  "idle": 0.2,
+  "step_fade": 0.1,
+  "select": true,
+  "programs": [
+   [
+    -1,
+    "heat45"
+   ],
+   [
+    99,
+    "std"
+   ],
+   [
+    99,
+    "fast"
+   ],
+   [
+    99,
+    "soak"
+   ],
+   [
+    99,
+    "heat95"
+   ],
+   [
+    99,
+    "spin"
+   ]
+  ],
+  "dry_on": -1,
+  "digits": [
+   [
+    -1,
+    "2:30"
+   ]
+  ],
+  "taps": [],
+  "seq_t0": 0.0,
+  "seq_t1": 3.5,
+  "px": 2048
+ },
+ "droplets": {
+  "_doc": "产品表面水珠：2026-10-16 用户要求去掉（密集小水珠对密集恐惧症观众不友好），改用 sweeps 扫光表现质感。enabled=true 可恢复。",
+  "seed": 7,
+  "body_count": 800,
+  "lid_count": 200,
+  "radius_mm": [
+   0.4,
+   1.9
+  ],
+  "flatten": 0.42,
+  "min_height": 0.17,
+  "panel_clear_mm": 82,
+  "enabled": false
+ },
+ "stage": {
+  "_doc": "收尾展示场景：黑色镜面地台 + 圆台，产品从 5cm 上方落下",
+  "pedestal_r": 0.34,
+  "pedestal_h": 0.035,
+  "ring_emission": 6.0
+ },
+ "end_text": {
+  "_doc": "片尾文字（不带品牌，用户 2026-10-13 要求）。设 enabled=false 可关闭。",
+  "enabled": false,
+  "t0": 13.9,
+  "t1": 15.0,
+  "title": "0.7kg 洗烘一体",
+  "sub": "95℃ 除菌洗 · 6种程序都能加烘干 · 自动进排水"
+ },
+ "aspects": {
+  "9x16": {
+   "size": [
+    1080,
+    1920
+   ],
+   "text": "post",
+   "lens_mul": [
+    [
+     0,
+     1.65
+    ],
+    [
+     3.5,
+     1.65
+    ]
+   ]
+  },
+  "16x9": {
+   "size": [
+    1920,
+    1080
+   ],
+   "text": "post"
+  }
+ },
+ "sweeps": [],
+ "cloth": {
+  "_doc": "blender/add_cloth.py 读取：衣物、水、X 光时间",
+  "drop_t0": 0.15,
+  "xray": [
+   [
+    0,
+    0.95
+   ],
+   [
+    0.5,
+    0.95
+   ],
+   [
+    1.0,
+    0
+   ],
+   [
+    3.5,
+    0
+   ]
+  ],
+  "water": [
+   [
+    0,
+    0
+   ],
+   [
+    3.5,
+    0
+   ]
+  ],
+  "water_height": 0.1,
+  "cap_in": 99,
+  "garments": [
+   {
+    "type": "brief",
+    "color": "#f6f2ea",
+    "pos": [
+     0.0,
+     0.4,
+     0.0
+    ],
+    "rot": [
+     6,
+     -4,
+     10
+    ]
+   },
+   {
+    "type": "brief",
+    "color": "#f0a9b8",
+    "pos": [
+     0.01,
+     0.5,
+     -0.01
+    ],
+    "rot": [
+     -8,
+     6,
+     -25
+    ]
+   },
+   {
+    "type": "sock",
+    "color": "#9fc3e6",
+    "pos": [
+     0.0,
+     0.6,
+     0.02
+    ],
+    "rot": [
+     5,
+     0,
+     60
+    ]
+   },
+   {
+    "type": "sock",
+    "color": "#c3c6cc",
+    "pos": [
+     -0.01,
+     0.68,
+     -0.02
+    ],
+    "rot": [
+     -5,
+     4,
+     -40
+    ]
+   }
+  ],
+  "physics": {
+   "quality": 12,
+   "mass": 0.15,
+   "tension": 10,
+   "shear": 5,
+   "bending": 0.1,
+   "air": 5.0,
+   "collision_quality": 6,
+   "self_collision": false
+  },
+  "water_forces": {
+   "buoy": 0.0,
+   "turb": 8000,
+   "vortex": 3.0,
+   "damp": 2.0,
+   "gravity_in_water": 0.03,
+   "turb_slip": 60,
+   "tau": 0.8,
+   "buoy_slip": 80
+  },
+  "xray_rim": 0.9,
+  "xray_mode": "lid",
+  "init_state": "build/clothes_state_f120.npy",
+  "disk_cache": true,
+  "containment": true,
+  "basket_friction": 2,
+  "static": true,
+  "wash_light": [
+   [
+    0,
+    0.8
+   ],
+   [
+    3.5,
+    0.8
+   ]
+  ]
+ },
+ "motion_blur": true,
+ "cards": [],
+ "_cards_doc": "字卡不标转速（用户 2026-10-16）",
+ "panel_seq_dir": "build/shots/panel_P",
+ "pipeline": [
+  "add_cloth"
+ ],
+ "samples": 16,
+ "shot_id": "P_lidstop"
+}

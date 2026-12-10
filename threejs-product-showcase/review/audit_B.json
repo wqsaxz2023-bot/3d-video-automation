@@ -1,0 +1,134 @@
+[
+ {
+  "name": "audit_B_01_front.png",
+  "state": {
+   "cam": {
+    "az": 0,
+    "el": 5,
+    "dist": 1.65,
+    "target": [
+     0,
+     0.166,
+     0.06
+    ],
+    "focal": 50
+   },
+   "ch": {},
+   "view": "real"
+  }
+ },
+ {
+  "name": "audit_B_02_front34.png",
+  "state": {
+   "cam": {
+    "az": 32,
+    "el": 12,
+    "dist": 1.75,
+    "target": [
+     0,
+     0.166,
+     0.06
+    ],
+    "focal": 50
+   },
+   "ch": {},
+   "view": "real"
+  }
+ },
+ {
+  "name": "audit_B_03_side.png",
+  "state": {
+   "cam": {
+    "az": 90,
+    "el": 6,
+    "dist": 1.7,
+    "target": [
+     0,
+     0.166,
+     0.06
+    ],
+    "focal": 50
+   },
+   "ch": {},
+   "view": "real"
+  }
+ },
+ {
+  "name": "audit_B_04_door_open100.png",
+  "state": {
+   "cam": {
+    "az": 22,
+    "el": 12,
+    "dist": 1.95,
+    "target": [
+     -0.06,
+     0.166,
+     0.1
+    ],
+    "focal": 50
+   },
+   "ch": {
+    "doorDeg": 100
+   },
+   "view": "real"
+  }
+ },
+ {
+  "name": "audit_B_05_drum_inside.png",
+  "state": {
+   "cam": {
+    "az": 8,
+    "el": 6,
+    "dist": 0.75,
+    "target": [
+     0,
+     0.172,
+     0.1
+    ],
+    "focal": 40
+   },
+   "ch": {
+    "doorDeg": 105
+   },
+   "view": "real"
+  }
+ },
+ {
+  "name": "audit_B_06_back.png",
+  "state": {
+   "cam": {
+    "az": 180,
+    "el": 8,
+    "dist": 1.7,
+    "target": [
+     0,
+     0.166,
+     0.06
+    ],
+    "focal": 50
+   },
+   "ch": {},
+   "view": "real"
+  }
+ },
+ {
+  "name": "audit_B_07_panel_on.png",
+  "state": {
+   "cam": {
+    "az": 0,
+    "el": 0,
+    "dist": 0.9,
+    "target": [
+     0,
+     0.172,
+     0.2
+    ],
+    "focal": 85
+   },
+   "ch": {
+    "panelT": 3.0
+   },
+   "view": "real"
+  }
+ }
+]

@@ -1,0 +1,48 @@
+{
+ "renderer": "Blender 4.5.9 LTS Cycles",
+ "device": [
+  "Apple M2 (GPU - 10 cores)"
+ ],
+ "config": "$HOME/Documents/ClaudeCodeProjects/川科特_3D_Commercial_Studio/library/scenes/realistic/calib-photo.json",
+ "configSha256": "a1e060a1c4d0c627",
+ "override": "{\"light\":{\"hdri\":{\"rotZ\":45}}}",
+ "version": "calib-photo@1",
+ "samples": 32,
+ "adaptiveThreshold": 0.012000000104308128,
+ "denoiser": "OIDN albedo+normal",
+ "view": [
+  "AgX",
+  "AgX - Medium High Contrast"
+ ],
+ "res": [
+  450,
+  600
+ ],
+ "buildSec": 1.0,
+ "renders": [
+  {
+   "shot": "photo",
+   "file": "$HOME/Documents/ClaudeCodeProjects/川科特_3D_Commercial_Studio/review/realistic/calib/b45_photo.png",
+   "sec": 4.4,
+   "camera": {
+    "pos": [
+     0.239,
+     0.422,
+     0.513
+    ],
+    "target": [
+     0,
+     0.17,
+     0
+    ],
+    "level": false,
+    "pitchMax": 30,
+    "focal": 26,
+    "shiftX": 0,
+    "shiftY": 0,
+    "fstop": 0
+   },
+   "pitchDeg": -24.0
+  }
+ ]
+}

@@ -1,0 +1,890 @@
+{
+ "id": "07kg-xihong",
+ "name": "0.7kg 迷你洗烘一体机（高温洗烘款）",
+ "shortName": "0.7kg 洗烘版",
+ "status": "active",
+ "category": "迷你洗衣机 · 波轮上开盖",
+ "modelNumber": {
+  "value": "ZGN-06",
+  "status": "user-stated",
+  "note": "内部型号（三款配置图：洗脱款 ZGN-07 / 高温洗脱款 ZGN-03 / 高温洗烘款 ZGN-06）。公开画面不写品牌与型号。来源：Codex 产品资料库/0.7kg上开盖全自动洗衣机/产品事实与配置.json（2026-10-05，依据用户实拍/配置图/价格表）"
+ },
+ "dimensions": {
+  "nominalCm": [
+   33,
+   33,
+   35
+  ],
+  "cadMm": [
+   319,
+   319,
+   339
+  ],
+  "note": "宣传尺寸约 宽33×深33×高35cm；STP 实测 319.1×319.0×350.2mm（Codex 产品资料库），本 OBJ 包围盒 319×319×339mm（差 11mm 原因待核：可能是导出时未含的部件或脚垫）。标称尺寸注明“约”。",
+  "stpMm": [
+   319.1,
+   319.0,
+   350.2
+  ]
+ },
+ "weight": {
+  "value": "净重约 7kg / 毛重约 8kg",
+  "status": "user-stated",
+  "source": "Codex 产品资料库/0.7kg上开盖全自动洗衣机/产品事实与配置.json（2026-10-05，依据用户实拍/配置图/价格表）"
+ },
+ "colors": [
+  {
+   "name": "石墨灰机身 · 黑色玻璃上盖 · 浅灰口沿 · 黑色底座",
+   "status": "verified"
+  }
+ ],
+ "capacity": {
+  "value": "0.7kg（桶容积约 7L）",
+  "status": "verified"
+ },
+ "features": [
+  {
+   "id": "wash",
+   "name": "正反转洗涤",
+   "status": "verified",
+   "source": "用户 2026-10-16/17：整个内桶正反交替转动（无独立波轮），约 3 秒换向；画面不标转速",
+   "adCopy": "内桶正反交替转动"
+  },
+  {
+   "id": "heat45",
+   "name": "45℃ 加热洗",
+   "status": "verified",
+   "source": "产品配置表（电商图工程）+ 用户 2026-10-09：与 95℃ 是两个独立程序；用户口径：分解污渍",
+   "adCopy": "45℃ 加热洗 · 分解污渍"
+  },
+  {
+   "id": "heat95",
+   "name": "95℃ 除菌洗（高温洗）",
+   "status": "verified",
+   "source": "产品配置表 + 用户 2026-10-09；独立程序，不得表现为 45→95 连续升温",
+   "adCopy": "95℃ 高温除菌洗"
+  },
+  {
+   "id": "spin",
+   "name": "独立脱水 / 高速脱水",
+   "status": "verified",
+   "source": "产品配置表；转速约 720rpm 为用户口述，画面不标转速（用户 2026-10-17）",
+   "adCopy": "独立脱水"
+  },
+  {
+   "id": "autowater",
+   "name": "自动进排水",
+   "status": "verified",
+   "source": "产品配置表；背面 排水口/电源线/进水口（用户 2026-10-16）",
+   "adCopy": "自动进水 · 自动排水"
+  },
+  {
+   "id": "drying",
+   "name": "一键烘干 / 单独烘干",
+   "status": "verified",
+   "source": "产品配置表 + 用户 2026-10-13：6 种程序都能加烘干，也可单独烘干；面板显示 2:30",
+   "adCopy": "洗完直接烘 · 一键烘干"
+  },
+  {
+   "id": "programs",
+   "name": "6 种程序 + 中央烘干键",
+   "status": "verified",
+   "source": "UI 贴纸功能键核对（主图工程 2026-10-09）：标准洗/快速洗/浸泡洗/加热洗/除菌洗/脱水，中央烘干",
+   "adCopy": "6 种程序"
+  },
+  {
+   "id": "lidstop",
+   "name": "开盖即停（磁控开关）",
+   "status": "user-stated",
+   "source": "用户 2026-10-16",
+   "adCopy": "开盖即停"
+  },
+  {
+   "id": "steel",
+   "name": "不锈钢内桶（菱形压纹）",
+   "status": "verified",
+   "source": "用户内桶实拍 2026-10-09",
+   "adCopy": "不锈钢内桶"
+  },
+  {
+   "id": "toplid",
+   "name": "上开盖（后侧铰链，约 95°）",
+   "status": "verified",
+   "source": "CAD 销孔拟合 + 产品图开盖角度",
+   "adCopy": "上开盖"
+  }
+ ],
+ "programs": [
+  {
+   "id": "std",
+   "name": "标准洗",
+   "status": "verified"
+  },
+  {
+   "id": "fast",
+   "name": "快速洗",
+   "status": "verified"
+  },
+  {
+   "id": "soak",
+   "name": "浸泡洗",
+   "status": "verified"
+  },
+  {
+   "id": "heat45",
+   "name": "加热洗 45℃",
+   "status": "verified"
+  },
+  {
+   "id": "heat95",
+   "name": "除菌洗 95℃",
+   "status": "verified"
+  },
+  {
+   "id": "spin",
+   "name": "脱水",
+   "status": "verified"
+  },
+  {
+   "id": "dry",
+   "name": "烘干（中央键，2:30）",
+   "status": "verified",
+   "note": "非烘干程序的倒计时数字未核实，只用于示意面板状态"
+  }
+ ],
+ "pendingClaims": [
+  {
+   "claim": "除菌率 / 杀菌数据（如 99.99%）",
+   "reason": "无检测报告；三种菌名可标注但不得出现除菌率数字"
+  },
+  {
+   "claim": "烘干温度（如 60℃）",
+   "reason": "参考案例写法，本型号未核实"
+  },
+  {
+   "claim": "噪音 31dB、BLDC 电机、IPX4、UVC、臭氧",
+   "reason": "参考案例写法，本型号未核实"
+  },
+  {
+   "claim": "烘干气流循环比例 / 加热效率",
+   "reason": "无实测数据，动画不得暗示比例"
+  },
+  {
+   "claim": "排湿口具体位置",
+   "reason": "用户 2026-10-18 说明“上盖侧方排出”，CAD 中未找到对应开孔；动画按上盖与机身侧缝表示，待实机照片核对"
+  },
+  {
+   "claim": "功率/能耗宣传",
+   "reason": "用户 2026-10-31：usage 记录即实际用电用水，可上屏约数（每小时约 0.04/0.45/0.2 度电、每次进水约 5 升）；不得换算成单次能耗，不做省电省水比较"
+  },
+  {
+   "claim": "快洗时长、保修年限、包换政策",
+   "reason": "资料库列为未知"
+  },
+  {
+   "claim": "“免安装 / 免接上下水”",
+   "reason": "需要接进水、排水和电源，禁止这样写"
+  }
+ ],
+ "structure": {
+  "heating": {
+   "text": "桶底独立加热装置（零件 g3，跑道形密封圈 g1）给洗涤水加热",
+   "status": "verified",
+   "source": "用户 2026-10-16 确认 g3 为加热器"
+  },
+  "drying": {
+   "text": "上盖内风机 g80 送风 → PTC 加热块 g82（罩 g84/g85）→ 上盖出风口 → 热风吹入内桶",
+   "status": "verified",
+   "source": "用户 2026-10-16"
+  },
+  "exhaust": {
+   "text": "湿热空气一部分从上盖侧方排出",
+   "status": "user-stated",
+   "source": "用户 2026-10-18《川科特 Commercial Studio》总指令 7.2；排风口位置待核对"
+  },
+  "recirc": {
+   "text": "一部分湿热空气回到风机循环利用；回风通道未在 CAD 中，不建模为封闭风道",
+   "status": "user-stated",
+   "source": "用户 2026-10-18 总指令 7.2"
+  },
+  "basketDuringDrying": {
+   "text": "烘干时内桶也转动",
+   "status": "verified",
+   "source": "用户 2026-10-16"
+  },
+  "rear": {
+   "text": "背面（从背面看）：左 黑色排水口 g32 · 中 电源线 g23/g24 · 右 白色进水口 g27",
+   "status": "verified",
+   "source": "产品图 + 用户 2026-10-16 + Codex 产品资料库 05_背面接口.jpg"
+  },
+  "detergent": {
+   "text": "洗衣液直接倒入内桶（无投放盒），建议 5ml",
+   "status": "user-stated",
+   "source": "用户 2026-10-16"
+  }
+ },
+ "copyRules": [
+  "画面与文案不出现品牌（川科特 / CKETE / 内衣精灵），规格名用“小型洗衣机”（用户 2026-10-13）",
+  "衣物用词：内裤 / 袜子 / 宝宝衣物，不出现“内衣”与海绵类衣物（用户 2026-10-16）",
+  "不做解说版：背景音乐 + 音效（用户 2026-10-16）",
+  "不标转速数字（用户 2026-10-17）",
+  "避免密集水珠/气泡类小圆点效果（用户 2026-10-16）",
+  "45℃ 与 95℃ 为独立程序，不连续升温（用户 2026-10-17）",
+  "成片不出现“示意/预览/待审核”等制作提示",
+  "需要接进水、排水及电源，不能写“免接上下水”（产品资料库）",
+  "“3 秒”是长按开机，不是快洗时间（产品资料库）",
+  "不在公开图片/视频中使用品牌与型号；不发布批发价或库存"
+ ],
+ "model": {
+  "obj": "model/桌面洗衣机_stp.obj",
+  "mtl": "model/桌面洗衣机_stp.mtl",
+  "objSha256": "01f13a196b95da09dcfa0edd32a68fbc8596ce913aae2f3f94d823a96748c008",
+  "units": "mm",
+  "frame": {
+   "desc": "产品坐标（米，Y 上，正面/出水嘴 +Z）= (-obj_z, obj_y + 289.252, obj_x) / 1000",
+   "order": [
+    2,
+    1,
+    0
+   ],
+   "sign": [
+    -1,
+    1,
+    1
+   ],
+   "offset": [
+    0,
+    289.252,
+    0
+   ],
+   "scale": 0.001
+  },
+  "partmap": "partmap.json",
+  "edits": [
+   "edits/lid_overlap.json"
+  ],
+  "source": "桌面素材库 途特洗衣机/0.7kg波轮/03_参数资料/桌面洗衣机_stp.obj（2026-10-12 新版，只读副本，SHA256 一致）"
+ },
+ "rig": {
+  "lid": {
+   "parts": [
+    70,
+    71,
+    79,
+    75,
+    62,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    76,
+    78,
+    80,
+    82,
+    84,
+    85,
+    83,
+    86,
+    81
+   ],
+   "hinge": [
+    0.0,
+    0.3173,
+    -0.1156
+   ],
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "openSign": -1,
+   "maxDeg": 100,
+   "ghostHide": [
+    75,
+    80,
+    82,
+    84,
+    85,
+    83,
+    86,
+    81
+   ]
+  },
+  "basket": {
+   "parts": [
+    36,
+    34,
+    38,
+    35,
+    68,
+    69,
+    96
+   ],
+   "center": [
+    0,
+    0.196,
+    0
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ]
+  }
+ },
+ "roles": {
+  "bodyGraphite": {
+   "ids": [
+    61
+   ],
+   "status": "photo+user(主图)",
+   "note": "石墨灰细腻金属漆"
+  },
+  "baseBlack": {
+   "ids": [
+    52,
+    28,
+    29,
+    30,
+    31,
+    39,
+    57,
+    58,
+    59
+   ],
+   "status": "photo",
+   "note": "黑色哑光底座与脚垫"
+  },
+  "trimGrey": {
+   "ids": [
+    60
+   ],
+   "status": "user(口沿颜色实拍)",
+   "note": "浅灰哑光塑料，不是镀铬/银色"
+  },
+  "lidGlass": {
+   "ids": [
+    70
+   ],
+   "status": "photo",
+   "note": "黑色钢化玻璃，面板图案代码绘制（UI 贴纸核对）"
+  },
+  "lidEdge": {
+   "ids": [
+    71
+   ],
+   "status": "photo",
+   "note": "黑色亮面盖沿（外壳 g71）"
+  },
+  "tubWhite": {
+   "ids": [
+    79,
+    77,
+    34,
+    84,
+    85,
+    83,
+    86
+   ],
+   "status": "photo",
+   "note": "上盖内衬 g79、桶口圈、内桶顶部平衡圈 g34 为白色"
+  },
+  "steelDiamond": {
+   "ids": [
+    36
+   ],
+   "status": "photo+user(内桶实拍 2026-10-09)",
+   "note": "不锈钢内桶：侧壁菱形压纹（法线贴图）；桶底/桶口水平面为抛光不锈钢"
+  },
+  "rubber": {
+   "ids": [
+    62,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93
+   ],
+   "status": "inferred",
+   "note": "盖沿缓冲垫"
+  },
+  "hingeDark": {
+   "ids": [
+    50,
+    87,
+    51,
+    94,
+    95,
+    76,
+    78
+   ],
+   "status": "inferred",
+   "note": "黑色塑料铰链/卡扣"
+  }
+ },
+ "groups": {
+  "body": [
+   61
+  ],
+  "base": [
+   52
+  ],
+  "trim_ring_spout": [
+   60
+  ],
+  "lid_glass": [
+   70
+  ],
+  "lid_frame": [
+   71
+  ],
+  "lid_inner_shell": [
+   79
+  ],
+  "lid_pcb": [
+   75
+  ],
+  "lid_bumpers": [
+   62,
+   88,
+   89,
+   90,
+   91,
+   92,
+   93
+  ],
+  "lid_pins": [
+   94,
+   95,
+   76,
+   78
+  ],
+  "dry_fan": [
+   80
+  ],
+  "dry_ptc": [
+   82
+  ],
+  "dry_ptc_housing": [
+   84,
+   85
+  ],
+  "dry_flaps": [
+   83,
+   86
+  ],
+  "dry_sensor": [
+   81
+  ],
+  "hinge": [
+   50,
+   87
+  ],
+  "front_catch": [
+   51
+  ],
+  "tub_top_rings": [
+   77
+  ],
+  "outer_tub": [
+   0
+  ],
+  "corner_blocks": [
+   6,
+   46,
+   47,
+   48
+  ],
+  "basket": [
+   36
+  ],
+  "basket_top_ring": [
+   34
+  ],
+  "basket_cap": [
+   38,
+   35
+  ],
+  "drive_coupling": [
+   68,
+   69,
+   96
+  ],
+  "motor_shaft": [
+   18
+  ],
+  "drive_flange": [
+   17
+  ],
+  "water_heater": [
+   3
+  ],
+  "water_heater_seal": [
+   1
+  ],
+  "suspension": [
+   7,
+   9,
+   11,
+   13,
+   15,
+   37,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45
+  ],
+  "feet": [
+   28,
+   29,
+   30,
+   31,
+   39,
+   57,
+   58,
+   59
+  ],
+  "screws_bosses": [
+   53,
+   54,
+   55,
+   56
+  ],
+  "inlet_elbow": [
+   16
+  ],
+  "inlet_valve": [
+   27
+  ],
+  "level_tube": [
+   26
+  ],
+  "hose_j": [
+   33
+  ],
+  "drain_bellows": [
+   21,
+   32
+  ],
+  "drain_valve_group": [
+   19,
+   20,
+   22,
+   63,
+   64,
+   65,
+   66
+  ],
+  "control_box": [
+   49
+  ],
+  "rear_cord": [
+   23,
+   24
+  ],
+  "sensor": [
+   25
+  ],
+  "misc": [
+   2,
+   4,
+   5,
+   67,
+   97,
+   98
+  ]
+ },
+ "partNames": {
+  "body": "机身外壳",
+  "base": "底座",
+  "trim_ring_spout": "口沿与出水嘴",
+  "lid_glass": "上盖玻璃面板",
+  "lid_frame": "上盖外壳",
+  "lid_inner_shell": "上盖内衬",
+  "lid_pcb": "面板电路板",
+  "lid_bumpers": "盖沿缓冲垫",
+  "lid_pins": "上盖销",
+  "dry_fan": "烘干风机",
+  "dry_ptc": "PTC 加热块",
+  "dry_ptc_housing": "PTC 罩/出风口",
+  "dry_flaps": "导风挡片",
+  "dry_sensor": "温度传感器",
+  "hinge": "铰链",
+  "front_catch": "前卡扣",
+  "tub_top_rings": "桶口圈",
+  "outer_tub": "盛水外桶",
+  "corner_blocks": "四角座",
+  "basket": "不锈钢内桶",
+  "basket_top_ring": "内桶平衡圈",
+  "basket_cap": "内桶中心盖",
+  "drive_coupling": "联轴件",
+  "motor_shaft": "电机轴",
+  "drive_flange": "驱动法兰",
+  "water_heater": "桶底加热器",
+  "water_heater_seal": "加热器密封圈",
+  "suspension": "减振弹簧",
+  "feet": "脚垫",
+  "screws_bosses": "螺柱",
+  "inlet_elbow": "进水弯头",
+  "inlet_valve": "进水阀",
+  "level_tube": "水位管",
+  "hose_j": "软管接头",
+  "drain_bellows": "排水软管",
+  "drain_valve_group": "排水阀组",
+  "control_box": "控制盒",
+  "rear_cord": "电源线卡",
+  "sensor": "传感器",
+  "misc": "其他小件"
+ },
+ "panel": {
+  "glassPart": 70,
+  "centerMm": [
+   0,
+   329,
+   -5
+  ],
+  "sizeMm": 240
+ },
+ "smoothTopNormals": [
+  70
+ ],
+ "steelEnvIntensity": {
+  "steelDiamond": 2.2,
+  "steelPolished": 1.6
+ },
+ "fx": {
+  "basketCenterY": 0.196,
+  "heater": {
+   "parts": [
+    3
+   ],
+   "source": [
+    0.07,
+    -0.086,
+    0.0
+   ],
+   "label": "桶底加热装置"
+  },
+  "water": {
+   "radius": 0.094,
+   "yBottom": -0.076,
+   "height": 0.12
+  },
+  "drying": {
+   "fan": [
+    80
+   ],
+   "ptc": [
+    82
+   ],
+   "housing": [
+    84,
+    85
+   ],
+   "flaps": [
+    83,
+    86
+   ],
+   "supply": [
+    [
+     0.0,
+     0.086,
+     -0.065
+    ],
+    [
+     0.003,
+     0.107,
+     -0.03
+    ],
+    [
+     0.02,
+     0.11,
+     -0.004
+    ],
+    [
+     0.03,
+     0.11,
+     0.02
+    ],
+    [
+     0.012,
+     0.107,
+     0.034
+    ],
+    [
+     0.0,
+     0.093,
+     0.036
+    ],
+    [
+     0.0,
+     0.066,
+     0.04
+    ],
+    [
+     -0.03,
+     0.026,
+     0.05
+    ],
+    [
+     -0.06,
+     -0.011,
+     0.0
+    ],
+    [
+     -0.02,
+     -0.041,
+     -0.05
+    ],
+    [
+     0.04,
+     -0.026,
+     -0.045
+    ],
+    [
+     0.055,
+     0.014,
+     0.02
+    ]
+   ],
+   "recirc": [
+    [
+     0.055,
+     0.014,
+     0.02
+    ],
+    [
+     0.035,
+     0.05,
+     -0.01
+    ],
+    [
+     0.01,
+     0.066,
+     -0.04
+    ],
+    [
+     0.0,
+     0.082,
+     -0.062
+    ]
+   ],
+   "exhaust": [
+    [
+     0.055,
+     0.014,
+     0.02
+    ],
+    [
+     0.075,
+     0.06,
+     0.02
+    ],
+    [
+     0.105,
+     0.1,
+     0.015
+    ],
+    [
+     0.15,
+     0.118,
+     0.01
+    ],
+    [
+     0.2,
+     0.124,
+     0.006
+    ]
+   ],
+   "exhaustStatus": "用户说明“上盖侧方排出”；排风位置按上盖与机身侧缝表示（+X 侧），待实机核对",
+   "recircStatus": "用户说明“一部分循环利用”；以半透明气流表示回到风机，不绘制封闭风道"
+  },
+  "xraySemi": [
+   36,
+   34,
+   38
+  ],
+  "hideUnlessFocus": [
+   82,
+   81
+  ]
+ },
+ "motion": {
+  "washRpm": 250,
+  "washReverseS": 3,
+  "spinRpm": 350,
+  "dryRpm": 40,
+  "note": "洗涤 250rpm 观感（用户 2026-10-17 由 350 下调），脱水沿用 350rpm 观感；实测脱水约 720rpm 不上屏"
+ },
+ "evidence": [
+  "../波轮洗衣机0.7kg_功能演示/review/模型审查报告.md",
+  "../波轮洗衣机0.7kg_电商图/README.md",
+  "../波轮洗衣机0.7kg_Blender广告/README.md",
+  "../双桶洗衣机_功能演示/主图_0.7kg波轮/README.md",
+  "../../Codex/产品资料库/0.7kg上开盖全自动洗衣机/产品事实与配置.json"
+ ],
+ "packaging": {
+  "boxCm": [
+   36,
+   36,
+   37
+  ],
+  "outerCartonCm": [
+   38,
+   38,
+   40
+  ],
+  "items": [
+   "主机1台",
+   "白色盘卷进水管",
+   "灰色波纹排水管",
+   "说明资料",
+   "白色转接配件（名称与数量待说明书确认）"
+  ],
+  "source": "Codex 产品资料库/0.7kg上开盖全自动洗衣机/产品事实与配置.json（2026-10-05，依据用户实拍/配置图/价格表）"
+ },
+ "series": [
+  {
+   "name": "洗脱款",
+   "model": "ZGN-07",
+   "heat45": false,
+   "heat95": false,
+   "dry": false,
+   "innerLid": true,
+   "centerUI": "漂脱洗"
+  },
+  {
+   "name": "高温洗脱款",
+   "model": "ZGN-03",
+   "heat45": true,
+   "heat95": true,
+   "dry": false,
+   "innerLid": true,
+   "centerUI": "桶自洁"
+  },
+  {
+   "name": "高温洗烘款（本 SKU）",
+   "model": "ZGN-06",
+   "heat45": true,
+   "heat95": true,
+   "dry": true,
+   "innerLid": false,
+   "centerUI": "烘干"
+  }
+ ],
+ "usage": {
+  "waterLPerWash": "约 5L（每次进水量，用户 2026-10-31 确认；不是整轮总用水）",
+  "power": "常规 0.036 kWh/h · 加热 0.45 kWh/h · 烘干 0.2 kWh/h（供应商表列值，随程序/负载/环境变化，不能当单次能耗）",
+  "status": "user-stated",
+  "source": "Codex 产品资料库/0.7kg上开盖全自动洗衣机/产品事实与配置.json（2026-10-05，依据用户实拍/配置图/价格表）",
+  "note": "用户 2026-10-31 确认为实际用电用水；广告只显示约数"
+ },
+ "productCategory": "mini-washer"
+}

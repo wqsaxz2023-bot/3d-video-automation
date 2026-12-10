@@ -1,0 +1,20 @@
+{
+  "id": "V32",
+  "file": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/动画重制_v3/新增对白/V32.wav",
+  "sha256": "cc90306231803f63adeac5e79d0725f384069a8b725cfbefddbe2fa91857e5c0",
+  "expected_text": "等等，我回来接你！",
+  "asr_model": "small",
+  "asr_initial_prompt": "卡通角色的标准普通话对白，用简体中文逐字记录。",
+  "asr_transcript": "等等 我回来接你",
+  "normalized_match": true,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.4000000000000001,
+      "text": "等等 我回来接你",
+      "avg_logprob": -0.4460254775153266,
+      "no_speech_prob": 0.05337470769882202
+    }
+  ],
+  "voice_acceptance": "not_auditioned_pending_human_listening"
+}

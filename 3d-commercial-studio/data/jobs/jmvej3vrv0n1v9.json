@@ -1,0 +1,308 @@
+{
+ "id": "jmvej3vrv0n1v9",
+ "name": "0.7kg洗烘版_S1_家居场景商业广告_抖音_9x16_6.5s_720p",
+ "status": "done",
+ "stage": "done",
+ "progress": 1,
+ "stageProgress": 1,
+ "message": "完成 · 质检通过（待人工审核）",
+ "project": {
+  "id": "pmvej3vrk145y8m",
+  "name": "A场景运镜预览 · 预览 0–6.5s",
+  "productId": "07kg-xihong",
+  "templateId": "scene-ad",
+  "platformId": "douyin",
+  "aspect": "9:16",
+  "duration": 6.5,
+  "fps": 30,
+  "sceneId": "room-a",
+  "tracks": [
+   {
+    "id": "trk_camera",
+    "type": "camera",
+    "name": "镜头",
+    "clips": [
+     {
+      "id": "cmvej3vrj0e4b1",
+      "start": 0,
+      "end": 4,
+      "kind": "sceneWide",
+      "params": {
+       "transition": "fade"
+      },
+      "label": "环境建立"
+     },
+     {
+      "id": "cmvej3vrj3n169",
+      "start": 4,
+      "end": 6.5,
+      "kind": "sceneMid",
+      "params": {
+       "transition": "fade"
+      },
+      "label": "产品近景"
+     }
+    ]
+   },
+   {
+    "id": "trk_product",
+    "type": "product",
+    "name": "产品动画",
+    "clips": []
+   },
+   {
+    "id": "trk_fx",
+    "type": "fx",
+    "name": "功能动画",
+    "clips": []
+   },
+   {
+    "id": "trk_scene",
+    "type": "scene",
+    "name": "场景",
+    "clips": []
+   },
+   {
+    "id": "trk_light",
+    "type": "light",
+    "name": "灯光",
+    "clips": []
+   },
+   {
+    "id": "trk_caption",
+    "type": "caption",
+    "name": "字幕",
+    "clips": [
+     {
+      "id": "cmvej3vrj1s6cs",
+      "start": 0.3,
+      "end": 3.9,
+      "kind": "hook",
+      "params": {
+       "text": "内裤袜子 单独洗烘",
+       "sub": "0.7kg 小型洗衣机"
+      },
+      "label": "环境建立"
+     },
+     {
+      "id": "cmvej3vrj4qv9v",
+      "start": 4.3,
+      "end": 6.5,
+      "kind": "lower",
+      "params": {
+       "text": "0.7kg 洗烘一体",
+       "sub": "石墨灰机身 · 黑色玻璃上盖"
+      },
+      "label": "产品近景"
+     }
+    ]
+   },
+   {
+    "id": "trk_voice",
+    "type": "voice",
+    "name": "旁白",
+    "clips": []
+   },
+   {
+    "id": "trk_sfx",
+    "type": "sfx",
+    "name": "音效",
+    "clips": [
+     {
+      "id": "cmvej3vrj2j65h",
+      "start": 0,
+      "end": 0.8,
+      "kind": "whoosh",
+      "params": {
+       "gain": 0.5
+      },
+      "label": "环境建立"
+     }
+    ]
+   },
+   {
+    "id": "trk_music",
+    "type": "music",
+    "name": "背景音乐",
+    "clips": [
+     {
+      "id": "cmvej3vrj134cf6",
+      "start": 0,
+      "end": 6.5,
+      "kind": "music",
+      "params": {
+       "preset": "calm-tech",
+       "gain": 0.55,
+       "fadeIn": 0.6,
+       "fadeOut": 1.4
+      },
+      "label": "背景音乐"
+     }
+    ]
+   }
+  ],
+  "createdAt": "2026-10-19T00:41:22.831Z",
+  "updatedAt": "2026-10-19T00:41:22.831Z",
+  "rev": 0
+ },
+ "settings": {
+  "resolution": "720p",
+  "fps": 30,
+  "codec": "h264",
+  "quality": "standard",
+  "crf": 18
+ },
+ "attempts": 1,
+ "createdAt": "2026-10-19T00:41:22.843Z",
+ "log": [
+  "[08:41:22] 创建任务：A场景运镜预览 · 预览 0–6.5s → 720×1280 30fps h264",
+  "[08:41:22] 开始第 1 次渲染",
+  "[08:41:22] 编排：2 个镜头，1 个交叉淡化转场；缓存命中 0",
+  "[08:41:22] 三维逐帧渲染（无头 Chromium · 确定性时间驱动）",
+  "[08:41:24] 打开渲染页 http://127.0.0.1:5273/render.html?job=jmvej3vrv0n1v9&w=720&h=1280&quality=standard",
+  "[08:41:25] 模型：377741 顶点 / 757854 面 / 92 分量；部件映射 逐项一致",
+  "[08:41:38] 镜头 1：132 帧完成（12s）→ 2f1baa1a6b5aa6149e11.mp4",
+  "[08:41:44] 镜头 2：75 帧完成（7s）→ 6e636642946fe5a2f7e0.mp4",
+  "[08:41:44] 合成背景音乐与音效（无旁白）",
+  "[08:41:45] 音频：jmvej3vrv0n1v9.wav",
+  "[08:41:45] Remotion 合成字幕 / 标注 / 转场 / 音频",
+  "[08:41:45] 打包 Remotion 合成（首次约 20–40 秒，之后复用）",
+  "[08:41:47] Remotion 合成 720×1280 30fps 195 帧 · H264 CRF 18",
+  "[08:41:54] 封装：BT.709 色彩标记 + 快速起播",
+  "[08:41:54] 质量检测",
+  "[08:41:55] 输出 output/20261019/0.7kg洗烘版/抖音/0.7kg洗烘版_S1_家居场景商业广告_抖音_9x16_6.5s_720p_v1.mp4"
+ ],
+ "warnings": [
+  "6.5s 不在 抖音 推荐时长 6/15/20/30s 内"
+ ],
+ "trace": {
+  "productSha": "01f13a196b95da09dcfa0edd32a68fbc8596ce913aae2f3f94d823a96748c008",
+  "gitCommit": "88aaaee",
+  "engine": "studio-engine-0.1.0"
+ },
+ "startedAt": "2026-10-19T00:41:22.945Z",
+ "platePlan": [
+  {
+   "shotId": "cmvej3vrj0e4b1",
+   "key": "2f1baa1a6b5aa6149e11",
+   "cached": false
+  },
+  {
+   "shotId": "cmvej3vrj3n169",
+   "key": "6e636642946fe5a2f7e0",
+   "cached": false
+  }
+ ],
+ "output": "20261019/0.7kg洗烘版/抖音/0.7kg洗烘版_S1_家居场景商业广告_抖音_9x16_6.5s_720p_v1.mp4",
+ "outputUrl": "/output/20261019/0.7kg%E6%B4%97%E7%83%98%E7%89%88/%E6%8A%96%E9%9F%B3/0.7kg%E6%B4%97%E7%83%98%E7%89%88_S1_%E5%AE%B6%E5%B1%85%E5%9C%BA%E6%99%AF%E5%95%86%E4%B8%9A%E5%B9%BF%E5%91%8A_%E6%8A%96%E9%9F%B3_9x16_6.5s_720p_v1.mp4",
+ "qc": {
+  "ok": true,
+  "checks": [
+   {
+    "name": "文件",
+    "ok": true,
+    "level": "info",
+    "detail": "1.1 MB"
+   },
+   {
+    "name": "分辨率",
+    "ok": true,
+    "level": "info",
+    "detail": "720×1280（期望 720×1280）"
+   },
+   {
+    "name": "帧率",
+    "ok": true,
+    "level": "info",
+    "detail": "30.000 fps（期望 30）"
+   },
+   {
+    "name": "时长",
+    "ok": true,
+    "level": "info",
+    "detail": "6.500 s（期望 6.5 s）"
+   },
+   {
+    "name": "编码",
+    "ok": true,
+    "level": "info",
+    "detail": "h264 100 yuv420p"
+   },
+   {
+    "name": "色彩标记",
+    "ok": true,
+    "level": "info",
+    "detail": "bt709/bt709/bt709"
+   },
+   {
+    "name": "音频",
+    "ok": true,
+    "level": "info",
+    "detail": "aac 48000Hz 2ch"
+   },
+   {
+    "name": "音画时长",
+    "ok": true,
+    "level": "info",
+    "detail": "音频 6.507 s / 视频 6.500 s"
+   },
+   {
+    "name": "帧数",
+    "ok": true,
+    "level": "info",
+    "detail": "解码 195 帧（期望 195）"
+   },
+   {
+    "name": "黑屏",
+    "ok": true,
+    "level": "info",
+    "detail": "无"
+   },
+   {
+    "name": "冻帧",
+    "ok": true,
+    "level": "info",
+    "detail": "最长静止 0.07s，起于 3.90s"
+   },
+   {
+    "name": "字幕安全区",
+    "ok": true,
+    "level": "info",
+    "detail": "全部在平台安全区内"
+   },
+   {
+    "name": "文案规则",
+    "ok": true,
+    "level": "info",
+    "detail": "无品牌词 / 无“内衣” / 无转速与未核验数据"
+   },
+   {
+    "name": "模型核验",
+    "ok": true,
+    "level": "info",
+    "detail": "0.7kg 洗烘版 OBJ SHA256 01f13a196b95…，部件映射逐项一致"
+   }
+  ],
+  "probe": {
+   "width": 720,
+   "height": 1280,
+   "fps": 30,
+   "duration": 6.5,
+   "codec": "h264",
+   "audio": "aac",
+   "size": 1127212
+  },
+  "contactSheet": "/output/20261019/0.7kg%E6%B4%97%E7%83%98%E7%89%88/%E6%8A%96%E9%9F%B3/0.7kg%E6%B4%97%E7%83%98%E7%89%88_S1_%E5%AE%B6%E5%B1%85%E5%9C%BA%E6%99%AF%E5%95%86%E4%B8%9A%E5%B9%BF%E5%91%8A_%E6%8A%96%E9%9F%B3_9x16_6.5s_720p_v1_%E6%8A%BD%E6%A0%B7.png",
+  "samples": [
+   "0.41",
+   "1.22",
+   "2.03",
+   "2.84",
+   "3.66",
+   "4.47",
+   "5.28",
+   "6.09"
+  ]
+ },
+ "finishedAt": "2026-10-19T00:41:55.371Z"
+}

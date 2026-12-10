@@ -1,0 +1,9 @@
+{
+  "id": "D05",
+  "sha256": "175e387c4138d3a5498a4498122b7cf183c35d54ed315659075d3f4028701f06",
+  "expected_text": "出发咯，去阳台。",
+  "phonetic_equivalence_checked": false,
+  "basis": "原文咯；ASR为喽。正文出发、去阳台完整。语气词待试听，不标逐字通过。",
+  "preview_mix_usable": true,
+  "voice_acceptance": "pending_human_listening"
+}

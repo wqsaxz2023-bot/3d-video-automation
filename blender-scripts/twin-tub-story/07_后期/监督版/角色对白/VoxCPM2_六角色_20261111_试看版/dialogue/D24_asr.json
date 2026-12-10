@@ -1,0 +1,22 @@
+{
+  "id": "D24",
+  "file": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/dialogue/D24.wav",
+  "sha256": "a9daedb6ed2260ab08188dbc279fe659274c384b32ed00bb6dce9a363ce1186f",
+  "expected_text": "小件分开洗。",
+  "asr_transcript": "小剑分开洗",
+  "normalized_match": false,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.4000000000000001,
+      "text": "小剑分开洗",
+      "avg_logprob": -0.4335193898942735,
+      "no_speech_prob": 0.039743997156620026
+    }
+  ],
+  "seconds": 1.41,
+  "duration_target_met": true,
+  "voice": "xinxin",
+  "reference": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/references/R01_白背心.wav",
+  "voice_acceptance": "pending_human_listening"
+}

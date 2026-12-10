@@ -1,0 +1,20 @@
+{
+  "id": "V33",
+  "file": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/动画重制_v3/新增对白/V33.wav",
+  "sha256": "b994d1b44a2e6dce04c5ae4b2a800e60fab8a977b1a288190e82285d03cd6ad5",
+  "expected_text": "我们俩住一间呀！",
+  "asr_model": "small",
+  "asr_initial_prompt": "卡通角色的标准普通话对白，用简体中文逐字记录。",
+  "asr_transcript": "我们俩住一间呀。",
+  "normalized_match": true,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.2,
+      "text": "我们俩住一间呀。",
+      "avg_logprob": -0.40690828453410754,
+      "no_speech_prob": 0.409655898809433
+    }
+  ],
+  "voice_acceptance": "not_auditioned_pending_human_listening"
+}

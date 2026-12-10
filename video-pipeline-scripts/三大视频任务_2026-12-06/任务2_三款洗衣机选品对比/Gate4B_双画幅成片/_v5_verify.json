@@ -1,0 +1,90 @@
+{
+  "16x9": {
+    "ffprobe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080,
+          "color_space": "bt709",
+          "color_transfer": "bt709",
+          "color_primaries": "bt709",
+          "r_frame_rate": "30/1",
+          "nb_frames": "1599"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "channels": 2,
+          "r_frame_rate": "0/0",
+          "nb_frames": "2499"
+        }
+      ],
+      "format": {
+        "duration": "53.300000",
+        "size": "10536038",
+        "bit_rate": "1581394"
+      }
+    },
+    "loudness": {
+      "input_i": "-15.08",
+      "input_tp": "-1.41",
+      "input_lra": "2.60",
+      "input_thresh": "-25.52",
+      "output_i": "-15.11",
+      "output_tp": "-1.23",
+      "output_lra": "2.70",
+      "output_thresh": "-25.55",
+      "normalization_type": "dynamic",
+      "target_offset": "0.11"
+    }
+  },
+  "9x16": {
+    "ffprobe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1080,
+          "height": 1920,
+          "color_space": "bt709",
+          "color_transfer": "bt709",
+          "color_primaries": "bt709",
+          "r_frame_rate": "30/1",
+          "nb_frames": "1599"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "channels": 2,
+          "r_frame_rate": "0/0",
+          "nb_frames": "2499"
+        }
+      ],
+      "format": {
+        "duration": "53.300000",
+        "size": "9716566",
+        "bit_rate": "1458396"
+      }
+    },
+    "loudness": {
+      "input_i": "-15.08",
+      "input_tp": "-1.41",
+      "input_lra": "2.60",
+      "input_thresh": "-25.52",
+      "output_i": "-15.11",
+      "output_tp": "-1.23",
+      "output_lra": "2.70",
+      "output_thresh": "-25.55",
+      "normalization_type": "dynamic",
+      "target_offset": "0.11"
+    }
+  }
+}

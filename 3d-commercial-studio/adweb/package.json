@@ -1,0 +1,8 @@
+{
+  "name": "adweb",
+  "private": true,
+  "description": "30 秒家居洗护短片的 adweb 专用依赖（与 Studio 依赖分开；three 与 three-mesh-bvh 用工程根 node_modules 的同一份）",
+  "dependencies": {
+    "three-gpu-pathtracer": "0.0.24"
+  }
+}

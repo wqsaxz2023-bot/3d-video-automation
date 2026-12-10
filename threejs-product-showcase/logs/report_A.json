@@ -1,0 +1,92 @@
+{
+ "product": "A",
+ "parts": 92,
+ "meshes": 123,
+ "corrections": [],
+ "detail": [],
+ "detailSkipped": [],
+ "triangles": 735172,
+ "box": {
+  "min": [
+   -0.15954799950122836,
+   -3.137867202320446e-07,
+   -0.15956873172667108
+  ],
+  "max": [
+   0.15954799950122836,
+   0.33871355697111977,
+   0.1595687174044332
+  ],
+  "size": [
+   0.3190959990024567,
+   0.33871387075784,
+   0.3191374491311043
+  ]
+ },
+ "display": [
+  1,
+  0,
+  0,
+  0,
+  0,
+  1,
+  0,
+  0,
+  0,
+  0,
+  1,
+  0,
+  0,
+  3.137867202320446e-07,
+  0,
+  1
+ ],
+ "gl": {
+  "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+  "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M2, Unspecified Version)",
+  "three": "180",
+  "maxSamples": 4
+ },
+ "shots": 1,
+ "frames": 1,
+ "variant": "v916",
+ "w": 1080,
+ "h": 1920,
+ "ss": 2,
+ "adapter": {
+  "box": [
+   0.3190959990024567,
+   0.33871387075784,
+   0.3191374491311043
+  ],
+  "slotFix": {
+   "part": 79,
+   "darkened": 9648,
+   "total": 46796,
+   "debug": false
+  },
+  "hiddenUnlessFocus": [
+   82,
+   81
+  ],
+  "colorWhitelist": {
+   "default": "gray",
+   "alt": "white",
+   "parts": [
+    61
+   ],
+   "meshes": 4
+  },
+  "basketInnerR_mm": 93,
+  "heaterCenter_mm": [
+   69.5,
+   74.7,
+   -1
+  ],
+  "dryOutlet_mm": [
+   0,
+   287.9,
+   40.9
+  ]
+ }
+}

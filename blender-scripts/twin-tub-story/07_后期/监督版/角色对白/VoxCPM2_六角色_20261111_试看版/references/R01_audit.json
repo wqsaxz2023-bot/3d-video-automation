@@ -1,0 +1,14 @@
+{
+  "id": "R01",
+  "expected_ref_text": "大家先别着急，我来看看前面的路。咱们排好队，一个跟着一个走，遇到困难就互相帮忙，谁也不会被落下。",
+  "asr_transcript": "大家先别着急 我来看看前面的路咱们排好队 一个跟着一个走遇到困难就互相帮忙 谁也不会被落下",
+  "normalized_match": true,
+  "acoustic_summary": {
+    "median_f0_hz": 316.8627450980392,
+    "f0_p10_hz": 262.2950819672131,
+    "f0_p90_hz": 484.8484848484849,
+    "voiced_frames": 344,
+    "note": "Pitch supports comparison only; does not establish child timbre or speaker identity."
+  },
+  "status": "asr_checked_pending_subjective_voice_acceptance"
+}

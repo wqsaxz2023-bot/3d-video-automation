@@ -1,0 +1,195 @@
+{
+  "duration": 90,
+  "base": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/",
+  "lines": [
+    {
+      "id": "D01",
+      "shot": "S02",
+      "voice": "zuozuo",
+      "text": "又……要跟臭球鞋一起洗啦……",
+      "start": 5.6
+    },
+    {
+      "id": "D02",
+      "shot": "S03",
+      "voice": "xinxin",
+      "text": "嘘，我有张秘密地图。",
+      "start": 10.6
+    },
+    {
+      "id": "D03",
+      "shot": "S04",
+      "voice": "xinxin",
+      "text": "喏，阳台藏着小房子。",
+      "start": 15.25
+    },
+    {
+      "id": "D04",
+      "shot": "S04",
+      "voice": "jinjin",
+      "text": "哼，我才不信。",
+      "start": 18.15
+    },
+    {
+      "id": "D05",
+      "shot": "S05",
+      "voice": "xinxin",
+      "text": "出发咯，去阳台。",
+      "start": 20.8
+    },
+    {
+      "id": "D06",
+      "shot": "S06",
+      "voice": "zuozuo",
+      "text": "嘘，别吵醒猫！",
+      "start": 25.25
+    },
+    {
+      "id": "D07",
+      "shot": "S06",
+      "voice": "jinjin",
+      "text": "我……才不怕。",
+      "start": 28
+    },
+    {
+      "id": "D08",
+      "shot": "S07",
+      "voice": "youyou",
+      "text": "拖鞋山？绕过去！",
+      "start": 30.8
+    },
+    {
+      "id": "D09",
+      "shot": "S08",
+      "voice": "zuozuo",
+      "text": "那是……小房子？",
+      "start": 35.8
+    },
+    {
+      "id": "D10",
+      "shot": "S09",
+      "voice": "youyou",
+      "text": "就是这个小房间！",
+      "start": 40.6
+    },
+    {
+      "id": "D11",
+      "shot": "S10",
+      "voice": "xinxin",
+      "text": "贴身的，住楼上。",
+      "start": 45.8
+    },
+    {
+      "id": "D12",
+      "shot": "S11",
+      "voice": "jinjin",
+      "text": "嗯……这才像话。",
+      "start": 51
+    },
+    {
+      "id": "D13",
+      "shot": "S12",
+      "voice": "youyou",
+      "text": "袜子，住下边！",
+      "start": 55.4
+    },
+    {
+      "id": "D14",
+      "shot": "S12",
+      "voice": "zuozuo",
+      "text": "我们俩不分开！",
+      "start": 57.9
+    },
+    {
+      "id": "D15",
+      "shot": "S13",
+      "voice": "foreman",
+      "text": "开工咯，把脏东西赶跑！",
+      "start": 60.25
+    },
+    {
+      "id": "D16",
+      "shot": "S14",
+      "voice": "zuozuo",
+      "text": "再见啦，小灰灰。",
+      "start": 65.8
+    },
+    {
+      "id": "D17",
+      "shot": "S15",
+      "voice": "xinxin",
+      "text": "哇，好干净！",
+      "start": 71.1
+    },
+    {
+      "id": "D18",
+      "shot": "S15",
+      "voice": "jinjin",
+      "text": "哇，好干净！",
+      "start": 71.1
+    },
+    {
+      "id": "D19",
+      "shot": "S15",
+      "voice": "zuozuo",
+      "text": "哇，好干净！",
+      "start": 71.1
+    },
+    {
+      "id": "D20",
+      "shot": "S15",
+      "voice": "youyou",
+      "text": "哇，好干净！",
+      "start": 71.1
+    },
+    {
+      "id": "D21",
+      "shot": "S16",
+      "voice": "shoe",
+      "text": "我也想……单独洗！",
+      "start": 75.7
+    },
+    {
+      "id": "D22",
+      "shot": "S17",
+      "voice": "xinxin",
+      "text": "你有你的大房间呀。",
+      "start": 80.7
+    },
+    {
+      "id": "D23",
+      "shot": "S18",
+      "voice": "xinxin",
+      "text": "贴身的在上，袜子在下。",
+      "start": 85.15
+    },
+    {
+      "id": "D24",
+      "shot": "S18",
+      "voice": "xinxin",
+      "text": "小件分开洗。",
+      "start": 88.15
+    },
+    {
+      "id": "D25",
+      "shot": "S18",
+      "voice": "jinjin",
+      "text": "小件分开洗。",
+      "start": 88.15
+    },
+    {
+      "id": "D26",
+      "shot": "S18",
+      "voice": "zuozuo",
+      "text": "小件分开洗。",
+      "start": 88.15
+    },
+    {
+      "id": "D27",
+      "shot": "S18",
+      "voice": "youyou",
+      "text": "小件分开洗。",
+      "start": 88.15
+    }
+  ]
+}

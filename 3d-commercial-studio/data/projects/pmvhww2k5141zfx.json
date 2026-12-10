@@ -1,0 +1,194 @@
+{
+ "id": "pmvhww2k5141zfx",
+ "name": "引擎修复对照 修复后v2 11-13s · 预览 11–13s",
+ "productId": "07kg-xihong",
+ "templateId": "scene-ad",
+ "platformId": "douyin",
+ "aspect": "9:16",
+ "duration": 2,
+ "fps": 30,
+ "sceneId": "room-a",
+ "tracks": [
+  {
+   "id": "trk_camera",
+   "type": "camera",
+   "name": "镜头",
+   "clips": [
+    {
+     "id": "cmvhww2k5aua61",
+     "start": -1,
+     "end": 1,
+     "kind": "panelMacro",
+     "params": {
+      "transition": "cut"
+     },
+     "label": "面板特写"
+    },
+    {
+     "id": "cmvhww2k5e3pex",
+     "start": 1,
+     "end": 5,
+     "kind": "heaterXray",
+     "params": {
+      "transition": "fade"
+     },
+     "label": "桶底透视"
+    }
+   ]
+  },
+  {
+   "id": "trk_product",
+   "type": "product",
+   "name": "产品动画",
+   "clips": [
+    {
+     "id": "cmvhww2k5bhdzl",
+     "start": -1,
+     "end": 1,
+     "kind": "panel",
+     "params": {
+      "program": "heat45",
+      "digits": "0:45",
+      "tapAt": 0.4
+     },
+     "label": "面板 · 加热洗 45℃"
+    },
+    {
+     "id": "cmvhww2k5gmre6",
+     "start": 1.4000000000000004,
+     "end": 5,
+     "kind": "wash",
+     "params": {},
+     "label": "桶底加热（透视）"
+    },
+    {
+     "id": "cmvhww2k5h4mgy",
+     "start": 1,
+     "end": 5,
+     "kind": "panel",
+     "params": {
+      "program": "heat45",
+      "digits": "0:45",
+      "tapAt": -1
+     },
+     "label": "桶底加热（透视）"
+    }
+   ]
+  },
+  {
+   "id": "trk_fx",
+   "type": "fx",
+   "name": "功能动画",
+   "clips": [
+    {
+     "id": "cmvhww2k5f0jqd",
+     "start": 1,
+     "end": 5,
+     "kind": "heat",
+     "params": {
+      "target": 45,
+      "from": 25
+     },
+     "label": "桶底加热（透视）"
+    }
+   ]
+  },
+  {
+   "id": "trk_scene",
+   "type": "scene",
+   "name": "场景",
+   "clips": []
+  },
+  {
+   "id": "trk_light",
+   "type": "light",
+   "name": "灯光",
+   "clips": []
+  },
+  {
+   "id": "trk_caption",
+   "type": "caption",
+   "name": "字幕",
+   "clips": [
+    {
+     "id": "cmvhww2k5c9vm7",
+     "start": 0,
+     "end": 0.9,
+     "kind": "lower",
+     "params": {
+      "text": "加热洗 45℃",
+      "sub": "分解污渍"
+     },
+     "label": "面板 · 加热洗 45℃"
+    },
+    {
+     "id": "cmvhww2k5i2qek",
+     "start": 1.3,
+     "end": 2,
+     "kind": "lower",
+     "params": {
+      "text": "桶底加热 洗涤水升温",
+      "sub": "水温升至约 45℃"
+     },
+     "label": "桶底加热（透视）"
+    }
+   ]
+  },
+  {
+   "id": "trk_voice",
+   "type": "voice",
+   "name": "旁白",
+   "clips": []
+  },
+  {
+   "id": "trk_sfx",
+   "type": "sfx",
+   "name": "音效",
+   "clips": [
+    {
+     "id": "cmvhww2k5jl31w",
+     "start": 1.6,
+     "end": 2,
+     "kind": "heat",
+     "params": {
+      "gain": 0.4
+     },
+     "label": "桶底加热（透视）"
+    },
+    {
+     "id": "cmvhww2k5kmapo",
+     "start": 1.4,
+     "end": 2,
+     "kind": "wash",
+     "params": {
+      "gain": 0.35
+     },
+     "label": "桶底加热（透视）"
+    }
+   ]
+  },
+  {
+   "id": "trk_music",
+   "type": "music",
+   "name": "背景音乐",
+   "clips": [
+    {
+     "id": "cmvhww2k513idr8",
+     "start": 0,
+     "end": 2,
+     "kind": "music",
+     "params": {
+      "preset": "calm-tech",
+      "gain": 0.55,
+      "fadeIn": 0.6,
+      "fadeOut": 1.4
+     },
+     "label": "背景音乐"
+    }
+   ]
+  }
+ ],
+ "createdAt": "2026-10-21T09:30:31.541Z",
+ "updatedAt": "2026-10-21T09:30:31.544Z",
+ "rev": 1
+}

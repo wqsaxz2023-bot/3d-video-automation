@@ -1,0 +1,38 @@
+{
+  "revision": "v2r1",
+  "duration_seconds": 90,
+  "sample_peak_dbfs": -17.99946995427544,
+  "S09_enabled_events": [
+    {
+      "id": 41,
+      "scene": "S09",
+      "name": "soft_vest_lift",
+      "type": "cloth",
+      "start_seconds": 40.85,
+      "duration_seconds": 0.5,
+      "end_seconds": 41.35,
+      "file": "events/41_S09_soft_vest_lift.wav",
+      "peak_dbfs": -34,
+      "pan": -0.1,
+      "mix_gain_db": 0,
+      "dialogue_duck_class": "foley",
+      "enabled": true
+    },
+    {
+      "id": 42,
+      "scene": "S09",
+      "name": "soft_vest_settle",
+      "type": "cloth",
+      "start_seconds": 42.3,
+      "duration_seconds": 0.45,
+      "end_seconds": 42.75,
+      "file": "events/42_S09_soft_vest_settle.wav",
+      "peak_dbfs": -30,
+      "pan": -0.1,
+      "mix_gain_db": 0,
+      "dialogue_duck_class": "foley",
+      "enabled": true
+    }
+  ],
+  "original_v1_and_v2_unchanged": true
+}

@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Skill(update-config)",
+      "Bash(echo \"=== files mtime <= 17:00 \\(excluding caches\\) ===\" && find . -path ./.git -prune -o -type f ! -name '*.pyc' -newermt '2026-10-22 00:00' ! -newermt '2026-10-22 17:00' -print 2>/dev/null | head -60 && echo \"=== v4 product dir ===\" && ls -laT \"output/场景版_待审核/摄影质感改进_候选v4_待审核/\" 2>&1 | head -30)",
+      "Bash(echo \"=== untracked/modified list ===\" && git status --porcelain | grep -v '^?? build/realistic/photo_home' | head -40 && echo \"=== sessions dirs with mtime 10-22 ===\" && ls -laT $HOME/.claude/projects/ 2>/dev/null | head -30)",
+      "Bash(cd \"$HOME/Documents/ClaudeCodeProjects/_worktrees/川科特_v41\" && echo \"=== 10s ===\" && ls -lT \"output/场景版_待审核/摄影质感改进_候选v4_待审核/切点/10s_v4功能镜头\" && echo \"=== 22s ===\" && ls -lT \"output/场景版_待审核/摄影质感改进_候选v4_待审核/切点/22s_v4功能镜头\" && echo \"=== logs ===\" && ls -lT build/realistic/logs/v4_cuts.log $HOME/Documents/ClaudeCodeProjects/川科特_3D_Commercial_Studio/build/realistic/logs/v4_cuts.log 2>&1)",
+      "Read(/$HOME/Documents/ClaudeCodeProjects/川科特_3D_Commercial_Studio/build/realistic/**)"
+    ]
+  }
+}

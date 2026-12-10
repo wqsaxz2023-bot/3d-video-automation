@@ -1,0 +1,9 @@
+{
+  "id": "D06",
+  "sha256": "5eb737438a70a867e2ed62cb13b0135c0fe11bf3f475632396f15cf6d37137eb",
+  "expected_text": "嘘，别吵醒猫！",
+  "phonetic_equivalence_checked": false,
+  "basis": "采用首版，ASR正文别吵醒猫一致；起始嘘声识别为嘻，待试听，不标逐字通过。",
+  "preview_mix_usable": true,
+  "voice_acceptance": "pending_human_listening"
+}

@@ -1,0 +1,248 @@
+{
+ "product": "B",
+ "size": [
+  1080,
+  1920
+ ],
+ "browser": "153.0.8010.12",
+ "gl": {
+  "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+  "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M2, Unspecified Version)",
+  "three": "180",
+  "maxSamples": 4
+ },
+ "checks": [
+  {
+   "order": "sequence_0_900_120_900",
+   "frame": 0,
+   "identical": true,
+   "max_abs_diff": 0
+  },
+  {
+   "order": "sequence_0_900_120_900",
+   "frame": 900,
+   "identical": true,
+   "max_abs_diff": 0
+  },
+  {
+   "order": "sequence_0_900_120_900",
+   "frame": 120,
+   "identical": true,
+   "max_abs_diff": 0
+  },
+  {
+   "order": "sequence_0_900_120_900",
+   "frame": 900,
+   "identical": true,
+   "max_abs_diff": 0
+  },
+  {
+   "order": "reverse",
+   "frame": 1349,
+   "identical": true,
+   "max_abs_diff": 0
+  },
+  {
+   "order": "reverse",
+   "frame": 1245,
+   "identical": true,
+   "max_abs_diff": 0
+  },
+  {
+   "order": "reverse",
+   "frame": 1244,
+   "identical": true,
+   "max_abs_diff": 0
+  },
+  {
+   "order": "reverse",
+   "frame": 915,
+   "identical": true,
+   "max_abs_diff": 0
+  },
+  {
+   "order": "reverse",
+   "frame": 758,
+   "identical": true,
+   "max_abs_diff": 0
+  },
+  {
+   "order": "reverse",
+   "frame": 718,
+   "identical": true,
+   "max_abs_diff": 0
+  },
+  {
+   "order": "reverse",
+   "frame": 600,
+   "identical": true,
+   "max_abs_diff": 0
+  },
+  {
+   "order": "reverse",
+   "frame": 414,
+   "identical": true,
+   "max_abs_diff": 0
+  },
+  {
+   "order": "reverse",
+   "frame": 360,
+   "identical": true,
+   "max_abs_diff": 0
+  },
+  {
+   "order": "reverse",
+   "frame": 359,
+   "identical": true,
+   "max_abs_diff": 0
+  },
+  {
+   "order": "reverse",
+   "frame": 298,
+   "identical": true,
+   "max_abs_diff": 0
+  },
+  {
+   "order": "reverse",
+   "frame": 210,
+   "identical": true,
+   "max_abs_diff": 0
+  },
+  {
+   "order": "reverse",
+   "frame": 209,
+   "identical": true,
+   "max_abs_diff": 0
+  },
+  {
+   "order": "reverse",
+   "frame": 165,
+   "identical": true,
+   "max_abs_diff": 0
+  },
+  {
+   "order": "reverse",
+   "frame": 90,
+   "identical": true,
+   "max_abs_diff": 0
+  },
+  {
+   "order": "reverse",
+   "frame": 89,
+   "identical": true,
+   "max_abs_diff": 0
+  },
+  {
+   "order": "reverse",
+   "frame": 0,
+   "identical": true,
+   "max_abs_diff": 0
+  },
+  {
+   "order": "forward",
+   "frame": 0,
+   "identical": true,
+   "max_abs_diff": 0
+  },
+  {
+   "order": "forward",
+   "frame": 89,
+   "identical": true,
+   "max_abs_diff": 0
+  },
+  {
+   "order": "forward",
+   "frame": 90,
+   "identical": true,
+   "max_abs_diff": 0
+  },
+  {
+   "order": "forward",
+   "frame": 165,
+   "identical": true,
+   "max_abs_diff": 0
+  },
+  {
+   "order": "forward",
+   "frame": 209,
+   "identical": true,
+   "max_abs_diff": 0
+  },
+  {
+   "order": "forward",
+   "frame": 210,
+   "identical": true,
+   "max_abs_diff": 0
+  },
+  {
+   "order": "forward",
+   "frame": 298,
+   "identical": true,
+   "max_abs_diff": 0
+  },
+  {
+   "order": "forward",
+   "frame": 359,
+   "identical": true,
+   "max_abs_diff": 0
+  },
+  {
+   "order": "forward",
+   "frame": 360,
+   "identical": true,
+   "max_abs_diff": 0
+  },
+  {
+   "order": "forward",
+   "frame": 414,
+   "identical": true,
+   "max_abs_diff": 0
+  },
+  {
+   "order": "forward",
+   "frame": 600,
+   "identical": true,
+   "max_abs_diff": 0
+  },
+  {
+   "order": "forward",
+   "frame": 718,
+   "identical": true,
+   "max_abs_diff": 0
+  },
+  {
+   "order": "forward",
+   "frame": 758,
+   "identical": true,
+   "max_abs_diff": 0
+  },
+  {
+   "order": "forward",
+   "frame": 915,
+   "identical": true,
+   "max_abs_diff": 0
+  },
+  {
+   "order": "forward",
+   "frame": 1244,
+   "identical": true,
+   "max_abs_diff": 0
+  },
+  {
+   "order": "forward",
+   "frame": 1245,
+   "identical": true,
+   "max_abs_diff": 0
+  },
+  {
+   "order": "forward",
+   "frame": 1349,
+   "identical": true,
+   "max_abs_diff": 0
+  }
+ ],
+ "page_errors": [],
+ "warnings": [],
+ "pixel_pass": true,
+ "pass": true
+}

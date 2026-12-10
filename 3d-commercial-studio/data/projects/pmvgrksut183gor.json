@@ -1,0 +1,194 @@
+{
+ "id": "pmvgrksut183gor",
+ "name": "A v3 衔接测试v2 21.0,23.0 · 预览 21–23s",
+ "productId": "07kg-xihong",
+ "templateId": "scene-ad",
+ "platformId": "douyin",
+ "aspect": "9:16",
+ "duration": 2,
+ "fps": 30,
+ "sceneId": "room-a-real3",
+ "tracks": [
+  {
+   "id": "trk_camera",
+   "type": "camera",
+   "name": "镜头",
+   "clips": [
+    {
+     "id": "cmvgrksutperfn",
+     "start": -3,
+     "end": 1,
+     "kind": "dryerXray",
+     "params": {
+      "transition": "fade"
+     },
+     "label": "上盖透视"
+    },
+    {
+     "id": "cmvgrksutvnk62",
+     "start": 1,
+     "end": 6,
+     "kind": "sceneHero",
+     "params": {
+      "transition": "cut"
+     },
+     "label": "环境英雄镜头"
+    }
+   ]
+  },
+  {
+   "id": "trk_product",
+   "type": "product",
+   "name": "产品动画",
+   "clips": [
+    {
+     "id": "cmvgrksutrgfkc",
+     "start": -3,
+     "end": 1,
+     "kind": "dryTumble",
+     "params": {},
+     "label": "热风烘干（透视）"
+    },
+    {
+     "id": "cmvgrksutsqf44",
+     "start": -3,
+     "end": 1,
+     "kind": "panel",
+     "params": {
+      "program": "dry",
+      "digits": "2:30",
+      "tapAt": -1
+     },
+     "label": "热风烘干（透视）"
+    },
+    {
+     "id": "cmvgrksutwoppf",
+     "start": 1,
+     "end": 6,
+     "kind": "panel",
+     "params": {
+      "program": "dry",
+      "digits": "2:30",
+      "tapAt": -1
+     },
+     "label": "环境英雄镜头"
+    }
+   ]
+  },
+  {
+   "id": "trk_fx",
+   "type": "fx",
+   "name": "功能动画",
+   "clips": [
+    {
+     "id": "cmvgrksutqq8f8",
+     "start": -3,
+     "end": 1,
+     "kind": "drying",
+     "params": {
+      "branchAt": 2
+     },
+     "label": "热风烘干（透视）"
+    }
+   ]
+  },
+  {
+   "id": "trk_scene",
+   "type": "scene",
+   "name": "场景",
+   "clips": [
+    {
+     "id": "cmvgrksut16n5e8",
+     "start": -3,
+     "end": 1,
+     "kind": "scene",
+     "params": {
+      "sceneId": "cutaway-warm"
+     },
+     "label": "剖面示意"
+    }
+   ]
+  },
+  {
+   "id": "trk_light",
+   "type": "light",
+   "name": "灯光",
+   "clips": []
+  },
+  {
+   "id": "trk_caption",
+   "type": "caption",
+   "name": "字幕",
+   "clips": [
+    {
+     "id": "cmvgrksutt1ll1",
+     "start": 0,
+     "end": 0.9,
+     "kind": "lower",
+     "params": {
+      "text": "风机送风 → PTC 加热",
+      "sub": "湿热空气一部分侧方排出"
+     },
+     "label": "热风烘干（透视）"
+    },
+    {
+     "id": "cmvgrksutyrgr1",
+     "start": 1.4,
+     "end": 2,
+     "kind": "lower",
+     "params": {
+      "text": "洗完直接烘",
+      "sub": "45℃ 加热洗 · 95℃ 除菌洗 · 一键烘干"
+     },
+     "label": "环境英雄镜头"
+    }
+   ]
+  },
+  {
+   "id": "trk_voice",
+   "type": "voice",
+   "name": "旁白",
+   "clips": []
+  },
+  {
+   "id": "trk_sfx",
+   "type": "sfx",
+   "name": "音效",
+   "clips": [
+    {
+     "id": "cmvgrksutu536o",
+     "start": 0,
+     "end": 1,
+     "kind": "fan",
+     "params": {
+      "gain": 0.45
+     },
+     "label": "热风烘干（透视）"
+    }
+   ]
+  },
+  {
+   "id": "trk_music",
+   "type": "music",
+   "name": "背景音乐",
+   "clips": [
+    {
+     "id": "cmvgrksut17a38l",
+     "start": 0,
+     "end": 2,
+     "kind": "music",
+     "params": {
+      "preset": "calm-tech",
+      "gain": 0.55,
+      "fadeIn": 0.6,
+      "fadeOut": 1.4
+     },
+     "label": "背景音乐"
+    }
+   ]
+  }
+ ],
+ "createdAt": "2026-10-20T14:14:01.493Z",
+ "updatedAt": "2026-10-20T14:14:01.496Z",
+ "rev": 1
+}

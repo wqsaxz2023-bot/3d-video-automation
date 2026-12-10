@@ -1,0 +1,1164 @@
+{
+  "director_source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/00_剧本/动画重制_v3/导演执行稿_v3.md",
+  "source_manifests": [
+    "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/dialogue_manifest.json",
+    "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/动画重制_v3/新增对白/manifest.json"
+  ],
+  "active_duration_target_seconds": [
+    45,
+    55
+  ],
+  "timing_note": "最新编排意向优先于导演稿约82秒；场号只用于情节映射，不是固定时槽。旧起点全部不复用。",
+  "candidate_order": [
+    "D01",
+    "D02",
+    "V31",
+    "V32",
+    "V34",
+    "D09",
+    "D11",
+    "D12",
+    "V33",
+    "D13",
+    "D15",
+    "D16",
+    "D19",
+    "D21",
+    "D22",
+    "D24",
+    "D25",
+    "D26",
+    "D27"
+  ],
+  "candidate_speech_seconds_with_final_chorus": 32.69,
+  "optional_omit": [
+    "D14"
+  ],
+  "dialogue_count_in_catalog": 31,
+  "dialogue": [
+    {
+      "id": "D01",
+      "voice": "zuozuo",
+      "role": "左袜",
+      "text": "又……要跟臭球鞋一起洗啦……",
+      "seconds": 3.24,
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/dialogue/D01.wav",
+      "source_family": "监督版采用声线对白",
+      "sha256": "68eb83a211daf7a92340a26a7806793181426e07de7125ccbaa8208f2e78397d",
+      "candidate_for_compact_v3": true,
+      "reference_story_scene": 1,
+      "text_check": "primary_asr_exact",
+      "asr_note": null,
+      "caption_group": "D01",
+      "requires_lip_sync": false,
+      "body_performance_cue": "左袜先看球鞋、缩身靠右袜；右袜的承重反应接住句尾。",
+      "mouth_review_note": null
+    },
+    {
+      "id": "D02",
+      "voice": "xinxin",
+      "role": "心心／白背心",
+      "text": "嘘，我有张秘密地图。",
+      "seconds": 2.15,
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/dialogue/D02.wav",
+      "source_family": "监督版采用声线对白",
+      "sha256": "706a499dd7f33e32d9a041683109bcf7f21127cfba706bb8658038298144e91d",
+      "candidate_for_compact_v3": true,
+      "reference_story_scene": 2,
+      "text_check": "mandarin_homophone_spelling_review",
+      "asr_note": "嘘与虚均为 xu1。其余正文一致；这是ASR同音字书写差异，非人工听音验收。",
+      "caption_group": "D02",
+      "requires_lip_sync": false,
+      "body_performance_cue": "心心在真实展开地图时发声；“地图”对应纸面已经可见，纸声让开对白。",
+      "mouth_review_note": null
+    },
+    {
+      "id": "D03",
+      "voice": "xinxin",
+      "role": "心心／白背心",
+      "text": "喏，阳台藏着小房子。",
+      "seconds": 2.15,
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/dialogue/D03.wav",
+      "source_family": "监督版采用声线对白",
+      "sha256": "92958704f4268ee7d00000000000c47a60baf848f0e5d9cc582f06c1e5c37590",
+      "candidate_for_compact_v3": false,
+      "reference_story_scene": null,
+      "text_check": "mandarin_homophone_spelling_review",
+      "asr_note": "喏与诺在此均为 nuo4。其余正文一致；这是ASR同音字书写差异，非人工听音验收。",
+      "caption_group": "D03",
+      "requires_lip_sync": false,
+      "body_performance_cue": null,
+      "mouth_review_note": null
+    },
+    {
+      "id": "D04",
+      "voice": "jinjin",
+      "role": "巾巾／黄巾",
+      "text": "哼，我才不信。",
+      "seconds": 1.46,
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/dialogue/D04.wav",
+      "source_family": "监督版采用声线对白",
+      "sha256": "9d25b8ce55d38fdf94d6c14150c40ea4904610d1f1969807580053777b69487b",
+      "candidate_for_compact_v3": false,
+      "reference_story_scene": null,
+      "text_check": "primary_asr_exact",
+      "asr_note": null,
+      "caption_group": "D04",
+      "requires_lip_sync": false,
+      "body_performance_cue": null,
+      "mouth_review_note": null
+    },
+    {
+      "id": "D05",
+      "voice": "xinxin",
+      "role": "心心／白背心",
+      "text": "出发咯，去阳台。",
+      "seconds": 1.735,
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/dialogue/D05.wav",
+      "source_family": "监督版采用声线对白",
+      "sha256": "175e387c4138d3a5498a4498122b7cf183c35d54ed315659075d3f4028701f06",
+      "candidate_for_compact_v3": false,
+      "reference_story_scene": null,
+      "text_check": "unresolved_asr_disagreement",
+      "asr_note": "原文咯；ASR为喽。正文出发、去阳台完整。语气词待试听，不标逐字通过。",
+      "caption_group": "D05",
+      "requires_lip_sync": false,
+      "body_performance_cue": null,
+      "mouth_review_note": null
+    },
+    {
+      "id": "D06",
+      "voice": "zuozuo",
+      "role": "左袜",
+      "text": "嘘，别吵醒猫！",
+      "seconds": 2.435,
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/dialogue/D06.wav",
+      "source_family": "监督版采用声线对白",
+      "sha256": "5eb737438a70a867e2ed62cb13b0135c0fe11bf3f475632396f15cf6d37137eb",
+      "candidate_for_compact_v3": false,
+      "reference_story_scene": null,
+      "text_check": "unresolved_asr_disagreement",
+      "asr_note": "采用首版，ASR正文别吵醒猫一致；起始嘘声识别为嘻，待试听，不标逐字通过。",
+      "caption_group": "D06",
+      "requires_lip_sync": false,
+      "body_performance_cue": null,
+      "mouth_review_note": null
+    },
+    {
+      "id": "D07",
+      "voice": "jinjin",
+      "role": "巾巾／黄巾",
+      "text": "我……才不怕。",
+      "seconds": 2.595,
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/dialogue/D07.wav",
+      "source_family": "监督版采用声线对白",
+      "sha256": "0021fc72b6a864d63e6c6e571d3bbf53bd03e8ed4a0158f4c0829f40326b1b3f",
+      "candidate_for_compact_v3": false,
+      "reference_story_scene": null,
+      "text_check": "primary_asr_exact",
+      "asr_note": null,
+      "caption_group": "D07",
+      "requires_lip_sync": false,
+      "body_performance_cue": null,
+      "mouth_review_note": null
+    },
+    {
+      "id": "D08",
+      "voice": "youyou",
+      "role": "右袜",
+      "text": "拖鞋山？绕过去！",
+      "seconds": 1.88,
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/dialogue/D08.wav",
+      "source_family": "监督版采用声线对白",
+      "sha256": "7f45b28688c3631253e3f08bcdb54acce8a3fed3a8d5e1aee1b93591ee11bad6",
+      "candidate_for_compact_v3": false,
+      "reference_story_scene": null,
+      "text_check": "mandarin_homophone_spelling_review",
+      "asr_note": "山与衫均为 shan1。其余正文一致；这是ASR同音字书写差异，非人工听音验收。",
+      "caption_group": "D08",
+      "requires_lip_sync": false,
+      "body_performance_cue": null,
+      "mouth_review_note": null
+    },
+    {
+      "id": "D09",
+      "voice": "zuozuo",
+      "role": "左袜",
+      "text": "那是……小房子？",
+      "seconds": 2.66,
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/dialogue/D09.wav",
+      "source_family": "监督版采用声线对白",
+      "sha256": "f317cdd3f7403453ca8a6d3ef6971c4db68e67308ac0b3a140e29ad11ed44d34",
+      "candidate_for_compact_v3": true,
+      "reference_story_scene": 4,
+      "text_check": "primary_asr_exact",
+      "asr_note": null,
+      "caption_group": "D09",
+      "requires_lip_sync": false,
+      "body_performance_cue": "左袜朝双筒方向转身或探布口；不要在机器尚未可见时当画外解说。",
+      "mouth_review_note": null
+    },
+    {
+      "id": "D10",
+      "voice": "youyou",
+      "role": "右袜",
+      "text": "就是这个小房间！",
+      "seconds": 1.1685,
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/dialogue/D10.wav",
+      "source_family": "监督版采用声线对白",
+      "sha256": "032a283dce6fbfd2bbc5e18aeb6e978475b754a135a963e672c173cad84f0332",
+      "candidate_for_compact_v3": false,
+      "reference_story_scene": null,
+      "text_check": "primary_asr_exact",
+      "asr_note": null,
+      "caption_group": "D10",
+      "requires_lip_sync": false,
+      "body_performance_cue": null,
+      "mouth_review_note": null
+    },
+    {
+      "id": "D11",
+      "voice": "xinxin",
+      "role": "心心／白背心",
+      "text": "贴身的，住楼上。",
+      "seconds": 1.885,
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/dialogue/D11.wav",
+      "source_family": "监督版采用声线对白",
+      "sha256": "ce3bf33014963051983bfe13776a653008eae3813e61c01b85173ca529679c22",
+      "candidate_for_compact_v3": true,
+      "reference_story_scene": 5,
+      "text_check": "primary_asr_exact",
+      "asr_note": null,
+      "caption_group": "D11",
+      "requires_lip_sync": false,
+      "body_performance_cue": "切到上方心心与黄巾，再落“楼上”；不要让下方袜子画面承担心心全部台词。",
+      "mouth_review_note": null
+    },
+    {
+      "id": "D12",
+      "voice": "jinjin",
+      "role": "巾巾／黄巾",
+      "text": "嗯……这才像话。",
+      "seconds": 2.365,
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/dialogue/D12.wav",
+      "source_family": "监督版采用声线对白",
+      "sha256": "2bfe102c514dbfacf8e25d61e53e4d6793c65cde450eb5fb4bc25aaa07c9b968",
+      "candidate_for_compact_v3": true,
+      "reference_story_scene": 6,
+      "text_check": "unresolved_asr_disagreement",
+      "asr_note": "采用首版，ASR正文这才像话一致；起始嗯被识别为呃或哦，待试听，不标逐字通过。",
+      "caption_group": "D12",
+      "requires_lip_sync": false,
+      "body_performance_cue": "黄巾已经入筒落稳后放松布身再说；不能用声音掩盖未完成入筒。",
+      "mouth_review_note": null
+    },
+    {
+      "id": "D13",
+      "voice": "youyou",
+      "role": "右袜",
+      "text": "袜子，住下边！",
+      "seconds": 1.895,
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/dialogue/D13.wav",
+      "source_family": "监督版采用声线对白",
+      "sha256": "a8b1c8884a85b516f9ef22bbc6ece211277d6c3553665cc70f02b18138df6157",
+      "candidate_for_compact_v3": true,
+      "reference_story_scene": 6,
+      "text_check": "unresolved_asr_disagreement",
+      "asr_note": "采用首版，ASR为袜子主下边；保留完整下边语义，住/主音调识别仍待试听，不标逐字通过。",
+      "caption_group": "D13",
+      "requires_lip_sync": false,
+      "body_performance_cue": "右袜在下筒入口做方向与让位反应，落“下边”时空间关系可见。",
+      "mouth_review_note": null
+    },
+    {
+      "id": "D14",
+      "voice": "zuozuo",
+      "role": "左袜",
+      "text": "我们俩不分开！",
+      "seconds": 1.125,
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/dialogue/D14.wav",
+      "source_family": "监督版采用声线对白",
+      "sha256": "a0a8e8c0ad9798aaff327a17bc599846d1c20e17265e4779ff81804fc9882aa1",
+      "candidate_for_compact_v3": false,
+      "reference_story_scene": 5,
+      "text_check": "secondary_asr_exact",
+      "asr_note": null,
+      "caption_group": "D14",
+      "requires_lip_sync": false,
+      "body_performance_cue": "可删备用；左袜迟疑、收缩时说，必须紧接右袜回应，不能独立口号。",
+      "mouth_review_note": null
+    },
+    {
+      "id": "D15",
+      "voice": "foreman",
+      "role": "泡泡工头",
+      "text": "开工咯，把脏东西赶跑！",
+      "seconds": 2.045,
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/dialogue/D15.wav",
+      "source_family": "监督版采用声线对白",
+      "sha256": "c88277a536d060f8a1004e5fd8d06d8efc017356bfbe18d302bd0f720760c1d0",
+      "candidate_for_compact_v3": true,
+      "reference_story_scene": 7,
+      "text_check": "unresolved_asr_disagreement",
+      "asr_note": "原文咯；ASR为喽或了。正文把脏东西赶跑完整。语气词待试听，不标逐字通过。",
+      "caption_group": "D15",
+      "requires_lip_sync": false,
+      "body_performance_cue": "开工号令对应阀轮接触或工头发起动作；只有已验收的可见嘴才另议口型，勿新造嘴。",
+      "mouth_review_note": "实际泡泡工头回片是否有获准的可见嘴，尚未检查；不默认新增嘴。"
+    },
+    {
+      "id": "D16",
+      "voice": "zuozuo",
+      "role": "左袜",
+      "text": "再见啦，小灰灰。",
+      "seconds": 1.57,
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/dialogue/D16.wav",
+      "source_family": "监督版采用声线对白",
+      "sha256": "a8141a298b5b3c2753dc3c2e06e14b9a62bd02cf9a30cf5aad3baf8507ca8b5e",
+      "candidate_for_compact_v3": true,
+      "reference_story_scene": 7,
+      "text_check": "primary_asr_exact",
+      "asr_note": null,
+      "caption_group": "D16",
+      "requires_lip_sync": false,
+      "body_performance_cue": "左袜看灰尘团被泡泡托走，轻弯后回正；保持同一说话袜子。",
+      "mouth_review_note": null
+    },
+    {
+      "id": "D17",
+      "voice": "xinxin",
+      "role": "心心／白背心",
+      "text": "哇，好干净！",
+      "seconds": 1.465,
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/dialogue/D17.wav",
+      "source_family": "监督版采用声线对白",
+      "sha256": "5e39ed53456c9986737833bff14d9b8b01a02a37bc0c7d1106967bb09478ca5f",
+      "candidate_for_compact_v3": false,
+      "reference_story_scene": null,
+      "text_check": "primary_asr_exact",
+      "asr_note": null,
+      "caption_group": "D17",
+      "requires_lip_sync": false,
+      "body_performance_cue": null,
+      "mouth_review_note": null
+    },
+    {
+      "id": "D18",
+      "voice": "jinjin",
+      "role": "巾巾／黄巾",
+      "text": "哇，好干净！",
+      "seconds": 1.86,
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/dialogue/D18.wav",
+      "source_family": "监督版采用声线对白",
+      "sha256": "48ecdc92a4c7d26dc371984231f9d423f46274dcf6452ee57e75ad23e9a85565",
+      "candidate_for_compact_v3": false,
+      "reference_story_scene": null,
+      "text_check": "primary_asr_exact",
+      "asr_note": null,
+      "caption_group": "D18",
+      "requires_lip_sync": false,
+      "body_performance_cue": null,
+      "mouth_review_note": null
+    },
+    {
+      "id": "D19",
+      "voice": "zuozuo",
+      "role": "左袜",
+      "text": "哇，好干净！",
+      "seconds": 1.905,
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/dialogue/D19.wav",
+      "source_family": "监督版采用声线对白",
+      "sha256": "3f80717ecb1210afa5b12a52bba822f83637eedde355e0368cd6a88331c28e5d",
+      "candidate_for_compact_v3": true,
+      "reference_story_scene": 8,
+      "text_check": "primary_asr_exact",
+      "asr_note": null,
+      "caption_group": "D19",
+      "requires_lip_sync": false,
+      "body_performance_cue": "只用左袜这一条惊喜，其他衣物各自柔性反应，不误叠旧四人清洁合唱。",
+      "mouth_review_note": null
+    },
+    {
+      "id": "D20",
+      "voice": "youyou",
+      "role": "右袜",
+      "text": "哇，好干净！",
+      "seconds": 1.52,
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/dialogue/D20.wav",
+      "source_family": "监督版采用声线对白",
+      "sha256": "38f6769cb3badb441729fe41ce17d0850b94b4f3288c8aa02f77db4be14584fd",
+      "candidate_for_compact_v3": false,
+      "reference_story_scene": null,
+      "text_check": "primary_asr_exact",
+      "asr_note": null,
+      "caption_group": "D20",
+      "requires_lip_sync": false,
+      "body_performance_cue": null,
+      "mouth_review_note": null
+    },
+    {
+      "id": "D21",
+      "voice": "shoe",
+      "role": "球鞋",
+      "text": "我也想……单独洗！",
+      "seconds": 2.565,
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/dialogue/D21.wav",
+      "source_family": "监督版采用声线对白",
+      "sha256": "da56179ebc509ac405af63050eb6756e3772cda67ec359ea55f281435d57f617",
+      "candidate_for_compact_v3": true,
+      "reference_story_scene": 9,
+      "text_check": "domain_context_asr_exact",
+      "asr_note": null,
+      "caption_group": "D21",
+      "requires_lip_sync": false,
+      "body_performance_cue": "球鞋或普通大机回扣画面承接声音；不让此句落在小双筒空镜上造成洗鞋功能暗示。",
+      "mouth_review_note": null
+    },
+    {
+      "id": "D22",
+      "voice": "xinxin",
+      "role": "心心／白背心",
+      "text": "你有你的大房间呀。",
+      "seconds": 1.71,
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/dialogue/D22.wav",
+      "source_family": "监督版采用声线对白",
+      "sha256": "6c3fe382a53847b2ed4896318b7d5b490bcf6dcf75b318e8b1cce16bb9563b35",
+      "candidate_for_compact_v3": true,
+      "reference_story_scene": 9,
+      "text_check": "primary_asr_exact",
+      "asr_note": null,
+      "caption_group": "D22",
+      "requires_lip_sync": false,
+      "body_performance_cue": "切回心心/伙伴反应，且大机器已明确建立为“大房间”。",
+      "mouth_review_note": null
+    },
+    {
+      "id": "D23",
+      "voice": "xinxin",
+      "role": "心心／白背心",
+      "text": "贴身的在上，袜子在下。",
+      "seconds": 2.295,
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/dialogue/D23.wav",
+      "source_family": "监督版采用声线对白",
+      "sha256": "259bc836df1bc13dd868248c58913edfb40b3f96a3ebc42f9c0c7a2c94273bfd",
+      "candidate_for_compact_v3": false,
+      "reference_story_scene": null,
+      "text_check": "primary_asr_exact",
+      "asr_note": null,
+      "caption_group": "D23",
+      "requires_lip_sync": false,
+      "body_performance_cue": null,
+      "mouth_review_note": null
+    },
+    {
+      "id": "D24",
+      "voice": "xinxin",
+      "role": "心心／白背心",
+      "text": "小件分开洗。",
+      "seconds": 1.41,
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/dialogue/D24.wav",
+      "source_family": "监督版采用声线对白",
+      "sha256": "a9daedb6ed2260ab08188dbc279fe659274c384b32ed00bb6dce9a363ce1186f",
+      "candidate_for_compact_v3": true,
+      "reference_story_scene": 10,
+      "text_check": "mandarin_homophone_spelling_review",
+      "asr_note": "件与剑均为 jian4。其余正文一致；这是ASR同音字书写差异，非人工听音验收。",
+      "caption_group": "CG_FINAL",
+      "requires_lip_sync": false,
+      "body_performance_cue": "四声合句同组齐起，保持自然错尾；以身体凑近/回稳承接，不生成嘴。",
+      "mouth_review_note": null
+    },
+    {
+      "id": "D25",
+      "voice": "jinjin",
+      "role": "巾巾／黄巾",
+      "text": "小件分开洗。",
+      "seconds": 1.62,
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/dialogue/D25.wav",
+      "source_family": "监督版采用声线对白",
+      "sha256": "7dfbbeda2b4b9fa945ccc264acb7982c5b65c3880fe51aa1edf5f85ac3d983b6",
+      "candidate_for_compact_v3": true,
+      "reference_story_scene": 10,
+      "text_check": "mandarin_homophone_spelling_review",
+      "asr_note": "件与剑均为 jian4。其余正文一致；这是ASR同音字书写差异，非人工听音验收。",
+      "caption_group": "CG_FINAL",
+      "requires_lip_sync": false,
+      "body_performance_cue": "与D24同一句同一字幕组，不再单独顺次播一句。",
+      "mouth_review_note": null
+    },
+    {
+      "id": "D26",
+      "voice": "zuozuo",
+      "role": "左袜",
+      "text": "小件分开洗。",
+      "seconds": 1.46,
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/dialogue/D26.wav",
+      "source_family": "监督版采用声线对白",
+      "sha256": "38c1b07681dcb91e4bae65df4bf13fa5e5966544e033bfd988daf585d82f1e9d",
+      "candidate_for_compact_v3": true,
+      "reference_story_scene": 10,
+      "text_check": "mandarin_homophone_spelling_review",
+      "asr_note": "件与剑均为 jian4。其余正文一致；这是ASR同音字书写差异，非人工听音验收。",
+      "caption_group": "CG_FINAL",
+      "requires_lip_sync": false,
+      "body_performance_cue": "与D24同一句同一字幕组，不再单独顺次播一句。",
+      "mouth_review_note": null
+    },
+    {
+      "id": "D27",
+      "voice": "youyou",
+      "role": "右袜",
+      "text": "小件分开洗。",
+      "seconds": 1.24,
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/dialogue/D27.wav",
+      "source_family": "监督版采用声线对白",
+      "sha256": "fbabfd6ead6aa29de7eba3eb300876b057dc5828686d39a6249bda06b9987319",
+      "candidate_for_compact_v3": true,
+      "reference_story_scene": 10,
+      "text_check": "mandarin_homophone_spelling_review",
+      "asr_note": "洗衣房泛场景上下文ASR的件/剑均为jian4，其余正文一致；未向ASR提供目标台词，非人工听音验收。",
+      "caption_group": "CG_FINAL",
+      "requires_lip_sync": false,
+      "body_performance_cue": "与D24同一句同一字幕组，不再单独顺次播一句。",
+      "mouth_review_note": null
+    },
+    {
+      "id": "V31",
+      "voice": "jinjin",
+      "role": "巾巾／黄巾",
+      "text": "两间房，住得下我们四个？",
+      "seconds": 2.505,
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/动画重制_v3/新增对白/V31.wav",
+      "source_family": "动画重制v3新增对白",
+      "sha256": "4ca90476b34e022fa640e7569135035e24d4847a2dd404710c06cfad88be66cc",
+      "candidate_for_compact_v3": true,
+      "reference_story_scene": 2,
+      "text_check": "primary_asr_exact",
+      "asr_note": null,
+      "caption_group": "V31",
+      "requires_lip_sync": false,
+      "body_performance_cue": "黄巾先让纸角、看地图或两圆门，再回看伙伴发问。",
+      "mouth_review_note": null
+    },
+    {
+      "id": "V32",
+      "voice": "youyou",
+      "role": "右袜",
+      "text": "等等，我回来接你！",
+      "seconds": 1.43,
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/动画重制_v3/新增对白/V32.wav",
+      "source_family": "动画重制v3新增对白",
+      "sha256": "cc90306231803f63adeac5e79d0725f384069a8b725cfbefddbe2fa91857e5c0",
+      "candidate_for_compact_v3": true,
+      "reference_story_scene": 3,
+      "text_check": "primary_asr_exact",
+      "asr_note": null,
+      "caption_group": "V32",
+      "requires_lip_sync": false,
+      "body_performance_cue": "右袜刹住并回头时起句，“回来接你”对应实际靠近接应。",
+      "mouth_review_note": null
+    },
+    {
+      "id": "V33",
+      "voice": "youyou",
+      "role": "右袜",
+      "text": "我们俩住一间呀！",
+      "seconds": 1.2,
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/动画重制_v3/新增对白/V33.wav",
+      "source_family": "动画重制v3新增对白",
+      "sha256": "b994d1b44a2e6dce04c5ae4b2a800e60fab8a977b1a288190e82285d03cd6ad5",
+      "candidate_for_compact_v3": true,
+      "reference_story_scene": 5,
+      "text_check": "primary_asr_exact",
+      "asr_note": null,
+      "caption_group": "V33",
+      "requires_lip_sync": false,
+      "body_performance_cue": "右袜回身让出并肩位置；句尾落在两袜靠齐，而非新增嘴动作。",
+      "mouth_review_note": null
+    },
+    {
+      "id": "V34",
+      "voice": "jinjin",
+      "role": "巾巾／黄巾",
+      "text": "抓稳，别着急。",
+      "seconds": 1.945,
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/动画重制_v3/新增对白/V34.wav",
+      "source_family": "动画重制v3新增对白",
+      "sha256": "a690efba830ac7241018eed18ae51a06ed880a985a5cfbb88690264d682b6771",
+      "candidate_for_compact_v3": true,
+      "reference_story_scene": 3,
+      "text_check": "primary_asr_exact",
+      "asr_note": null,
+      "caption_group": "V34",
+      "requires_lip_sync": false,
+      "body_performance_cue": "黄巾布边托住袜口时说“抓稳”；后半句在支撑持续时完成。",
+      "mouth_review_note": null
+    }
+  ],
+  "chorus": {
+    "ids": [
+      "D24",
+      "D25",
+      "D26",
+      "D27"
+    ],
+    "caption_group": "CG_FINAL",
+    "text": "小件分开洗。",
+    "max_source_seconds": 1.62,
+    "same_start_recommended": true,
+    "initial_gain_db_per_voice": -6,
+    "note": "起始混音参考值，尚未听审；四音轨共一条字幕，结束取该组实际最晚actual_end。"
+  },
+  "mouth_and_editing": {
+    "mandatory_lipsync_lines": [],
+    "rule": "四件衣物只有珠眼、无嘴；台词由身体朝向、支撑、迟疑、回身、回弹和伙伴反应承接，不新增嘴或调用口型模型。",
+    "foreman_and_shoe": "默认身体/画外表演；实际获准回片若有明确可见嘴，需另作口型与身份审查，本清单没有看审新视频。",
+    "cut_notes": [
+      "动作接触与承重完成后再切，允许省略重复步数，不剪掉动作结果。",
+      "保留短反应空隙，非合句不要把两人台词硬挤重叠。",
+      "最终配音速度默认1，仅按真实plan明确tempo处理；不自动赶进时槽。",
+      "音效跟实际可见接触，配乐在对白时降低，不能用声音假装完成展开、入筒或关门。"
+    ],
+    "subtitles": "按原文与最终mix report实际起止制作新字幕，不采用ASR错字或旧90秒起点；每行保留caption_group和可选caption_y。"
+  },
+  "music": {
+    "seconds": 90.0,
+    "sample_rate": 48000,
+    "channels": 2,
+    "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/音乐音效_v2/BGM.wav",
+    "tempo_bpm": 96,
+    "note": "现有90秒主题需按45–55秒真实动作重新剪乐句；不要套旧90秒整轨或字幕时间线。"
+  },
+  "sfx_inventory": [
+    {
+      "id": 1,
+      "name": "01_S01_large_washer_water",
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/音乐音效_v2/events/01_S01_large_washer_water.wav",
+      "seconds": 4.9,
+      "sample_rate": 48000,
+      "channels": 2
+    },
+    {
+      "id": 2,
+      "name": "02_S02_basket_cloth_rustle",
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/音乐音效_v2/events/02_S02_basket_cloth_rustle.wav",
+      "seconds": 2.7,
+      "sample_rate": 48000,
+      "channels": 2
+    },
+    {
+      "id": 3,
+      "name": "03_S02_small_cloth_settle",
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/音乐音效_v2/events/03_S02_small_cloth_settle.wav",
+      "seconds": 0.8,
+      "sample_rate": 48000,
+      "channels": 2
+    },
+    {
+      "id": 4,
+      "name": "04_S03_unfold_paper",
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/音乐音效_v2/events/04_S03_unfold_paper.wav",
+      "seconds": 0.9,
+      "sample_rate": 48000,
+      "channels": 2
+    },
+    {
+      "id": 5,
+      "name": "05_S04_small_paper_roll",
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/音乐音效_v2/events/05_S04_small_paper_roll.wav",
+      "seconds": 0.65,
+      "sample_rate": 48000,
+      "channels": 2
+    },
+    {
+      "id": 6,
+      "name": "06_S05_basket_rim_tap",
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/音乐音效_v2/events/06_S05_basket_rim_tap.wav",
+      "seconds": 0.5,
+      "sample_rate": 48000,
+      "channels": 2
+    },
+    {
+      "id": 7,
+      "name": "07_S06_sleeping_cat_purr",
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/音乐音效_v2/events/07_S06_sleeping_cat_purr.wav",
+      "seconds": 3.9,
+      "sample_rate": 48000,
+      "channels": 2
+    },
+    {
+      "id": 8,
+      "name": "08_S06_soft_cloth_sneak",
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/音乐音效_v2/events/08_S06_soft_cloth_sneak.wav",
+      "seconds": 0.75,
+      "sample_rate": 48000,
+      "channels": 2
+    },
+    {
+      "id": 9,
+      "name": "09_S07_slipper_detour_step_1",
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/音乐音效_v2/events/09_S07_slipper_detour_step_1.wav",
+      "seconds": 0.26,
+      "sample_rate": 48000,
+      "channels": 2
+    },
+    {
+      "id": 10,
+      "name": "10_S07_slipper_detour_step_2",
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/音乐音效_v2/events/10_S07_slipper_detour_step_2.wav",
+      "seconds": 0.26,
+      "sample_rate": 48000,
+      "channels": 2
+    },
+    {
+      "id": 11,
+      "name": "11_S07_slipper_detour_step_3",
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/音乐音效_v2/events/11_S07_slipper_detour_step_3.wav",
+      "seconds": 0.26,
+      "sample_rate": 48000,
+      "channels": 2
+    },
+    {
+      "id": 12,
+      "name": "12_S07_slipper_detour_step_4",
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/音乐音效_v2/events/12_S07_slipper_detour_step_4.wav",
+      "seconds": 0.26,
+      "sample_rate": 48000,
+      "channels": 2
+    },
+    {
+      "id": 13,
+      "name": "13_S07_slipper_detour_step_5",
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/音乐音效_v2/events/13_S07_slipper_detour_step_5.wav",
+      "seconds": 0.26,
+      "sample_rate": 48000,
+      "channels": 2
+    },
+    {
+      "id": 14,
+      "name": "14_S08_quiet_doorway_air",
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/音乐音效_v2/events/14_S08_quiet_doorway_air.wav",
+      "seconds": 4.8,
+      "sample_rate": 48000,
+      "channels": 2
+    },
+    {
+      "id": 15,
+      "name": "15_S09_happy_cloth_jump_1",
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/音乐音效_v2/events/15_S09_happy_cloth_jump_1.wav",
+      "seconds": 0.31,
+      "sample_rate": 48000,
+      "channels": 2
+    },
+    {
+      "id": 16,
+      "name": "16_S09_happy_cloth_jump_2",
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/音乐音效_v2/events/16_S09_happy_cloth_jump_2.wav",
+      "seconds": 0.31,
+      "sample_rate": 48000,
+      "channels": 2
+    },
+    {
+      "id": 17,
+      "name": "17_S09_happy_cloth_jump_3",
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/音乐音效_v2/events/17_S09_happy_cloth_jump_3.wav",
+      "seconds": 0.31,
+      "sample_rate": 48000,
+      "channels": 2
+    },
+    {
+      "id": 18,
+      "name": "18_S09_happy_cloth_jump_4",
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/音乐音效_v2/events/18_S09_happy_cloth_jump_4.wav",
+      "seconds": 0.31,
+      "sample_rate": 48000,
+      "channels": 2
+    },
+    {
+      "id": 19,
+      "name": "19_S10_vest_settle",
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/音乐音效_v2/events/19_S10_vest_settle.wav",
+      "seconds": 0.45,
+      "sample_rate": 48000,
+      "channels": 2
+    },
+    {
+      "id": 20,
+      "name": "20_S10_bib_settle",
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/音乐音效_v2/events/20_S10_bib_settle.wav",
+      "seconds": 0.4,
+      "sample_rate": 48000,
+      "channels": 2
+    },
+    {
+      "id": 21,
+      "name": "21_S11_upper_door_latch",
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/音乐音效_v2/events/21_S11_upper_door_latch.wav",
+      "seconds": 0.28,
+      "sample_rate": 48000,
+      "channels": 2
+    },
+    {
+      "id": 22,
+      "name": "22_S12_sock_jump_left",
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/音乐音效_v2/events/22_S12_sock_jump_left.wav",
+      "seconds": 0.3,
+      "sample_rate": 48000,
+      "channels": 2
+    },
+    {
+      "id": 23,
+      "name": "23_S12_sock_jump_right",
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/音乐音效_v2/events/23_S12_sock_jump_right.wav",
+      "seconds": 0.3,
+      "sample_rate": 48000,
+      "channels": 2
+    },
+    {
+      "id": 24,
+      "name": "24_S13_gentle_steam",
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/音乐音效_v2/events/24_S13_gentle_steam.wav",
+      "seconds": 4.7,
+      "sample_rate": 48000,
+      "channels": 2
+    },
+    {
+      "id": 25,
+      "name": "25_S13_warm_bubble_1",
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/音乐音效_v2/events/25_S13_warm_bubble_1.wav",
+      "seconds": 0.35,
+      "sample_rate": 48000,
+      "channels": 2
+    },
+    {
+      "id": 26,
+      "name": "26_S13_warm_bubble_2",
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/音乐音效_v2/events/26_S13_warm_bubble_2.wav",
+      "seconds": 0.35,
+      "sample_rate": 48000,
+      "channels": 2
+    },
+    {
+      "id": 27,
+      "name": "27_S13_warm_bubble_3",
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/音乐音效_v2/events/27_S13_warm_bubble_3.wav",
+      "seconds": 0.35,
+      "sample_rate": 48000,
+      "channels": 2
+    },
+    {
+      "id": 28,
+      "name": "28_S13_warm_bubble_4",
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/音乐音效_v2/events/28_S13_warm_bubble_4.wav",
+      "seconds": 0.35,
+      "sample_rate": 48000,
+      "channels": 2
+    },
+    {
+      "id": 29,
+      "name": "29_S14_bubble_vanish_1",
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/音乐音效_v2/events/29_S14_bubble_vanish_1.wav",
+      "seconds": 0.35,
+      "sample_rate": 48000,
+      "channels": 2
+    },
+    {
+      "id": 30,
+      "name": "30_S14_bubble_vanish_2",
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/音乐音效_v2/events/30_S14_bubble_vanish_2.wav",
+      "seconds": 0.35,
+      "sample_rate": 48000,
+      "channels": 2
+    },
+    {
+      "id": 31,
+      "name": "31_S14_bubble_vanish_3",
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/音乐音效_v2/events/31_S14_bubble_vanish_3.wav",
+      "seconds": 0.35,
+      "sample_rate": 48000,
+      "channels": 2
+    },
+    {
+      "id": 32,
+      "name": "32_S14_bubble_vanish_4",
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/音乐音效_v2/events/32_S14_bubble_vanish_4.wav",
+      "seconds": 0.35,
+      "sample_rate": 48000,
+      "channels": 2
+    },
+    {
+      "id": 33,
+      "name": "33_S14_bubble_vanish_5",
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/音乐音效_v2/events/33_S14_bubble_vanish_5.wav",
+      "seconds": 0.35,
+      "sample_rate": 48000,
+      "channels": 2
+    },
+    {
+      "id": 34,
+      "name": "34_S15_balcony_breeze",
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/音乐音效_v2/events/34_S15_balcony_breeze.wav",
+      "seconds": 4.8,
+      "sample_rate": 48000,
+      "channels": 2
+    },
+    {
+      "id": 35,
+      "name": "35_S15_distant_windchime",
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/音乐音效_v2/events/35_S15_distant_windchime.wav",
+      "seconds": 2.4,
+      "sample_rate": 48000,
+      "channels": 2
+    },
+    {
+      "id": 36,
+      "name": "36_S16_washer_faraway",
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/音乐音效_v2/events/36_S16_washer_faraway.wav",
+      "seconds": 4.0,
+      "sample_rate": 48000,
+      "channels": 2
+    },
+    {
+      "id": 37,
+      "name": "37_S17_quiet_room_tone",
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/音乐音效_v2/events/37_S17_quiet_room_tone.wav",
+      "seconds": 4.9,
+      "sample_rate": 48000,
+      "channels": 2
+    },
+    {
+      "id": 38,
+      "name": "38_S17_cloth_answer",
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/音乐音效_v2/events/38_S17_cloth_answer.wav",
+      "seconds": 0.65,
+      "sample_rate": 48000,
+      "channels": 2
+    },
+    {
+      "id": 39,
+      "name": "39_S18_soft_final_tone",
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/音乐音效_v2/events/39_S18_soft_final_tone.wav",
+      "seconds": 1.5,
+      "sample_rate": 48000,
+      "channels": 2
+    },
+    {
+      "id": 40,
+      "name": "40_S05_soft_cloth_rise",
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/音乐音效_v2/events/40_S05_soft_cloth_rise.wav",
+      "seconds": 1.8,
+      "sample_rate": 48000,
+      "channels": 2
+    },
+    {
+      "id": 41,
+      "name": "41_S09_soft_vest_lift",
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/音乐音效_v2/events/41_S09_soft_vest_lift.wav",
+      "seconds": 0.5,
+      "sample_rate": 48000,
+      "channels": 2
+    },
+    {
+      "id": 42,
+      "name": "42_S09_soft_vest_settle",
+      "source": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/音乐音效_v2/events/42_S09_soft_vest_settle.wav",
+      "seconds": 0.45,
+      "sample_rate": 48000,
+      "channels": 2
+    }
+  ],
+  "recommended_sfx": [
+    {
+      "event_id": 1,
+      "reference_story_scenes": [
+        9
+      ],
+      "use": "普通大机确有洗水/翻滚时使用；不能暗示小双筒洗鞋。"
+    },
+    {
+      "event_id": 2,
+      "reference_story_scenes": [
+        1,
+        3
+      ],
+      "use": "篮内挤靠、衣物摩擦。"
+    },
+    {
+      "event_id": 3,
+      "reference_story_scenes": [
+        1,
+        3
+      ],
+      "use": "布衣受触碰后的落稳，勿覆盖软台词。"
+    },
+    {
+      "event_id": 4,
+      "reference_story_scenes": [
+        2
+      ],
+      "use": "地图真实展开的纸声。"
+    },
+    {
+      "event_id": 5,
+      "reference_story_scenes": [
+        2
+      ],
+      "use": "仅实际卷纸/收纸时用。"
+    },
+    {
+      "event_id": 6,
+      "reference_story_scenes": [
+        3
+      ],
+      "use": "篮沿卡住、托松、跨沿的接触点。"
+    },
+    {
+      "event_id": 8,
+      "reference_story_scenes": [
+        3,
+        4
+      ],
+      "use": "柔软布料小移动候选，需试听确认没有鞋跟感。"
+    },
+    {
+      "event_id": 14,
+      "reference_story_scenes": [
+        4,
+        6
+      ],
+      "use": "阳台/门口轻环境底，勿当机器提示音。"
+    },
+    {
+      "event_id": 19,
+      "reference_story_scenes": [
+        4,
+        6
+      ],
+      "use": "白背心承重、阶梯落稳。"
+    },
+    {
+      "event_id": 20,
+      "reference_story_scenes": [
+        3,
+        6
+      ],
+      "use": "黄巾支撑与落稳。"
+    },
+    {
+      "event_id": 21,
+      "reference_story_scenes": [
+        6
+      ],
+      "use": "条件使用：实际出现门闩锁合才配，不用音效补跳帧。"
+    },
+    {
+      "event_id": 22,
+      "reference_story_scenes": [
+        3,
+        6
+      ],
+      "use": "左袜实际落地/跨门槛后落稳。"
+    },
+    {
+      "event_id": 23,
+      "reference_story_scenes": [
+        3,
+        6
+      ],
+      "use": "右袜实际落地/跨门槛后落稳。"
+    },
+    {
+      "event_id": 25,
+      "reference_story_scenes": [
+        7
+      ],
+      "use": "泡泡托起灰尘的小动作。"
+    },
+    {
+      "event_id": 26,
+      "reference_story_scenes": [
+        7
+      ],
+      "use": "泡泡接触候选，按动作挑选。"
+    },
+    {
+      "event_id": 27,
+      "reference_story_scenes": [
+        7
+      ],
+      "use": "泡泡接触候选，避免每个泡都配同一个点音。"
+    },
+    {
+      "event_id": 28,
+      "reference_story_scenes": [
+        7
+      ],
+      "use": "泡泡连续运动候选。"
+    },
+    {
+      "event_id": 29,
+      "reference_story_scenes": [
+        7
+      ],
+      "use": "灰尘泡泡离开后的轻收尾，非杀菌证据。"
+    },
+    {
+      "event_id": 34,
+      "reference_story_scenes": [
+        8
+      ],
+      "use": "柔性晾晒的阳台微风。"
+    },
+    {
+      "event_id": 35,
+      "reference_story_scenes": [
+        8
+      ],
+      "use": "远处风铃，低电平背景候选。"
+    },
+    {
+      "event_id": 36,
+      "reference_story_scenes": [
+        9
+      ],
+      "use": "普通大机远处环境声。"
+    },
+    {
+      "event_id": 37,
+      "reference_story_scenes": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        9
+      ],
+      "use": "跨切镜维持同一空间的房间底。"
+    },
+    {
+      "event_id": 39,
+      "reference_story_scenes": [
+        10
+      ],
+      "use": "配乐式结尾点音，勿伪装成产品工作提示功能。"
+    }
+  ],
+  "sfx_not_default": [
+    {
+      "event_id": 7,
+      "reason": "猫支线已删除。"
+    },
+    {
+      "event_id": 24,
+      "reason": "不新增热蒸汽/加热功效暗示；本稿泡泡洗衣幻想不需要该声。"
+    }
+  ],
+  "limitations": [
+    "本任务没有播放、听审任何音频，也没有生成音频或启动ML模型。",
+    "时长来自WAV文件头并与已发布manifest比对；路径存在与SHA已核验。",
+    "D12/D13/D15在当前候选中仍有语气声或音调ASR分歧，不标逐字全通过。",
+    "ASR与技术检测不能确认童趣、口气自然、角色区分、音效听感或最终音乐偏好。",
+    "未看审新的Muse回片，身体表演落点是剪辑建议，需按真实动作改最终plan。"
+  ]
+}

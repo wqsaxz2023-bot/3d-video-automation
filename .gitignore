@@ -1,0 +1,52 @@
+# Secrets & environment files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*.json
+service-account*.json
+
+# Dependencies & virtualenvs
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Build & runtime outputs
+dist/
+build/
+.next/
+.wrangler/
+.cache/
+*.log
+*.sqlite
+*.db
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Large media & 3D binary assets (keep code-only)
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.blend
+*.fbx
+*.obj
+*.glb
+*.gltf
+*.stp
+*.step
+*.psd
+*.zip
+*.xlsx
+*.xls
+*.pdf

@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>0.7kg 波轮 · 零件核验</title>
+<style>html,body{margin:0;background:#20242a;overflow:hidden}canvas{display:block}#lab{position:absolute;inset:0;pointer-events:none;font:12px/1 Menlo,monospace;color:#fff}#lab span{position:absolute;transform:translate(-50%,-50%);background:#000a;padding:1px 3px;border-radius:3px}</style>
+<script type="importmap">{"imports":{"three":"./vendor/three/three.module.js","three/addons/":"./vendor/three/addons/"}}</script>
+</head>
+<body>
+<div id="lab"></div>
+<script type="module">
+// 零件核验页：加载 tools/components.py 导出的全量网格（不做任何几何修改），
+// vis() 从多方向渲染分量 ID 统计可见像素；shot() 按分量伪彩色出核验图。
+import * as THREE from 'three';
+
+const q = new URLSearchParams(location.search);
+const W = +q.get('w') || 1200, H = +q.get('h') || 1200;
+const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+renderer.setPixelRatio(1);
+renderer.setSize(W, H);
+document.body.appendChild(renderer.domElement);
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(0x20242a);
+
+const meta = await (await fetch('../build/web/full.json')).json();
+const buf = await (await fetch('../build/web/full.bin')).arrayBuffer();
+const N = meta.vertices, M = meta.triangles;
+const pos = new Float32Array(buf, 0, N * 3);
+const idx = new Uint32Array(buf, N * 12, M * 3);
+const compU = new Uint32Array(buf, N * 12 + M * 12, N);
+const comp = new Float32Array(N);
+for (let i = 0; i < N; i++) comp[i] = compU[i];
+
+const geo = new THREE.BufferGeometry();
+geo.setAttribute('position', new THREE.BufferAttribute(pos, 3));
+geo.setAttribute('comp', new THREE.BufferAttribute(comp, 1));
+geo.setIndex(new THREE.BufferAttribute(idx, 1));
+geo.computeBoundingBox();
+const center = geo.boundingBox.getCenter(new THREE.Vector3());
+const size = geo.boundingBox.getSize(new THREE.Vector3());
+
+// ID 材质：分量号+1 编码进 RGB
+const idMat = new THREE.ShaderMaterial({
+  side: THREE.DoubleSide,
+  vertexShader: `attribute float comp; flat varying float vC; void main(){ vC = comp; gl_Position = projectionMatrix * modelViewMatrix * vec4(position,1.0); }`,
+  fragmentShader: `flat varying float vC; void main(){ float c = vC + 1.0; float r = mod(c, 256.0); float g = mod(floor(c/256.0), 256.0); float b = floor(c/65536.0); gl_FragColor = vec4(r/255.0, g/255.0, b/255.0, 1.0); }`,
+});
+// 伪彩色材质：分量色相 + 屏幕空间法线明暗；hi>=0 时只高亮该分量
+const colMat = new THREE.ShaderMaterial({
+  side: THREE.DoubleSide,
+  uniforms: { hi: { value: -1 }, hiSet: { value: new Float32Array(64).fill(-1) } },
+  vertexShader: `attribute float comp; flat varying float vC; varying vec3 vP; void main(){ vC = comp; vec4 mv = modelViewMatrix * vec4(position,1.0); vP = mv.xyz; gl_Position = projectionMatrix * mv; }`,
+  fragmentShader: `flat varying float vC; varying vec3 vP; uniform float hi; uniform float hiSet[64];
+    vec3 hsv(float h){ vec3 k = clamp(abs(mod(h*6.0+vec3(0,4,2),6.0)-3.0)-1.0,0.0,1.0); return mix(vec3(1.0), k, 0.65); }
+    void main(){ vec3 n = normalize(cross(dFdx(vP), dFdy(vP))); float l = 0.35 + 0.65*abs(dot(n, normalize(vec3(0.4,0.6,1.0))));
+      vec3 c = hsv(fract(vC*0.6180339));
+      bool on = hi < -0.5 && hi > -1.5; for(int i=0;i<64;i++){ if(abs(hiSet[i]-vC)<0.5) on = true; } if(abs(hi-vC)<0.5) on = true;
+      if(!on) c = vec3(0.5); gl_FragColor = vec4(c*l, on?1.0:1.0); }`,
+});
+const mesh = new THREE.Mesh(geo, colMat);
+scene.add(mesh);
+
+const R = size.length() * 0.5;
+const ortho = new THREE.OrthographicCamera(-R, R, R, -R, 0.001, 10);
+const persp = new THREE.PerspectiveCamera(30, W / H, 0.01, 20);
+function place(cam, az, el, dist) {
+  const a = THREE.MathUtils.degToRad(az), e = THREE.MathUtils.degToRad(el);
+  cam.position.set(center.x + dist * Math.cos(e) * Math.sin(a), center.y + dist * Math.sin(e), center.z + dist * Math.cos(e) * Math.cos(a));
+  cam.lookAt(center);
+  cam.updateMatrixWorld();
+}
+
+window.API = {
+  meta: { ...meta, center: center.toArray(), size: size.toArray() },
+  vis(views) {
+    const rt = new THREE.WebGLRenderTarget(1024, 1024);
+    const px = new Uint8Array(1024 * 1024 * 4);
+    const counts = new Array(meta.components).fill(0);
+    const perView = [];
+    mesh.material = idMat;
+    scene.background = new THREE.Color(0, 0, 0);
+    for (const [az, el] of views) {
+      place(ortho, az, el, R * 3);
+      renderer.setRenderTarget(rt);
+      renderer.render(scene, ortho);
+      renderer.readRenderTargetPixels(rt, 0, 0, 1024, 1024, px);
+      const seen = {};
+      for (let i = 0; i < px.length; i += 4) {
+        const c = px[i] + px[i + 1] * 256 + px[i + 2] * 65536;
+        if (c > 0) { counts[c - 1]++; seen[c - 1] = (seen[c - 1] || 0) + 1; }
+      }
+      perView.push({ az, el, seen });
+    }
+    renderer.setRenderTarget(null);
+    mesh.material = colMat;
+    scene.background = new THREE.Color(0x20242a);
+    return { counts, perView };
+  },
+  shot({ az = 30, el = 25, fov = 30, dist = 1.4, hi = -1, hiSet = [], labels = [], clipY = null, hide = [] } = {}) {
+    persp.fov = fov; persp.updateProjectionMatrix();
+    place(persp, az, el, dist);
+    colMat.uniforms.hi.value = hiSet.length ? -2 : hi;
+    const hs = new Float32Array(64).fill(-1); hiSet.slice(0, 64).forEach((v, i) => hs[i] = v);
+    colMat.uniforms.hiSet.value = hs;
+    renderer.clippingPlanes = clipY == null ? [] : [new THREE.Plane(new THREE.Vector3(0, -1, 0), clipY)];
+    renderer.render(scene, persp);
+    const lab = document.getElementById('lab'); lab.innerHTML = '';
+    for (const l of labels) {
+      const p = new THREE.Vector3(...l.p).project(persp);
+      const s = document.createElement('span');
+      s.textContent = l.t; s.style.left = ((p.x + 1) / 2 * W) + 'px'; s.style.top = ((1 - p.y) / 2 * H) + 'px';
+      lab.appendChild(s);
+    }
+    return true;
+  },
+};
+window.READY = true;
+</script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+{
+  "id": "D13",
+  "sha256": "a8b1c8884a85b516f9ef22bbc6ece211277d6c3553665cc70f02b18138df6157",
+  "expected_text": "袜子，住下边！",
+  "phonetic_equivalence_checked": false,
+  "basis": "采用首版，ASR为袜子主下边；保留完整下边语义，住/主音调识别仍待试听，不标逐字通过。",
+  "preview_mix_usable": true,
+  "voice_acceptance": "pending_human_listening"
+}

@@ -1,0 +1,154 @@
+{
+  "final": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/08_成片/动画重制_v3/双桶_小衣服搬家记_45秒_动画重制_v3.mp4",
+  "duration_seconds": 45.0,
+  "video": {
+    "codec_name": "h264",
+    "width": 1080,
+    "height": 1920,
+    "avg_frame_rate": "24/1",
+    "nb_frames": "1080"
+  },
+  "audio": {
+    "codec_name": "aac",
+    "sample_rate": "48000",
+    "channels": 2
+  },
+  "all_published_files_hash_verified": true,
+  "files": [
+    {
+      "path": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/08_成片/动画重制_v3/双桶_小衣服搬家记_45秒_动画重制_v3.mp4",
+      "bytes": 26306852,
+      "sha256": "3b196005c151fa3a6beecd954ff21a0c58d1b379a4c0d9b889fd22fa260f4a4e"
+    },
+    {
+      "path": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/08_成片/动画重制_v3/交付说明.md",
+      "bytes": 1852,
+      "sha256": "9c292532b749f58266430688f05bd553fa0419a23e50ce8d15d667fd8540a5ce"
+    },
+    {
+      "path": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/00_剧本/动画重制_v3/导演执行稿_v3_45秒定剪.md",
+      "bytes": 1852,
+      "sha256": "9c292532b749f58266430688f05bd553fa0419a23e50ce8d15d667fd8540a5ce"
+    },
+    {
+      "path": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/动画重制_v3/交付_45秒_v1/声音/MIX.wav",
+      "bytes": 8640078,
+      "sha256": "3327288c19cce56897adb8b628662de08552f2e97bcddbee0e1b50391e088173"
+    },
+    {
+      "path": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/动画重制_v3/交付_45秒_v1/声音/DIALOGUE.wav",
+      "bytes": 8640044,
+      "sha256": "3cc916af3c242db0e35886863fdf3df00674545594c0ea678bbfca49b04a4c78"
+    },
+    {
+      "path": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/动画重制_v3/交付_45秒_v1/声音/BGM.wav",
+      "bytes": 8640044,
+      "sha256": "f4f262d83f0aa5b06e308fd21f1d5dfd1791c041ed0f577699e06e2604d2a28e"
+    },
+    {
+      "path": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/动画重制_v3/交付_45秒_v1/声音/SFX.wav",
+      "bytes": 8640044,
+      "sha256": "64962aba036cb5e652fc990453bf5a485b9015d035ab1f14ca754c12264c0114"
+    },
+    {
+      "path": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/动画重制_v3/交付_45秒_v1/声音/report.json",
+      "bytes": 28684,
+      "sha256": "16cba7d34a1cafce0f569eedd8ef443ad0d80fed85708608886722e7983db9b0"
+    },
+    {
+      "path": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/动画重制_v3/交付_45秒_v1/edit_manifest.json",
+      "bytes": 6064,
+      "sha256": "9c61b585ed9941302dd526334041472b66a6dbb5088c3332aa2b035667f4cbb4"
+    },
+    {
+      "path": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/动画重制_v3/交付_45秒_v1/captions.ass",
+      "bytes": 2358,
+      "sha256": "97e6a8b0c81882a55cc9edc389b7f480d79a7114ac04f0f62f651bdb987bf792"
+    },
+    {
+      "path": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/动画重制_v3/交付_45秒_v1/captions.srt",
+      "bytes": 973,
+      "sha256": "dadee0b2379584b0c503f413c37701a1fbb0d6842da5f2efd0e585c49839486e"
+    },
+    {
+      "path": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/动画重制_v3/交付_45秒_v1/caption_timing.json",
+      "bytes": 3129,
+      "sha256": "b08facf966708fcb13ed584cf880dce309c78135838f815071656995f6a2bd6b"
+    },
+    {
+      "path": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/动画重制_v3/交付_45秒_v1/剪辑与声音时间表.json",
+      "bytes": 13264,
+      "sha256": "a87ca4ff8107b786a1e0f97463596a5fbc7d21f98a2164212c3b0dbaa76c8138"
+    },
+    {
+      "path": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/动画重制_v3/交付_45秒_v1/音频素材目录.json",
+      "bytes": 45599,
+      "sha256": "78455b6b017039a2ef7fe44c5857c2ef09b6954f19caf7fb7b7bd3735ea5fee9"
+    },
+    {
+      "path": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/动画重制_v3/交付_45秒_v1/复现脚本/render_xiaoyifu_v3.py",
+      "bytes": 6651,
+      "sha256": "ef7689a9cb80348281aa0ee34b677cd7dfb7860616dac239808a449d515cce1b"
+    },
+    {
+      "path": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/动画重制_v3/交付_45秒_v1/复现脚本/plan_xiaoyifu_v3.py",
+      "bytes": 4353,
+      "sha256": "54499448cf2d9da46d4bb73e466ffd1ea3983b6f7981bf93a089b2f26b359ddc"
+    },
+    {
+      "path": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/动画重制_v3/交付_45秒_v1/复现脚本/mix_xiaoyifu_v3.py",
+      "bytes": 19865,
+      "sha256": "dc8d06440aa755d7e58dc0c3fe047938288fd1aef95c24f58cd28007a91acd52"
+    },
+    {
+      "path": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/动画重制_v3/交付_45秒_v1/复现脚本/publish_xiaoyifu_v3.py",
+      "bytes": 3917,
+      "sha256": "8289745d8865a49716f0bd5e72e24827949c96cdca27ac7ae1f05f87b1a72b0d"
+    },
+    {
+      "path": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/动画重制_v3/交付_45秒_v1/验收/xiaoyifu_v3_caption_contact.jpg",
+      "bytes": 150278,
+      "sha256": "5a55e3b3ec891e711055c05ebc962d0480cadc686b02c9de5d903ee4d45f30c0"
+    },
+    {
+      "path": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/动画重制_v3/交付_45秒_v1/验收/独立剪段复核.md",
+      "bytes": 2736,
+      "sha256": "c104503412066d70bb588bb0e0c17a21c89ceba1c6fcb025003edd7e227ac45c"
+    },
+    {
+      "path": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/动画重制_v3/交付_45秒_v1/验收/D01_独立目视结论.md",
+      "bytes": 1637,
+      "sha256": "d1fc471398cc26b91b8544bbe492a61e8165e0b0cc1471ffb5c9eb0474be9b09"
+    },
+    {
+      "path": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/动画重制_v3/交付_45秒_v1/验收/report.md",
+      "bytes": 2182,
+      "sha256": "fc569cb6f7084adb3c9d2ddfdb56d3ab9399d434a7bdd26a4cea485db8ae7840"
+    },
+    {
+      "path": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/动画重制_v3/交付_45秒_v1/验收/45秒成片_独立视觉验收.md",
+      "bytes": 3107,
+      "sha256": "040c801d76eca33f7d4fec59dbcb36c23d60d2c32d0e6431c6039907a89f9105"
+    },
+    {
+      "path": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/动画重制_v3/交付_45秒_v1/验收/成片产品与字幕复核.md",
+      "bytes": 1702,
+      "sha256": "78bd71059de2cbddfba27d9d557d93b1c0cd88823f903e6e4da4f21ba558353c"
+    },
+    {
+      "path": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/动画重制_v3/交付_45秒_v1/验收/初版混音复核_已修正合句.md",
+      "bytes": 1857,
+      "sha256": "6eeb445b3bfb9c79532ba1c92a522f0c2d27151b43895ee88d85d69ab3557775"
+    },
+    {
+      "path": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/动画重制_v3/交付_45秒_v1/验收/末句主声版复核.md",
+      "bytes": 965,
+      "sha256": "7094d20bcb8f4e419545e3d66fe6eadc491cf8e00156748aeeb3ede17e7e2799"
+    },
+    {
+      "path": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/动画重制_v3/交付_45秒_v1/验收/末句ASR_无效回显记录.json",
+      "bytes": 2435,
+      "sha256": "9b475e33324c7126432de164127c9fd1f7f19eb457bd4b8fdda8fbcf60f59633"
+    }
+  ]
+}

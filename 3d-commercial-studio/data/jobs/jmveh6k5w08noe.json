@@ -1,0 +1,448 @@
+{
+ "id": "jmveh6k5w08noe",
+ "name": "0.7kg洗烘版_PTC热风烘干原理_抖音_9x16_10s_1080p",
+ "status": "done",
+ "stage": "done",
+ "progress": 1,
+ "stageProgress": 1,
+ "message": "完成 · 质检通过（待人工审核）",
+ "project": {
+  "id": "pmveh6k5kisnli",
+  "name": "0.7kg 洗烘版 · PTC 热风烘干原理 · 抖音 9:16 10s",
+  "productId": "07kg-xihong",
+  "templateId": "v04-ptc-drying",
+  "platformId": "douyin",
+  "aspect": "9:16",
+  "duration": 10,
+  "fps": 30,
+  "sceneId": "studio-dark",
+  "tracks": [
+   {
+    "id": "trk_camera",
+    "type": "camera",
+    "name": "镜头",
+    "clips": [
+     {
+      "id": "cmveh6k5j0j5ld",
+      "start": 0,
+      "end": 2.6,
+      "kind": "heroLow",
+      "params": {
+       "transition": "fade",
+       "frame": "low"
+      },
+      "label": "开场推近"
+     },
+     {
+      "id": "cmveh6k5j5bpa0",
+      "start": 2.6,
+      "end": 7.6,
+      "kind": "dryerXray",
+      "params": {
+       "transition": "fade"
+      },
+      "label": "上盖透视"
+     },
+     {
+      "id": "cmveh6k5jbx9na",
+      "start": 7.6,
+      "end": 10,
+      "kind": "endHero",
+      "params": {
+       "transition": "fade",
+       "frame": "low"
+      },
+      "label": "收尾定格"
+     }
+    ]
+   },
+   {
+    "id": "trk_product",
+    "type": "product",
+    "name": "产品动画",
+    "clips": [
+     {
+      "id": "cmveh6k5j1bmx5",
+      "start": 0,
+      "end": 2.6,
+      "kind": "turntable",
+      "params": {
+       "from": -8,
+       "to": 4,
+       "ease": "out"
+      },
+      "label": "开场"
+     },
+     {
+      "id": "cmveh6k5j705w6",
+      "start": 2.6,
+      "end": 7.6,
+      "kind": "dryTumble",
+      "params": {},
+      "label": "热风路径"
+     },
+     {
+      "id": "cmveh6k5j8ui9w",
+      "start": 2.6,
+      "end": 7.6,
+      "kind": "panel",
+      "params": {
+       "program": "dry",
+       "digits": "2:30",
+       "tapAt": -1
+      },
+      "label": "热风路径"
+     },
+     {
+      "id": "cmveh6k5jdbu6e",
+      "start": 7.6,
+      "end": 10,
+      "kind": "turntable",
+      "params": {
+       "from": 6,
+       "to": 28,
+       "ease": "out"
+      },
+      "label": "收尾"
+     }
+    ]
+   },
+   {
+    "id": "trk_fx",
+    "type": "fx",
+    "name": "功能动画",
+    "clips": [
+     {
+      "id": "cmveh6k5j6l0ii",
+      "start": 2.6,
+      "end": 7.6,
+      "kind": "drying",
+      "params": {
+       "exhaust": false,
+       "recirc": false
+      },
+      "label": "热风路径"
+     }
+    ]
+   },
+   {
+    "id": "trk_scene",
+    "type": "scene",
+    "name": "场景",
+    "clips": [
+     {
+      "id": "cmveh6k5jcu03z",
+      "start": 7.6,
+      "end": 10,
+      "kind": "scene",
+      "params": {
+       "sceneId": "studio-dark-stage"
+      },
+      "label": "展示台亮起"
+     }
+    ]
+   },
+   {
+    "id": "trk_light",
+    "type": "light",
+    "name": "灯光",
+    "clips": [
+     {
+      "id": "cmveh6k5j3kst7",
+      "start": 0.2,
+      "end": 2.2,
+      "kind": "sweep",
+      "params": {
+       "strength": 1,
+       "dir": "lr"
+      },
+      "label": "开场"
+     },
+     {
+      "id": "cmveh6k5jfjnnz",
+      "start": 7.8,
+      "end": 9.6,
+      "kind": "sweep",
+      "params": {
+       "strength": 0.9,
+       "dir": "rl"
+      },
+      "label": "收尾"
+     }
+    ]
+   },
+   {
+    "id": "trk_caption",
+    "type": "caption",
+    "name": "字幕",
+    "clips": [
+     {
+      "id": "cmveh6k5j2i6f3",
+      "start": 0.25,
+      "end": 2.5,
+      "kind": "hook",
+      "params": {
+       "text": "洗完直接烘",
+       "sub": "上盖内置 PTC 热风烘干"
+      },
+      "label": "开场"
+     },
+     {
+      "id": "cmveh6k5j9iu7m",
+      "start": 2.9,
+      "end": 7.5,
+      "kind": "lower",
+      "params": {
+       "text": "风机送风 → PTC 加热",
+       "sub": "热风经上盖出风口吹入内桶"
+      },
+      "label": "热风路径"
+     },
+     {
+      "id": "cmveh6k5jempbk",
+      "start": 7.9,
+      "end": 10,
+      "kind": "end",
+      "params": {
+       "text": "0.7kg 洗烘一体",
+       "sub": "洗完直接烘 · 一键烘干"
+      },
+      "label": "收尾"
+     }
+    ]
+   },
+   {
+    "id": "trk_voice",
+    "type": "voice",
+    "name": "旁白",
+    "clips": []
+   },
+   {
+    "id": "trk_sfx",
+    "type": "sfx",
+    "name": "音效",
+    "clips": [
+     {
+      "id": "cmveh6k5j41uov",
+      "start": 0,
+      "end": 0.8,
+      "kind": "whoosh",
+      "params": {
+       "gain": 0.7
+      },
+      "label": "开场"
+     },
+     {
+      "id": "cmveh6k5jahcg3",
+      "start": 2.6,
+      "end": 7.6,
+      "kind": "fan",
+      "params": {
+       "gain": 0.55
+      },
+      "label": "热风路径"
+     },
+     {
+      "id": "cmveh6k5jgj3tl",
+      "start": 7.9,
+      "end": 9.4,
+      "kind": "chime",
+      "params": {
+       "gain": 0.6
+      },
+      "label": "收尾"
+     }
+    ]
+   },
+   {
+    "id": "trk_music",
+    "type": "music",
+    "name": "背景音乐",
+    "clips": [
+     {
+      "id": "cmveh6k5jh5uhc",
+      "start": 0,
+      "end": 10,
+      "kind": "music",
+      "params": {
+       "preset": "calm-tech",
+       "gain": 0.55,
+       "fadeIn": 0.6,
+       "fadeOut": 1.4
+      },
+      "label": "背景音乐"
+     }
+    ]
+   }
+  ],
+  "createdAt": "2026-10-18T23:47:28.519Z",
+  "updatedAt": "2026-10-18T23:47:28.519Z",
+  "rev": 0
+ },
+ "settings": {
+  "resolution": "1080p",
+  "fps": 30,
+  "codec": "h264",
+  "quality": "standard",
+  "crf": 18
+ },
+ "attempts": 1,
+ "createdAt": "2026-10-18T23:47:28.532Z",
+ "log": [
+  "[07:47:28] 创建任务：0.7kg 洗烘版 · PTC 热风烘干原理 · 抖音 9:16 10s → 1080×1920 30fps h264",
+  "[07:47:28] 开始第 1 次渲染",
+  "[07:47:28] 编排：3 个镜头，2 个交叉淡化转场；缓存命中 0",
+  "[07:47:28] 三维逐帧渲染（无头 Chromium · 确定性时间驱动）",
+  "[07:47:30] 打开渲染页 http://127.0.0.1:5273/render.html?job=jmveh6k5w08noe&w=1080&h=1920&quality=standard",
+  "[07:47:31] 模型：377741 顶点 / 757854 面 / 92 分量；部件映射 逐项一致",
+  "[07:47:46] 镜头 1：90 帧完成（14s）→ f51a1dd064e6c4957c2a.mp4",
+  "[07:48:17] 镜头 2：162 帧完成（31s）→ b8eb25f7e72d2c8c72dd.mp4",
+  "[07:48:26] 镜头 3：72 帧完成（9s）→ d0f970c3481ad3dda110.mp4",
+  "[07:48:26] 合成背景音乐与音效（无旁白）",
+  "[07:48:27] 音频：jmveh6k5w08noe.wav",
+  "[07:48:27] Remotion 合成字幕 / 标注 / 转场 / 音频",
+  "[07:48:27] 打包 Remotion 合成（首次约 20–40 秒，之后复用）",
+  "[07:48:29] Remotion 合成 1080×1920 30fps 300 帧 · H264 CRF 18",
+  "[07:48:41] 封装：BT.709 色彩标记 + 快速起播",
+  "[07:48:41] 质量检测",
+  "[07:48:42] 输出 output/20261019/0.7kg洗烘版/抖音/0.7kg洗烘版_PTC热风烘干原理_抖音_9x16_10s_1080p_v6.mp4"
+ ],
+ "warnings": [
+  "10s 不在 抖音 推荐时长 6/15/20/30s 内"
+ ],
+ "trace": {
+  "productSha": "01f13a196b95da09dcfa0edd32a68fbc8596ce913aae2f3f94d823a96748c008",
+  "gitCommit": "eeb3d67",
+  "engine": "studio-engine-0.1.0"
+ },
+ "startedAt": "2026-10-18T23:47:28.619Z",
+ "platePlan": [
+  {
+   "shotId": "cmveh6k5j0j5ld",
+   "key": "f51a1dd064e6c4957c2a",
+   "cached": false
+  },
+  {
+   "shotId": "cmveh6k5j5bpa0",
+   "key": "b8eb25f7e72d2c8c72dd",
+   "cached": false
+  },
+  {
+   "shotId": "cmveh6k5jbx9na",
+   "key": "d0f970c3481ad3dda110",
+   "cached": false
+  }
+ ],
+ "output": "20261019/0.7kg洗烘版/抖音/0.7kg洗烘版_PTC热风烘干原理_抖音_9x16_10s_1080p_v6.mp4",
+ "outputUrl": "/output/20261019/0.7kg%E6%B4%97%E7%83%98%E7%89%88/%E6%8A%96%E9%9F%B3/0.7kg%E6%B4%97%E7%83%98%E7%89%88_PTC%E7%83%AD%E9%A3%8E%E7%83%98%E5%B9%B2%E5%8E%9F%E7%90%86_%E6%8A%96%E9%9F%B3_9x16_10s_1080p_v6.mp4",
+ "qc": {
+  "ok": true,
+  "checks": [
+   {
+    "name": "文件",
+    "ok": true,
+    "level": "info",
+    "detail": "6.1 MB"
+   },
+   {
+    "name": "分辨率",
+    "ok": true,
+    "level": "info",
+    "detail": "1080×1920（期望 1080×1920）"
+   },
+   {
+    "name": "帧率",
+    "ok": true,
+    "level": "info",
+    "detail": "30.000 fps（期望 30）"
+   },
+   {
+    "name": "时长",
+    "ok": true,
+    "level": "info",
+    "detail": "10.000 s（期望 10 s）"
+   },
+   {
+    "name": "编码",
+    "ok": true,
+    "level": "info",
+    "detail": "h264 100 yuv420p"
+   },
+   {
+    "name": "色彩标记",
+    "ok": true,
+    "level": "info",
+    "detail": "bt709/bt709/bt709"
+   },
+   {
+    "name": "音频",
+    "ok": true,
+    "level": "info",
+    "detail": "aac 48000Hz 2ch"
+   },
+   {
+    "name": "音画时长",
+    "ok": true,
+    "level": "info",
+    "detail": "音频 10.005 s / 视频 10.000 s"
+   },
+   {
+    "name": "帧数",
+    "ok": true,
+    "level": "info",
+    "detail": "解码 300 帧（期望 300）"
+   },
+   {
+    "name": "黑屏",
+    "ok": true,
+    "level": "info",
+    "detail": "无"
+   },
+   {
+    "name": "冻帧",
+    "ok": true,
+    "level": "info",
+    "detail": "无"
+   },
+   {
+    "name": "字幕安全区",
+    "ok": true,
+    "level": "info",
+    "detail": "全部在平台安全区内"
+   },
+   {
+    "name": "文案规则",
+    "ok": true,
+    "level": "info",
+    "detail": "无品牌词 / 无“内衣” / 无转速与未核验数据"
+   },
+   {
+    "name": "模型核验",
+    "ok": true,
+    "level": "info",
+    "detail": "0.7kg 洗烘版 OBJ SHA256 01f13a196b95…，部件映射逐项一致"
+   }
+  ],
+  "probe": {
+   "width": 1080,
+   "height": 1920,
+   "fps": 30,
+   "duration": 10,
+   "codec": "h264",
+   "audio": "aac",
+   "size": 6144311
+  },
+  "contactSheet": "/output/20261019/0.7kg%E6%B4%97%E7%83%98%E7%89%88/%E6%8A%96%E9%9F%B3/0.7kg%E6%B4%97%E7%83%98%E7%89%88_PTC%E7%83%AD%E9%A3%8E%E7%83%98%E5%B9%B2%E5%8E%9F%E7%90%86_%E6%8A%96%E9%9F%B3_9x16_10s_1080p_v6_%E6%8A%BD%E6%A0%B7.png",
+  "samples": [
+   "0.63",
+   "1.88",
+   "3.13",
+   "4.38",
+   "5.63",
+   "6.88",
+   "8.13",
+   "9.38"
+  ]
+ },
+ "finishedAt": "2026-10-18T23:48:42.998Z"
+}

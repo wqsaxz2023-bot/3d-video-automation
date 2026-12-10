@@ -1,0 +1,22 @@
+{
+  "id": "D15",
+  "file": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/dialogue/D15.wav",
+  "sha256": "c88277a536d060f8a1004e5fd8d06d8efc017356bfbe18d302bd0f720760c1d0",
+  "expected_text": "开工咯，把脏东西赶跑！",
+  "asr_transcript": "开工喽,把脏东西赶跑。",
+  "normalized_match": false,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "开工喽,把脏东西赶跑。",
+      "avg_logprob": -0.29538721196791706,
+      "no_speech_prob": 0.08881319314241409
+    }
+  ],
+  "seconds": 2.045,
+  "duration_target_met": true,
+  "voice": "foreman",
+  "reference": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/references/R05_泡泡工头.wav",
+  "voice_acceptance": "pending_human_listening"
+}

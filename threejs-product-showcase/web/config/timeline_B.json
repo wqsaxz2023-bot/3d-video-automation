@@ -1,0 +1,1506 @@
+{
+ "schemaVersion": "director-timeline-1.0",
+ "product": {
+  "id": "09kg-single",
+  "label": "0.9kg 前开单滚筒",
+  "assets": "web/assets/B/base0-3.glb（60 零件，含 blue_light_relocated 校正与门内壳补孔）",
+  "partMapPath": "$HOME/Documents/ClaudeCodeProjects/单筒洗衣机_功能演示/web/config/parts_map.json",
+  "sourceReadOnly": true,
+  "semanticMappingStatus": "verified-at-load (web/js/products.js; asset_mapping.json)"
+ },
+ "fps": 30,
+ "timelineDurationFrames": 1350,
+ "durationSeconds": 45,
+ "fadeInFrames": 12,
+ "fadeOutFrames": 12,
+ "formats": {
+  "v916": {
+   "preview": [
+    1080,
+    1920
+   ],
+   "final": [
+    2160,
+    3840
+   ],
+   "status": "preview-rendered-this-round"
+  },
+  "h169": {
+   "preview": [
+    1920,
+    1080
+   ],
+   "final": [
+    3840,
+    2160
+   ],
+   "status": "config-only: 字幕锚点 positionH169 已留；逐镜横版机位 camera.h169 尚未校准，本轮不出横版片"
+  }
+ },
+ "audio": {
+  "sampleRate": 48000,
+  "channels": 2,
+  "bpm": 80,
+  "voiceover": false,
+  "note": "B 偏暖：F 大调延音 + 稀疏脉冲",
+  "isProductNoiseEvidence": false
+ },
+ "variants": "白色 / 灰色 可选（用户确认，导演补丁 08）；颜色的精确色值与部件范围为预览示意，尚未按实物色卡校准",
+ "renderBackend": "Three.js r180 WebGLRenderer (rasterization, PMREM environment, shadow maps, MSAA+2x supersampling); not ray tracing",
+ "shots": [
+  {
+   "schemaVersion": "director-shot-1.0",
+   "id": "B1",
+   "start": 0,
+   "end": 90,
+   "durationFrames": 90,
+   "startSeconds": 0.0,
+   "endSeconds": 3.0,
+   "camera": {
+    "projection": "perspective",
+    "focalLengthMm": 50,
+    "filmGaugeMm": 36,
+    "coordinateConvention": "meters-y-up-front-positive-z",
+    "positionDefinition": "orbit(az,el,dist) around target; calibrated on real model bounds",
+    "easing": "linear",
+    "keyframes": [
+     {
+      "frame": 0,
+      "az": 22,
+      "el": 8,
+      "dist": 1.66,
+      "target": [
+       0,
+       0.205,
+       0.06
+      ]
+     },
+     {
+      "frame": 89,
+      "az": 17,
+      "el": 8,
+      "dist": 1.52,
+      "target": [
+       0,
+       0.205,
+       0.06
+      ]
+     }
+    ]
+   },
+   "view": "real",
+   "actions": [],
+   "text": [
+    {
+     "style": "title",
+     "value": "0.9kg 小件专洗",
+     "startFrame": 24,
+     "endFrame": 86,
+     "positionNormalized": [
+      0.5,
+      0.8
+     ],
+     "positionH169": [
+      0.5,
+      0.84
+     ],
+     "maxWidthNormalized": 0.84,
+     "animation": "opacity-only",
+     "fadeFrames": 6
+    }
+   ],
+   "audio": {
+    "voiceover": false,
+    "isProductNoiseEvidence": false,
+    "bgm": {
+     "trackId": "B-theme",
+     "continuousAcrossShots": true,
+     "note": "暖白主题延音渐入"
+    },
+    "cues": [
+     {
+      "id": "b1-hit",
+      "sfx": "softHit",
+      "startFrame": 0,
+      "endFrame": 40,
+      "type": "designed-sfx",
+      "gainDb": -20,
+      "sourcePath": null,
+      "source": "tools/make_audio.py 代码合成"
+     },
+     {
+      "id": "b1-air",
+      "sfx": "airTex",
+      "startFrame": 10,
+      "endFrame": 60,
+      "type": "designed-sfx",
+      "gainDb": -28,
+      "sourcePath": null,
+      "source": "tools/make_audio.py 代码合成"
+     }
+    ]
+   },
+   "transition": {
+    "in": {
+     "type": "fade-from-background",
+     "durationFrames": 12
+    },
+    "out": {
+     "type": "cut",
+     "durationFrames": 0
+    },
+    "addsTimelineFrames": false
+   },
+   "evidence": [
+    {
+     "path": "$HOME/Documents/ClaudeCodeProjects/单筒洗衣机_功能演示/web/config/parts_map.json",
+     "locator": "doors.main, drums.main, corrections, functions_geometry",
+     "type": "verified-part-map"
+    }
+   ],
+   "acceptance": [
+    "门闭合、筒静止、面板熄灭",
+    "白机身不过曝"
+   ],
+   "substitution": null
+  },
+  {
+   "schemaVersion": "director-shot-1.0",
+   "id": "B2",
+   "start": 90,
+   "end": 240,
+   "durationFrames": 150,
+   "startSeconds": 3.0,
+   "endSeconds": 8.0,
+   "camera": {
+    "projection": "perspective",
+    "focalLengthMm": 85,
+    "filmGaugeMm": 36,
+    "coordinateConvention": "meters-y-up-front-positive-z",
+    "positionDefinition": "orbit(az,el,dist) around target; calibrated on real model bounds",
+    "easing": "linear",
+    "keyframes": [
+     {
+      "frame": 0,
+      "az": -3,
+      "el": 1,
+      "dist": 0.8,
+      "target": [
+       0,
+       0.207,
+       0.22
+      ]
+     },
+     {
+      "frame": 149,
+      "az": 4,
+      "el": 2,
+      "dist": 0.74,
+      "target": [
+       0,
+       0.207,
+       0.22
+      ]
+     }
+    ]
+   },
+   "view": "real",
+   "actions": [
+    {
+     "channel": "panelT",
+     "easing": "linear",
+     "keyframes": [
+      {
+       "frame": 0,
+       "value": 0
+      },
+      {
+       "frame": 149,
+       "value": 4.966666666666667
+      }
+     ],
+     "note": "面板脚本时间（秒）：0.5–1.7 长按电源示意，1.7 点亮（标准 0:32），2.75 程序键→快洗 0:26，3.7 程序键→加热 0:35"
+    }
+   ],
+   "text": [
+    {
+     "style": "title",
+     "value": "长按开机 程序切换",
+     "startFrame": 12,
+     "endFrame": 141,
+     "positionNormalized": [
+      0.5,
+      0.8
+     ],
+     "positionH169": [
+      0.5,
+      0.84
+     ],
+     "maxWidthNormalized": 0.84,
+     "animation": "opacity-only",
+     "fadeFrames": 6,
+     "tone": "plate"
+    }
+   ],
+   "audio": {
+    "voiceover": false,
+    "isProductNoiseEvidence": false,
+    "bgm": {
+     "trackId": "B-theme",
+     "continuousAcrossShots": true,
+     "note": "稀疏脉冲"
+    },
+    "cues": [
+     {
+      "id": "b2-on",
+      "sfx": "uiTone",
+      "startFrame": 51,
+      "endFrame": 81,
+      "type": "designed-sfx",
+      "gainDb": -20,
+      "sourcePath": null,
+      "source": "tools/make_audio.py 代码合成"
+     },
+     {
+      "id": "b2-prog1",
+      "sfx": "uiTone2",
+      "startFrame": 82,
+      "endFrame": 104,
+      "type": "designed-sfx",
+      "gainDb": -21,
+      "sourcePath": null,
+      "source": "tools/make_audio.py 代码合成"
+     },
+     {
+      "id": "b2-prog2",
+      "sfx": "uiTone2",
+      "startFrame": 111,
+      "endFrame": 133,
+      "type": "designed-sfx",
+      "gainDb": -21,
+      "sourcePath": null,
+      "source": "tools/make_audio.py 代码合成"
+     }
+    ]
+   },
+   "transition": {
+    "in": {
+     "type": "cut",
+     "durationFrames": 0
+    },
+    "out": {
+     "type": "cut",
+     "durationFrames": 0
+    },
+    "addsTimelineFrames": false
+   },
+   "evidence": [
+    {
+     "path": "$HOME/Documents/ClaudeCodeProjects/川科特_3D_Commercial_Studio/library/products/09kg-single/spec/DS05_程序摘要.md",
+     "locator": "第48–76行 用户确认（2026-11-04）",
+     "type": "local-product-record"
+    },
+    {
+     "path": "$HOME/Documents/ClaudeCodeProjects/川科特_3D_Commercial_Studio/library/products/09kg-single/panel/panel_on_032_standard_DS05.png",
+     "locator": "whole-image",
+     "type": "panel-reference"
+    }
+   ],
+   "acceptance": [
+    "35/45/55 不出现 ℃",
+    "不点击上排程序图标，只按“程序”键",
+    "不演示调节"
+   ],
+   "substitution": null,
+   "directorNote": "提示音为后期设计，不是产品实录；长按时长为示意"
+  },
+  {
+   "schemaVersion": "director-shot-1.0",
+   "id": "B3",
+   "start": 240,
+   "end": 390,
+   "durationFrames": 150,
+   "startSeconds": 8.0,
+   "endSeconds": 13.0,
+   "camera": {
+    "projection": "perspective",
+    "focalLengthMm": 45,
+    "filmGaugeMm": 36,
+    "coordinateConvention": "meters-y-up-front-positive-z",
+    "positionDefinition": "orbit(az,el,dist) around target; calibrated on real model bounds",
+    "easing": "smootherstep",
+    "keyframes": [
+     {
+      "frame": 0,
+      "az": 24,
+      "el": 9,
+      "dist": 1.98,
+      "target": [
+       -0.1,
+       0.2,
+       0.12
+      ]
+     },
+     {
+      "frame": 149,
+      "az": 38,
+      "el": 9,
+      "dist": 1.98,
+      "target": [
+       -0.1,
+       0.2,
+       0.12
+      ]
+     }
+    ]
+   },
+   "view": "real",
+   "actions": [
+    {
+     "channel": "doorDeg",
+     "easing": "smootherstep",
+     "keyframes": [
+      {
+       "frame": 0,
+       "value": 0
+      },
+      {
+       "frame": 6,
+       "value": 0
+      },
+      {
+       "frame": 58,
+       "value": 100
+      },
+      {
+       "frame": 98,
+       "value": 100
+      },
+      {
+       "frame": 144,
+       "value": 0
+      }
+     ],
+     "note": "左铰链 parts_map.doors.main.hinge；开启角度 100°（原配置上限 105°，沿用双筒实拍推定）"
+    }
+   ],
+   "text": [
+    {
+     "style": "title",
+     "value": "圆角机身",
+     "startFrame": 9,
+     "endFrame": 141,
+     "positionNormalized": [
+      0.5,
+      0.8
+     ],
+     "positionH169": [
+      0.5,
+      0.84
+     ],
+     "maxWidthNormalized": 0.84,
+     "animation": "opacity-only",
+     "fadeFrames": 6
+    }
+   ],
+   "audio": {
+    "voiceover": false,
+    "isProductNoiseEvidence": false,
+    "bgm": {
+     "trackId": "B-theme",
+     "continuousAcrossShots": true,
+     "note": "保持同一音乐底"
+    },
+    "cues": [
+     {
+      "id": "b3-open",
+      "sfx": "doorOpen",
+      "startFrame": 6,
+      "endFrame": 58,
+      "type": "designed-sfx",
+      "gainDb": -18,
+      "sourcePath": null,
+      "source": "tools/make_audio.py 代码合成"
+     },
+     {
+      "id": "b3-close",
+      "sfx": "doorClose",
+      "startFrame": 140,
+      "endFrame": 150,
+      "type": "designed-sfx",
+      "gainDb": -16,
+      "sourcePath": null,
+      "source": "tools/make_audio.py 代码合成"
+     }
+    ]
+   },
+   "transition": {
+    "in": {
+     "type": "cut",
+     "durationFrames": 0
+    },
+    "out": {
+     "type": "cut",
+     "durationFrames": 0
+    },
+    "addsTimelineFrames": false
+   },
+   "evidence": [
+    {
+     "path": "$HOME/Documents/ClaudeCodeProjects/单筒洗衣机_功能演示/web/config/parts_map.json",
+     "locator": "doors.main, drums.main, corrections, functions_geometry",
+     "type": "verified-part-map"
+    }
+   ],
+   "acceptance": [
+    "停机空桶开门",
+    "右侧锁扣可见",
+    "旧蓝光孔已补平、模块在新位置",
+    "尾帧门已关"
+   ],
+   "substitution": null
+  },
+  {
+   "schemaVersion": "director-shot-1.0",
+   "id": "B4",
+   "start": 390,
+   "end": 540,
+   "durationFrames": 150,
+   "startSeconds": 13.0,
+   "endSeconds": 18.0,
+   "camera": {
+    "projection": "perspective",
+    "focalLengthMm": 40,
+    "filmGaugeMm": 36,
+    "coordinateConvention": "meters-y-up-front-positive-z",
+    "positionDefinition": "orbit(az,el,dist) around target; calibrated on real model bounds",
+    "easing": "smoothstep",
+    "keyframes": [
+     {
+      "frame": 0,
+      "az": 14,
+      "el": 8,
+      "dist": 1.3,
+      "target": [
+       0,
+       0.207,
+       0.1
+      ]
+     },
+     {
+      "frame": 149,
+      "az": 5,
+      "el": 6,
+      "dist": 0.96,
+      "target": [
+       0,
+       0.207,
+       0.1
+      ]
+     }
+    ]
+   },
+   "view": "real",
+   "actions": [
+    {
+     "channel": "panelT",
+     "easing": "linear",
+     "keyframes": [
+      {
+       "frame": 0,
+       "value": 100
+      },
+      {
+       "frame": 149,
+       "value": 100
+      }
+     ],
+     "note": "运行中面板（清洗中）；仅在前 24 帧实体门可见时显示"
+    },
+    {
+     "channel": "drumRpm",
+     "easing": "linear",
+     "keyframes": [
+      {
+       "frame": 0,
+       "value": 0
+      },
+      {
+       "frame": 30,
+       "value": 0
+      },
+      {
+       "frame": 44,
+       "value": 44
+      },
+      {
+       "frame": 82,
+       "value": 44
+      },
+      {
+       "frame": 94,
+       "value": 0
+      },
+      {
+       "frame": 100,
+       "value": 0
+      },
+      {
+       "frame": 112,
+       "value": -44
+      },
+      {
+       "frame": 140,
+       "value": -44
+      },
+      {
+       "frame": 149,
+       "value": 0
+      }
+     ]
+    },
+    {
+     "channel": "water",
+     "easing": "step",
+     "keyframes": [
+      {
+       "frame": 0,
+       "value": 0
+      },
+      {
+       "frame": 23,
+       "value": 0
+      },
+      {
+       "frame": 24,
+       "value": 0.42
+      },
+      {
+       "frame": 149,
+       "value": 0.42
+      }
+     ]
+    }
+   ],
+   "text": [
+    {
+     "style": "tag",
+     "value": "结构示意",
+     "startFrame": 24,
+     "endFrame": 150,
+     "positionNormalized": [
+      0.07,
+      0.072
+     ],
+     "positionH169": [
+      0.06,
+      0.09
+     ],
+     "animation": "opacity-only",
+     "fadeFrames": 4
+    },
+    {
+     "style": "title",
+     "value": "不锈钢内桶",
+     "startFrame": 30,
+     "endFrame": 141,
+     "positionNormalized": [
+      0.5,
+      0.8
+     ],
+     "positionH169": [
+      0.5,
+      0.84
+     ],
+     "maxWidthNormalized": 0.84,
+     "animation": "opacity-only",
+     "fadeFrames": 6
+    }
+   ],
+   "audio": {
+    "voiceover": false,
+    "isProductNoiseEvidence": false,
+    "bgm": {
+     "trackId": "B-theme",
+     "continuousAcrossShots": true,
+     "note": "温和节奏层"
+    },
+    "cues": [
+     {
+      "id": "b4-water",
+      "sfx": "water",
+      "startFrame": 30,
+      "endFrame": 148,
+      "type": "designed-sfx",
+      "gainDb": -25,
+      "sourcePath": null,
+      "source": "tools/make_audio.py 代码合成"
+     },
+     {
+      "id": "b4-tick",
+      "sfx": "tick",
+      "startFrame": 94,
+      "endFrame": 104,
+      "type": "designed-sfx",
+      "gainDb": -22,
+      "sourcePath": null,
+      "source": "tools/make_audio.py 代码合成"
+     }
+    ]
+   },
+   "transition": {
+    "in": {
+     "type": "cut",
+     "durationFrames": 0
+    },
+    "out": {
+     "type": "cut",
+     "durationFrames": 0
+    },
+    "addsTimelineFrames": false
+   },
+   "evidence": [
+    {
+     "path": "$HOME/Documents/ClaudeCodeProjects/单筒洗衣机_功能演示/web/config/parts_map.json",
+     "locator": "doors.main, drums.main, corrections, functions_geometry",
+     "type": "verified-part-map"
+    }
+   ],
+   "acceptance": [
+    "先门闭合实体画面，再硬切结构示意",
+    "不穿实体玻璃",
+    "提升筋白色"
+   ],
+   "substitution": null,
+   "views": [
+    {
+     "frame": 0,
+     "view": "real"
+    },
+    {
+     "frame": 24,
+     "view": "drum"
+    }
+   ]
+  },
+  {
+   "schemaVersion": "director-shot-1.0",
+   "id": "B5",
+   "start": 540,
+   "end": 690,
+   "durationFrames": 150,
+   "startSeconds": 18.0,
+   "endSeconds": 23.0,
+   "camera": {
+    "projection": "perspective",
+    "focalLengthMm": 50,
+    "filmGaugeMm": 36,
+    "coordinateConvention": "meters-y-up-front-positive-z",
+    "positionDefinition": "orbit(az,el,dist) around target; calibrated on real model bounds",
+    "easing": "linear",
+    "keyframes": [
+     {
+      "frame": 0,
+      "az": 7,
+      "el": 5,
+      "dist": 0.92,
+      "target": [
+       0,
+       0.2,
+       0.12
+      ]
+     },
+     {
+      "frame": 149,
+      "az": 4,
+      "el": 5,
+      "dist": 0.88,
+      "target": [
+       0,
+       0.2,
+       0.12
+      ]
+     }
+    ]
+   },
+   "view": "drum",
+   "actions": [
+    {
+     "channel": "clothFrame",
+     "easing": "linear",
+     "keyframes": [
+      {
+       "frame": 0,
+       "value": 0
+      },
+      {
+       "frame": 149,
+       "value": 109
+      }
+     ],
+     "note": "预烘焙布料片段 S05S06 第 0–109 帧，按 109/149 匀速回放；内桶转角取烘焙时同一条转速曲线，衣物与提升筋逐帧对应"
+    },
+    {
+     "channel": "water",
+     "easing": "linear",
+     "keyframes": [
+      {
+       "frame": 0,
+       "value": 0.36
+      },
+      {
+       "frame": 149,
+       "value": 0.36
+      }
+     ]
+    }
+   ],
+   "text": [
+    {
+     "style": "tag",
+     "value": "结构示意",
+     "startFrame": 0,
+     "endFrame": 150,
+     "positionNormalized": [
+      0.07,
+      0.072
+     ],
+     "positionH169": [
+      0.06,
+      0.09
+     ],
+     "animation": "opacity-only",
+     "fadeFrames": 4
+    },
+    {
+     "style": "title",
+     "value": "专属小件洗护",
+     "startFrame": 9,
+     "endFrame": 141,
+     "positionNormalized": [
+      0.5,
+      0.8
+     ],
+     "positionH169": [
+      0.5,
+      0.84
+     ],
+     "maxWidthNormalized": 0.84,
+     "animation": "opacity-only",
+     "fadeFrames": 6
+    }
+   ],
+   "audio": {
+    "voiceover": false,
+    "isProductNoiseEvidence": false,
+    "bgm": {
+     "trackId": "B-theme",
+     "continuousAcrossShots": true,
+     "note": "音乐稳定"
+    },
+    "cues": [
+     {
+      "id": "b5-cloth",
+      "sfx": "clothWater",
+      "startFrame": 10,
+      "endFrame": 148,
+      "type": "designed-sfx",
+      "gainDb": -24,
+      "sourcePath": null,
+      "source": "tools/make_audio.py 代码合成"
+     }
+    ]
+   },
+   "transition": {
+    "in": {
+     "type": "cut",
+     "durationFrames": 0
+    },
+    "out": {
+     "type": "cut",
+     "durationFrames": 0
+    },
+    "addsTimelineFrames": false
+   },
+   "evidence": [
+    {
+     "path": "$HOME/Documents/ClaudeCodeProjects/单筒洗衣机_功能演示/web/config/parts_map.json",
+     "locator": "doors.main, drums.main, corrections, functions_geometry",
+     "type": "verified-part-map"
+    },
+    {
+     "path": "$HOME/Documents/ClaudeCodeProjects/双桶洗衣机_功能演示/web/assets/garments/sim/S05S06.json",
+     "locator": "Blender 布料模拟烘焙（同款内桶 Ø190.4、三条提升筋）",
+     "type": "baked-simulation"
+    }
+   ],
+   "acceptance": [
+    "不写/不暗示无缠绕、静音",
+    "衣物确定性回放",
+    "衣物为内裤（原项目衣物口径之一）"
+   ],
+   "substitution": null
+  },
+  {
+   "schemaVersion": "director-shot-1.0",
+   "id": "B6",
+   "start": 690,
+   "end": 840,
+   "durationFrames": 150,
+   "startSeconds": 23.0,
+   "endSeconds": 28.0,
+   "camera": {
+    "projection": "perspective",
+    "focalLengthMm": 60,
+    "filmGaugeMm": 36,
+    "coordinateConvention": "meters-y-up-front-positive-z",
+    "positionDefinition": "orbit(az,el,dist) around target; calibrated on real model bounds",
+    "easing": "linear",
+    "keyframes": [
+     {
+      "frame": 0,
+      "az": -13,
+      "el": 6,
+      "dist": 1.12,
+      "target": [
+       0,
+       0.205,
+       0.1
+      ]
+     },
+     {
+      "frame": 149,
+      "az": -8,
+      "el": 6,
+      "dist": 1.06,
+      "target": [
+       0,
+       0.205,
+       0.1
+      ]
+     }
+    ]
+   },
+   "view": "drum",
+   "actions": [
+    {
+     "channel": "clothFrame",
+     "easing": "linear",
+     "keyframes": [
+      {
+       "frame": 0,
+       "value": 80
+      },
+      {
+       "frame": 25,
+       "value": 105
+      },
+      {
+       "frame": 28,
+       "value": 108
+      },
+      {
+       "frame": 68,
+       "value": 108
+      },
+      {
+       "frame": 149,
+       "value": 189
+      }
+     ],
+     "note": "洗涤末段（片段 80–105）→ 停转（105–108，烘焙转速曲线 18.10–18.25s 为零转速区）→ 排水期间固定在片段第 108 帧（桶与衣物都不动）→ 水排空后才推进到脱水（108→189，1:1 回放）"
+    },
+    {
+     "channel": "water",
+     "easing": "smoothstep",
+     "keyframes": [
+      {
+       "frame": 0,
+       "value": 0.36
+      },
+      {
+       "frame": 30,
+       "value": 0.36
+      },
+      {
+       "frame": 68,
+       "value": 0.0
+      },
+      {
+       "frame": 149,
+       "value": 0.0
+      }
+     ],
+     "note": "停转后排水，水排空后才进入脱水"
+    }
+   ],
+   "text": [
+    {
+     "style": "tag",
+     "value": "结构示意",
+     "startFrame": 0,
+     "endFrame": 150,
+     "positionNormalized": [
+      0.07,
+      0.072
+     ],
+     "positionH169": [
+      0.06,
+      0.09
+     ],
+     "animation": "opacity-only",
+     "fadeFrames": 4
+    },
+    {
+     "style": "title",
+     "value": "洗涤 / 独立脱水",
+     "startFrame": 9,
+     "endFrame": 141,
+     "positionNormalized": [
+      0.5,
+      0.8
+     ],
+     "positionH169": [
+      0.5,
+      0.84
+     ],
+     "maxWidthNormalized": 0.84,
+     "animation": "opacity-only",
+     "fadeFrames": 6
+    }
+   ],
+   "audio": {
+    "voiceover": false,
+    "isProductNoiseEvidence": false,
+    "bgm": {
+     "trackId": "B-theme",
+     "continuousAcrossShots": true,
+     "note": "节奏不加速"
+    },
+    "cues": [
+     {
+      "id": "b6-water",
+      "sfx": "water",
+      "startFrame": 0,
+      "endFrame": 30,
+      "type": "designed-sfx",
+      "gainDb": -26,
+      "sourcePath": null,
+      "source": "tools/make_audio.py 代码合成"
+     },
+     {
+      "id": "b6-drain",
+      "sfx": "drain",
+      "startFrame": 30,
+      "endFrame": 70,
+      "type": "designed-sfx",
+      "gainDb": -22,
+      "sourcePath": null,
+      "source": "tools/make_audio.py 代码合成"
+     },
+     {
+      "id": "b6-spin",
+      "sfx": "spin",
+      "startFrame": 72,
+      "endFrame": 150,
+      "type": "designed-sfx",
+      "gainDb": -23,
+      "sourcePath": null,
+      "source": "tools/make_audio.py 代码合成"
+     }
+    ]
+   },
+   "transition": {
+    "in": {
+     "type": "cut",
+     "durationFrames": 0
+    },
+    "out": {
+     "type": "cut",
+     "durationFrames": 0
+    },
+    "addsTimelineFrames": false
+   },
+   "evidence": [
+    {
+     "path": "$HOME/Documents/ClaudeCodeProjects/单筒洗衣机_功能演示/web/config/parts_map.json",
+     "locator": "doors.main, drums.main, corrections, functions_geometry",
+     "type": "verified-part-map"
+    }
+   ],
+   "acceptance": [
+    "阶段先后清楚",
+    "门一直关闭",
+    "不标转速",
+    "排水完成前不进入脱水"
+   ],
+   "substitution": null
+  },
+  {
+   "schemaVersion": "director-shot-1.0",
+   "id": "B7",
+   "start": 840,
+   "end": 990,
+   "durationFrames": 150,
+   "startSeconds": 28.0,
+   "endSeconds": 33.0,
+   "camera": {
+    "projection": "perspective",
+    "focalLengthMm": 65,
+    "filmGaugeMm": 36,
+    "coordinateConvention": "meters-y-up-front-positive-z",
+    "positionDefinition": "orbit(az,el,dist) around target; calibrated on real model bounds",
+    "easing": "smoothstep",
+    "keyframes": [
+     {
+      "frame": 0,
+      "az": 32,
+      "el": 30,
+      "dist": 1.3,
+      "target": [
+       0,
+       0.235,
+       0.085
+      ]
+     },
+     {
+      "frame": 149,
+      "az": 22,
+      "el": 26,
+      "dist": 1.18,
+      "target": [
+       0,
+       0.235,
+       0.085
+      ]
+     }
+    ]
+   },
+   "view": "dry",
+   "actions": [
+    {
+     "channel": "airflow",
+     "easing": "smoothstep",
+     "keyframes": [
+      {
+       "frame": 0,
+       "value": 0
+      },
+      {
+       "frame": 8,
+       "value": 0
+      },
+      {
+       "frame": 48,
+       "value": 1
+      },
+      {
+       "frame": 149,
+       "value": 1
+      }
+     ]
+    },
+    {
+     "channel": "clothFrame",
+     "easing": "linear",
+     "keyframes": [
+      {
+       "frame": 0,
+       "value": 0
+      },
+      {
+       "frame": 149,
+       "value": 0
+      }
+     ],
+     "note": "衣物静置（片段第 0 帧）；本镜内桶不转"
+    }
+   ],
+   "text": [
+    {
+     "style": "tag",
+     "value": "原理示意",
+     "startFrame": 0,
+     "endFrame": 150,
+     "positionNormalized": [
+      0.07,
+      0.072
+     ],
+     "positionH169": [
+      0.06,
+      0.09
+     ],
+     "animation": "opacity-only",
+     "fadeFrames": 4
+    },
+    {
+     "style": "title",
+     "value": "热风烘干",
+     "startFrame": 12,
+     "endFrame": 141,
+     "positionNormalized": [
+      0.5,
+      0.8
+     ],
+     "positionH169": [
+      0.5,
+      0.84
+     ],
+     "maxWidthNormalized": 0.84,
+     "animation": "opacity-only",
+     "fadeFrames": 6
+    }
+   ],
+   "audio": {
+    "voiceover": false,
+    "isProductNoiseEvidence": false,
+    "bgm": {
+     "trackId": "B-theme",
+     "continuousAcrossShots": true,
+     "note": "暖色和声替换"
+    },
+    "cues": [
+     {
+      "id": "b7-air",
+      "sfx": "air",
+      "startFrame": 8,
+      "endFrame": 150,
+      "type": "designed-sfx",
+      "gainDb": -22,
+      "sourcePath": null,
+      "source": "tools/make_audio.py 代码合成"
+     }
+    ]
+   },
+   "transition": {
+    "in": {
+     "type": "cut",
+     "durationFrames": 0
+    },
+    "out": {
+     "type": "cut",
+     "durationFrames": 0
+    },
+    "addsTimelineFrames": false
+   },
+   "evidence": [
+    {
+     "path": "$HOME/Documents/ClaudeCodeProjects/单筒洗衣机_功能演示/web/config/parts_map.json",
+     "locator": "doors.main, drums.main, corrections, functions_geometry",
+     "type": "verified-part-map"
+    }
+   ],
+   "acceptance": [
+    "不虚构回风管",
+    "不写 65℃/杀菌/巴氏除菌",
+    "PTC g30 位置为原配置注明的推定"
+   ],
+   "substitution": null,
+   "directorNote": "风机 g6、PTC 罩 g27、弯头风道 g28、法兰 g31 为真实零件；气流只画 风机→PTC→弯头→法兰→外桶顶部前方进风口→门内侧→内桶"
+  },
+  {
+   "schemaVersion": "director-shot-1.0",
+   "id": "B8",
+   "start": 990,
+   "end": 1140,
+   "durationFrames": 150,
+   "startSeconds": 33.0,
+   "endSeconds": 38.0,
+   "camera": {
+    "projection": "perspective",
+    "focalLengthMm": 35,
+    "filmGaugeMm": 36,
+    "coordinateConvention": "meters-y-up-front-positive-z",
+    "positionDefinition": "orbit(az,el,dist) around target; calibrated on real model bounds",
+    "easing": "easeOutSoft",
+    "keyframes": [
+     {
+      "frame": 0,
+      "az": -32,
+      "el": 12,
+      "dist": 1.42,
+      "target": [
+       0,
+       0.19,
+       0.05
+      ]
+     },
+     {
+      "frame": 149,
+      "az": -24,
+      "el": 10,
+      "dist": 1.9,
+      "target": [
+       0,
+       0.19,
+       0.05
+      ]
+     }
+    ]
+   },
+   "view": "real",
+   "actions": [],
+   "text": [
+    {
+     "style": "title",
+     "value": "0.9kg 小件专洗",
+     "startFrame": 12,
+     "endFrame": 141,
+     "positionNormalized": [
+      0.5,
+      0.8
+     ],
+     "positionH169": [
+      0.5,
+      0.84
+     ],
+     "maxWidthNormalized": 0.84,
+     "animation": "opacity-only",
+     "fadeFrames": 6
+    }
+   ],
+   "audio": {
+    "voiceover": false,
+    "isProductNoiseEvidence": false,
+    "bgm": {
+     "trackId": "B-theme",
+     "continuousAcrossShots": true,
+     "note": "减少节奏层"
+    },
+    "cues": [
+     {
+      "id": "b8-sweep",
+      "sfx": "sweep",
+      "startFrame": 0,
+      "endFrame": 40,
+      "type": "designed-sfx",
+      "gainDb": -22,
+      "sourcePath": null,
+      "source": "tools/make_audio.py 代码合成"
+     }
+    ]
+   },
+   "transition": {
+    "in": {
+     "type": "cut",
+     "durationFrames": 0
+    },
+    "out": {
+     "type": "cut",
+     "durationFrames": 0
+    },
+    "addsTimelineFrames": false
+   },
+   "evidence": [
+    {
+     "path": "$HOME/Documents/ClaudeCodeProjects/单筒洗衣机_功能演示/web/config/parts_map.json",
+     "locator": "doors.main, drums.main, corrections, functions_geometry",
+     "type": "verified-part-map"
+    }
+   ],
+   "acceptance": [
+    "机器不运行",
+    "不给安装/台面脱水/免安装建议",
+    "只作棚拍尺度展示"
+   ],
+   "substitution": null
+  },
+  {
+   "schemaVersion": "director-shot-1.0",
+   "id": "B9",
+   "start": 1140,
+   "end": 1350,
+   "durationFrames": 210,
+   "startSeconds": 38.0,
+   "endSeconds": 45.0,
+   "camera": {
+    "projection": "perspective",
+    "focalLengthMm": 50,
+    "filmGaugeMm": 36,
+    "coordinateConvention": "meters-y-up-front-positive-z",
+    "positionDefinition": "orbit(az,el,dist) around target; calibrated on real model bounds",
+    "easing": "linear",
+    "keyframes": [
+     {
+      "frame": 0,
+      "az": 7,
+      "el": 5,
+      "dist": 1.6,
+      "target": [
+       0,
+       0.205,
+       0.06
+      ]
+     },
+     {
+      "frame": 209,
+      "az": 0,
+      "el": 4,
+      "dist": 1.46,
+      "target": [
+       0,
+       0.205,
+       0.06
+      ]
+     }
+    ]
+   },
+   "view": "real",
+   "actions": [
+    {
+     "channel": "lookEnvRot",
+     "easing": "linear",
+     "keyframes": [
+      {
+       "frame": 0,
+       "value": -16
+      },
+      {
+       "frame": 209,
+       "value": 10
+      }
+     ]
+    },
+    {
+     "channel": "colorAlt",
+     "easing": "linear",
+     "keyframes": [
+      {
+       "frame": 0,
+       "value": 0
+      },
+      {
+       "frame": 104,
+       "value": 0
+      },
+      {
+       "frame": 105,
+       "value": 1
+      },
+      {
+       "frame": 209,
+       "value": 1
+      }
+     ],
+     "note": "0=白色（默认，暖白缎面）；1=灰色（只换机壳 g0 / 前面板 g19 / 面框 g5 / 后格栅 g37 的机身色材质副本）"
+    }
+   ],
+   "text": [
+    {
+     "style": "tag",
+     "value": "白色",
+     "startFrame": 0,
+     "endFrame": 105,
+     "positionNormalized": [
+      0.07,
+      0.072
+     ],
+     "positionH169": [
+      0.06,
+      0.09
+     ],
+     "animation": "opacity-only",
+     "fadeFrames": 4,
+     "kind": "variant"
+    },
+    {
+     "style": "tag",
+     "value": "灰色",
+     "startFrame": 105,
+     "endFrame": 210,
+     "positionNormalized": [
+      0.07,
+      0.072
+     ],
+     "positionH169": [
+      0.06,
+      0.09
+     ],
+     "animation": "opacity-only",
+     "fadeFrames": 0,
+     "kind": "variant"
+    },
+    {
+     "style": "title",
+     "value": "白色 / 灰色 可选",
+     "startFrame": 12,
+     "endFrame": 210,
+     "positionNormalized": [
+      0.5,
+      0.8
+     ],
+     "positionH169": [
+      0.5,
+      0.84
+     ],
+     "maxWidthNormalized": 0.84,
+     "animation": "opacity-only",
+     "fadeFrames": 6
+    }
+   ],
+   "audio": {
+    "voiceover": false,
+    "isProductNoiseEvidence": false,
+    "bgm": {
+     "trackId": "B-theme",
+     "continuousAcrossShots": true,
+     "note": "末 30 帧平滑收束"
+    },
+    "cues": [
+     {
+      "id": "b9-ping",
+      "sfx": "glassPing",
+      "startFrame": 0,
+      "endFrame": 40,
+      "type": "designed-sfx",
+      "gainDb": -20,
+      "sourcePath": null,
+      "source": "tools/make_audio.py 代码合成"
+     },
+     {
+      "id": "b9-color",
+      "sfx": "chime",
+      "startFrame": 105,
+      "endFrame": 135,
+      "type": "designed-sfx",
+      "gainDb": -21,
+      "sourcePath": null,
+      "source": "tools/make_audio.py 代码合成"
+     }
+    ]
+   },
+   "transition": {
+    "in": {
+     "type": "cut",
+     "durationFrames": 0
+    },
+    "out": {
+     "type": "cut",
+     "durationFrames": 0
+    },
+    "addsTimelineFrames": false
+   },
+   "evidence": [
+    {
+     "path": "$HOME/Documents/ClaudeCodeProjects/单筒洗衣机_功能演示/web/config/parts_map.json",
+     "locator": "doors.main, drums.main, corrections, functions_geometry",
+     "type": "verified-part-map"
+    },
+    {
+     "path": "$HOME/Documents/Codex/2026-11-13/洗衣机_千问导演交付/08_白灰双色与双桶横版_导演执行补丁.md",
+     "locator": "镜头时间表 / 配色实现与证据边界 / C横版资产与装配",
+     "type": "director-patch (用户确认：三款白/灰可选，双桶横/竖可选)"
+    }
+   ],
+   "acceptance": [
+    "[1140,1245) 白色 / [1245,1350) 灰色",
+    "黑玻璃门、门内壳、提升筋、铰链不随机身变灰",
+    "门闭合、筒静止、面板熄灭",
+    "无品牌型号",
+    "末 12 帧淡出"
+   ],
+   "substitution": null,
+   "directorNote": "灰色无产品级实拍/材质表，预览取 A 款实拍灰同一配方：配色示意待实物校色"
+  }
+ ]
+}

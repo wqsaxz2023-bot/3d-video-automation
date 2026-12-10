@@ -1,0 +1,185 @@
+{
+ "id": "pmvgpjkw71823dg",
+ "name": "A v3 衔接测试v2 9.0,11.0 · 预览 9–11s",
+ "productId": "07kg-xihong",
+ "templateId": "scene-ad",
+ "platformId": "douyin",
+ "aspect": "9:16",
+ "duration": 2,
+ "fps": 30,
+ "sceneId": "room-a-real3",
+ "tracks": [
+  {
+   "id": "trk_camera",
+   "type": "camera",
+   "name": "镜头",
+   "clips": [
+    {
+     "id": "cmvgpjkw652i5m",
+     "start": -2,
+     "end": 1,
+     "kind": "sceneClose",
+     "params": {
+      "transition": "fade"
+     },
+     "label": "材质特写"
+    },
+    {
+     "id": "cmvgpjkw6aeyer",
+     "start": 1,
+     "end": 3,
+     "kind": "panelMacro",
+     "params": {
+      "transition": "cut"
+     },
+     "label": "面板特写"
+    }
+   ]
+  },
+  {
+   "id": "trk_product",
+   "type": "product",
+   "name": "产品动画",
+   "clips": [
+    {
+     "id": "cmvgpjkw66z08r",
+     "start": -0.1999999999999993,
+     "end": 1,
+     "kind": "panel",
+     "params": {
+      "program": null,
+      "digits": "0:35",
+      "tapAt": 0.3
+     },
+     "label": "材质特写"
+    },
+    {
+     "id": "cmvgpjkw6bao9s",
+     "start": 1,
+     "end": 3,
+     "kind": "panel",
+     "params": {
+      "program": "heat45",
+      "digits": "0:45",
+      "tapAt": 0.4
+     },
+     "label": "面板 · 加热洗 45℃"
+    }
+   ]
+  },
+  {
+   "id": "trk_fx",
+   "type": "fx",
+   "name": "功能动画",
+   "clips": []
+  },
+  {
+   "id": "trk_scene",
+   "type": "scene",
+   "name": "场景",
+   "clips": [
+    {
+     "id": "cmvgpjkw713iv1y",
+     "start": 1,
+     "end": 3,
+     "kind": "scene",
+     "params": {
+      "sceneId": "cutaway-warm"
+     },
+     "label": "剖面示意"
+    }
+   ]
+  },
+  {
+   "id": "trk_light",
+   "type": "light",
+   "name": "灯光",
+   "clips": []
+  },
+  {
+   "id": "trk_caption",
+   "type": "caption",
+   "name": "字幕",
+   "clips": [
+    {
+     "id": "cmvgpjkw68zl3b",
+     "start": 0,
+     "end": 0.9,
+     "kind": "lower",
+     "params": {
+      "text": "玻璃触控面板",
+      "sub": "6 种程序 + 中央烘干键"
+     },
+     "label": "材质特写"
+    },
+    {
+     "id": "cmvgpjkw7ck4xs",
+     "start": 1.2,
+     "end": 2,
+     "kind": "lower",
+     "params": {
+      "text": "加热洗 45℃",
+      "sub": "分解污渍"
+     },
+     "label": "面板 · 加热洗 45℃"
+    }
+   ]
+  },
+  {
+   "id": "trk_voice",
+   "type": "voice",
+   "name": "旁白",
+   "clips": []
+  },
+  {
+   "id": "trk_sfx",
+   "type": "sfx",
+   "name": "音效",
+   "clips": [
+    {
+     "id": "cmvgpjkw697otf",
+     "start": 0.1,
+     "end": 0.4,
+     "kind": "tap",
+     "params": {
+      "gain": 0.7
+     },
+     "label": "材质特写"
+    },
+    {
+     "id": "cmvgpjkw7d44yi",
+     "start": 1.4,
+     "end": 1.7,
+     "kind": "tap",
+     "params": {
+      "gain": 0.8
+     },
+     "label": "面板 · 加热洗 45℃"
+    }
+   ]
+  },
+  {
+   "id": "trk_music",
+   "type": "music",
+   "name": "背景音乐",
+   "clips": [
+    {
+     "id": "cmvgpjkw717c9ii",
+     "start": 0,
+     "end": 2,
+     "kind": "music",
+     "params": {
+      "preset": "calm-tech",
+      "gain": 0.55,
+      "fadeIn": 0.6,
+      "fadeOut": 1.4
+     },
+     "label": "背景音乐"
+    }
+   ]
+  }
+ ],
+ "createdAt": "2026-10-20T13:17:05.287Z",
+ "updatedAt": "2026-10-20T13:17:05.298Z",
+ "rev": 1
+}

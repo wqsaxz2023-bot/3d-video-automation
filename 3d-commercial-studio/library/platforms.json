@@ -1,0 +1,45 @@
+{
+  "_doc": "电商平台制作建议预设（不是平台官方上传限制，发布前需核对各平台后台当前规则）。safe = 画面四边预留比例（平台按钮、标题、商品卡等界面遮挡区），字幕与关键信息放在安全区内。新增比例或平台直接扩展本文件。",
+  "platforms": [
+    {
+      "id": "douyin", "name": "抖音", "aspects": ["9:16"], "primaryAspect": "9:16", "durations": [6, 15, 20, 30],
+      "safe": {
+        "9:16": { "top": 0.09, "bottom": 0.2, "left": 0.05, "right": 0.16 },
+        "1:1": { "top": 0.06, "bottom": 0.12, "left": 0.05, "right": 0.05 },
+        "3:4": { "top": 0.07, "bottom": 0.16, "left": 0.05, "right": 0.12 },
+        "16:9": { "top": 0.08, "bottom": 0.14, "left": 0.05, "right": 0.05 }
+      },
+      "captionScale": 1.0, "note": "信息流竖屏；右侧互动按钮、底部标题与购物车区域预留"
+    },
+    {
+      "id": "taobao", "name": "淘宝 / 天猫", "aspects": ["1:1", "3:4", "9:16"], "primaryAspect": "1:1", "durations": [15, 30, 60],
+      "safe": {
+        "9:16": { "top": 0.08, "bottom": 0.16, "left": 0.05, "right": 0.1 },
+        "1:1": { "top": 0.05, "bottom": 0.1, "left": 0.05, "right": 0.05 },
+        "3:4": { "top": 0.06, "bottom": 0.12, "left": 0.05, "right": 0.06 },
+        "16:9": { "top": 0.06, "bottom": 0.12, "left": 0.05, "right": 0.05 }
+      },
+      "captionScale": 1.0, "note": "主图视频常用 1:1 / 3:4；详情与逛逛可用 9:16"
+    },
+    {
+      "id": "jd", "name": "京东", "aspects": ["1:1", "3:4", "9:16"], "primaryAspect": "1:1", "durations": [15, 30, 60],
+      "safe": {
+        "9:16": { "top": 0.08, "bottom": 0.16, "left": 0.05, "right": 0.1 },
+        "1:1": { "top": 0.05, "bottom": 0.1, "left": 0.05, "right": 0.05 },
+        "3:4": { "top": 0.06, "bottom": 0.12, "left": 0.05, "right": 0.06 },
+        "16:9": { "top": 0.06, "bottom": 0.12, "left": 0.05, "right": 0.05 }
+      },
+      "captionScale": 1.0, "note": "主图视频建议 1:1；详情页可用 3:4 / 9:16"
+    },
+    {
+      "id": "pdd", "name": "拼多多", "aspects": ["1:1", "3:4", "9:16"], "primaryAspect": "1:1", "durations": [15, 20, 30],
+      "safe": {
+        "9:16": { "top": 0.08, "bottom": 0.18, "left": 0.05, "right": 0.14 },
+        "1:1": { "top": 0.05, "bottom": 0.11, "left": 0.05, "right": 0.05 },
+        "3:4": { "top": 0.06, "bottom": 0.13, "left": 0.05, "right": 0.08 },
+        "16:9": { "top": 0.06, "bottom": 0.12, "left": 0.05, "right": 0.05 }
+      },
+      "captionScale": 1.05, "note": "商品主图视频 1:1；短视频频道 9:16，字幕略放大"
+    }
+  ]
+}

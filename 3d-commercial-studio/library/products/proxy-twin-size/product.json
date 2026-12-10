@@ -1,0 +1,47 @@
+{
+ "id": "proxy-twin-size",
+ "name": "尺寸代理 · 双桶实测外形 318×339×679mm（仅场景/构图测试）",
+ "shortName": "尺寸代理·双桶外形",
+ "status": "proxy",
+ "productCategory": "mini-washer",
+ "category": "尺寸代理（未接入三维模型）",
+ "proxy": {
+  "w": 0.3183,
+  "d": 0.3392,
+  "h": 0.6792,
+  "source": "双桶洗衣机_功能演示/review/模型审查报告.md：外形 318.3×339.2×679.2mm（宽×深×高，几何实测）"
+ },
+ "modelNumber": {
+  "value": null,
+  "status": "pending",
+  "note": "未接入"
+ },
+ "dimensions": {
+  "nominalCm": null,
+  "cadMm": [
+   318.3,
+   339.2,
+   679.2
+  ],
+  "note": "几何实测"
+ },
+ "weight": {
+  "value": null,
+  "status": "pending"
+ },
+ "colors": [],
+ "capacity": {
+  "value": "",
+  "status": "pending"
+ },
+ "features": [],
+ "programs": [],
+ "pendingClaims": [],
+ "structure": {},
+ "copyRules": [
+  "尺寸代理只用于场景摆放与机位测试，不得进入广告成片"
+ ],
+ "evidence": [
+  "../双桶洗衣机_功能演示/review/模型审查报告.md"
+ ]
+}

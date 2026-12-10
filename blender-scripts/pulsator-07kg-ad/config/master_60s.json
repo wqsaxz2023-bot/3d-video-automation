@@ -1,0 +1,906 @@
+{
+ "_doc": "60 秒功能演示母版（9:16）。segments 按顺序拼接：src = 帧序列目录（f_####.png，第 1 帧 = 0 秒）+ 源帧率，in = 从源的第几秒开始，dur = 用多长，xf = 与上一段交叉淡化秒数，hold = 末帧停留。cards / labels / sfx / music 都按段内相对时间写。无品牌、无解说、不标转速、不出现杀菌率数字；只演示用户确认过的功能。",
+ "fps": 30,
+ "size": [
+  540,
+  960
+ ],
+ "total": 60.0,
+ "segments": [
+  {
+   "id": "A_hook",
+   "src": "build/frames/07kg_graphite_9x16_final_60fps",
+   "src_fps": 60,
+   "in": 0.0,
+   "dur": 3.0,
+   "name": "黑场轮廓光亮相"
+  },
+  {
+   "id": "B_orbit",
+   "src": "build/frames/07kg_graphite_9x16_final_60fps",
+   "src_fps": 60,
+   "in": 3.0,
+   "dur": 2.45,
+   "name": "环绕外观"
+  },
+  {
+   "id": "C_lid",
+   "src": "build/frames/07kg_graphite_9x16_final_60fps",
+   "src_fps": 60,
+   "in": 7.2,
+   "dur": 2.7,
+   "name": "开盖·不锈钢内桶"
+  },
+  {
+   "id": "D_putin",
+   "src": "build/shots/D_pilot2",
+   "src_fps": 30,
+   "in": 0.0,
+   "dur": 2.55,
+   "name": "放入内裤袜子"
+  },
+  {
+   "id": "E_detergent",
+   "src": "build/shots/E_detergent",
+   "src_fps": 30,
+   "in": 0.0,
+   "dur": 4.0,
+   "name": "倒 5ml 洗衣液"
+  },
+  {
+   "id": "F_close",
+   "src": "build/shots/D_pilot2",
+   "src_fps": 30,
+   "in": 2.5,
+   "dur": 0.85,
+   "name": "合盖"
+  },
+  {
+   "id": "G_panel",
+   "src": "build/shots/G_panel",
+   "src_fps": 30,
+   "in": 0.0,
+   "dur": 2.8,
+   "name": "选程序：加热洗"
+  },
+  {
+   "id": "H_fill",
+   "src": "build/shots/D_pilot2",
+   "src_fps": 30,
+   "in": 3.4,
+   "dur": 2.45,
+   "name": "面板亮着加热洗 → 上盖变透明 · 自动进水"
+  },
+  {
+   "id": "I_wash",
+   "src": "build/wash250_frames",
+   "src_fps": 30,
+   "in": 0.4,
+   "dur": 4.1,
+   "name": "正反转洗涤（正常速度）"
+  },
+  {
+   "id": "J_slowmo",
+   "src": "build/slowmo3_frames",
+   "src_fps": 30,
+   "in": 1.0,
+   "dur": 3.0,
+   "name": "换向慢镜头·衣物舒展"
+  },
+  {
+   "id": "K_macro45",
+   "src": "build/shots/K_macro",
+   "src_fps": 30,
+   "in": 0.0,
+   "dur": 4.2,
+   "xf": 0.3,
+   "name": "45℃ 分解污渍（微距）"
+  },
+  {
+   "id": "G3_heat95",
+   "src": "build/shots/G3_heat95",
+   "src_fps": 30,
+   "in": 0.0,
+   "dur": 1.4,
+   "name": "另选 95℃ 除菌洗（独立程序）"
+  },
+  {
+   "id": "L_macro95",
+   "src": "build/shots/L_bacteria",
+   "src_fps": 30,
+   "in": 0.0,
+   "dur": 3.6,
+   "xf": 0.3,
+   "name": "95℃ 除菌（微距）"
+  },
+  {
+   "id": "M_spin",
+   "src": "build/shots/M_spin",
+   "src_fps": 30,
+   "in": 0.0,
+   "dur": 4.0,
+   "xf": 0.3,
+   "name": "排水·高速脱水"
+  },
+  {
+   "id": "G2_dry",
+   "src": "build/shots/G2_dry",
+   "src_fps": 30,
+   "in": 0.0,
+   "dur": 1.6,
+   "name": "加烘干：2:30"
+  },
+  {
+   "id": "N_dry",
+   "src": "build/shots/N_dry",
+   "src_fps": 30,
+   "in": 0.0,
+   "dur": 5.5,
+   "name": "烘干风路"
+  },
+  {
+   "id": "O_install",
+   "src": "build/shots/O_install",
+   "src_fps": 30,
+   "in": 0.0,
+   "dur": 5.5,
+   "name": "背面接口与进排水管"
+  },
+  {
+   "id": "P_lidstop",
+   "src": "build/shots/P_lidstop",
+   "src_fps": 30,
+   "in": 0.0,
+   "dur": 3.5,
+   "name": "开盖即停"
+  },
+  {
+   "id": "Q_end",
+   "src": "build/frames/07kg_graphite_9x16_final_60fps",
+   "src_fps": 60,
+   "in": 12.9,
+   "dur": 2.1,
+   "hold": "fill",
+   "name": "落台收尾"
+  }
+ ],
+ "cards": [
+  {
+   "seg": "A_hook",
+   "t0": 0.7,
+   "t1": 2.9,
+   "title": "内裤袜子 天天手洗太累？"
+  },
+  {
+   "seg": "B_orbit",
+   "t0": 0.2,
+   "t1": 2.35,
+   "title": "0.7kg 小件单独洗"
+  },
+  {
+   "seg": "C_lid",
+   "t0": 0.6,
+   "t1": 2.6,
+   "title": "不锈钢内桶"
+  },
+  {
+   "seg": "E_detergent",
+   "t0": 0.55,
+   "t1": 2.35,
+   "title": "洗衣液只需 5ml",
+   "sub": "量好再倒 · 不要多倒",
+   "accent": true
+  },
+  {
+   "seg": "G_panel",
+   "t0": 1.5,
+   "t1": 2.8,
+   "title": "45℃ 加热洗",
+   "sub": "6种程序 · 按键切换"
+  },
+  {
+   "seg": "H_fill",
+   "t0": 1.1,
+   "t1": 2.4,
+   "title": "自动进水"
+  },
+  {
+   "seg": "I_wash",
+   "t0": 0.5,
+   "t1": 3.9,
+   "title": "正反转洗涤"
+  },
+  {
+   "seg": "K_macro45",
+   "t0": 0.5,
+   "t1": 4.0,
+   "title": "45℃ 加热洗",
+   "sub": "分解污渍"
+  },
+  {
+   "seg": "L_macro95",
+   "t0": 0.35,
+   "t1": 3.4,
+   "title": "95℃ 除菌洗",
+   "sub": "高温灭杀细菌"
+  },
+  {
+   "seg": "M_spin",
+   "t0": 0.4,
+   "t1": 3.8,
+   "title": "自动排水 · 高速脱水"
+  },
+  {
+   "seg": "G2_dry",
+   "t0": 0.5,
+   "seg1": "N_dry",
+   "t1": 5.3,
+   "title": "一键烘干",
+   "sub": "6种程序都能加烘干 · 也可单独烘干"
+  },
+  {
+   "seg": "O_install",
+   "t0": 0.35,
+   "t1": 2.2,
+   "title": "背面三个接口"
+  },
+  {
+   "seg": "O_install",
+   "t0": 3.75,
+   "t1": 5.5,
+   "title": "一个龙头 两台洗衣机都能用"
+  },
+  {
+   "seg": "P_lidstop",
+   "t0": 1.05,
+   "t1": 3.5,
+   "title": "开盖即停",
+   "sub": "上盖电磁开关 · 更安心"
+  },
+  {
+   "seg": "G3_heat95",
+   "t0": 0.35,
+   "t1": 1.4,
+   "title": "95℃ 除菌洗",
+   "sub": "另一个程序 · 需要除菌时选"
+  }
+ ],
+ "end_title": {
+  "seg": "Q_end",
+  "t0": 1.0,
+  "title": "0.7kg 洗烘一体",
+  "sub": "95℃ 除菌洗 · 6种程序都能加烘干 · 自动进排水"
+ },
+ "labels": [
+  {
+   "seg": "O_install",
+   "t0": 0.45,
+   "t1": 2.2,
+   "file": "build/shots/O_install_labels.json",
+   "group": "ports",
+   "items": [
+    {
+     "key": "排水口",
+     "text": "排水口",
+     "dx": 0.0,
+     "dy": -0.1
+    },
+    {
+     "key": "电源线",
+     "text": "电源线",
+     "dx": 0.0,
+     "dy": -0.1
+    },
+    {
+     "key": "进水口",
+     "text": "进水口",
+     "dx": 0.0,
+     "dy": -0.1
+    }
+   ]
+  },
+  {
+   "seg": "O_install",
+   "t0": 3.85,
+   "t1": 5.5,
+   "file": "build/shots/O_install_labels.json",
+   "group": "wide",
+   "items": [
+    {
+     "key": "drain",
+     "text": "1.5cm 伸缩波纹排水管",
+     "dx": 0.07,
+     "dy": -0.035,
+     "align": "left"
+    },
+    {
+     "key": "pe",
+     "text": "白色 2分 PE 进水管",
+     "dx": -0.05,
+     "dy": -0.07,
+     "align": "right"
+    },
+    {
+     "key": "tee",
+     "text": "龙头三通",
+     "dx": -0.07,
+     "dy": -0.03,
+     "align": "right"
+    },
+    {
+     "key": "washer",
+     "text": "下口照常接大洗衣机",
+     "dx": -0.07,
+     "dy": -0.04,
+     "align": "right"
+    }
+   ]
+  },
+  {
+   "seg": "L_macro95",
+   "file": "build/shots/L_bacteria_labels.json",
+   "group": "bacteria",
+   "items": [
+    {
+     "key": "白色念珠菌",
+     "text": "白色念珠菌",
+     "dx": 0.11,
+     "dy": -0.03,
+     "align": "left"
+    },
+    {
+     "key": "大肠杆菌",
+     "text": "大肠杆菌",
+     "dx": -0.06,
+     "dy": -0.075,
+     "align": "right"
+    },
+    {
+     "key": "金黄色葡萄球菌",
+     "text": "金黄色葡萄球菌",
+     "dx": 0.11,
+     "dy": 0.06,
+     "align": "left"
+    }
+   ],
+   "theme": "light"
+  }
+ ],
+ "sfx": [
+  {
+   "seg": "A_hook",
+   "t": 0.0,
+   "type": "riser",
+   "args": [
+    2.7
+   ],
+   "gain": 0.45
+  },
+  {
+   "seg": "B_orbit",
+   "t": 0.0,
+   "type": "whoosh",
+   "args": [
+    1.0
+   ],
+   "gain": 0.3
+  },
+  {
+   "seg": "C_lid",
+   "t": 0.05,
+   "type": "click",
+   "gain": 0.35
+  },
+  {
+   "seg": "C_lid",
+   "t": 1.1,
+   "type": "whoosh",
+   "args": [
+    1.1,
+    false
+   ],
+   "gain": 0.3
+  },
+  {
+   "seg": "D_putin",
+   "t": 0.38,
+   "type": "cloth",
+   "gain": 0.55
+  },
+  {
+   "seg": "D_putin",
+   "t": 0.6,
+   "type": "cloth",
+   "gain": 0.45
+  },
+  {
+   "seg": "D_putin",
+   "t": 0.86,
+   "type": "cloth",
+   "gain": 0.5
+  },
+  {
+   "seg": "D_putin",
+   "t": 1.12,
+   "type": "cloth",
+   "gain": 0.4
+  },
+  {
+   "seg": "E_detergent",
+   "t": 0.55,
+   "type": "ui",
+   "gain": 0.35
+  },
+  {
+   "seg": "E_detergent",
+   "t": 0.72,
+   "type": "click",
+   "args": [
+    1800,
+    0.06
+   ],
+   "gain": 0.22
+  },
+  {
+   "seg": "E_detergent",
+   "t": 2.4,
+   "type": "pour",
+   "args": [
+    0.8
+   ],
+   "gain": 0.75
+  },
+  {
+   "seg": "F_close",
+   "t": 0.72,
+   "type": "lid_close",
+   "gain": 0.8
+  },
+  {
+   "seg": "G_panel",
+   "t": 0.2,
+   "type": "beep",
+   "args": [
+    1319,
+    0.45
+   ],
+   "gain": 0.6
+  },
+  {
+   "seg": "G_panel",
+   "t": 0.85,
+   "type": "beep",
+   "gain": 0.45
+  },
+  {
+   "seg": "G_panel",
+   "t": 1.05,
+   "type": "beep",
+   "gain": 0.45
+  },
+  {
+   "seg": "G_panel",
+   "t": 1.25,
+   "type": "beep",
+   "gain": 0.45
+  },
+  {
+   "seg": "G_panel",
+   "t": 1.45,
+   "type": "beep",
+   "gain": 0.5
+  },
+  {
+   "seg": "G_panel",
+   "t": 2.1,
+   "type": "beep",
+   "args": [
+    1760,
+    0.5,
+    2637
+   ],
+   "gain": 0.6
+  },
+  {
+   "seg": "H_fill",
+   "t": 0.0,
+   "type": "fill",
+   "args": [
+    2.3
+   ],
+   "gain": 0.8
+  },
+  {
+   "seg": "I_wash",
+   "t": 0.0,
+   "type": "wash",
+   "args": [
+    4.1,
+    [
+     [
+      0,
+      0
+     ],
+     [
+      0.4,
+      250
+     ],
+     [
+      3.0,
+      250
+     ],
+     [
+      3.3,
+      0
+     ],
+     [
+      3.7,
+      -250
+     ],
+     [
+      4.1,
+      -250
+     ]
+    ]
+   ],
+   "gain": 0.85
+  },
+  {
+   "seg": "J_slowmo",
+   "t": 0.0,
+   "type": "wash",
+   "args": [
+    3.0,
+    [
+     [
+      0,
+      150
+     ],
+     [
+      0.7,
+      150
+     ],
+     [
+      1.3,
+      0
+     ],
+     [
+      1.8,
+      -150
+     ],
+     [
+      3.0,
+      -150
+     ]
+    ],
+    0.35
+   ],
+   "gain": 0.7
+  },
+  {
+   "seg": "J_slowmo",
+   "t": 0.9,
+   "type": "whoosh",
+   "args": [
+    1.6,
+    false
+   ],
+   "gain": 0.25
+  },
+  {
+   "seg": "K_macro45",
+   "t": 0.0,
+   "type": "hum",
+   "args": [
+    4.5,
+    100,
+    0.3
+   ],
+   "gain": 0.6
+  },
+  {
+   "seg": "K_macro45",
+   "t": 1.3,
+   "type": "sparkle",
+   "args": [
+    2349
+   ],
+   "gain": 0.35
+  },
+  {
+   "seg": "K_macro45",
+   "t": 2.5,
+   "type": "sparkle",
+   "args": [
+    2637
+   ],
+   "gain": 0.3
+  },
+  {
+   "seg": "L_macro95",
+   "t": 0.0,
+   "type": "hum",
+   "args": [
+    4.0,
+    110,
+    0.35
+   ],
+   "gain": 0.7
+  },
+  {
+   "seg": "M_spin",
+   "t": 0.0,
+   "type": "drain",
+   "args": [
+    1.4
+   ],
+   "gain": 0.85
+  },
+  {
+   "seg": "M_spin",
+   "t": 0.0,
+   "type": "spin",
+   "args": [
+    4.0,
+    1.3,
+    2.3
+   ],
+   "gain": 0.85
+  },
+  {
+   "seg": "G2_dry",
+   "t": 0.45,
+   "type": "beep",
+   "args": [
+    1760,
+    0.45,
+    2349
+   ],
+   "gain": 0.6
+  },
+  {
+   "seg": "N_dry",
+   "t": 0.0,
+   "type": "fan",
+   "args": [
+    5.5
+   ],
+   "gain": 0.65
+  },
+  {
+   "seg": "N_dry",
+   "t": 0.4,
+   "type": "hum",
+   "args": [
+    5.0,
+    90,
+    0.25
+   ],
+   "gain": 0.5
+  },
+  {
+   "seg": "O_install",
+   "t": 0.45,
+   "type": "ui",
+   "gain": 0.45
+  },
+  {
+   "seg": "O_install",
+   "t": 0.6,
+   "type": "ui",
+   "gain": 0.4
+  },
+  {
+   "seg": "O_install",
+   "t": 0.75,
+   "type": "ui",
+   "gain": 0.4
+  },
+  {
+   "seg": "O_install",
+   "t": 2.2,
+   "type": "whoosh",
+   "args": [
+    1.5
+   ],
+   "gain": 0.3
+  },
+  {
+   "seg": "O_install",
+   "t": 3.85,
+   "type": "ui",
+   "gain": 0.4
+  },
+  {
+   "seg": "O_install",
+   "t": 4.0,
+   "type": "ui",
+   "gain": 0.4
+  },
+  {
+   "seg": "O_install",
+   "t": 4.15,
+   "type": "ui",
+   "gain": 0.4
+  },
+  {
+   "seg": "O_install",
+   "t": 4.3,
+   "type": "ui",
+   "gain": 0.4
+  },
+  {
+   "seg": "P_lidstop",
+   "t": 0.0,
+   "type": "spin",
+   "args": [
+    1.15,
+    0.0,
+    0.01,
+    90,
+    140,
+    0.4
+   ],
+   "gain": 0.6
+  },
+  {
+   "seg": "P_lidstop",
+   "t": 1.0,
+   "type": "click",
+   "args": [
+    1400,
+    0.08
+   ],
+   "gain": 0.5
+  },
+  {
+   "seg": "P_lidstop",
+   "t": 1.0,
+   "type": "stop",
+   "args": [
+    0.9,
+    140
+   ],
+   "gain": 0.6
+  },
+  {
+   "seg": "Q_end",
+   "t": 0.0,
+   "type": "whoosh",
+   "args": [
+    0.9
+   ],
+   "gain": 0.3
+  },
+  {
+   "seg": "Q_end",
+   "t": 0.85,
+   "type": "thud",
+   "gain": 0.9
+  },
+  {
+   "seg": "Q_end",
+   "t": 1.0,
+   "type": "sparkle",
+   "args": [
+    2093
+   ],
+   "gain": 0.35
+  },
+  {
+   "seg": "G3_heat95",
+   "t": 0.45,
+   "type": "beep",
+   "gain": 0.5
+  },
+  {
+   "seg": "G3_heat95",
+   "t": 0.0,
+   "type": "whoosh",
+   "args": [
+    0.6
+   ],
+   "gain": 0.25
+  },
+  {
+   "seg": "L_macro95",
+   "t": 1.8,
+   "type": "sparkle",
+   "args": [
+    2637
+   ],
+   "gain": 0.45
+  },
+  {
+   "seg": "L_macro95",
+   "t": 2.15,
+   "type": "sparkle",
+   "args": [
+    2960
+   ],
+   "gain": 0.45
+  },
+  {
+   "seg": "L_macro95",
+   "t": 2.5,
+   "type": "sparkle",
+   "args": [
+    3136
+   ],
+   "gain": 0.45
+  }
+ ],
+ "music": [
+  {
+   "seg0": "A_hook",
+   "t0": 0.0,
+   "seg1": "C_lid",
+   "t1": 0.0,
+   "layers": {
+    "pad": 0.8
+   }
+  },
+  {
+   "seg0": "C_lid",
+   "t0": 0.0,
+   "seg1": "K_macro45",
+   "t1": 0.0,
+   "layers": {
+    "pad": 0.7,
+    "pluck": 0.8,
+    "kick": 0.7,
+    "hat": 0.5
+   }
+  },
+  {
+   "seg0": "K_macro45",
+   "t0": 0.0,
+   "seg1": "M_spin",
+   "t1": 0.0,
+   "layers": {
+    "pad": 0.8,
+    "pluck": 0.4
+   }
+  },
+  {
+   "seg0": "M_spin",
+   "t0": 0.0,
+   "seg1": "P_lidstop",
+   "t1": 1.0,
+   "layers": {
+    "pad": 0.7,
+    "pluck": 0.8,
+    "kick": 0.8,
+    "hat": 0.6
+   }
+  },
+  {
+   "seg0": "P_lidstop",
+   "t0": 1.0,
+   "seg1": "Q_end",
+   "t1": 0.0,
+   "layers": {
+    "pad": 0.6,
+    "pluck": 0.3
+   }
+  },
+  {
+   "seg0": "Q_end",
+   "t0": 0.0,
+   "layers": {
+    "pad": 1.0,
+    "pluck": 0.6
+   }
+  }
+ ],
+ "music_dips": [
+  {
+   "seg": "P_lidstop",
+   "t": 1.0,
+   "depth": 0.75,
+   "len": 0.7
+  }
+ ],
+ "_doc_45_95": "45℃ 加热洗与 95℃ 除菌洗是两个独立程序（用户 2026-10-09 / 10-17）：45℃ 微距之后硬切到面板另选除菌洗，再接 95℃ 微距，不做成同一程序的升温。",
+ "_doc_bacteria": "95℃ 微距：三种示意细菌按用户 2026-10-17 要求标注 白色念珠菌 / 大肠杆菌 / 金黄色葡萄球菌（用规范中文名），外观按各自形态与颜色；标注跟随镜头推近，随菌体消散淡出。"
+}

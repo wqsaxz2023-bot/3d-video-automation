@@ -1,0 +1,9 @@
+{
+  "id": "D03",
+  "sha256": "92958704f4268ee7d00000000000c47a60baf848f0e5d9cc582f06c1e5c37590",
+  "expected_text": "喏，阳台藏着小房子。",
+  "asr_transcript": "诺 阳台藏着小房子",
+  "phonetic_equivalence_checked": true,
+  "basis": "喏与诺在此均为 nuo4。其余正文一致；这是ASR同音字书写差异，非人工听音验收。",
+  "voice_acceptance": "pending_human_listening"
+}

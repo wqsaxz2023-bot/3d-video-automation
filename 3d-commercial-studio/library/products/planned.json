@@ -1,0 +1,7 @@
+[
+  { "id": "09kg-twin", "shortName": "0.9kg 双桶（XLB 壁挂款）", "status": "planned", "category": "迷你洗衣机 · 双筒前开", "reason": "已有 Three.js 工程（双桶洗衣机_功能演示），原 OBJ 约 699MB，需先接入轻量化 GLB 与部件映射；型号 XLB-08/09 口径待确认" },
+  { "id": "09kg-single", "shortName": "0.9kg 单滚筒", "status": "planned", "category": "迷你洗衣机 · 单筒前开", "reason": "已有 Three.js 工程（单筒洗衣机_功能演示），待接入部件映射" },
+  { "id": "toy-tractor", "shortName": "儿童电动拖拉机", "status": "planned", "category": "儿童电动车", "reason": "需玩具插件（车轮/转向/车斗/拖斗动画）与真实模型" },
+  { "id": "toy-kart", "shortName": "漂移卡丁车", "status": "planned", "category": "儿童电动车", "reason": "同上" },
+  { "id": "toy-trike", "shortName": "儿童电动三轮车", "status": "planned", "category": "儿童电动车", "reason": "同上" }
+]

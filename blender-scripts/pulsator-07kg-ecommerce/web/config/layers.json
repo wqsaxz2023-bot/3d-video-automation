@@ -1,0 +1,2216 @@
+{
+ "M1_scene": {
+  "size": [
+   3840,
+   3840
+  ],
+  "env": "cool",
+  "envIntensity": 1.3,
+  "exposure": 1.12,
+  "world": {
+   "type": "lake",
+   "platform": [
+    {
+     "r": 0.36,
+     "h": 0.05,
+     "y": 0,
+     "rim": 0.0016,
+     "color": "#6b7079"
+    }
+   ],
+   "waterY": -0.035,
+   "zenith": "#1d4f8c",
+   "horizon": "#d2e1ee",
+   "deep": "#1a4a80",
+   "mountH": 0.08,
+   "mountA": "#3f5068",
+   "mountB": "#2b3a4e",
+   "glowK": 0.35,
+   "waveAmp": 0.22
+  },
+  "camera": {
+   "orbit": {
+    "az": 26,
+    "el": 14,
+    "dist": 1.9,
+    "target": [
+     0,
+     0.19,
+     0
+    ]
+   },
+   "fov": 30,
+   "shift": [
+    0.14,
+    0.04
+   ]
+  },
+  "panel": {
+   "on": true,
+   "digits": "0:35",
+   "active": "std"
+  },
+  "panelBoost": 2.0,
+  "panelEnv": 0.2,
+  "lights": {
+   "key": {
+    "pos": [
+     -1.6,
+     2.6,
+     1.8
+    ],
+    "int": 2.7
+   },
+   "rim": {
+    "pos": [
+     1.8,
+     1.2,
+     -1.6
+    ],
+    "int": 2.6
+   },
+   "fill": {
+    "pos": [
+     1.8,
+     0.6,
+     1.6
+    ],
+    "int": 0.75
+   },
+   "hemi": {
+    "int": 0.45,
+    "sky": "#dfeaff",
+    "ground": "#8a96a6"
+   }
+  }
+ },
+ "M2_hot": {
+  "size": [
+   3840,
+   3840
+  ],
+  "env": "warm",
+  "envIntensity": 1.0,
+  "exposure": 1.05,
+  "shadow": {
+   "opacity": 0,
+   "contact": 0
+  },
+  "xray": {
+   "glass": {
+    "color": "#fff3ea",
+    "opacity": 0.01,
+    "rim": 0.2,
+    "rimPow": 3.0,
+    "rimColor": "#fff6ee",
+    "specAlpha": 0.4,
+    "env": 0.9,
+    "ids": [
+     61,
+     52,
+     60,
+     28,
+     29,
+     30,
+     31,
+     39,
+     57,
+     58,
+     59
+    ]
+   },
+   "semi": {
+    "color": "#ffe6cc",
+    "opacity": 0.03,
+    "rim": 0.3,
+    "rimPow": 2.2,
+    "rimColor": "#ffffff",
+    "specAlpha": 0.4,
+    "ids": [
+     0,
+     77
+    ]
+   },
+   "solid": [
+    36,
+    34,
+    38,
+    35,
+    68,
+    69,
+    96,
+    3,
+    70,
+    71
+   ]
+  },
+  "overrides": [
+   {
+    "ids": [
+     36
+    ],
+    "props": {
+     "color": "#ffd8c0",
+     "emissive": "#ff5a1e",
+     "emissiveIntensity": 0.05,
+     "roughness": 0.2
+    }
+   },
+   {
+    "ids": [
+     34
+    ],
+    "props": {
+     "color": "#ffd9a0",
+     "emissive": "#ffa030",
+     "emissiveIntensity": 0.3
+    }
+   }
+  ],
+  "glow": [
+   {
+    "ids": [
+     3
+    ],
+    "color": "#ff3a0a",
+    "intensity": 3.0
+   }
+  ],
+  "fx": [
+   {
+    "type": "water",
+    "level": 0.232,
+    "color": "#ff9a5a",
+    "opacity": 0.24,
+    "emissive": "#ff5a1e",
+    "emissiveIntensity": 0.3
+   },
+   {
+    "type": "bubbles",
+    "count": 280,
+    "y0": 0.13,
+    "y1": 0.23,
+    "color": "#fff0e0",
+    "size": [
+     0.0008,
+     0.0026
+    ]
+   },
+   {
+    "type": "steam",
+    "count": 70,
+    "y0": 0.3,
+    "y1": 0.47,
+    "opacity": 0.07,
+    "size": 0.07
+   }
+  ],
+  "lights": {
+   "key": {
+    "pos": [
+     -1.6,
+     2.6,
+     1.8
+    ],
+    "int": 1.7,
+    "color": "#ffe6cc"
+   },
+   "rim": {
+    "pos": [
+     1.8,
+     1.2,
+     -1.6
+    ],
+    "int": 1.3,
+    "color": "#ffc89a"
+   },
+   "points": [
+    {
+     "pos": [
+      0,
+      0.2,
+      0
+     ],
+     "color": "#ff6a2a",
+     "int": 0.4,
+     "distance": 0.25
+    },
+    {
+     "pos": [
+      0.0,
+      0.22,
+      0.3
+     ],
+     "color": "#ffb070",
+     "int": 0.5,
+     "distance": 0.7
+    }
+   ]
+  },
+  "camera": {
+   "orbit": {
+    "az": 14,
+    "el": 9,
+    "dist": 1.5,
+    "target": [
+     0,
+     0.165,
+     0
+    ]
+   },
+   "fov": 26,
+   "shift": [
+    0,
+    0.05
+   ]
+  }
+ },
+ "M3_dry": {
+  "size": [
+   3840,
+   3840
+  ],
+  "env": "studio",
+  "envIntensity": 1.0,
+  "exposure": 1.05,
+  "shadow": {
+   "opacity": 0,
+   "contact": 0
+  },
+  "xray": {
+   "glass": {
+    "color": "#fff3ea",
+    "opacity": 0.01,
+    "rim": 0.2,
+    "rimPow": 3.0,
+    "rimColor": "#fff6ee",
+    "specAlpha": 0.4,
+    "env": 0.9,
+    "ids": [
+     61,
+     52,
+     60,
+     28,
+     29,
+     30,
+     31,
+     39,
+     57,
+     58,
+     59
+    ]
+   },
+   "semi": {
+    "color": "#ffe6cc",
+    "opacity": 0.03,
+    "rim": 0.3,
+    "rimPow": 2.2,
+    "rimColor": "#ffffff",
+    "specAlpha": 0.4,
+    "ids": [
+     0,
+     77,
+     70,
+     71,
+     79
+    ]
+   },
+   "solid": [
+    36,
+    34,
+    38,
+    35,
+    68,
+    69,
+    96,
+    80,
+    82,
+    84,
+    85,
+    83,
+    86
+   ]
+  },
+  "glow": [
+   {
+    "ids": [
+     82
+    ],
+    "color": "#ff5a14",
+    "intensity": 2.4
+   }
+  ],
+  "overrides": [
+   {
+    "ids": [
+     36
+    ],
+    "props": {
+     "transparent": true,
+     "opacity": 0.5,
+     "depthWrite": false
+    }
+   },
+   {
+    "ids": [
+     34
+    ],
+    "props": {
+     "transparent": true,
+     "opacity": 0.6,
+     "depthWrite": false
+    }
+   }
+  ],
+  "show": [
+   82
+  ],
+  "fx": [
+   {
+    "type": "airflow",
+    "ribbon": true,
+    "color0": "#fff6ee",
+    "color1": "#ff9a52",
+    "opacity": 1.0,
+    "width": 0.011,
+    "head": 0.86,
+    "fadeIn": 0.18,
+    "spiral": {
+     "count": 14,
+     "yTop": 0.285,
+     "yBottom": 0.13,
+     "r0": 0.02,
+     "r1": 0.09,
+     "turns": 1.0,
+     "start": [
+      0,
+      0.29,
+      0.03
+     ],
+     "startSpread": 0.04
+    }
+   },
+   {
+    "type": "airflow",
+    "color0": "#ffffff",
+    "color1": "#ff8a3a",
+    "opacity": 0.8,
+    "width": 0.0014,
+    "head": 0.8,
+    "spiral": {
+     "count": 22,
+     "yTop": 0.287,
+     "yBottom": 0.14,
+     "r0": 0.015,
+     "r1": 0.085,
+     "turns": 1.2,
+     "start": [
+      0,
+      0.292,
+      0.03
+     ],
+     "startSpread": 0.03
+    }
+   }
+  ],
+  "lights": {
+   "key": {
+    "pos": [
+     -1.6,
+     2.6,
+     1.8
+    ],
+    "int": 1.7,
+    "color": "#fff0e0"
+   },
+   "rim": {
+    "pos": [
+     1.8,
+     1.2,
+     -1.6
+    ],
+    "int": 1.2,
+    "color": "#ffd8b0"
+   }
+  },
+  "camera": {
+   "orbit": {
+    "az": 16,
+    "el": 24,
+    "dist": 1.6,
+    "target": [
+     0,
+     0.19,
+     0
+    ]
+   },
+   "fov": 27,
+   "shift": [
+    0.14,
+    0.07
+   ]
+  }
+ },
+ "M4_top": {
+  "size": [
+   3840,
+   2600
+  ],
+  "env": "bright",
+  "envIntensity": 1.1,
+  "exposure": 1.1,
+  "shadow": {
+   "opacity": 0.22,
+   "contact": 0.45
+  },
+  "camera": {
+   "orbit": {
+    "az": 0,
+    "el": 46,
+    "dist": 1.0,
+    "target": [
+     0,
+     0.24,
+     0
+    ]
+   },
+   "fov": 30,
+   "shift": [
+    0,
+    0.1
+   ]
+  },
+  "panel": {
+   "on": true,
+   "digits": "0:35",
+   "active": "std"
+  },
+  "panelBoost": 1.8,
+  "panelEnv": 0.18,
+  "lights": {
+   "key": {
+    "pos": [
+     -1.0,
+     3.4,
+     1.4
+    ],
+    "int": 2.0
+   },
+   "rim": {
+    "pos": [
+     1.8,
+     1.4,
+     -1.6
+    ],
+    "int": 1.4
+   },
+   "fill": {
+    "pos": [
+     1.6,
+     0.8,
+     1.8
+    ],
+    "int": 0.6
+   }
+  }
+ },
+ "M5_open": {
+  "size": [
+   3840,
+   3840
+  ],
+  "env": "bright",
+  "envIntensity": 1.15,
+  "exposure": 1.12,
+  "lid": 95,
+  "shadow": {
+   "opacity": 0.24,
+   "contact": 0.45
+  },
+  "camera": {
+   "orbit": {
+    "az": 28,
+    "el": 40,
+    "dist": 1.4,
+    "target": [
+     0,
+     0.25,
+     -0.03
+    ]
+   },
+   "fov": 27,
+   "shift": [
+    0.12,
+    0.07
+   ]
+  },
+  "steelEnv": 1.0,
+  "lights": {
+   "key": {
+    "pos": [
+     -1.5,
+     2.8,
+     1.9
+    ],
+    "int": 2.4
+   },
+   "rim": {
+    "pos": [
+     1.9,
+     1.3,
+     -1.5
+    ],
+    "int": 1.8
+   },
+   "fill": {
+    "pos": [
+     1.9,
+     0.7,
+     1.6
+    ],
+    "int": 0.55
+   }
+  }
+ },
+ "D01_scene": {
+  "size": [
+   3840,
+   7200
+  ],
+  "env": "cool",
+  "envIntensity": 1.3,
+  "exposure": 1.12,
+  "world": {
+   "type": "lake",
+   "platform": [
+    {
+     "r": 0.36,
+     "h": 0.05,
+     "y": 0,
+     "rim": 0.0016,
+     "color": "#6b7079"
+    }
+   ],
+   "waterY": -0.035,
+   "zenith": "#1d4f8c",
+   "horizon": "#d2e1ee",
+   "deep": "#1a4a80",
+   "mountH": 0.08,
+   "mountA": "#3f5068",
+   "mountB": "#2b3a4e",
+   "glowK": 0.35,
+   "waveAmp": 0.22
+  },
+  "camera": {
+   "orbit": {
+    "az": 24,
+    "el": 10,
+    "dist": 1.9,
+    "target": [
+     0,
+     0.2,
+     0
+    ]
+   },
+   "fov": 34,
+   "shift": [
+    0,
+    0.17
+   ]
+  },
+  "panel": {
+   "on": true,
+   "digits": "0:35",
+   "active": "std"
+  },
+  "panelBoost": 2.0,
+  "panelEnv": 0.2,
+  "lights": {
+   "key": {
+    "pos": [
+     -1.6,
+     2.6,
+     1.8
+    ],
+    "int": 2.7
+   },
+   "rim": {
+    "pos": [
+     1.8,
+     1.2,
+     -1.6
+    ],
+    "int": 2.6
+   },
+   "fill": {
+    "pos": [
+     1.8,
+     0.6,
+     1.6
+    ],
+    "int": 0.75
+   },
+   "hemi": {
+    "int": 0.45,
+    "sky": "#dfeaff",
+    "ground": "#8a96a6"
+   }
+  }
+ },
+ "D03_basket": {
+  "size": [
+   3840,
+   3400
+  ],
+  "env": "cool",
+  "envIntensity": 1.2,
+  "exposure": 1.1,
+  "lid": 95,
+  "shadow": {
+   "opacity": 0,
+   "contact": 0
+  },
+  "camera": {
+   "pos": [
+    0.0,
+    0.62,
+    0.16
+   ],
+   "target": [
+    0,
+    0.2,
+    -0.005
+   ],
+   "fov": 34
+  },
+  "steelEnv": 1.2,
+  "lights": {
+   "key": {
+    "pos": [
+     0.3,
+     3.0,
+     0.8
+    ],
+    "int": 2.2
+   },
+   "rim": {
+    "pos": [
+     1.8,
+     1.4,
+     -1.6
+    ],
+    "int": 1.0
+   },
+   "points": [
+    {
+     "pos": [
+      0,
+      0.33,
+      0.05
+     ],
+     "color": "#e8f0ff",
+     "int": 0.6,
+     "distance": 0.6
+    }
+   ]
+  }
+ },
+ "D04_top": {
+  "size": [
+   3840,
+   3000
+  ],
+  "env": "bright",
+  "envIntensity": 1.1,
+  "exposure": 1.1,
+  "shadow": {
+   "opacity": 0.22,
+   "contact": 0.45
+  },
+  "camera": {
+   "orbit": {
+    "az": 0,
+    "el": 48,
+    "dist": 1.02,
+    "target": [
+     0,
+     0.24,
+     0
+    ]
+   },
+   "fov": 30,
+   "shift": [
+    0,
+    0.12
+   ]
+  },
+  "panel": {
+   "on": true,
+   "digits": "0:35",
+   "active": "std"
+  },
+  "panelBoost": 1.8,
+  "panelEnv": 0.18,
+  "lights": {
+   "key": {
+    "pos": [
+     -1.0,
+     3.4,
+     1.4
+    ],
+    "int": 2.0
+   },
+   "rim": {
+    "pos": [
+     1.8,
+     1.4,
+     -1.6
+    ],
+    "int": 1.4
+   },
+   "fill": {
+    "pos": [
+     1.6,
+     0.8,
+     1.8
+    ],
+    "int": 0.6
+   }
+  }
+ },
+ "D05_warm": {
+  "size": [
+   3840,
+   4400
+  ],
+  "env": "warm",
+  "envIntensity": 1.0,
+  "exposure": 1.05,
+  "shadow": {
+   "opacity": 0,
+   "contact": 0
+  },
+  "xray": {
+   "glass": {
+    "color": "#fff3ea",
+    "opacity": 0.01,
+    "rim": 0.2,
+    "rimPow": 3.0,
+    "rimColor": "#fff6ee",
+    "specAlpha": 0.4,
+    "env": 0.9,
+    "ids": [
+     61,
+     52,
+     60,
+     28,
+     29,
+     30,
+     31,
+     39,
+     57,
+     58,
+     59
+    ]
+   },
+   "semi": {
+    "color": "#ffe6cc",
+    "opacity": 0.03,
+    "rim": 0.3,
+    "rimPow": 2.2,
+    "rimColor": "#ffffff",
+    "specAlpha": 0.4,
+    "ids": [
+     0,
+     77
+    ]
+   },
+   "solid": [
+    36,
+    34,
+    38,
+    35,
+    68,
+    69,
+    96,
+    3,
+    70,
+    71
+   ]
+  },
+  "overrides": [
+   {
+    "ids": [
+     36
+    ],
+    "props": {
+     "color": "#ffd8c0",
+     "emissive": "#ff5a1e",
+     "emissiveIntensity": 0.022500000000000003,
+     "roughness": 0.2
+    }
+   },
+   {
+    "ids": [
+     34
+    ],
+    "props": {
+     "color": "#ffd9a0",
+     "emissive": "#ffa030",
+     "emissiveIntensity": 0.135
+    }
+   }
+  ],
+  "glow": [
+   {
+    "ids": [
+     3
+    ],
+    "color": "#ff3a0a",
+    "intensity": 1.35
+   }
+  ],
+  "fx": [
+   {
+    "type": "water",
+    "level": 0.232,
+    "color": "#ffb47a",
+    "opacity": 0.24,
+    "emissive": "#ff7a30",
+    "emissiveIntensity": 0.135
+   },
+   {
+    "type": "bubbles",
+    "count": 192,
+    "y0": 0.13,
+    "y1": 0.23,
+    "color": "#fff0e0",
+    "size": [
+     0.0008,
+     0.0026
+    ]
+   }
+  ],
+  "lights": {
+   "key": {
+    "pos": [
+     -1.6,
+     2.6,
+     1.8
+    ],
+    "int": 1.7,
+    "color": "#ffe6cc"
+   },
+   "rim": {
+    "pos": [
+     1.8,
+     1.2,
+     -1.6
+    ],
+    "int": 1.3,
+    "color": "#ffc89a"
+   },
+   "points": [
+    {
+     "pos": [
+      0,
+      0.2,
+      0
+     ],
+     "color": "#ff6a2a",
+     "int": 0.3175,
+     "distance": 0.25
+    },
+    {
+     "pos": [
+      0.0,
+      0.22,
+      0.3
+     ],
+     "color": "#ffb070",
+     "int": 0.5,
+     "distance": 0.7
+    }
+   ]
+  },
+  "camera": {
+   "orbit": {
+    "az": 16,
+    "el": 10,
+    "dist": 1.42,
+    "target": [
+     0,
+     0.17,
+     0
+    ]
+   },
+   "fov": 26,
+   "shift": [
+    0,
+    0.03
+   ]
+  }
+ },
+ "D06_hot": {
+  "size": [
+   3840,
+   4400
+  ],
+  "env": "warm",
+  "envIntensity": 1.0,
+  "exposure": 1.05,
+  "shadow": {
+   "opacity": 0,
+   "contact": 0
+  },
+  "xray": {
+   "glass": {
+    "color": "#fff3ea",
+    "opacity": 0.01,
+    "rim": 0.2,
+    "rimPow": 3.0,
+    "rimColor": "#fff6ee",
+    "specAlpha": 0.4,
+    "env": 0.9,
+    "ids": [
+     61,
+     52,
+     60,
+     28,
+     29,
+     30,
+     31,
+     39,
+     57,
+     58,
+     59
+    ]
+   },
+   "semi": {
+    "color": "#ffe6cc",
+    "opacity": 0.03,
+    "rim": 0.3,
+    "rimPow": 2.2,
+    "rimColor": "#ffffff",
+    "specAlpha": 0.4,
+    "ids": [
+     0,
+     77
+    ]
+   },
+   "solid": [
+    36,
+    34,
+    38,
+    35,
+    68,
+    69,
+    96,
+    3,
+    70,
+    71
+   ]
+  },
+  "overrides": [
+   {
+    "ids": [
+     36
+    ],
+    "props": {
+     "color": "#ffd8c0",
+     "emissive": "#ff5a1e",
+     "emissiveIntensity": 0.05,
+     "roughness": 0.2
+    }
+   },
+   {
+    "ids": [
+     34
+    ],
+    "props": {
+     "color": "#ffd9a0",
+     "emissive": "#ffa030",
+     "emissiveIntensity": 0.3
+    }
+   }
+  ],
+  "glow": [
+   {
+    "ids": [
+     3
+    ],
+    "color": "#ff3a0a",
+    "intensity": 3.0
+   }
+  ],
+  "fx": [
+   {
+    "type": "water",
+    "level": 0.232,
+    "color": "#ff9a5a",
+    "opacity": 0.24,
+    "emissive": "#ff5a1e",
+    "emissiveIntensity": 0.3
+   },
+   {
+    "type": "bubbles",
+    "count": 280,
+    "y0": 0.13,
+    "y1": 0.23,
+    "color": "#fff0e0",
+    "size": [
+     0.0008,
+     0.0026
+    ]
+   },
+   {
+    "type": "steam",
+    "count": 70,
+    "y0": 0.3,
+    "y1": 0.47,
+    "opacity": 0.07,
+    "size": 0.07
+   }
+  ],
+  "lights": {
+   "key": {
+    "pos": [
+     -1.6,
+     2.6,
+     1.8
+    ],
+    "int": 1.7,
+    "color": "#ffe6cc"
+   },
+   "rim": {
+    "pos": [
+     1.8,
+     1.2,
+     -1.6
+    ],
+    "int": 1.3,
+    "color": "#ffc89a"
+   },
+   "points": [
+    {
+     "pos": [
+      0,
+      0.2,
+      0
+     ],
+     "color": "#ff6a2a",
+     "int": 0.4,
+     "distance": 0.25
+    },
+    {
+     "pos": [
+      0.0,
+      0.22,
+      0.3
+     ],
+     "color": "#ffb070",
+     "int": 0.5,
+     "distance": 0.7
+    }
+   ]
+  },
+  "camera": {
+   "orbit": {
+    "az": 14,
+    "el": 9,
+    "dist": 1.42,
+    "target": [
+     0,
+     0.17,
+     0
+    ]
+   },
+   "fov": 26,
+   "shift": [
+    0,
+    0.03
+   ]
+  }
+ },
+ "D07_dry": {
+  "size": [
+   3840,
+   4400
+  ],
+  "env": "studio",
+  "envIntensity": 1.0,
+  "exposure": 1.05,
+  "shadow": {
+   "opacity": 0,
+   "contact": 0
+  },
+  "xray": {
+   "glass": {
+    "color": "#fff3ea",
+    "opacity": 0.01,
+    "rim": 0.2,
+    "rimPow": 3.0,
+    "rimColor": "#fff6ee",
+    "specAlpha": 0.4,
+    "env": 0.9,
+    "ids": [
+     61,
+     52,
+     60,
+     28,
+     29,
+     30,
+     31,
+     39,
+     57,
+     58,
+     59
+    ]
+   },
+   "semi": {
+    "color": "#ffe6cc",
+    "opacity": 0.03,
+    "rim": 0.3,
+    "rimPow": 2.2,
+    "rimColor": "#ffffff",
+    "specAlpha": 0.4,
+    "ids": [
+     0,
+     77,
+     70,
+     71,
+     79
+    ]
+   },
+   "solid": [
+    36,
+    34,
+    38,
+    35,
+    68,
+    69,
+    96,
+    80,
+    82,
+    84,
+    85,
+    83,
+    86
+   ]
+  },
+  "glow": [
+   {
+    "ids": [
+     82
+    ],
+    "color": "#ff5a14",
+    "intensity": 2.4
+   }
+  ],
+  "overrides": [
+   {
+    "ids": [
+     36
+    ],
+    "props": {
+     "transparent": true,
+     "opacity": 0.5,
+     "depthWrite": false
+    }
+   },
+   {
+    "ids": [
+     34
+    ],
+    "props": {
+     "transparent": true,
+     "opacity": 0.6,
+     "depthWrite": false
+    }
+   }
+  ],
+  "show": [
+   82
+  ],
+  "fx": [
+   {
+    "type": "airflow",
+    "ribbon": true,
+    "color0": "#fff6ee",
+    "color1": "#ff9a52",
+    "opacity": 1.0,
+    "width": 0.011,
+    "head": 0.86,
+    "fadeIn": 0.18,
+    "spiral": {
+     "count": 14,
+     "yTop": 0.285,
+     "yBottom": 0.13,
+     "r0": 0.02,
+     "r1": 0.09,
+     "turns": 1.0,
+     "start": [
+      0,
+      0.29,
+      0.03
+     ],
+     "startSpread": 0.04
+    }
+   },
+   {
+    "type": "airflow",
+    "color0": "#ffffff",
+    "color1": "#ff8a3a",
+    "opacity": 0.8,
+    "width": 0.0014,
+    "head": 0.8,
+    "spiral": {
+     "count": 22,
+     "yTop": 0.287,
+     "yBottom": 0.14,
+     "r0": 0.015,
+     "r1": 0.085,
+     "turns": 1.2,
+     "start": [
+      0,
+      0.292,
+      0.03
+     ],
+     "startSpread": 0.03
+    }
+   }
+  ],
+  "lights": {
+   "key": {
+    "pos": [
+     -1.6,
+     2.6,
+     1.8
+    ],
+    "int": 1.7,
+    "color": "#fff0e0"
+   },
+   "rim": {
+    "pos": [
+     1.8,
+     1.2,
+     -1.6
+    ],
+    "int": 1.2,
+    "color": "#ffd8b0"
+   }
+  },
+  "camera": {
+   "orbit": {
+    "az": 18,
+    "el": 24,
+    "dist": 1.3,
+    "target": [
+     0,
+     0.19,
+     0
+    ]
+   },
+   "fov": 27,
+   "shift": [
+    0,
+    0.03
+   ]
+  },
+  "project": [
+   [
+    0.0,
+    0.305,
+    -0.03
+   ],
+   [
+    0.035,
+    0.305,
+    0.02
+   ],
+   [
+    0.05,
+    0.2,
+    0.05
+   ]
+  ],
+  "project_labels": [
+   "风机",
+   "PTC 加热",
+   "热风入桶"
+  ]
+ },
+ "D07_panel": {
+  "size": [
+   1400,
+   1400
+  ],
+  "env": "studio",
+  "exposure": 1.1,
+  "panel": {
+   "on": true,
+   "digits": "2:30",
+   "active": "dry"
+  },
+  "panelBoost": 2.0,
+  "panelEnv": 0.12,
+  "shadow": {
+   "opacity": 0,
+   "contact": 0
+  },
+  "camera": {
+   "pos": [
+    0.0,
+    0.775,
+    0.045
+   ],
+   "target": [
+    0,
+    0.338,
+    -0.005
+   ],
+   "fov": 30
+  },
+  "lights": {
+   "key": {
+    "pos": [
+     -1.0,
+     3.4,
+     1.4
+    ],
+    "int": 2.0
+   },
+   "rim": {
+    "pos": [
+     1.8,
+     1.4,
+     -1.6
+    ],
+    "int": 1.4
+   },
+   "fill": {
+    "pos": [
+     1.6,
+     0.8,
+     1.8
+    ],
+    "int": 0.6
+   }
+  }
+ },
+ "D08_macro": {
+  "size": [
+   3840,
+   3600
+  ],
+  "env": "bright",
+  "envIntensity": 1.3,
+  "exposure": 1.12,
+  "lid": 95,
+  "shadow": {
+   "opacity": 0,
+   "contact": 0
+  },
+  "steelEnv": 1.15,
+  "camera": {
+   "pos": [
+    0.03,
+    0.43,
+    0.13
+   ],
+   "target": [
+    0.0,
+    0.17,
+    -0.06
+   ],
+   "fov": 40
+  },
+  "lights": {
+   "key": {
+    "pos": [
+     0.4,
+     3.0,
+     1.2
+    ],
+    "int": 2.4
+   },
+   "rim": {
+    "pos": [
+     1.8,
+     1.4,
+     -1.6
+    ],
+    "int": 1.0
+   },
+   "points": [
+    {
+     "pos": [
+      0.02,
+      0.36,
+      0.06
+     ],
+     "color": "#ffffff",
+     "int": 0.9,
+     "distance": 0.6
+    }
+   ]
+  }
+ },
+ "D09_wash": {
+  "size": [
+   3840,
+   3600
+  ],
+  "env": "bright",
+  "envIntensity": 1.2,
+  "exposure": 1.1,
+  "lid": 95,
+  "background": "#9aa4ae",
+  "shadow": {
+   "opacity": 0,
+   "contact": 0
+  },
+  "camera": {
+   "pos": [
+    0.0,
+    0.6,
+    0.2
+   ],
+   "target": [
+    0,
+    0.2,
+    -0.01
+   ],
+   "fov": 28
+  },
+  "basket": 0.6,
+  "fx": [
+   {
+    "type": "vortex",
+    "y": 0.22,
+    "depth": 0.04,
+    "radius": 0.094,
+    "color": "#3fa4ff",
+    "opacity": 0.62,
+    "emissive": "#0a4c8c",
+    "emissiveIntensity": 0.3,
+    "sheets": 10,
+    "sheetH": 0.035,
+    "drops": 260,
+    "dropH": 0.085
+   }
+  ],
+  "lights": {
+   "key": {
+    "pos": [
+     0.3,
+     3.0,
+     1.0
+    ],
+    "int": 2.4
+   },
+   "rim": {
+    "pos": [
+     1.8,
+     1.4,
+     -1.6
+    ],
+    "int": 1.2
+   },
+   "points": [
+    {
+     "pos": [
+      0,
+      0.36,
+      0.05
+     ],
+     "color": "#e8f4ff",
+     "int": 0.7,
+     "distance": 0.6
+    }
+   ]
+  }
+ },
+ "D10_spin": {
+  "size": [
+   3840,
+   3200
+  ],
+  "env": "cool",
+  "envIntensity": 1.3,
+  "exposure": 1.12,
+  "lid": 95,
+  "background": "#1b2433",
+  "shadow": {
+   "opacity": 0,
+   "contact": 0
+  },
+  "camera": {
+   "pos": [
+    0.0,
+    0.6,
+    0.17
+   ],
+   "target": [
+    0,
+    0.2,
+    -0.01
+   ],
+   "fov": 29
+  },
+  "steelEnv": 1.25,
+  "motionBlur": {
+   "samples": 24,
+   "from": 0.0,
+   "to": 0.55
+  },
+  "lights": {
+   "key": {
+    "pos": [
+     0.3,
+     3.0,
+     1.0
+    ],
+    "int": 2.2
+   },
+   "rim": {
+    "pos": [
+     1.8,
+     1.4,
+     -1.6
+    ],
+    "int": 1.6,
+    "color": "#cfe0ff"
+   },
+   "points": [
+    {
+     "pos": [
+      0,
+      0.36,
+      0.05
+     ],
+     "color": "#e8f0ff",
+     "int": 0.7,
+     "distance": 0.6
+    }
+   ]
+  }
+ },
+ "D11_rear": {
+  "size": [
+   3840,
+   3000
+  ],
+  "env": "dark",
+  "envIntensity": 1.4,
+  "exposure": 1.15,
+  "yaw": 180,
+  "shadow": {
+   "opacity": 0.35,
+   "contact": 0.6
+  },
+  "camera": {
+   "pos": [
+    0.0,
+    0.14,
+    0.62
+   ],
+   "target": [
+    0,
+    0.07,
+    0.1
+   ],
+   "fov": 30
+  },
+  "lights": {
+   "key": {
+    "pos": [
+     -1.6,
+     2.4,
+     1.2
+    ],
+    "int": 1.6
+   },
+   "rim": {
+    "pos": [
+     1.8,
+     1.0,
+     -1.4
+    ],
+    "int": 2.6,
+    "color": "#dfe8ff"
+   },
+   "fill": {
+    "pos": [
+     1.5,
+     0.5,
+     1.5
+    ],
+    "int": 0.25
+   },
+   "hemi": {
+    "int": 0.15
+   }
+  },
+  "project": [
+   [
+    0.041,
+    0.025,
+    -0.128
+   ],
+   [
+    0.0,
+    0.026,
+    -0.13
+   ],
+   [
+    -0.042,
+    0.03,
+    -0.134
+   ]
+  ],
+  "project_labels": [
+   "排水口",
+   "电源线",
+   "进水口"
+  ]
+ },
+ "D12_open": {
+  "size": [
+   3840,
+   4000
+  ],
+  "env": "bright",
+  "envIntensity": 1.15,
+  "exposure": 1.12,
+  "lid": 95,
+  "shadow": {
+   "opacity": 0.24,
+   "contact": 0.45
+  },
+  "camera": {
+   "orbit": {
+    "az": 18,
+    "el": 30,
+    "dist": 1.32,
+    "target": [
+     0,
+     0.29,
+     -0.06
+    ]
+   },
+   "fov": 28,
+   "shift": [
+    0,
+    0.04
+   ]
+  },
+  "lights": {
+   "key": {
+    "pos": [
+     -1.5,
+     2.8,
+     1.9
+    ],
+    "int": 2.4
+   },
+   "rim": {
+    "pos": [
+     1.9,
+     1.3,
+     -1.5
+    ],
+    "int": 1.8
+   },
+   "fill": {
+    "pos": [
+     1.9,
+     0.7,
+     1.6
+    ],
+    "int": 0.55
+   }
+  },
+  "project": [
+   {
+    "part": 84,
+    "at": [
+     0.5,
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "part": 79,
+    "at": [
+     0.12,
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "part": 36,
+    "at": [
+     0.75,
+     1.0,
+     0.6
+    ]
+   }
+  ]
+ },
+ "D13_springs": {
+  "size": [
+   3840,
+   3800
+  ],
+  "env": "cool",
+  "envIntensity": 1.0,
+  "exposure": 1.05,
+  "shadow": {
+   "opacity": 0,
+   "contact": 0
+  },
+  "camera": {
+   "orbit": {
+    "az": 30,
+    "el": 12,
+    "dist": 1.32,
+    "target": [
+     0,
+     0.16,
+     0
+    ]
+   },
+   "fov": 26,
+   "shift": [
+    0,
+    0.03
+   ]
+  },
+  "xray": {
+   "glass": {
+    "color": "#bfe3ff",
+    "opacity": 0.012,
+    "rim": 0.3,
+    "rimPow": 2.6,
+    "rimColor": "#9fd6ff",
+    "specAlpha": 0.45,
+    "ids": [
+     61,
+     52,
+     60,
+     28,
+     29,
+     30,
+     31,
+     39,
+     57,
+     58,
+     59,
+     70,
+     71
+    ]
+   },
+   "solid": [
+    7,
+    9,
+    11,
+    13,
+    15,
+    37,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45
+   ],
+   "semi": {
+    "color": "#bfe3ff",
+    "opacity": 0.04,
+    "rim": 0.4,
+    "rimPow": 2.2,
+    "rimColor": "#bfe6ff",
+    "specAlpha": 0.4,
+    "ids": [
+     0,
+     77,
+     36,
+     34,
+     38,
+     35,
+     68,
+     69,
+     96
+    ]
+   }
+  },
+  "glow": [
+   {
+    "ids": [
+     7,
+     9,
+     11,
+     13,
+     15,
+     37,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45
+    ],
+    "color": "#2fb8ff",
+    "intensity": 0.9
+   }
+  ],
+  "lights": {
+   "key": {
+    "pos": [
+     -1.6,
+     2.6,
+     1.8
+    ],
+    "int": 1.6,
+    "color": "#e6f2ff"
+   },
+   "rim": {
+    "pos": [
+     1.8,
+     1.2,
+     -1.6
+    ],
+    "int": 1.6,
+    "color": "#bfe0ff"
+   }
+  }
+ },
+ "D14_panel": {
+  "size": [
+   3400,
+   2200
+  ],
+  "env": "dark",
+  "envIntensity": 1.3,
+  "exposure": 1.12,
+  "panel": {
+   "on": true,
+   "digits": "0:35",
+   "active": "std"
+  },
+  "panelBoost": 2.0,
+  "panelEnv": 0.25,
+  "shadow": {
+   "opacity": 0,
+   "contact": 0
+  },
+  "camera": {
+   "pos": [
+    0.12,
+    0.56,
+    0.36
+   ],
+   "target": [
+    0,
+    0.33,
+    -0.01
+   ],
+   "fov": 26
+  },
+  "lights": {
+   "key": {
+    "pos": [
+     -1.6,
+     2.4,
+     1.2
+    ],
+    "int": 1.6
+   },
+   "rim": {
+    "pos": [
+     1.8,
+     1.0,
+     -1.4
+    ],
+    "int": 2.6,
+    "color": "#dfe8ff"
+   },
+   "fill": {
+    "pos": [
+     1.5,
+     0.5,
+     1.5
+    ],
+    "int": 0.25
+   },
+   "hemi": {
+    "int": 0.15
+   }
+  },
+  "background": "#141518"
+ },
+ "D14_spout": {
+  "size": [
+   1640,
+   1640
+  ],
+  "env": "dark",
+  "envIntensity": 1.5,
+  "exposure": 1.1,
+  "shadow": {
+   "opacity": 0,
+   "contact": 0
+  },
+  "background": "#141518",
+  "camera": {
+   "pos": [
+    0.0,
+    0.4,
+    0.46
+   ],
+   "target": [
+    0,
+    0.305,
+    0.13
+   ],
+   "fov": 20
+  },
+  "lights": {
+   "key": {
+    "pos": [
+     -1.6,
+     2.4,
+     1.2
+    ],
+    "int": 1.8
+   },
+   "rim": {
+    "pos": [
+     1.8,
+     1.0,
+     -1.4
+    ],
+    "int": 2.8,
+    "color": "#dfe8ff"
+   },
+   "fill": {
+    "pos": [
+     1.5,
+     0.5,
+     1.5
+    ],
+    "int": 0.4
+   },
+   "hemi": {
+    "int": 0.2
+   }
+  }
+ },
+ "D14_edge": {
+  "size": [
+   1640,
+   1640
+  ],
+  "env": "dark",
+  "envIntensity": 1.5,
+  "exposure": 1.15,
+  "shadow": {
+   "opacity": 0,
+   "contact": 0
+  },
+  "background": "#141518",
+  "camera": {
+   "pos": [
+    0.46,
+    0.36,
+    0.4
+   ],
+   "target": [
+    0.13,
+    0.27,
+    0.12
+   ],
+   "fov": 24
+  },
+  "lights": {
+   "key": {
+    "pos": [
+     -1.6,
+     2.4,
+     1.2
+    ],
+    "int": 1.8
+   },
+   "rim": {
+    "pos": [
+     1.8,
+     1.0,
+     -1.4
+    ],
+    "int": 2.8,
+    "color": "#dfe8ff"
+   },
+   "fill": {
+    "pos": [
+     1.5,
+     0.5,
+     1.5
+    ],
+    "int": 0.4
+   },
+   "hemi": {
+    "int": 0.2
+   }
+  }
+ },
+ "D14_base": {
+  "size": [
+   3400,
+   1600
+  ],
+  "env": "dark",
+  "envIntensity": 1.5,
+  "exposure": 1.15,
+  "shadow": {
+   "opacity": 0.35,
+   "contact": 0.6
+  },
+  "background": "#141518",
+  "camera": {
+   "pos": [
+    0.4,
+    0.12,
+    0.6
+   ],
+   "target": [
+    0.06,
+    0.05,
+    0.1
+   ],
+   "fov": 20
+  },
+  "lights": {
+   "key": {
+    "pos": [
+     -1.6,
+     2.4,
+     1.2
+    ],
+    "int": 1.8
+   },
+   "rim": {
+    "pos": [
+     1.8,
+     1.0,
+     -1.4
+    ],
+    "int": 2.8,
+    "color": "#dfe8ff"
+   },
+   "fill": {
+    "pos": [
+     1.5,
+     0.5,
+     1.5
+    ],
+    "int": 0.4
+   },
+   "hemi": {
+    "int": 0.2
+   }
+  }
+ },
+ "D15_front": {
+  "size": [
+   2600,
+   2800
+  ],
+  "env": "bright",
+  "envIntensity": 1.1,
+  "exposure": 1.12,
+  "panel": {
+   "on": true,
+   "digits": "0:35",
+   "active": "std"
+  },
+  "panelBoost": 1.4,
+  "shadow": {
+   "opacity": 0.2,
+   "contact": 0.5
+  },
+  "camera": {
+   "orbit": {
+    "az": 0,
+    "el": 6,
+    "dist": 2.2,
+    "target": [
+     0,
+     0.17,
+     0
+    ]
+   },
+   "fov": 14
+  },
+  "lights": {
+   "key": {
+    "pos": [
+     -1.5,
+     2.8,
+     1.9
+    ],
+    "int": 2.4
+   },
+   "rim": {
+    "pos": [
+     1.9,
+     1.3,
+     -1.5
+    ],
+    "int": 1.8
+   },
+   "fill": {
+    "pos": [
+     1.9,
+     0.7,
+     1.6
+    ],
+    "int": 0.55
+   }
+  },
+  "project": [
+   [
+    -0.1595,
+    0.0,
+    0.16
+   ],
+   [
+    0.1595,
+    0.0,
+    0.16
+   ],
+   [
+    -0.1595,
+    0.339,
+    0.16
+   ],
+   [
+    0.1595,
+    0.339,
+    0.16
+   ],
+   [
+    0.1595,
+    0.0,
+    -0.16
+   ]
+  ],
+  "project_labels": [
+   "左下前",
+   "右下前",
+   "左上前",
+   "右上前",
+   "右下后"
+  ]
+ }
+}

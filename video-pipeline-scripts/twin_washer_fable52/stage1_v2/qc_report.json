@@ -1,0 +1,1407 @@
+{
+ "script": "stage1-cal-2026.11",
+ "blender": "4.2.3 LTS",
+ "device": "OPTIX",
+ "stage": "graphite",
+ "samples": 64,
+ "res": "1080x1920",
+ "percent": 100,
+ "parts_map": "/content/drive/MyDrive/Colab_Blender_Renders/twin_washer_fable52/parts_map_twin_sanitized.json",
+ "hidden_ids": [
+  38,
+  51,
+  80,
+  101,
+  121,
+  141
+ ],
+ "paint": {
+  "grey": {
+   "base": [
+    0.235,
+    0.245,
+    0.265
+   ],
+   "metallic": 0.9,
+   "rough_lo": 0.22,
+   "rough_hi": 0.26,
+   "spec_tint": [
+    0.86,
+    0.88,
+    0.92
+   ],
+   "coat": 0.5,
+   "coat_rough": 0.06,
+   "coat_ior": 1.5,
+   "flake_scale": 9000.0,
+   "flake_strength": 0.035
+  },
+  "white": {
+   "base": [
+    0.8,
+    0.8,
+    0.78
+   ],
+   "pearl": [
+    0.79,
+    0.8,
+    0.84
+   ],
+   "metallic": 0.0,
+   "rough": 0.3,
+   "coat": 0.8,
+   "coat_rough": 0.04,
+   "coat_ior": 1.5,
+   "sheen": 0.12,
+   "sheen_rough": 0.35,
+   "sheen_tint": [
+    1.0,
+    0.985,
+    0.96
+   ]
+  }
+ },
+ "targets": {
+  "grey_Lstar": [
+   34.0,
+   60.0
+  ],
+  "white_Lstar_min": 84.0,
+  "delta_Lstar_min": 26.0
+ },
+ "unmapped_objects": [],
+ "panel_labels": "ok (Noto Sans CJK JP Bold)",
+ "views": [
+  {
+   "file": "01_vert_grey_closed_display.png",
+   "render_s": 13.6,
+   "variant": "vertical",
+   "luminance_Lstar": {
+    "grey0": {
+     "n_all": 5409,
+     "L_all_median": 43.0,
+     "L_all_p10": 20.89,
+     "L_all_p90": 70.0,
+     "n_front": 2971,
+     "L_front_median": 41.23,
+     "L_median": 41.23
+    }
+   },
+   "luminance_verdict": {
+    "grey0": {
+     "grey_in_range": true,
+     "target": [
+      34.0,
+      60.0
+     ],
+     "L": 41.23
+    }
+   },
+   "instances": {
+    "grey0": {
+     "corrections_applied": [
+      [
+       "tub_assembly_upper",
+       96
+      ],
+      [
+       "door_fasteners_upper",
+       4
+      ],
+      [
+       "hinge_block_upper",
+       6
+      ],
+      [
+       "bezel_latch_slot_upper",
+       6
+      ],
+      [
+       "bezel_discs_inward_upper",
+       0
+      ],
+      [
+       "tub_assembly_lower",
+       73
+      ],
+      [
+       "door_fasteners_lower",
+       4
+      ],
+      [
+       "hinge_block_lower",
+       6
+      ],
+      [
+       "bezel_latch_slot_lower",
+       6
+      ],
+      [
+       "bezel_discs_inward_lower",
+       0
+      ]
+     ],
+     "panel_ray_miss": {
+      "upper": 0,
+      "lower": 0
+     },
+     "floor_snap_mm": -0.0,
+     "bbox_mm": [
+      318.3,
+      339.2,
+      679.1
+     ],
+     "lifters": {
+      "104": {
+       "present": true,
+       "same_color": true,
+       "on_drum_pivot": true
+      },
+      "185": {
+       "present": true,
+       "same_color": true,
+       "on_drum_pivot": true
+      },
+      "205": {
+       "present": true,
+       "same_color": true,
+       "on_drum_pivot": true
+      },
+      "50": {
+       "present": true,
+       "same_color": true,
+       "on_drum_pivot": true
+      },
+      "169": {
+       "present": true,
+       "same_color": true,
+       "on_drum_pivot": true
+      },
+      "209": {
+       "present": true,
+       "same_color": true,
+       "on_drum_pivot": true
+      }
+     },
+     "drum_sync": {
+      "upper": {
+       "rel_matrix_err": 5.2e-08,
+       "probe_deg": 37.0,
+       "lifter_rotated_deg": 37.0,
+       "pass": true
+      },
+      "lower": {
+       "rel_matrix_err": 3e-08,
+       "probe_deg": 37.0,
+       "lifter_rotated_deg": 37.0,
+       "pass": true
+      }
+     },
+     "hinge_latch_side": {
+      "upper": {
+       "hinge_left": true,
+       "latch_right": true,
+       "door_center_x_mm": -3.7
+      },
+      "lower": {
+       "hinge_left": true,
+       "latch_right": true,
+       "door_center_x_mm": -3.7
+      }
+     },
+     "panel_upright": {
+      "upper": {
+       "up_dot_worldZ": 1.0,
+       "upright": true,
+       "state": "wash_0032"
+      },
+      "lower": {
+       "up_dot_worldZ": 1.0,
+       "upright": true,
+       "state": "idle_En"
+      }
+     },
+     "dims_check_mm": {
+      "expected_WxDxH": [
+       318.3,
+       339.2,
+       679.2
+      ],
+      "bbox_WxDxH": [
+       318.3,
+       339.2,
+       679.1
+      ],
+      "delta": [
+       0.0,
+       0.0,
+       -0.1
+      ]
+     }
+    }
+   }
+  },
+  {
+   "file": "02_vert_white_closed_display.png",
+   "render_s": 13.6,
+   "variant": "vertical",
+   "luminance_Lstar": {
+    "white0": {
+     "n_all": 5409,
+     "L_all_median": 91.89,
+     "L_all_p10": 73.4,
+     "L_all_p90": 96.97,
+     "n_front": 2971,
+     "L_front_median": 90.81,
+     "L_median": 90.81
+    }
+   },
+   "luminance_verdict": {
+    "white0": {
+     "white_bright": true,
+     "target_min": 84.0,
+     "L": 90.81
+    }
+   },
+   "instances": {
+    "white0": {
+     "corrections_applied": [
+      [
+       "tub_assembly_upper",
+       96
+      ],
+      [
+       "door_fasteners_upper",
+       4
+      ],
+      [
+       "hinge_block_upper",
+       6
+      ],
+      [
+       "bezel_latch_slot_upper",
+       6
+      ],
+      [
+       "bezel_discs_inward_upper",
+       0
+      ],
+      [
+       "tub_assembly_lower",
+       73
+      ],
+      [
+       "door_fasteners_lower",
+       4
+      ],
+      [
+       "hinge_block_lower",
+       6
+      ],
+      [
+       "bezel_latch_slot_lower",
+       6
+      ],
+      [
+       "bezel_discs_inward_lower",
+       0
+      ]
+     ],
+     "panel_ray_miss": {
+      "upper": 0,
+      "lower": 0
+     },
+     "floor_snap_mm": -0.0,
+     "bbox_mm": [
+      318.3,
+      339.2,
+      679.1
+     ],
+     "lifters": {
+      "104": {
+       "present": true,
+       "same_color": true,
+       "on_drum_pivot": true
+      },
+      "185": {
+       "present": true,
+       "same_color": true,
+       "on_drum_pivot": true
+      },
+      "205": {
+       "present": true,
+       "same_color": true,
+       "on_drum_pivot": true
+      },
+      "50": {
+       "present": true,
+       "same_color": true,
+       "on_drum_pivot": true
+      },
+      "169": {
+       "present": true,
+       "same_color": true,
+       "on_drum_pivot": true
+      },
+      "209": {
+       "present": true,
+       "same_color": true,
+       "on_drum_pivot": true
+      }
+     },
+     "drum_sync": {
+      "upper": {
+       "rel_matrix_err": 5.2e-08,
+       "probe_deg": 37.0,
+       "lifter_rotated_deg": 37.0,
+       "pass": true
+      },
+      "lower": {
+       "rel_matrix_err": 3e-08,
+       "probe_deg": 37.0,
+       "lifter_rotated_deg": 37.0,
+       "pass": true
+      }
+     },
+     "hinge_latch_side": {
+      "upper": {
+       "hinge_left": true,
+       "latch_right": true,
+       "door_center_x_mm": -3.7
+      },
+      "lower": {
+       "hinge_left": true,
+       "latch_right": true,
+       "door_center_x_mm": -3.7
+      }
+     },
+     "panel_upright": {
+      "upper": {
+       "up_dot_worldZ": 1.0,
+       "upright": true,
+       "state": "idle_En"
+      },
+      "lower": {
+       "up_dot_worldZ": 1.0,
+       "upright": true,
+       "state": "spin_0006"
+      }
+     },
+     "dims_check_mm": {
+      "expected_WxDxH": [
+       318.3,
+       339.2,
+       679.2
+      ],
+      "bbox_WxDxH": [
+       318.3,
+       339.2,
+       679.1
+      ],
+      "delta": [
+       0.0,
+       0.0,
+       -0.1
+      ]
+     }
+    }
+   }
+  },
+  {
+   "file": "03_vert_duo_color_compare.png",
+   "render_s": 14.6,
+   "variant": "vertical",
+   "luminance_Lstar": {
+    "grey0": {
+     "n_all": 1457,
+     "L_all_median": 50.49,
+     "L_all_p10": 26.04,
+     "L_all_p90": 76.41,
+     "n_front": 1031,
+     "L_front_median": 51.41,
+     "L_median": 51.41
+    },
+    "white1": {
+     "n_all": 1469,
+     "L_all_median": 92.46,
+     "L_all_p10": 55.29,
+     "L_all_p90": 97.26,
+     "n_front": 915,
+     "L_front_median": 92.69,
+     "L_median": 92.69
+    }
+   },
+   "luminance_verdict": {
+    "grey0": {
+     "grey_in_range": true,
+     "target": [
+      34.0,
+      60.0
+     ],
+     "L": 51.41
+    },
+    "white1": {
+     "white_bright": true,
+     "target_min": 84.0,
+     "L": 92.69
+    },
+    "duo_delta_L": {
+     "delta": 41.28,
+     "min": 26.0,
+     "pass": true
+    }
+   },
+   "instances": {
+    "grey0": {
+     "corrections_applied": [
+      [
+       "tub_assembly_upper",
+       96
+      ],
+      [
+       "door_fasteners_upper",
+       4
+      ],
+      [
+       "hinge_block_upper",
+       6
+      ],
+      [
+       "bezel_latch_slot_upper",
+       6
+      ],
+      [
+       "bezel_discs_inward_upper",
+       0
+      ],
+      [
+       "tub_assembly_lower",
+       73
+      ],
+      [
+       "door_fasteners_lower",
+       4
+      ],
+      [
+       "hinge_block_lower",
+       6
+      ],
+      [
+       "bezel_latch_slot_lower",
+       6
+      ],
+      [
+       "bezel_discs_inward_lower",
+       0
+      ]
+     ],
+     "panel_ray_miss": {
+      "upper": 0,
+      "lower": 0
+     },
+     "floor_snap_mm": -0.0,
+     "bbox_mm": [
+      318.3,
+      339.2,
+      679.1
+     ],
+     "lifters": {
+      "104": {
+       "present": true,
+       "same_color": true,
+       "on_drum_pivot": true
+      },
+      "185": {
+       "present": true,
+       "same_color": true,
+       "on_drum_pivot": true
+      },
+      "205": {
+       "present": true,
+       "same_color": true,
+       "on_drum_pivot": true
+      },
+      "50": {
+       "present": true,
+       "same_color": true,
+       "on_drum_pivot": true
+      },
+      "169": {
+       "present": true,
+       "same_color": true,
+       "on_drum_pivot": true
+      },
+      "209": {
+       "present": true,
+       "same_color": true,
+       "on_drum_pivot": true
+      }
+     },
+     "drum_sync": {
+      "upper": {
+       "rel_matrix_err": 8.3e-08,
+       "probe_deg": 37.0,
+       "lifter_rotated_deg": 37.0,
+       "pass": true
+      },
+      "lower": {
+       "rel_matrix_err": 7.8e-08,
+       "probe_deg": 37.0,
+       "lifter_rotated_deg": 37.0,
+       "pass": true
+      }
+     },
+     "hinge_latch_side": {
+      "upper": {
+       "hinge_left": true,
+       "latch_right": true,
+       "door_center_x_mm": -218.7
+      },
+      "lower": {
+       "hinge_left": true,
+       "latch_right": true,
+       "door_center_x_mm": -218.7
+      }
+     },
+     "panel_upright": {
+      "upper": {
+       "up_dot_worldZ": 1.0,
+       "upright": true,
+       "state": "wash_0032"
+      },
+      "lower": {
+       "up_dot_worldZ": 1.0,
+       "upright": true,
+       "state": "idle_En"
+      }
+     },
+     "dims_check_mm": {
+      "expected_WxDxH": [
+       318.3,
+       339.2,
+       679.2
+      ],
+      "bbox_WxDxH": [
+       318.3,
+       339.2,
+       679.1
+      ],
+      "delta": [
+       0.0,
+       0.0,
+       -0.1
+      ]
+     }
+    },
+    "white1": {
+     "corrections_applied": [
+      [
+       "tub_assembly_upper",
+       96
+      ],
+      [
+       "door_fasteners_upper",
+       4
+      ],
+      [
+       "hinge_block_upper",
+       6
+      ],
+      [
+       "bezel_latch_slot_upper",
+       6
+      ],
+      [
+       "bezel_discs_inward_upper",
+       0
+      ],
+      [
+       "tub_assembly_lower",
+       73
+      ],
+      [
+       "door_fasteners_lower",
+       4
+      ],
+      [
+       "hinge_block_lower",
+       6
+      ],
+      [
+       "bezel_latch_slot_lower",
+       6
+      ],
+      [
+       "bezel_discs_inward_lower",
+       0
+      ]
+     ],
+     "panel_ray_miss": {
+      "upper": 0,
+      "lower": 0
+     },
+     "floor_snap_mm": -0.0,
+     "bbox_mm": [
+      318.3,
+      339.2,
+      679.1
+     ],
+     "lifters": {
+      "104": {
+       "present": true,
+       "same_color": true,
+       "on_drum_pivot": true
+      },
+      "185": {
+       "present": true,
+       "same_color": true,
+       "on_drum_pivot": true
+      },
+      "205": {
+       "present": true,
+       "same_color": true,
+       "on_drum_pivot": true
+      },
+      "50": {
+       "present": true,
+       "same_color": true,
+       "on_drum_pivot": true
+      },
+      "169": {
+       "present": true,
+       "same_color": true,
+       "on_drum_pivot": true
+      },
+      "209": {
+       "present": true,
+       "same_color": true,
+       "on_drum_pivot": true
+      }
+     },
+     "drum_sync": {
+      "upper": {
+       "rel_matrix_err": 5.2e-08,
+       "probe_deg": 37.0,
+       "lifter_rotated_deg": 37.0,
+       "pass": true
+      },
+      "lower": {
+       "rel_matrix_err": 3e-08,
+       "probe_deg": 37.0,
+       "lifter_rotated_deg": 37.0,
+       "pass": true
+      }
+     },
+     "hinge_latch_side": {
+      "upper": {
+       "hinge_left": true,
+       "latch_right": true,
+       "door_center_x_mm": 211.3
+      },
+      "lower": {
+       "hinge_left": true,
+       "latch_right": true,
+       "door_center_x_mm": 211.3
+      }
+     },
+     "panel_upright": {
+      "upper": {
+       "up_dot_worldZ": 1.0,
+       "upright": true,
+       "state": "wash_0032"
+      },
+      "lower": {
+       "up_dot_worldZ": 1.0,
+       "upright": true,
+       "state": "idle_En"
+      }
+     },
+     "dims_check_mm": {
+      "expected_WxDxH": [
+       318.3,
+       339.2,
+       679.2
+      ],
+      "bbox_WxDxH": [
+       318.3,
+       339.2,
+       679.1
+      ],
+      "delta": [
+       0.0,
+       0.0,
+       -0.1
+      ]
+     }
+    }
+   }
+  },
+  {
+   "file": "04_vert_open_doors_drums.png",
+   "render_s": 13.2,
+   "variant": "vertical",
+   "luminance_Lstar": {
+    "white0": {
+     "n_all": 6120,
+     "L_all_median": 93.49,
+     "L_all_p10": 78.27,
+     "L_all_p90": 99.92,
+     "n_front": 3054,
+     "L_front_median": 96.88,
+     "L_median": 96.88
+    }
+   },
+   "luminance_verdict": {
+    "white0": {
+     "white_bright": true,
+     "target_min": 84.0,
+     "L": 96.88
+    }
+   },
+   "instances": {
+    "white0": {
+     "corrections_applied": [
+      [
+       "tub_assembly_upper",
+       96
+      ],
+      [
+       "door_fasteners_upper",
+       4
+      ],
+      [
+       "hinge_block_upper",
+       6
+      ],
+      [
+       "bezel_latch_slot_upper",
+       6
+      ],
+      [
+       "bezel_discs_inward_upper",
+       0
+      ],
+      [
+       "tub_assembly_lower",
+       73
+      ],
+      [
+       "door_fasteners_lower",
+       4
+      ],
+      [
+       "hinge_block_lower",
+       6
+      ],
+      [
+       "bezel_latch_slot_lower",
+       6
+      ],
+      [
+       "bezel_discs_inward_lower",
+       0
+      ]
+     ],
+     "panel_ray_miss": {
+      "upper": 0,
+      "lower": 0
+     },
+     "floor_snap_mm": -0.0,
+     "bbox_mm": [
+      318.3,
+      339.2,
+      679.1
+     ],
+     "lifters": {
+      "104": {
+       "present": true,
+       "same_color": true,
+       "on_drum_pivot": true
+      },
+      "185": {
+       "present": true,
+       "same_color": true,
+       "on_drum_pivot": true
+      },
+      "205": {
+       "present": true,
+       "same_color": true,
+       "on_drum_pivot": true
+      },
+      "50": {
+       "present": true,
+       "same_color": true,
+       "on_drum_pivot": true
+      },
+      "169": {
+       "present": true,
+       "same_color": true,
+       "on_drum_pivot": true
+      },
+      "209": {
+       "present": true,
+       "same_color": true,
+       "on_drum_pivot": true
+      }
+     },
+     "drum_sync": {
+      "upper": {
+       "rel_matrix_err": 5.2e-08,
+       "probe_deg": 37.0,
+       "lifter_rotated_deg": 37.0,
+       "pass": true
+      },
+      "lower": {
+       "rel_matrix_err": 3e-08,
+       "probe_deg": 37.0,
+       "lifter_rotated_deg": 37.0,
+       "pass": true
+      }
+     },
+     "hinge_latch_side": {
+      "upper": {
+       "hinge_left": true,
+       "latch_right": true,
+       "door_center_x_mm": -3.7
+      },
+      "lower": {
+       "hinge_left": true,
+       "latch_right": true,
+       "door_center_x_mm": -3.7
+      }
+     },
+     "panel_upright": {
+      "upper": {
+       "up_dot_worldZ": 1.0,
+       "upright": true,
+       "state": "idle_En"
+      },
+      "lower": {
+       "up_dot_worldZ": 1.0,
+       "upright": true,
+       "state": "idle_En"
+      }
+     },
+     "dims_check_mm": {
+      "expected_WxDxH": [
+       318.3,
+       339.2,
+       679.2
+      ],
+      "bbox_WxDxH": [
+       318.3,
+       339.2,
+       679.1
+      ],
+      "delta": [
+       0.0,
+       0.0,
+       -0.1
+      ]
+     },
+     "door_collision": {
+      "upper": {
+       "angle_deg": 100.0,
+       "fixed_parts_checked": 3,
+       "contacts_closed": 0,
+       "contacts_open": 1370,
+       "new_contacts": {
+        "TW_white0_89_g89(id 89)": 93,
+        "TW_white0_30_g30(id 30)": 400,
+        "TW_white0_0_g0(id 0)": 877
+       },
+       "pass": false
+      },
+      "lower": {
+       "angle_deg": 100.0,
+       "fixed_parts_checked": 3,
+       "contacts_closed": 0,
+       "contacts_open": 1367,
+       "new_contacts": {
+        "TW_white0_237_g237(id 237)": 412,
+        "TW_white0_148_g148(id 148)": 91,
+        "TW_white0_0_g0(id 0)": 864
+       },
+       "pass": false
+      }
+     }
+    }
+   }
+  },
+  {
+   "file": "05_horiz_duo_color_display.png",
+   "render_s": 15.8,
+   "variant": "horizontal",
+   "luminance_Lstar": {
+    "white0": {
+     "n_all": 1776,
+     "L_all_median": 92.88,
+     "L_all_p10": 44.41,
+     "L_all_p90": 98.08,
+     "n_front": 1077,
+     "L_front_median": 93.7,
+     "L_median": 93.7
+    },
+    "grey1": {
+     "n_all": 1677,
+     "L_all_median": 56.79,
+     "L_all_p10": 22.33,
+     "L_all_p90": 83.9,
+     "n_front": 1130,
+     "L_front_median": 55.57,
+     "L_median": 55.57
+    }
+   },
+   "luminance_verdict": {
+    "grey1": {
+     "grey_in_range": true,
+     "target": [
+      34.0,
+      60.0
+     ],
+     "L": 55.57
+    },
+    "white0": {
+     "white_bright": true,
+     "target_min": 84.0,
+     "L": 93.7
+    },
+    "duo_delta_L": {
+     "delta": 38.13,
+     "min": 26.0,
+     "pass": true
+    }
+   },
+   "instances": {
+    "white0": {
+     "corrections_applied": [
+      [
+       "bezel_discs_inward_upper",
+       0
+      ],
+      [
+       "bezel_discs_inward_lower",
+       0
+      ],
+      [
+       "undo_door_core_upper",
+       3
+      ],
+      [
+       "undo_door_core_lower",
+       3
+      ],
+      [
+       "undo_rear_shell",
+       1
+      ]
+     ],
+     "panel_ray_miss": {
+      "upper": 0,
+      "lower": 0
+     },
+     "floor_snap_mm": -0.0,
+     "bbox_mm": [
+      679.1,
+      339.2,
+      318.3
+     ],
+     "lifters": {
+      "104": {
+       "present": true,
+       "same_color": true,
+       "on_drum_pivot": true
+      },
+      "185": {
+       "present": true,
+       "same_color": true,
+       "on_drum_pivot": true
+      },
+      "205": {
+       "present": true,
+       "same_color": true,
+       "on_drum_pivot": true
+      },
+      "50": {
+       "present": true,
+       "same_color": true,
+       "on_drum_pivot": true
+      },
+      "169": {
+       "present": true,
+       "same_color": true,
+       "on_drum_pivot": true
+      },
+      "209": {
+       "present": true,
+       "same_color": true,
+       "on_drum_pivot": true
+      }
+     },
+     "drum_sync": {
+      "upper": {
+       "rel_matrix_err": 3e-08,
+       "probe_deg": 37.0,
+       "lifter_rotated_deg": 37.0,
+       "pass": true
+      },
+      "lower": {
+       "rel_matrix_err": 3e-08,
+       "probe_deg": 37.0,
+       "lifter_rotated_deg": 37.0,
+       "pass": true
+      }
+     },
+     "hinge_latch_side": {
+      "upper": {
+       "hinge_left": true,
+       "latch_right": true,
+       "door_center_x_mm": 158.3
+      },
+      "lower": {
+       "hinge_left": true,
+       "latch_right": true,
+       "door_center_x_mm": -165.6
+      }
+     },
+     "panel_upright": {
+      "upper": {
+       "up_dot_worldZ": 1.0,
+       "upright": true,
+       "state": "dry_2H"
+      },
+      "lower": {
+       "up_dot_worldZ": 1.0,
+       "upright": true,
+       "state": "idle_En"
+      }
+     },
+     "dims_check_mm": {
+      "expected_WxDxH": [
+       679.2,
+       339.2,
+       318.3
+      ],
+      "bbox_WxDxH": [
+       679.1,
+       339.2,
+       318.3
+      ],
+      "delta": [
+       -0.1,
+       0.0,
+       0.0
+      ]
+     }
+    },
+    "grey1": {
+     "corrections_applied": [
+      [
+       "bezel_discs_inward_upper",
+       0
+      ],
+      [
+       "bezel_discs_inward_lower",
+       0
+      ],
+      [
+       "undo_door_core_upper",
+       3
+      ],
+      [
+       "undo_door_core_lower",
+       3
+      ],
+      [
+       "undo_rear_shell",
+       1
+      ]
+     ],
+     "panel_ray_miss": {
+      "upper": 0,
+      "lower": 0
+     },
+     "floor_snap_mm": 490.3,
+     "bbox_mm": [
+      679.1,
+      339.2,
+      318.3
+     ],
+     "lifters": {
+      "104": {
+       "present": true,
+       "same_color": true,
+       "on_drum_pivot": true
+      },
+      "185": {
+       "present": true,
+       "same_color": true,
+       "on_drum_pivot": true
+      },
+      "205": {
+       "present": true,
+       "same_color": true,
+       "on_drum_pivot": true
+      },
+      "50": {
+       "present": true,
+       "same_color": true,
+       "on_drum_pivot": true
+      },
+      "169": {
+       "present": true,
+       "same_color": true,
+       "on_drum_pivot": true
+      },
+      "209": {
+       "present": true,
+       "same_color": true,
+       "on_drum_pivot": true
+      }
+     },
+     "drum_sync": {
+      "upper": {
+       "rel_matrix_err": 3e-08,
+       "probe_deg": 37.0,
+       "lifter_rotated_deg": 37.0,
+       "pass": true
+      },
+      "lower": {
+       "rel_matrix_err": 4.1e-08,
+       "probe_deg": 37.0,
+       "lifter_rotated_deg": 37.0,
+       "pass": true
+      }
+     },
+     "hinge_latch_side": {
+      "upper": {
+       "hinge_left": true,
+       "latch_right": true,
+       "door_center_x_mm": 158.3
+      },
+      "lower": {
+       "hinge_left": true,
+       "latch_right": true,
+       "door_center_x_mm": -165.6
+      }
+     },
+     "panel_upright": {
+      "upper": {
+       "up_dot_worldZ": 1.0,
+       "upright": true,
+       "state": "idle_En"
+      },
+      "lower": {
+       "up_dot_worldZ": 1.0,
+       "upright": true,
+       "state": "spin_0006"
+      }
+     },
+     "dims_check_mm": {
+      "expected_WxDxH": [
+       679.2,
+       339.2,
+       318.3
+      ],
+      "bbox_WxDxH": [
+       679.1,
+       339.2,
+       318.3
+      ],
+      "delta": [
+       -0.1,
+       0.0,
+       0.0
+      ]
+     }
+    }
+   }
+  },
+  {
+   "file": "06_horiz_open_doors_drums.png",
+   "render_s": 12.2,
+   "variant": "horizontal",
+   "luminance_Lstar": {
+    "grey0": {
+     "n_all": 1535,
+     "L_all_median": 53.48,
+     "L_all_p10": 24.22,
+     "L_all_p90": 77.97,
+     "n_front": 784,
+     "L_front_median": 59.31,
+     "L_median": 59.31
+    }
+   },
+   "luminance_verdict": {
+    "grey0": {
+     "grey_in_range": true,
+     "target": [
+      34.0,
+      60.0
+     ],
+     "L": 59.31
+    }
+   },
+   "instances": {
+    "grey0": {
+     "corrections_applied": [
+      [
+       "bezel_discs_inward_upper",
+       0
+      ],
+      [
+       "bezel_discs_inward_lower",
+       0
+      ],
+      [
+       "undo_door_core_upper",
+       3
+      ],
+      [
+       "undo_door_core_lower",
+       3
+      ],
+      [
+       "undo_rear_shell",
+       1
+      ]
+     ],
+     "panel_ray_miss": {
+      "upper": 0,
+      "lower": 0
+     },
+     "floor_snap_mm": -0.0,
+     "bbox_mm": [
+      679.1,
+      339.2,
+      318.3
+     ],
+     "lifters": {
+      "104": {
+       "present": true,
+       "same_color": true,
+       "on_drum_pivot": true
+      },
+      "185": {
+       "present": true,
+       "same_color": true,
+       "on_drum_pivot": true
+      },
+      "205": {
+       "present": true,
+       "same_color": true,
+       "on_drum_pivot": true
+      },
+      "50": {
+       "present": true,
+       "same_color": true,
+       "on_drum_pivot": true
+      },
+      "169": {
+       "present": true,
+       "same_color": true,
+       "on_drum_pivot": true
+      },
+      "209": {
+       "present": true,
+       "same_color": true,
+       "on_drum_pivot": true
+      }
+     },
+     "drum_sync": {
+      "upper": {
+       "rel_matrix_err": 3e-08,
+       "probe_deg": 37.0,
+       "lifter_rotated_deg": 37.0,
+       "pass": true
+      },
+      "lower": {
+       "rel_matrix_err": 3e-08,
+       "probe_deg": 37.0,
+       "lifter_rotated_deg": 37.0,
+       "pass": true
+      }
+     },
+     "hinge_latch_side": {
+      "upper": {
+       "hinge_left": true,
+       "latch_right": true,
+       "door_center_x_mm": 158.3
+      },
+      "lower": {
+       "hinge_left": true,
+       "latch_right": true,
+       "door_center_x_mm": -165.6
+      }
+     },
+     "panel_upright": {
+      "upper": {
+       "up_dot_worldZ": 1.0,
+       "upright": true,
+       "state": "idle_En"
+      },
+      "lower": {
+       "up_dot_worldZ": 1.0,
+       "upright": true,
+       "state": "idle_En"
+      }
+     },
+     "dims_check_mm": {
+      "expected_WxDxH": [
+       679.2,
+       339.2,
+       318.3
+      ],
+      "bbox_WxDxH": [
+       679.1,
+       339.2,
+       318.3
+      ],
+      "delta": [
+       -0.1,
+       0.0,
+       0.0
+      ]
+     },
+     "door_collision": {
+      "upper": {
+       "angle_deg": 100.0,
+       "fixed_parts_checked": 5,
+       "contacts_closed": 0,
+       "contacts_open": 2102,
+       "new_contacts": {
+        "TW_grey0_89_g89(id 89)": 93,
+        "TW_grey0_30_g30(id 30)": 400,
+        "TW_grey0_0_g0(id 0)": 1609
+       },
+       "pass": false
+      },
+      "lower": {
+       "angle_deg": 100.0,
+       "fixed_parts_checked": 5,
+       "contacts_closed": 0,
+       "contacts_open": 2398,
+       "new_contacts": {
+        "TW_grey0_237_g237(id 237)": 412,
+        "TW_grey0_148_g148(id 148)": 91,
+        "TW_grey0_0_g0(id 0)": 1895
+       },
+       "pass": false
+      }
+     }
+    }
+   }
+  }
+ ],
+ "summary": {
+  "all_pass": false,
+  "lines": [
+   "01_vert_grey_closed_display.png    PASS",
+   "02_vert_white_closed_display.png   PASS",
+   "03_vert_duo_color_compare.png      PASS",
+   "04_vert_open_doors_drums.png       CHECK: white0 upper 门开启新增接触 {'TW_white0_89_g89(id 89)': 93, 'TW_white0_30_g30(id 30)': 400, 'TW_white0_0_g0(id 0)': 877} | white0 lower 门开启新增接触 {'TW_white0_237_g237(id 237)': 412, 'TW_white0_148_g148(id 148)': 91, 'TW_white0_0_g0(id 0)': 864}",
+   "05_horiz_duo_color_display.png     PASS",
+   "06_horiz_open_doors_drums.png      CHECK: grey0 upper 门开启新增接触 {'TW_grey0_89_g89(id 89)': 93, 'TW_grey0_30_g30(id 30)': 400, 'TW_grey0_0_g0(id 0)': 1609} | grey0 lower 门开启新增接触 {'TW_grey0_237_g237(id 237)': 412, 'TW_grey0_148_g148(id 148)': 91, 'TW_grey0_0_g0(id 0)': 1895}"
+  ]
+ }
+}

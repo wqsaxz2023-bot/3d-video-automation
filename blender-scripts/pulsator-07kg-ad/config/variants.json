@@ -1,0 +1,11 @@
+{
+  "_doc": "批量渲染的产品/配色变体。model 指向该型号的 GLB 批次与 parts_map（材质角色、上盖铰链、内桶转轴）；colors 覆盖材质颜色。只加真实存在的配色/型号（项目规则：禁止虚构外观）。",
+  "variants": [
+    {
+      "id": "07kg_graphite",
+      "name": "0.7kg 波轮 · 石墨灰（实物配色）",
+      "model": {"glb_dir": "assets/glb", "parts_map": "config/parts_map.json", "panel_glass_part": 70},
+      "colors": {"bodyGraphite": "#6b6d71", "trimGrey": "#d4d5d7", "baseBlack": "#08090a"}
+    }
+  ]
+}

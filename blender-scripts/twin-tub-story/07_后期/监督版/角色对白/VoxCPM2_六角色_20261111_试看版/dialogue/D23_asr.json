@@ -1,0 +1,22 @@
+{
+  "id": "D23",
+  "file": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/dialogue/D23.wav",
+  "sha256": "259bc836df1bc13dd868248c58913edfb40b3f96a3ebc42f9c0c7a2c94273bfd",
+  "expected_text": "贴身的在上，袜子在下。",
+  "asr_transcript": "贴身的在上 袜子在下",
+  "normalized_match": true,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.2800000000000002,
+      "text": "贴身的在上 袜子在下",
+      "avg_logprob": -0.302752951780955,
+      "no_speech_prob": 0.1651758998632431
+    }
+  ],
+  "seconds": 2.295,
+  "duration_target_met": true,
+  "voice": "xinxin",
+  "reference": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/references/R01_白背心.wav",
+  "voice_acceptance": "pending_human_listening"
+}

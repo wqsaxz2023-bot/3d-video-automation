@@ -1,0 +1,28 @@
+{
+  "BGM.wav": {
+    "duration_seconds": 90.0,
+    "sample_rate": 48000,
+    "channels": 2,
+    "pcm_bits": 16,
+    "sample_peak_dbfs": -13.493,
+    "sample_peak_linear": 0.211517333984375,
+    "clipped_samples": 0,
+    "integrated_lufs": -25.0,
+    "true_peak_dbtp": -13.49,
+    "loudness_range_lu": 5.4
+  },
+  "SFX.wav": {
+    "duration_seconds": 90.0,
+    "sample_rate": 48000,
+    "channels": 2,
+    "pcm_bits": 16,
+    "sample_peak_dbfs": -19.999,
+    "sample_peak_linear": 0.100006103515625,
+    "clipped_samples": 0,
+    "integrated_lufs": -38.95,
+    "true_peak_dbtp": -20.0,
+    "loudness_range_lu": 13.7
+  },
+  "event_count": 39,
+  "scene_stem_count": 18
+}

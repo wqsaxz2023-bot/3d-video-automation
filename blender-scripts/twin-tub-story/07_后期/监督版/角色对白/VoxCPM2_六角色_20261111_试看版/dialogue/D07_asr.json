@@ -1,0 +1,22 @@
+{
+  "id": "D07",
+  "file": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/dialogue/D07.wav",
+  "sha256": "0021fc72b6a864d63e6c6e571d3bbf53bd03e8ed4a0158f4c0829f40326b1b3f",
+  "expected_text": "我……才不怕。",
+  "asr_transcript": "我﹐才﹐不怕。",
+  "normalized_match": true,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.6,
+      "text": "我﹐才﹐不怕。",
+      "avg_logprob": -0.6028460817677634,
+      "no_speech_prob": 0.0728144720196724
+    }
+  ],
+  "seconds": 2.595,
+  "duration_target_met": false,
+  "voice": "jinjin",
+  "reference": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/references/R02_黄巾.wav",
+  "voice_acceptance": "pending_human_listening"
+}

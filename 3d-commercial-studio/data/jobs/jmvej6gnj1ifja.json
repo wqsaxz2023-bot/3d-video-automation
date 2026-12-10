@@ -1,0 +1,734 @@
+{
+ "id": "jmvej6gnj1ifja",
+ "name": "0.7kg洗烘版_S1_家居场景商业广告_抖音_9x16_30s_1080p",
+ "status": "done",
+ "stage": "done",
+ "progress": 1,
+ "stageProgress": 1,
+ "message": "完成 · 质检通过（待人工审核）",
+ "project": {
+  "id": "pmvej6gnd14jsez",
+  "name": "A场景_30秒商业广告",
+  "productId": "07kg-xihong",
+  "templateId": "scene-ad",
+  "platformId": "douyin",
+  "aspect": "9:16",
+  "duration": 30,
+  "fps": 30,
+  "sceneId": "room-a",
+  "tracks": [
+   {
+    "id": "trk_camera",
+    "type": "camera",
+    "name": "镜头",
+    "clips": [
+     {
+      "id": "cmvej6gnd0hptg",
+      "start": 0,
+      "end": 4,
+      "kind": "sceneWide",
+      "params": {
+       "transition": "fade"
+      },
+      "label": "环境建立"
+     },
+     {
+      "id": "cmvej6gnd3tiwy",
+      "start": 4,
+      "end": 7,
+      "kind": "sceneMid",
+      "params": {
+       "transition": "fade"
+      },
+      "label": "产品近景"
+     },
+     {
+      "id": "cmvej6gnd5z3tu",
+      "start": 7,
+      "end": 10,
+      "kind": "sceneClose",
+      "params": {
+       "transition": "fade"
+      },
+      "label": "材质特写"
+     },
+     {
+      "id": "cmvej6gndavova",
+      "start": 10,
+      "end": 12,
+      "kind": "panelMacro",
+      "params": {
+       "transition": "cut"
+      },
+      "label": "面板特写"
+     },
+     {
+      "id": "cmvej6gnde56pr",
+      "start": 12,
+      "end": 16,
+      "kind": "heaterXray",
+      "params": {
+       "transition": "fade"
+      },
+      "label": "桶底透视"
+     },
+     {
+      "id": "cmvej6gndlnkmg",
+      "start": 16,
+      "end": 18,
+      "kind": "panelMacro",
+      "params": {
+       "transition": "cut"
+      },
+      "label": "面板特写"
+     },
+     {
+      "id": "cmvej6gndph467",
+      "start": 18,
+      "end": 22,
+      "kind": "dryerXray",
+      "params": {
+       "transition": "fade"
+      },
+      "label": "上盖透视"
+     },
+     {
+      "id": "cmvej6gndvrpyw",
+      "start": 22,
+      "end": 27,
+      "kind": "sceneHero",
+      "params": {
+       "transition": "fade"
+      },
+      "label": "环境英雄镜头"
+     },
+     {
+      "id": "cmvej6gndze53z",
+      "start": 27,
+      "end": 30,
+      "kind": "sceneEnd",
+      "params": {
+       "transition": "fade",
+       "frame": "low"
+      },
+      "label": "家居收尾"
+     }
+    ]
+   },
+   {
+    "id": "trk_product",
+    "type": "product",
+    "name": "产品动画",
+    "clips": [
+     {
+      "id": "cmvej6gnd6mwgd",
+      "start": 8.8,
+      "end": 10,
+      "kind": "panel",
+      "params": {
+       "program": null,
+       "digits": "0:35",
+       "tapAt": 0.3
+      },
+      "label": "材质特写"
+     },
+     {
+      "id": "cmvej6gndb6r42",
+      "start": 10,
+      "end": 12,
+      "kind": "panel",
+      "params": {
+       "program": "heat45",
+       "digits": "0:45",
+       "tapAt": 0.4
+      },
+      "label": "面板 · 加热洗 45℃"
+     },
+     {
+      "id": "cmvej6gndgxdcs",
+      "start": 12.4,
+      "end": 16,
+      "kind": "wash",
+      "params": {},
+      "label": "桶底加热（透视）"
+     },
+     {
+      "id": "cmvej6gndhlro9",
+      "start": 12,
+      "end": 16,
+      "kind": "panel",
+      "params": {
+       "program": "heat45",
+       "digits": "0:45",
+       "tapAt": -1
+      },
+      "label": "桶底加热（透视）"
+     },
+     {
+      "id": "cmvej6gndmnb6o",
+      "start": 16,
+      "end": 18,
+      "kind": "panel",
+      "params": {
+       "program": "dry",
+       "digits": "2:30",
+       "tapAt": 0.4,
+       "prevProgram": "heat45"
+      },
+      "label": "面板 · 一键烘干"
+     },
+     {
+      "id": "cmvej6gndrrqn7",
+      "start": 18,
+      "end": 22,
+      "kind": "dryTumble",
+      "params": {},
+      "label": "热风烘干（透视）"
+     },
+     {
+      "id": "cmvej6gnds45hn",
+      "start": 18,
+      "end": 22,
+      "kind": "panel",
+      "params": {
+       "program": "dry",
+       "digits": "2:30",
+       "tapAt": -1
+      },
+      "label": "热风烘干（透视）"
+     },
+     {
+      "id": "cmvej6gndw92an",
+      "start": 22,
+      "end": 27,
+      "kind": "panel",
+      "params": {
+       "program": "dry",
+       "digits": "2:30",
+       "tapAt": -1
+      },
+      "label": "环境英雄镜头"
+     },
+     {
+      "id": "cmvej6gnd10g6pa",
+      "start": 27,
+      "end": 30,
+      "kind": "panel",
+      "params": {
+       "program": "dry",
+       "digits": "2:30",
+       "tapAt": -1
+      },
+      "label": "收尾"
+     }
+    ]
+   },
+   {
+    "id": "trk_fx",
+    "type": "fx",
+    "name": "功能动画",
+    "clips": [
+     {
+      "id": "cmvej6gndf9adx",
+      "start": 12,
+      "end": 16,
+      "kind": "heat",
+      "params": {
+       "target": 45,
+       "from": 25
+      },
+      "label": "桶底加热（透视）"
+     },
+     {
+      "id": "cmvej6gndq9el7",
+      "start": 18,
+      "end": 22,
+      "kind": "drying",
+      "params": {
+       "branchAt": 2
+      },
+      "label": "热风烘干（透视）"
+     }
+    ]
+   },
+   {
+    "id": "trk_scene",
+    "type": "scene",
+    "name": "场景",
+    "clips": []
+   },
+   {
+    "id": "trk_light",
+    "type": "light",
+    "name": "灯光",
+    "clips": [
+     {
+      "id": "cmvej6gnd7t9bw",
+      "start": 7.1,
+      "end": 9,
+      "kind": "sweep",
+      "params": {
+       "strength": 0.8,
+       "dir": "lr"
+      },
+      "label": "材质特写"
+     },
+     {
+      "id": "cmvej6gndx9s2c",
+      "start": 22.3,
+      "end": 24.4,
+      "kind": "sweep",
+      "params": {
+       "strength": 0.6,
+       "dir": "rl"
+      },
+      "label": "环境英雄镜头"
+     }
+    ]
+   },
+   {
+    "id": "trk_caption",
+    "type": "caption",
+    "name": "字幕",
+    "clips": [
+     {
+      "id": "cmvej6gnd1vv3a",
+      "start": 0.3,
+      "end": 3.9,
+      "kind": "hook",
+      "params": {
+       "text": "内裤袜子 单独洗烘",
+       "sub": "0.7kg 小型洗衣机"
+      },
+      "label": "环境建立"
+     },
+     {
+      "id": "cmvej6gnd43tgd",
+      "start": 4.3,
+      "end": 6.9,
+      "kind": "lower",
+      "params": {
+       "text": "0.7kg 洗烘一体",
+       "sub": "石墨灰机身 · 黑色玻璃上盖"
+      },
+      "label": "产品近景"
+     },
+     {
+      "id": "cmvej6gnd8zl90",
+      "start": 7.3,
+      "end": 9.9,
+      "kind": "lower",
+      "params": {
+       "text": "玻璃触控面板",
+       "sub": "6 种程序 + 中央烘干键"
+      },
+      "label": "材质特写"
+     },
+     {
+      "id": "cmvej6gndc4fp0",
+      "start": 10.2,
+      "end": 11.9,
+      "kind": "lower",
+      "params": {
+       "text": "加热洗 45℃",
+       "sub": "分解污渍"
+      },
+      "label": "面板 · 加热洗 45℃"
+     },
+     {
+      "id": "cmvej6gndi433p",
+      "start": 12.3,
+      "end": 15.9,
+      "kind": "lower",
+      "params": {
+       "text": "桶底加热 洗涤水升温",
+       "sub": "水温升至约 45℃"
+      },
+      "label": "桶底加热（透视）"
+     },
+     {
+      "id": "cmvej6gndnn76n",
+      "start": 16.2,
+      "end": 17.9,
+      "kind": "lower",
+      "params": {
+       "text": "一键烘干",
+       "sub": "中央烘干键 · 2:30"
+      },
+      "label": "面板 · 一键烘干"
+     },
+     {
+      "id": "cmvej6gndty28n",
+      "start": 18.3,
+      "end": 21.9,
+      "kind": "lower",
+      "params": {
+       "text": "风机送风 → PTC 加热",
+       "sub": "湿热空气一部分侧方排出"
+      },
+      "label": "热风烘干（透视）"
+     },
+     {
+      "id": "cmvej6gndykgns",
+      "start": 22.4,
+      "end": 26.9,
+      "kind": "lower",
+      "params": {
+       "text": "洗完直接烘",
+       "sub": "45℃ 加热洗 · 95℃ 除菌洗 · 一键烘干"
+      },
+      "label": "环境英雄镜头"
+     },
+     {
+      "id": "cmvej6gnd11l1l6",
+      "start": 27.3,
+      "end": 30,
+      "kind": "end",
+      "params": {
+       "text": "0.7kg 洗烘一体",
+       "sub": "洗 · 脱 · 烘 一机完成"
+      },
+      "label": "收尾"
+     }
+    ]
+   },
+   {
+    "id": "trk_voice",
+    "type": "voice",
+    "name": "旁白",
+    "clips": []
+   },
+   {
+    "id": "trk_sfx",
+    "type": "sfx",
+    "name": "音效",
+    "clips": [
+     {
+      "id": "cmvej6gnd2vsgt",
+      "start": 0,
+      "end": 0.8,
+      "kind": "whoosh",
+      "params": {
+       "gain": 0.5
+      },
+      "label": "环境建立"
+     },
+     {
+      "id": "cmvej6gnd9l0uw",
+      "start": 9.1,
+      "end": 9.4,
+      "kind": "tap",
+      "params": {
+       "gain": 0.7
+      },
+      "label": "材质特写"
+     },
+     {
+      "id": "cmvej6gndde1q1",
+      "start": 10.4,
+      "end": 10.7,
+      "kind": "tap",
+      "params": {
+       "gain": 0.8
+      },
+      "label": "面板 · 加热洗 45℃"
+     },
+     {
+      "id": "cmvej6gndj8g5u",
+      "start": 12.6,
+      "end": 16,
+      "kind": "heat",
+      "params": {
+       "gain": 0.4
+      },
+      "label": "桶底加热（透视）"
+     },
+     {
+      "id": "cmvej6gndkwkop",
+      "start": 12.4,
+      "end": 16,
+      "kind": "wash",
+      "params": {
+       "gain": 0.35
+      },
+      "label": "桶底加热（透视）"
+     },
+     {
+      "id": "cmvej6gndo4k5y",
+      "start": 16.4,
+      "end": 16.7,
+      "kind": "tap",
+      "params": {
+       "gain": 0.8
+      },
+      "label": "面板 · 一键烘干"
+     },
+     {
+      "id": "cmvej6gndua8qz",
+      "start": 18,
+      "end": 22,
+      "kind": "fan",
+      "params": {
+       "gain": 0.45
+      },
+      "label": "热风烘干（透视）"
+     },
+     {
+      "id": "cmvej6gnd125511",
+      "start": 27.3,
+      "end": 28.8,
+      "kind": "chime",
+      "params": {
+       "gain": 0.5
+      },
+      "label": "收尾"
+     }
+    ]
+   },
+   {
+    "id": "trk_music",
+    "type": "music",
+    "name": "背景音乐",
+    "clips": [
+     {
+      "id": "cmvej6gnd13bbsi",
+      "start": 0,
+      "end": 30,
+      "kind": "music",
+      "params": {
+       "preset": "calm-tech",
+       "gain": 0.55,
+       "fadeIn": 0.6,
+       "fadeOut": 1.4
+      },
+      "label": "背景音乐"
+     }
+    ]
+   }
+  ],
+  "createdAt": "2026-10-19T00:43:23.209Z",
+  "updatedAt": "2026-10-19T00:43:23.209Z",
+  "rev": 0
+ },
+ "settings": {
+  "resolution": "1080p",
+  "fps": 30,
+  "codec": "h264",
+  "quality": "high",
+  "crf": 18,
+  "outDir": "场景版_待审核/A_现代洗衣区"
+ },
+ "attempts": 1,
+ "createdAt": "2026-10-19T00:43:23.215Z",
+ "log": [
+  "[08:43:23] 创建任务：A场景_30秒商业广告 → 1080×1920 30fps h264",
+  "[08:43:55] 开始第 1 次渲染",
+  "[08:43:55] 编排：9 个镜头，6 个交叉淡化转场；缓存命中 0",
+  "[08:43:55] 三维逐帧渲染（无头 Chromium · 确定性时间驱动）",
+  "[08:43:56] 打开渲染页 http://127.0.0.1:5273/render.html?job=jmvej6gnj1ifja&w=1080&h=1920&quality=high",
+  "[08:43:57] 模型：377741 顶点 / 757854 面 / 92 分量；部件映射 逐项一致",
+  "[08:44:19] 镜头 1：132 帧完成（22s）→ 4fceed1ddb4379c436a3.mp4",
+  "[08:44:37] 镜头 2：102 帧完成（18s）→ d686235f2fd1ef33ffde.mp4",
+  "[08:44:55] 镜头 3：90 帧完成（19s）→ 89d73ad75e3601154290.mp4",
+  "[08:45:12] 镜头 4：72 帧完成（17s）→ 59b6e74de96f3afec565.mp4",
+  "[08:45:42] 镜头 5：120 帧完成（31s）→ 29d2afd19c6aa164c657.mp4",
+  "[08:45:59] 镜头 6：72 帧完成（16s）→ c66708fb9680d9c47781.mp4",
+  "[08:46:30] 镜头 7：132 帧完成（31s）→ c67d93c73c44d68e6ab9.mp4",
+  "[08:46:54] 镜头 8：162 帧完成（24s）→ 8e72586b0e7dd6f52251.mp4",
+  "[08:47:08] 镜头 9：90 帧完成（14s）→ b1fb81f1ffac7e38828a.mp4",
+  "[08:47:08] 合成背景音乐与音效（无旁白）",
+  "[08:47:10] 音频：jmvej6gnj1ifja.wav",
+  "[08:47:10] Remotion 合成字幕 / 标注 / 转场 / 音频",
+  "[08:47:11] Remotion 合成 1080×1920 30fps 900 帧 · H264 CRF 18",
+  "[08:47:46] 封装：BT.709 色彩标记 + 快速起播",
+  "[08:47:46] 质量检测",
+  "[08:47:48] 输出 output/场景版_待审核/A_现代洗衣区/0.7kg洗烘版_S1_家居场景商业广告_抖音_9x16_30s_1080p_v1.mp4",
+  "[11:47:31] 手动重新渲染",
+  "[11:47:31] 开始第 1 次渲染",
+  "[11:47:31] 编排：9 个镜头，6 个交叉淡化转场；缓存命中 9",
+  "[11:47:31] 三维逐帧渲染（无头 Chromium · 确定性时间驱动）",
+  "[11:47:31] 镜头 1：缓存命中 4fceed1ddb4379c436a3",
+  "[11:47:31] 镜头 2：缓存命中 d686235f2fd1ef33ffde",
+  "[11:47:31] 镜头 3：缓存命中 89d73ad75e3601154290",
+  "[11:47:31] 镜头 4：缓存命中 59b6e74de96f3afec565",
+  "[11:47:31] 镜头 5：缓存命中 29d2afd19c6aa164c657",
+  "[11:47:31] 镜头 6：缓存命中 c66708fb9680d9c47781",
+  "[11:47:31] 镜头 7：缓存命中 c67d93c73c44d68e6ab9",
+  "[11:47:31] 镜头 8：缓存命中 8e72586b0e7dd6f52251",
+  "[11:47:31] 镜头 9：缓存命中 b1fb81f1ffac7e38828a",
+  "[11:47:31] 合成背景音乐与音效（无旁白）",
+  "[11:47:33] 音频：jmvej6gnj1ifja.wav",
+  "[11:47:33] Remotion 合成字幕 / 标注 / 转场 / 音频",
+  "[11:47:33] 打包 Remotion 合成（首次约 20–40 秒，之后复用）",
+  "[11:47:35] Remotion 合成 1080×1920 30fps 900 帧 · H264 CRF 18",
+  "[11:48:11] 封装：BT.709 色彩标记 + 快速起播",
+  "[11:48:11] 质量检测",
+  "[11:48:12] 输出 output/场景版_待审核/A_现代洗衣区/0.7kg洗烘版_S1_家居场景商业广告_抖音_9x16_30s_1080p_v2.mp4"
+ ],
+ "warnings": [],
+ "trace": {
+  "productSha": "01f13a196b95da09dcfa0edd32a68fbc8596ce913aae2f3f94d823a96748c008",
+  "gitCommit": "88aaaee",
+  "engine": "studio-engine-0.1.0"
+ },
+ "startedAt": "2026-10-19T03:47:31.085Z",
+ "platePlan": [
+  {
+   "shotId": "cmvej6gnd0hptg",
+   "key": "4fceed1ddb4379c436a3",
+   "cached": true
+  },
+  {
+   "shotId": "cmvej6gnd3tiwy",
+   "key": "d686235f2fd1ef33ffde",
+   "cached": true
+  },
+  {
+   "shotId": "cmvej6gnd5z3tu",
+   "key": "89d73ad75e3601154290",
+   "cached": true
+  },
+  {
+   "shotId": "cmvej6gndavova",
+   "key": "59b6e74de96f3afec565",
+   "cached": true
+  },
+  {
+   "shotId": "cmvej6gnde56pr",
+   "key": "29d2afd19c6aa164c657",
+   "cached": true
+  },
+  {
+   "shotId": "cmvej6gndlnkmg",
+   "key": "c66708fb9680d9c47781",
+   "cached": true
+  },
+  {
+   "shotId": "cmvej6gndph467",
+   "key": "c67d93c73c44d68e6ab9",
+   "cached": true
+  },
+  {
+   "shotId": "cmvej6gndvrpyw",
+   "key": "8e72586b0e7dd6f52251",
+   "cached": true
+  },
+  {
+   "shotId": "cmvej6gndze53z",
+   "key": "b1fb81f1ffac7e38828a",
+   "cached": true
+  }
+ ],
+ "output": "场景版_待审核/A_现代洗衣区/0.7kg洗烘版_S1_家居场景商业广告_抖音_9x16_30s_1080p_v2.mp4",
+ "outputUrl": "/output/%E5%9C%BA%E6%99%AF%E7%89%88_%E5%BE%85%E5%AE%A1%E6%A0%B8/A_%E7%8E%B0%E4%BB%A3%E6%B4%97%E8%A1%A3%E5%8C%BA/0.7kg%E6%B4%97%E7%83%98%E7%89%88_S1_%E5%AE%B6%E5%B1%85%E5%9C%BA%E6%99%AF%E5%95%86%E4%B8%9A%E5%B9%BF%E5%91%8A_%E6%8A%96%E9%9F%B3_9x16_30s_1080p_v2.mp4",
+ "qc": {
+  "ok": true,
+  "checks": [
+   {
+    "name": "文件",
+    "ok": true,
+    "level": "info",
+    "detail": "13.9 MB"
+   },
+   {
+    "name": "分辨率",
+    "ok": true,
+    "level": "info",
+    "detail": "1080×1920（期望 1080×1920）"
+   },
+   {
+    "name": "帧率",
+    "ok": true,
+    "level": "info",
+    "detail": "30.000 fps（期望 30）"
+   },
+   {
+    "name": "时长",
+    "ok": true,
+    "level": "info",
+    "detail": "30.000 s（期望 30 s）"
+   },
+   {
+    "name": "编码",
+    "ok": true,
+    "level": "info",
+    "detail": "h264 100 yuv420p"
+   },
+   {
+    "name": "色彩标记",
+    "ok": true,
+    "level": "info",
+    "detail": "bt709/bt709/bt709"
+   },
+   {
+    "name": "音频",
+    "ok": true,
+    "level": "info",
+    "detail": "aac 48000Hz 2ch"
+   },
+   {
+    "name": "音画时长",
+    "ok": true,
+    "level": "info",
+    "detail": "音频 30.016 s / 视频 30.000 s"
+   },
+   {
+    "name": "帧数",
+    "ok": true,
+    "level": "info",
+    "detail": "解码 900 帧（期望 900）"
+   },
+   {
+    "name": "黑屏",
+    "ok": true,
+    "level": "info",
+    "detail": "无"
+   },
+   {
+    "name": "冻帧",
+    "ok": true,
+    "level": "info",
+    "detail": "最长静止 0.13s，起于 29.57s"
+   },
+   {
+    "name": "字幕安全区",
+    "ok": true,
+    "level": "info",
+    "detail": "全部在平台安全区内"
+   },
+   {
+    "name": "文案规则",
+    "ok": true,
+    "level": "info",
+    "detail": "无品牌词 / 无“内衣” / 无转速与未核验数据"
+   },
+   {
+    "name": "模型核验",
+    "ok": true,
+    "level": "info",
+    "detail": "0.7kg 洗烘版 OBJ SHA256 01f13a196b95…，部件映射逐项一致"
+   }
+  ],
+  "probe": {
+   "width": 1080,
+   "height": 1920,
+   "fps": 30,
+   "duration": 30,
+   "codec": "h264",
+   "audio": "aac",
+   "size": 13935506
+  },
+  "contactSheet": "/output/%E5%9C%BA%E6%99%AF%E7%89%88_%E5%BE%85%E5%AE%A1%E6%A0%B8/A_%E7%8E%B0%E4%BB%A3%E6%B4%97%E8%A1%A3%E5%8C%BA/0.7kg%E6%B4%97%E7%83%98%E7%89%88_S1_%E5%AE%B6%E5%B1%85%E5%9C%BA%E6%99%AF%E5%95%86%E4%B8%9A%E5%B9%BF%E5%91%8A_%E6%8A%96%E9%9F%B3_9x16_30s_1080p_v2_%E6%8A%BD%E6%A0%B7.png",
+  "samples": [
+   "1.88",
+   "5.63",
+   "9.38",
+   "13.13",
+   "16.88",
+   "20.63",
+   "24.38",
+   "28.13"
+  ]
+ },
+ "finishedAt": "2026-10-19T03:48:12.544Z"
+}

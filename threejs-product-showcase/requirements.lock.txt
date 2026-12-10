@@ -1,0 +1,10 @@
+# 本工程复用本机已有运行环境，不安装新依赖。以下为实际使用并核对过的精确版本（2026-11-13）。
+# Python: $HOME/Documents/Codex/抖音工作流/bin/python  → 3.13.15（venv: $HOME/Documents/Codex/抖音工作流/runtime/venv）
+playwright==1.63.0
+pillow==12.3.0
+numpy==2.5.3
+greenlet==3.5.6
+pyee==13.0.1
+# Chromium: PLAYWRIGHT_BROWSERS_PATH=$HOME/Documents/Codex/抖音工作流/runtime/playwright  (chromium-1243 / chromium_headless_shell-1243)
+# FFmpeg / ffprobe 9.0.2: $HOME/Documents/Codex/抖音工作流/bin/ffmpeg  (filters: colorspace, scale, loudnorm, tile; no zscale)
+# Three.js r180: web/vendor/three (vendored; three.module.js + three.core.js + addons)，无 npm 依赖

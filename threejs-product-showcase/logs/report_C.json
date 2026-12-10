@@ -1,0 +1,358 @@
+{
+ "product": "C",
+ "parts": 240,
+ "meshes": 261,
+ "corrections": [
+  "tub_assembly_upper",
+  "door_fasteners_upper",
+  "hinge_block_upper",
+  "bezel_latch_slot_upper",
+  "bezel_discs_inward_upper",
+  "tub_assembly_lower",
+  "door_fasteners_lower",
+  "hinge_block_lower",
+  "bezel_latch_slot_lower",
+  "bezel_discs_inward_lower"
+ ],
+ "detail": [
+  {
+   "id": 104,
+   "primitives": 1,
+   "sizeErr_mm": 0.01
+  },
+  {
+   "id": 150,
+   "primitives": 1,
+   "sizeErr_mm": 0
+  },
+  {
+   "id": 160,
+   "primitives": 1,
+   "sizeErr_mm": 0.01
+  },
+  {
+   "id": 168,
+   "primitives": 1,
+   "sizeErr_mm": 0.39
+  },
+  {
+   "id": 174,
+   "primitives": 1,
+   "sizeErr_mm": 0.02
+  },
+  {
+   "id": 185,
+   "primitives": 1,
+   "sizeErr_mm": 0.01
+  },
+  {
+   "id": 201,
+   "primitives": 1,
+   "sizeErr_mm": 0.01
+  },
+  {
+   "id": 205,
+   "primitives": 1,
+   "sizeErr_mm": 0
+  },
+  {
+   "id": 206,
+   "primitives": 1,
+   "sizeErr_mm": 0.17
+  },
+  {
+   "id": 68,
+   "primitives": 1,
+   "sizeErr_mm": 0.03
+  },
+  {
+   "id": 169,
+   "primitives": 1,
+   "sizeErr_mm": 0.01
+  },
+  {
+   "id": 170,
+   "primitives": 1,
+   "sizeErr_mm": 0.13
+  },
+  {
+   "id": 209,
+   "primitives": 1,
+   "sizeErr_mm": 0.01
+  },
+  {
+   "id": 39,
+   "primitives": 1,
+   "sizeErr_mm": 0.1
+  },
+  {
+   "id": 50,
+   "primitives": 1,
+   "sizeErr_mm": 0.01
+  },
+  {
+   "id": 61,
+   "primitives": 1,
+   "sizeErr_mm": 0
+  },
+  {
+   "id": 97,
+   "primitives": 1,
+   "sizeErr_mm": 0.04
+  },
+  {
+   "id": 0,
+   "primitives": 3,
+   "sizeErr_mm": 0.02
+  },
+  {
+   "id": 21,
+   "primitives": 3,
+   "sizeErr_mm": 0
+  },
+  {
+   "id": 30,
+   "primitives": 1,
+   "sizeErr_mm": 0.03
+  },
+  {
+   "id": 34,
+   "primitives": 1,
+   "sizeErr_mm": 0.01
+  },
+  {
+   "id": 52,
+   "primitives": 1,
+   "sizeErr_mm": 0
+  },
+  {
+   "id": 63,
+   "primitives": 1,
+   "sizeErr_mm": 0.29
+  },
+  {
+   "id": 89,
+   "primitives": 2,
+   "sizeErr_mm": 0.02
+  },
+  {
+   "id": 123,
+   "primitives": 1,
+   "sizeErr_mm": 0
+  },
+  {
+   "id": 130,
+   "primitives": 1,
+   "sizeErr_mm": 0.74
+  },
+  {
+   "id": 148,
+   "primitives": 2,
+   "sizeErr_mm": 0.01
+  },
+  {
+   "id": 237,
+   "primitives": 1,
+   "sizeErr_mm": 0.04
+  },
+  {
+   "id": 238,
+   "primitives": 3,
+   "sizeErr_mm": 0
+  },
+  {
+   "id": 96,
+   "primitives": 1,
+   "sizeErr_mm": 0.01
+  },
+  {
+   "id": 235,
+   "primitives": 4,
+   "sizeErr_mm": 0.02
+  }
+ ],
+ "detailSkipped": [],
+ "triangles": 2098869,
+ "box": {
+  "min": [
+   -0.159153625369072,
+   -3.0994415283203125e-06,
+   -0.09794804453849791
+  ],
+  "max": [
+   0.15914943814277646,
+   0.6791460514068604,
+   0.241260439157486
+  ],
+  "size": [
+   0.31830306351184845,
+   0.6791491508483887,
+   0.3392084836959839
+  ]
+ },
+ "display": [
+  1,
+  0,
+  0,
+  0,
+  0,
+  1,
+  0,
+  0,
+  0,
+  0,
+  1,
+  0,
+  0,
+  3.0994415283203125e-06,
+  0,
+  1
+ ],
+ "gl": {
+  "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+  "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M2, Unspecified Version)",
+  "three": "180",
+  "maxSamples": 4
+ },
+ "shots": 1,
+ "frames": 1,
+ "variant": "v916",
+ "w": 1080,
+ "h": 1920,
+ "ss": 2,
+ "adapter": {
+  "box": [
+   0.31830306351184845,
+   0.6791491508483887,
+   0.3392084836959839
+  ],
+  "lift": 0,
+  "wallZ": -0.09894804453849791,
+  "colorWhitelist": {
+   "default": "white",
+   "alt": "gray",
+   "parts": [
+    0,
+    235,
+    34,
+    96
+   ],
+   "meshesVertical": 7,
+   "meshesHorizontal": 7
+  },
+  "horizontal": {
+   "parts": 240,
+   "corrections": [
+    "bezel_discs_inward_upper",
+    "bezel_discs_inward_lower",
+    "undo_door_core_upper",
+    "undo_door_core_lower",
+    "undo_rear_shell"
+   ],
+   "detail": [
+    {
+     "id": 0,
+     "primitives": 3,
+     "sizeErr_mm": 0.02
+    },
+    {
+     "id": 21,
+     "primitives": 3,
+     "sizeErr_mm": 0
+    },
+    {
+     "id": 30,
+     "primitives": 1,
+     "sizeErr_mm": 0.03
+    },
+    {
+     "id": 34,
+     "primitives": 1,
+     "sizeErr_mm": 0.01
+    },
+    {
+     "id": 52,
+     "primitives": 1,
+     "sizeErr_mm": 0
+    },
+    {
+     "id": 63,
+     "primitives": 1,
+     "sizeErr_mm": 0.29
+    },
+    {
+     "id": 89,
+     "primitives": 2,
+     "sizeErr_mm": 0.02
+    },
+    {
+     "id": 123,
+     "primitives": 1,
+     "sizeErr_mm": 0
+    },
+    {
+     "id": 130,
+     "primitives": 1,
+     "sizeErr_mm": 0.74
+    },
+    {
+     "id": 148,
+     "primitives": 2,
+     "sizeErr_mm": 0.01
+    },
+    {
+     "id": 237,
+     "primitives": 1,
+     "sizeErr_mm": 0.04
+    },
+    {
+     "id": 238,
+     "primitives": 3,
+     "sizeErr_mm": 0
+    },
+    {
+     "id": 96,
+     "primitives": 1,
+     "sizeErr_mm": 0.01
+    },
+    {
+     "id": 235,
+     "primitives": 4,
+     "sizeErr_mm": 0.02
+    }
+   ],
+   "box": [
+    0.6791491508483887,
+    0.31830306351184856,
+    0.3392084836959839
+   ],
+   "frame": {
+    "rotate_z_deg": -90,
+    "position": [
+     -0.339576,
+     0.159163,
+     0
+    ],
+    "note": "机身绕正面 Z 轴 −90°：CAD 顶(+Y)→观者右；机身 +X 侧着地；高约 318mm、宽约 679mm"
+   },
+   "hinge": {
+    "upper": [
+     0,
+     0.39355300000000004,
+     0.2136
+    ],
+    "lower": [
+     0,
+     0.06960600000000002,
+     0.2136
+    ]
+   },
+   "displayPosition": [
+    4.52401733397334e-06,
+    -1.3561857223537421e-05,
+    0
+   ],
+   "status": "inferred+photo"
+  }
+ }
+}

@@ -1,0 +1,353 @@
+[
+  {
+    "file": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/dialogue/D01.wav",
+    "seconds": 3.24,
+    "sample_rate": 48000,
+    "channels": 1,
+    "subtype": "PCM_16",
+    "peak": 0.67254638671875,
+    "sha256": "68eb83a211daf7a92340a26a7806793181426e07de7125ccbaa8208f2e78397d",
+    "leading_silence_seconds": 0.04,
+    "trailing_silence_seconds": 0.06
+  },
+  {
+    "file": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/dialogue/D02.wav",
+    "seconds": 2.15,
+    "sample_rate": 48000,
+    "channels": 1,
+    "subtype": "PCM_16",
+    "peak": 0.363494873046875,
+    "sha256": "706a499dd7f33e32d9a041683109bcf7f21127cfba706bb8658038298144e91d",
+    "leading_silence_seconds": 0.07,
+    "trailing_silence_seconds": 0.065
+  },
+  {
+    "file": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/dialogue/D03.wav",
+    "seconds": 2.15,
+    "sample_rate": 48000,
+    "channels": 1,
+    "subtype": "PCM_16",
+    "peak": 0.452484130859375,
+    "sha256": "92958704f4268ee7d00000000000c47a60baf848f0e5d9cc582f06c1e5c37590",
+    "leading_silence_seconds": 0.06,
+    "trailing_silence_seconds": 0.065
+  },
+  {
+    "file": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/dialogue/D04.wav",
+    "seconds": 1.46,
+    "sample_rate": 48000,
+    "channels": 1,
+    "subtype": "PCM_16",
+    "peak": 0.792510986328125,
+    "sha256": "9d25b8ce55d38fdf94d6c14150c40ea4904610d1f1969807580053777b69487b",
+    "leading_silence_seconds": 0.065,
+    "trailing_silence_seconds": 0.065
+  },
+  {
+    "file": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/dialogue/D05.wav",
+    "seconds": 1.735,
+    "sample_rate": 48000,
+    "channels": 1,
+    "subtype": "PCM_16",
+    "peak": 0.4156494140625,
+    "sha256": "175e387c4138d3a5498a4498122b7cf183c35d54ed315659075d3f4028701f06",
+    "leading_silence_seconds": 0.065,
+    "trailing_silence_seconds": 0.065
+  },
+  {
+    "file": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/dialogue/D06.wav",
+    "seconds": 2.435,
+    "sample_rate": 48000,
+    "channels": 1,
+    "subtype": "PCM_16",
+    "peak": 0.520233154296875,
+    "sha256": "5eb737438a70a867e2ed62cb13b0135c0fe11bf3f475632396f15cf6d37137eb",
+    "leading_silence_seconds": 0.095,
+    "trailing_silence_seconds": 0.06
+  },
+  {
+    "file": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/dialogue/D07.wav",
+    "seconds": 2.595,
+    "sample_rate": 48000,
+    "channels": 1,
+    "subtype": "PCM_16",
+    "peak": 0.750091552734375,
+    "sha256": "0021fc72b6a864d63e6c6e571d3bbf53bd03e8ed4a0158f4c0829f40326b1b3f",
+    "leading_silence_seconds": 0.035,
+    "trailing_silence_seconds": 0.06
+  },
+  {
+    "file": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/dialogue/D08.wav",
+    "seconds": 1.88,
+    "sample_rate": 48000,
+    "channels": 1,
+    "subtype": "PCM_16",
+    "peak": 0.567626953125,
+    "sha256": "7f45b28688c3631253e3f08bcdb54acce8a3fed3a8d5e1aee1b93591ee11bad6",
+    "leading_silence_seconds": 0.06,
+    "trailing_silence_seconds": 0.065
+  },
+  {
+    "file": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/dialogue/D09.wav",
+    "seconds": 2.66,
+    "sample_rate": 48000,
+    "channels": 1,
+    "subtype": "PCM_16",
+    "peak": 0.6236572265625,
+    "sha256": "f317cdd3f7403453ca8a6d3ef6971c4db68e67308ac0b3a140e29ad11ed44d34",
+    "leading_silence_seconds": 0.02,
+    "trailing_silence_seconds": 0.06
+  },
+  {
+    "file": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/dialogue/D10.wav",
+    "seconds": 1.1685,
+    "sample_rate": 48000,
+    "channels": 1,
+    "subtype": "PCM_16",
+    "peak": 0.445465087890625,
+    "sha256": "032a283dce6fbfd2bbc5e18aeb6e978475b754a135a963e672c173cad84f0332",
+    "leading_silence_seconds": 0.045,
+    "trailing_silence_seconds": 0.0485
+  },
+  {
+    "file": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/dialogue/D11.wav",
+    "seconds": 1.885,
+    "sample_rate": 48000,
+    "channels": 1,
+    "subtype": "PCM_16",
+    "peak": 0.46484375,
+    "sha256": "ce3bf33014963051983bfe13776a653008eae3813e61c01b85173ca529679c22",
+    "leading_silence_seconds": 0.06,
+    "trailing_silence_seconds": 0.065
+  },
+  {
+    "file": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/dialogue/D12.wav",
+    "seconds": 2.365,
+    "sample_rate": 48000,
+    "channels": 1,
+    "subtype": "PCM_16",
+    "peak": 0.576507568359375,
+    "sha256": "2bfe102c514dbfacf8e25d61e53e4d6793c65cde450eb5fb4bc25aaa07c9b968",
+    "leading_silence_seconds": 0.07,
+    "trailing_silence_seconds": 0.06
+  },
+  {
+    "file": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/dialogue/D13.wav",
+    "seconds": 1.895,
+    "sample_rate": 48000,
+    "channels": 1,
+    "subtype": "PCM_16",
+    "peak": 0.519622802734375,
+    "sha256": "a8b1c8884a85b516f9ef22bbc6ece211277d6c3553665cc70f02b18138df6157",
+    "leading_silence_seconds": 0.06,
+    "trailing_silence_seconds": 0.07
+  },
+  {
+    "file": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/dialogue/D14.wav",
+    "seconds": 1.125,
+    "sample_rate": 48000,
+    "channels": 1,
+    "subtype": "PCM_16",
+    "peak": 0.48291015625,
+    "sha256": "a0a8e8c0ad9798aaff327a17bc599846d1c20e17265e4779ff81804fc9882aa1",
+    "leading_silence_seconds": 0.03,
+    "trailing_silence_seconds": 0.06
+  },
+  {
+    "file": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/dialogue/D15.wav",
+    "seconds": 2.045,
+    "sample_rate": 48000,
+    "channels": 1,
+    "subtype": "PCM_16",
+    "peak": 0.6097412109375,
+    "sha256": "c88277a536d060f8a1004e5fd8d06d8efc017356bfbe18d302bd0f720760c1d0",
+    "leading_silence_seconds": 0.06,
+    "trailing_silence_seconds": 0.065
+  },
+  {
+    "file": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/dialogue/D16.wav",
+    "seconds": 1.57,
+    "sample_rate": 48000,
+    "channels": 1,
+    "subtype": "PCM_16",
+    "peak": 0.445526123046875,
+    "sha256": "a8141a298b5b3c2753dc3c2e06e14b9a62bd02cf9a30cf5aad3baf8507ca8b5e",
+    "leading_silence_seconds": 0.065,
+    "trailing_silence_seconds": 0.07
+  },
+  {
+    "file": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/dialogue/D17.wav",
+    "seconds": 1.465,
+    "sample_rate": 48000,
+    "channels": 1,
+    "subtype": "PCM_16",
+    "peak": 0.389862060546875,
+    "sha256": "5e39ed53456c9986737833bff14d9b8b01a02a37bc0c7d1106967bb09478ca5f",
+    "leading_silence_seconds": 0.02,
+    "trailing_silence_seconds": 0.065
+  },
+  {
+    "file": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/dialogue/D18.wav",
+    "seconds": 1.86,
+    "sample_rate": 48000,
+    "channels": 1,
+    "subtype": "PCM_16",
+    "peak": 0.718231201171875,
+    "sha256": "48ecdc92a4c7d26dc371984231f9d423f46274dcf6452ee57e75ad23e9a85565",
+    "leading_silence_seconds": 0.065,
+    "trailing_silence_seconds": 0.07
+  },
+  {
+    "file": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/dialogue/D19.wav",
+    "seconds": 1.905,
+    "sample_rate": 48000,
+    "channels": 1,
+    "subtype": "PCM_16",
+    "peak": 0.65283203125,
+    "sha256": "3f80717ecb1210afa5b12a52bba822f83637eedde355e0368cd6a88331c28e5d",
+    "leading_silence_seconds": 0.065,
+    "trailing_silence_seconds": 0.065
+  },
+  {
+    "file": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/dialogue/D20.wav",
+    "seconds": 1.52,
+    "sample_rate": 48000,
+    "channels": 1,
+    "subtype": "PCM_16",
+    "peak": 0.495452880859375,
+    "sha256": "38f6769cb3badb441729fe41ce17d0850b94b4f3288c8aa02f77db4be14584fd",
+    "leading_silence_seconds": 0.05,
+    "trailing_silence_seconds": 0.06
+  },
+  {
+    "file": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/dialogue/D21.wav",
+    "seconds": 2.565,
+    "sample_rate": 48000,
+    "channels": 1,
+    "subtype": "PCM_16",
+    "peak": 0.42645263671875,
+    "sha256": "da56179ebc509ac405af63050eb6756e3772cda67ec359ea55f281435d57f617",
+    "leading_silence_seconds": 0.065,
+    "trailing_silence_seconds": 0.075
+  },
+  {
+    "file": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/dialogue/D22.wav",
+    "seconds": 1.71,
+    "sample_rate": 48000,
+    "channels": 1,
+    "subtype": "PCM_16",
+    "peak": 0.547607421875,
+    "sha256": "6c3fe382a53847b2ed4896318b7d5b490bcf6dcf75b318e8b1cce16bb9563b35",
+    "leading_silence_seconds": 0.03,
+    "trailing_silence_seconds": 0.06
+  },
+  {
+    "file": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/dialogue/D23.wav",
+    "seconds": 2.295,
+    "sample_rate": 48000,
+    "channels": 1,
+    "subtype": "PCM_16",
+    "peak": 0.41278076171875,
+    "sha256": "259bc836df1bc13dd868248c58913edfb40b3f96a3ebc42f9c0c7a2c94273bfd",
+    "leading_silence_seconds": 0.06,
+    "trailing_silence_seconds": 0.065
+  },
+  {
+    "file": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/dialogue/D24.wav",
+    "seconds": 1.41,
+    "sample_rate": 48000,
+    "channels": 1,
+    "subtype": "PCM_16",
+    "peak": 0.5057373046875,
+    "sha256": "a9daedb6ed2260ab08188dbc279fe659274c384b32ed00bb6dce9a363ce1186f",
+    "leading_silence_seconds": 0.075,
+    "trailing_silence_seconds": 0.06
+  },
+  {
+    "file": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/dialogue/D25.wav",
+    "seconds": 1.62,
+    "sample_rate": 48000,
+    "channels": 1,
+    "subtype": "PCM_16",
+    "peak": 0.646331787109375,
+    "sha256": "7dfbbeda2b4b9fa945ccc264acb7982c5b65c3880fe51aa1edf5f85ac3d983b6",
+    "leading_silence_seconds": 0.065,
+    "trailing_silence_seconds": 0.06
+  },
+  {
+    "file": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/dialogue/D26.wav",
+    "seconds": 1.46,
+    "sample_rate": 48000,
+    "channels": 1,
+    "subtype": "PCM_16",
+    "peak": 0.62139892578125,
+    "sha256": "38c1b07681dcb91e4bae65df4bf13fa5e5966544e033bfd988daf585d82f1e9d",
+    "leading_silence_seconds": 0.14,
+    "trailing_silence_seconds": 0.065
+  },
+  {
+    "file": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/dialogue/D27.wav",
+    "seconds": 1.24,
+    "sample_rate": 48000,
+    "channels": 1,
+    "subtype": "PCM_16",
+    "peak": 0.41180419921875,
+    "sha256": "fbabfd6ead6aa29de7eba3eb300876b057dc5828686d39a6249bda06b9987319",
+    "leading_silence_seconds": 0.04,
+    "trailing_silence_seconds": 0.06
+  },
+  {
+    "file": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/references/R01_白背心.wav",
+    "seconds": 9.49,
+    "sample_rate": 48000,
+    "channels": 1,
+    "subtype": "PCM_16",
+    "peak": 0.405487060546875,
+    "sha256": "ad161b884fb0aaced35c4a5b78d2377b7d46725282b0e4c817f0608feb6535a5"
+  },
+  {
+    "file": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/references/R02_黄巾.wav",
+    "seconds": 10.16,
+    "sample_rate": 48000,
+    "channels": 1,
+    "subtype": "PCM_16",
+    "peak": 0.623748779296875,
+    "sha256": "de14a4371b7a75dffc0b2fa90abbca855803a4eb8f6198c6da0e38aa2f2431b6"
+  },
+  {
+    "file": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/references/R03_左袜_v2.wav",
+    "seconds": 10.0201875,
+    "sample_rate": 48000,
+    "channels": 1,
+    "subtype": "PCM_16",
+    "peak": 0.66107177734375,
+    "sha256": "9ffa775a206550c0b3f609e6ff133d09c7594d46c36f55613a5d0aaa78126386"
+  },
+  {
+    "file": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/references/R04_右袜_v2.wav",
+    "seconds": 8.29,
+    "sample_rate": 48000,
+    "channels": 1,
+    "subtype": "PCM_16",
+    "peak": 0.531982421875,
+    "sha256": "a1fba061c0a4fa4c60eec1cc4da95107e622d5fed8122cc2d02325353fe7ceb7"
+  },
+  {
+    "file": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/references/R05_泡泡工头.wav",
+    "seconds": 9.13,
+    "sample_rate": 48000,
+    "channels": 1,
+    "subtype": "PCM_16",
+    "peak": 0.720855712890625,
+    "sha256": "b6d571021af81a43c7ed285496bf700580d8878c0b844916dfd258cf6822e8fe"
+  },
+  {
+    "file": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/references/R06_球鞋.wav",
+    "seconds": 11.94,
+    "sample_rate": 48000,
+    "channels": 1,
+    "subtype": "PCM_16",
+    "peak": 0.425506591796875,
+    "sha256": "229995a58475efa4374e5a2609d2bc17ddb5ac436927dce1cc9413a3c3f1c461"
+  }
+]

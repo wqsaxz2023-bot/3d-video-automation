@@ -1,0 +1,213 @@
+{
+ "id": "pmvhv7horzuv0w",
+ "name": "引擎修复对照 修复前 V04_9.3-11.3s · 预览 9.3–11.3s",
+ "productId": "07kg-xihong",
+ "templateId": "v04-ptc-drying",
+ "platformId": "douyin",
+ "aspect": "9:16",
+ "duration": 2,
+ "fps": 30,
+ "sceneId": "studio-dark",
+ "tracks": [
+  {
+   "id": "trk_camera",
+   "type": "camera",
+   "name": "镜头",
+   "clips": [
+    {
+     "id": "cmvhv7hop9ph8z",
+     "start": -4.300000000000001,
+     "end": 1,
+     "kind": "dryerXray",
+     "params": {
+      "transition": "fade"
+     },
+     "label": "上盖透视"
+    },
+    {
+     "id": "cmvhv7hopfjuj7",
+     "start": 1,
+     "end": 5,
+     "kind": "dryerXraySide",
+     "params": {
+      "transition": "fade"
+     },
+     "label": "气流分流"
+    }
+   ]
+  },
+  {
+   "id": "trk_product",
+   "type": "product",
+   "name": "产品动画",
+   "clips": [
+    {
+     "id": "cmvhv7hopb64k6",
+     "start": -4.300000000000001,
+     "end": 1,
+     "kind": "dryTumble",
+     "params": {},
+     "label": "热风路径"
+    },
+    {
+     "id": "cmvhv7hopc4tm9",
+     "start": -4.300000000000001,
+     "end": 1,
+     "kind": "panel",
+     "params": {
+      "program": "dry",
+      "digits": "2:30",
+      "tapAt": -1
+     },
+     "label": "热风路径"
+    },
+    {
+     "id": "cmvhv7hophe9bp",
+     "start": 1,
+     "end": 5,
+     "kind": "dryTumble",
+     "params": {},
+     "label": "排湿与循环"
+    },
+    {
+     "id": "cmvhv7hopi0fg5",
+     "start": 1,
+     "end": 5,
+     "kind": "panel",
+     "params": {
+      "program": "dry",
+      "digits": "2:30",
+      "tapAt": -1
+     },
+     "label": "排湿与循环"
+    }
+   ]
+  },
+  {
+   "id": "trk_fx",
+   "type": "fx",
+   "name": "功能动画",
+   "clips": [
+    {
+     "id": "cmvhv7hopaon4a",
+     "start": -4.300000000000001,
+     "end": 1,
+     "kind": "drying",
+     "params": {
+      "exhaust": false,
+      "recirc": false
+     },
+     "label": "热风路径"
+    },
+    {
+     "id": "cmvhv7hopgkxqp",
+     "start": 1,
+     "end": 5,
+     "kind": "drying",
+     "params": {
+      "branchAt": 0.6,
+      "labelSet": "branch"
+     },
+     "label": "排湿与循环"
+    }
+   ]
+  },
+  {
+   "id": "trk_scene",
+   "type": "scene",
+   "name": "场景",
+   "clips": []
+  },
+  {
+   "id": "trk_light",
+   "type": "light",
+   "name": "灯光",
+   "clips": []
+  },
+  {
+   "id": "trk_caption",
+   "type": "caption",
+   "name": "字幕",
+   "clips": [
+    {
+     "id": "cmvhv7hopdsohu",
+     "start": 0,
+     "end": 0.9,
+     "kind": "lower",
+     "params": {
+      "text": "风机送风 → PTC 加热",
+      "sub": "热风经上盖出风口吹入内桶"
+     },
+     "label": "热风路径"
+    },
+    {
+     "id": "cmvhv7hopjvx3f",
+     "start": 1.3,
+     "end": 2,
+     "kind": "lower",
+     "params": {
+      "text": "湿热空气 一部分侧方排出",
+      "sub": "一部分循环利用"
+     },
+     "label": "排湿与循环"
+    }
+   ]
+  },
+  {
+   "id": "trk_voice",
+   "type": "voice",
+   "name": "旁白",
+   "clips": []
+  },
+  {
+   "id": "trk_sfx",
+   "type": "sfx",
+   "name": "音效",
+   "clips": [
+    {
+     "id": "cmvhv7hope613a",
+     "start": 0,
+     "end": 1,
+     "kind": "fan",
+     "params": {
+      "gain": 0.55
+     },
+     "label": "热风路径"
+    },
+    {
+     "id": "cmvhv7hopku3zr",
+     "start": 1,
+     "end": 2,
+     "kind": "fan",
+     "params": {
+      "gain": 0.5
+     },
+     "label": "排湿与循环"
+    }
+   ]
+  },
+  {
+   "id": "trk_music",
+   "type": "music",
+   "name": "背景音乐",
+   "clips": [
+    {
+     "id": "cmvhv7hopy9tha",
+     "start": 0,
+     "end": 2,
+     "kind": "music",
+     "params": {
+      "preset": "calm-tech",
+      "gain": 0.55,
+      "fadeIn": 0.6,
+      "fadeOut": 1.4
+     },
+     "label": "背景音乐"
+    }
+   ]
+  }
+ ],
+ "createdAt": "2026-10-21T08:43:25.129Z",
+ "updatedAt": "2026-10-21T08:43:25.135Z",
+ "rev": 1
+}

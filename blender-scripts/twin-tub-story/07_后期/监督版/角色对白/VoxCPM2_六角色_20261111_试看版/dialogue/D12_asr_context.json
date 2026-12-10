@@ -1,0 +1,23 @@
+{
+  "id": "D12",
+  "file": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/dialogue/D12.wav",
+  "sha256": "2bfe102c514dbfacf8e25d61e53e4d6793c65cde450eb5fb4bc25aaa07c9b968",
+  "expected_text": "嗯……这才像话。",
+  "asr_transcript": "哦，这才像话!",
+  "normalized_match": false,
+  "asr_initial_prompt": "普通话动画对白，发生在洗衣房，角色是衣物和小袜子。请用简体中文记录。",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.4,
+      "text": "哦，这才像话!",
+      "avg_logprob": -0.674956793586413,
+      "no_speech_prob": 0.13207125663757324
+    }
+  ],
+  "seconds": 2.365,
+  "duration_target_met": true,
+  "voice": "jinjin",
+  "reference": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/references/R02_黄巾.wav",
+  "voice_acceptance": "pending_human_listening"
+}

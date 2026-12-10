@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8" /><title>0.9kg 显示屏贴图</title>
+<link rel="icon" href="data:," /></head>
+<body style="margin:0;background:#000">
+<canvas id="c" width="2048" height="2048" style="width:512px;height:512px"></canvas>
+<script type="module">
+// 0.9kg 单滚筒门玻璃显示贴图导出：?st=<JSON 状态>，画好后 window.__png = dataURL（透明底），供 adweb/tools/drum09_panel_png.mjs 存盘
+import { drawPanel } from '/adweb/src/drum09/panel09.js';
+const f = await new FontFace('NotoSC', "url('/library/fonts/noto_sans_sc/NotoSansSC-wght.ttf') format('truetype')", { weight: '100 900' }).load();
+document.fonts.add(f); await document.fonts.load('400 64px NotoSC', '标准快洗');
+const st = JSON.parse(new URLSearchParams(location.search).get('st'));
+const g = document.getElementById('c').getContext('2d');
+drawPanel(g, st, 0);
+window.__png = document.getElementById('c').toDataURL('image/png');
+</script></body></html>

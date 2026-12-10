@@ -1,0 +1,22 @@
+{
+  "id": "D04",
+  "file": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/dialogue/D04.wav",
+  "sha256": "9d25b8ce55d38fdf94d6c14150c40ea4904610d1f1969807580053777b69487b",
+  "expected_text": "哼，我才不信。",
+  "asr_transcript": "哼 我才不信",
+  "normalized_match": true,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.4000000000000001,
+      "text": "哼 我才不信",
+      "avg_logprob": -0.4693913989596897,
+      "no_speech_prob": 0.1577102690935135
+    }
+  ],
+  "seconds": 1.46,
+  "duration_target_met": true,
+  "voice": "jinjin",
+  "reference": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/references/R02_黄巾.wav",
+  "voice_acceptance": "pending_human_listening"
+}

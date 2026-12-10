@@ -1,0 +1,1304 @@
+{
+  "master_video": "green_tractor_master_clean.mp4",
+  "segments_dir": "work/vsegs_v2",
+  "audio_track": "work/build/mix_final.wav",
+  "fps": 24,
+  "output_duration": 205.2083,
+  "segments": [
+    {
+      "index": 0,
+      "file": "seg_00.mp4",
+      "src_frames": [
+        0,
+        697
+      ],
+      "out_frames": 697,
+      "duration": 29.0417,
+      "note": "SEQ_01–SEQ_03 原速"
+    },
+    {
+      "index": 1,
+      "file": "seg_01.mp4",
+      "src_frames": [
+        697,
+        937
+      ],
+      "out_frames": 267,
+      "duration": 11.125,
+      "note": "SEQ_04 腦洞B-roll 0.899x 微慢放，換取旁白空間"
+    },
+    {
+      "index": 2,
+      "file": "seg_02.mp4",
+      "src_frames": [
+        937,
+        2828
+      ],
+      "out_frames": 1891,
+      "duration": 78.7917,
+      "note": "SEQ_05–SEQ_11 前段 原速"
+    },
+    {
+      "index": 3,
+      "file": "seg_03.mp4",
+      "src_frames": [
+        2828,
+        2857
+      ],
+      "out_frames": 39,
+      "duration": 1.625,
+      "note": "SEQ_11 團隊大笑反應鏡頭 0.744x 慢放，承接女高管溢出台詞"
+    },
+    {
+      "index": 4,
+      "file": "seg_04.mp4",
+      "src_frames": [
+        2857,
+        2910
+      ],
+      "out_frames": 53,
+      "duration": 2.2083,
+      "note": "SEQ_12A 女高管鏡頭（剪除 121.25–122.50 閉嘴微笑靜止尾巴）"
+    },
+    {
+      "index": 5,
+      "file": "seg_05.mp4",
+      "src_frames": [
+        2940,
+        3306
+      ],
+      "out_frames": 366,
+      "duration": 15.25,
+      "note": "SEQ_12A B-roll + SEQ_12B（剪除 137.75–139.04 閉嘴靜止尾巴）"
+    },
+    {
+      "index": 6,
+      "file": "seg_06.mp4",
+      "src_frames": [
+        3337,
+        3577
+      ],
+      "out_frames": 240,
+      "duration": 10.0,
+      "note": "SEQ_13 原速"
+    },
+    {
+      "index": 7,
+      "file": "seg_07.mp4",
+      "src_frames": [
+        252,
+        384
+      ],
+      "out_frames": 132,
+      "duration": 5.5,
+      "note": "插入：SEQ_02 實拍手動後翻斗卸貨 B-roll（母帶 10.50–16.00）"
+    },
+    {
+      "index": 8,
+      "file": "seg_08.mp4",
+      "src_frames": [
+        3577,
+        3817
+      ],
+      "out_frames": 240,
+      "duration": 10.0,
+      "note": "SEQ_14A 原速"
+    },
+    {
+      "index": 9,
+      "file": "seg_09.mp4",
+      "src_frames": [
+        3817,
+        3915
+      ],
+      "out_frames": 109,
+      "duration": 4.5417,
+      "note": "SEQ_14B 女策劃鏡頭 0.899x 微慢放"
+    },
+    {
+      "index": 10,
+      "file": "seg_10.mp4",
+      "src_frames": [
+        3915,
+        4777
+      ],
+      "out_frames": 891,
+      "duration": 37.125,
+      "note": "SEQ_14B 女高管 – SEQ_17 原速"
+    }
+  ],
+  "lines": [
+    {
+      "id": "SEQ_01_L1",
+      "seq": "SEQ_01",
+      "role": "boss",
+      "text": "我們這款兒童綠色玩具拖拉機，主打孩子真實手動駕駛。",
+      "raw_wav_duration": 5.349,
+      "before": {
+        "master_start": 0.12,
+        "master_end": 3.75,
+        "window": 3.63,
+        "implied_rate": 1.473
+      },
+      "after": {
+        "anchor_in_master": 0.05,
+        "out_start": 0.05,
+        "out_end": 4.715,
+        "duration": 4.665,
+        "atempo": 1.15,
+        "pause_cap": null,
+        "effective_rate": 1.147,
+        "gap_to_next": 0.135
+      }
+    },
+    {
+      "id": "SEQ_01_L2",
+      "seq": "SEQ_01",
+      "role": "boss",
+      "text": "這是實拍樣車。",
+      "raw_wav_duration": 1.061,
+      "before": {
+        "master_start": 3.95,
+        "master_end": 5.75,
+        "window": 1.8,
+        "implied_rate": 0.59
+      },
+      "after": {
+        "anchor_in_master": 4.85,
+        "out_start": 4.85,
+        "out_end": 5.911,
+        "duration": 1.061,
+        "atempo": 1.0,
+        "pause_cap": null,
+        "effective_rate": 1.0,
+        "gap_to_next": 0.189
+      }
+    },
+    {
+      "id": "SEQ_02_L1",
+      "seq": "SEQ_02",
+      "role": "boss",
+      "text": "這是我們的日常演示影片。",
+      "raw_wav_duration": 2.24,
+      "before": {
+        "master_start": 6.187,
+        "master_end": 8.387,
+        "window": 2.2,
+        "implied_rate": 1.018
+      },
+      "after": {
+        "anchor_in_master": 6.1,
+        "out_start": 6.1,
+        "out_end": 8.103,
+        "duration": 2.003,
+        "atempo": 1.12,
+        "pause_cap": 0.2,
+        "effective_rate": 1.118,
+        "gap_to_next": 0.297
+      }
+    },
+    {
+      "id": "SEQ_02_L2",
+      "seq": "SEQ_02",
+      "role": "boss",
+      "text": "手扶方向盤轉向，大花紋塑膠輪，",
+      "raw_wav_duration": 3.182,
+      "before": {
+        "master_start": 8.537,
+        "master_end": 11.137,
+        "window": 2.6,
+        "implied_rate": 1.224
+      },
+      "after": {
+        "anchor_in_master": 8.4,
+        "out_start": 8.4,
+        "out_end": 10.989,
+        "duration": 2.589,
+        "atempo": 1.12,
+        "pause_cap": 0.2,
+        "effective_rate": 1.229,
+        "gap_to_next": 0.111
+      }
+    },
+    {
+      "id": "SEQ_02_L3",
+      "seq": "SEQ_02",
+      "role": "boss",
+      "text": "停穩後大人手動向車尾翻斗卸貨，",
+      "raw_wav_duration": 3.427,
+      "before": {
+        "master_start": 11.337,
+        "master_end": 14.237,
+        "window": 2.9,
+        "implied_rate": 1.182
+      },
+      "after": {
+        "anchor_in_master": 11.1,
+        "out_start": 11.1,
+        "out_end": 14.168,
+        "duration": 3.068,
+        "atempo": 1.12,
+        "pause_cap": 0.2,
+        "effective_rate": 1.117,
+        "gap_to_next": 0.082
+      }
+    },
+    {
+      "id": "SEQ_02_L4",
+      "seq": "SEQ_02",
+      "role": "boss",
+      "text": "這些基礎玩法就不多說了，都是實打實的結構。",
+      "raw_wav_duration": 4.463,
+      "before": {
+        "master_start": 14.387,
+        "master_end": 17.787,
+        "window": 3.4,
+        "implied_rate": 1.313
+      },
+      "after": {
+        "anchor_in_master": 14.25,
+        "out_start": 14.25,
+        "out_end": 17.959,
+        "duration": 3.709,
+        "atempo": 1.15,
+        "pause_cap": 0.2,
+        "effective_rate": 1.203,
+        "gap_to_next": 0.141
+      }
+    },
+    {
+      "id": "SEQ_03_L1",
+      "seq": "SEQ_03",
+      "role": "boss",
+      "text": "這次想找你們拍支大片級宣傳片。",
+      "raw_wav_duration": 2.758,
+      "before": {
+        "master_start": 18.169,
+        "master_end": 20.469,
+        "window": 2.3,
+        "implied_rate": 1.199
+      },
+      "after": {
+        "anchor_in_master": 18.1,
+        "out_start": 18.1,
+        "out_end": 20.53,
+        "duration": 2.43,
+        "atempo": 1.14,
+        "pause_cap": null,
+        "effective_rate": 1.135,
+        "gap_to_next": 0.25
+      }
+    },
+    {
+      "id": "SEQ_03_L2",
+      "seq": "SEQ_03",
+      "role": "director",
+      "text": "領導，那拍攝預算呢？",
+      "raw_wav_duration": 1.815,
+      "before": {
+        "master_start": 20.619,
+        "master_end": 22.469,
+        "window": 1.85,
+        "implied_rate": 0.981
+      },
+      "after": {
+        "anchor_in_master": 20.78,
+        "out_start": 20.78,
+        "out_end": 22.435,
+        "duration": 1.655,
+        "atempo": 1.0,
+        "pause_cap": 0.25,
+        "effective_rate": 1.097,
+        "gap_to_next": 0.095
+      }
+    },
+    {
+      "id": "SEQ_03_L3",
+      "seq": "SEQ_03",
+      "role": "boss",
+      "text": "沒有上限！別讓貧窮限制了你們的拍攝排面！",
+      "raw_wav_duration": 4.456,
+      "before": {
+        "master_start": 22.619,
+        "master_end": 25.719,
+        "window": 3.1,
+        "implied_rate": 1.437
+      },
+      "after": {
+        "anchor_in_master": 22.53,
+        "out_start": 22.53,
+        "out_end": 26.136,
+        "duration": 3.606,
+        "atempo": 1.12,
+        "pause_cap": 0.3,
+        "effective_rate": 1.236,
+        "gap_to_next": 0.414
+      }
+    },
+    {
+      "id": "SEQ_03_L4",
+      "seq": "SEQ_03",
+      "role": "director",
+      "text": "報告領導！我有個故事板比喻想法！",
+      "raw_wav_duration": 2.502,
+      "before": {
+        "master_start": 25.869,
+        "master_end": 28.869,
+        "window": 3.0,
+        "implied_rate": 0.834
+      },
+      "after": {
+        "anchor_in_master": 26.55,
+        "out_start": 26.55,
+        "out_end": 28.812,
+        "duration": 2.262,
+        "atempo": 1.0,
+        "pause_cap": 0.35,
+        "effective_rate": 1.106,
+        "gap_to_next": 0.306
+      }
+    },
+    {
+      "id": "SEQ_04_L1",
+      "seq": "SEQ_04",
+      "role": "director",
+      "text": "開場咱們先用腦洞比喻，假想它能自動出門遛娃！",
+      "raw_wav_duration": 4.093,
+      "before": {
+        "master_start": 29.248,
+        "master_end": 32.648,
+        "window": 3.4,
+        "implied_rate": 1.204
+      },
+      "after": {
+        "anchor_in_master": 29.11,
+        "out_start": 29.118,
+        "out_end": 32.779,
+        "duration": 3.662,
+        "atempo": 1.12,
+        "pause_cap": 0.2,
+        "effective_rate": 1.118,
+        "gap_to_next": 0.177
+      }
+    },
+    {
+      "id": "SEQ_04_L2",
+      "seq": "SEQ_04",
+      "role": "director",
+      "text": "畫面切回家裡，爸媽都在睡覺，反差一下就出來了！",
+      "raw_wav_duration": 4.15,
+      "before": {
+        "master_start": 32.798,
+        "master_end": 35.548,
+        "window": 2.75,
+        "implied_rate": 1.509
+      },
+      "after": {
+        "anchor_in_master": 32.56,
+        "out_start": 32.956,
+        "out_end": 36.243,
+        "duration": 3.287,
+        "atempo": 1.12,
+        "pause_cap": 0.2,
+        "effective_rate": 1.262,
+        "gap_to_next": 0.095
+      }
+    },
+    {
+      "id": "SEQ_04_L3",
+      "seq": "SEQ_04",
+      "role": "director",
+      "text": "遇到台階，就比喻成越野底盤加空氣懸掛，也能輕鬆跨越！",
+      "raw_wav_duration": 4.753,
+      "before": {
+        "master_start": 35.698,
+        "master_end": 38.948,
+        "window": 3.25,
+        "implied_rate": 1.462
+      },
+      "after": {
+        "anchor_in_master": 35.6,
+        "out_start": 36.338,
+        "out_end": 40.513,
+        "duration": 4.175,
+        "atempo": 1.12,
+        "pause_cap": 0.2,
+        "effective_rate": 1.139,
+        "gap_to_next": 0.102
+      }
+    },
+    {
+      "id": "SEQ_05_L1",
+      "seq": "SEQ_05",
+      "role": "director",
+      "text": "再比喻偵測到周圍有壞人，Sport模式瞬間啟動！",
+      "raw_wav_duration": 3.417,
+      "before": {
+        "master_start": 39.275,
+        "master_end": 42.975,
+        "window": 3.7,
+        "implied_rate": 0.924
+      },
+      "after": {
+        "anchor_in_master": 39.49,
+        "out_start": 40.615,
+        "out_end": 43.551,
+        "duration": 2.936,
+        "atempo": 1.1,
+        "pause_cap": 0.2,
+        "effective_rate": 1.164,
+        "gap_to_next": 0.214
+      }
+    },
+    {
+      "id": "SEQ_05_L2",
+      "seq": "SEQ_05",
+      "role": "director",
+      "text": "一腳油門直接甩開，寶寶穩穩當當看風景！",
+      "raw_wav_duration": 3.826,
+      "before": {
+        "master_start": 43.325,
+        "master_end": 48.725,
+        "window": 5.4,
+        "implied_rate": 0.709
+      },
+      "after": {
+        "anchor_in_master": 42.64,
+        "out_start": 43.765,
+        "out_end": 47.331,
+        "duration": 3.566,
+        "atempo": 1.0,
+        "pause_cap": 0.2,
+        "effective_rate": 1.073,
+        "gap_to_next": 2.854
+      }
+    },
+    {
+      "id": "SEQ_06_L1",
+      "seq": "SEQ_06",
+      "role": "boss",
+      "text": "我打斷一下啊！你們這腦洞還是沒有——",
+      "raw_wav_duration": 3.462,
+      "before": {
+        "master_start": 49.252,
+        "master_end": 51.602,
+        "window": 2.35,
+        "implied_rate": 1.473
+      },
+      "after": {
+        "anchor_in_master": 49.06,
+        "out_start": 50.185,
+        "out_end": 52.777,
+        "duration": 2.592,
+        "atempo": 1.15,
+        "pause_cap": 0.3,
+        "effective_rate": 1.336,
+        "gap_to_next": 0.148
+      }
+    },
+    {
+      "id": "SEQ_06_L2",
+      "seq": "SEQ_06",
+      "role": "boss",
+      "text": "跳出傳統童車的思路！",
+      "raw_wav_duration": 1.871,
+      "before": {
+        "master_start": 51.802,
+        "master_end": 54.002,
+        "window": 2.2,
+        "implied_rate": 0.85
+      },
+      "after": {
+        "anchor_in_master": 51.8,
+        "out_start": 52.925,
+        "out_end": 54.796,
+        "duration": 1.871,
+        "atempo": 1.0,
+        "pause_cap": null,
+        "effective_rate": 1.0,
+        "gap_to_next": 0.579
+      }
+    },
+    {
+      "id": "SEQ_06_L3",
+      "seq": "SEQ_06",
+      "role": "boss",
+      "text": "我們要做的事，是重新定義小小農機手的出行氣魄！想像一下——",
+      "raw_wav_duration": 6.325,
+      "before": {
+        "master_start": 54.252,
+        "master_end": 58.952,
+        "window": 4.7,
+        "implied_rate": 1.346
+      },
+      "after": {
+        "anchor_in_master": 54.25,
+        "out_start": 55.375,
+        "out_end": 60.149,
+        "duration": 4.774,
+        "atempo": 1.18,
+        "pause_cap": 0.25,
+        "effective_rate": 1.325,
+        "gap_to_next": 0.126
+      }
+    },
+    {
+      "id": "SEQ_07_L1",
+      "seq": "SEQ_07",
+      "role": "boss",
+      "text": "想像它穿過茂密的叢林，",
+      "raw_wav_duration": 2.575,
+      "before": {
+        "master_start": 59.329,
+        "master_end": 61.429,
+        "window": 2.1,
+        "implied_rate": 1.226
+      },
+      "after": {
+        "anchor_in_master": 59.15,
+        "out_start": 60.275,
+        "out_end": 62.664,
+        "duration": 2.389,
+        "atempo": 1.08,
+        "pause_cap": null,
+        "effective_rate": 1.078,
+        "gap_to_next": 0.111
+      }
+    },
+    {
+      "id": "SEQ_07_L2",
+      "seq": "SEQ_07",
+      "role": "boss",
+      "text": "越過峽谷，直上雪線！",
+      "raw_wav_duration": 1.925,
+      "before": {
+        "master_start": 61.579,
+        "master_end": 63.829,
+        "window": 2.25,
+        "implied_rate": 0.856
+      },
+      "after": {
+        "anchor_in_master": 61.65,
+        "out_start": 62.775,
+        "out_end": 64.7,
+        "duration": 1.925,
+        "atempo": 1.0,
+        "pause_cap": null,
+        "effective_rate": 1.0,
+        "gap_to_next": 0.305
+      }
+    },
+    {
+      "id": "SEQ_07_L3",
+      "seq": "SEQ_07",
+      "role": "boss",
+      "text": "最後鏡頭拉遠——小拖拉機載著寶寶駛上最高雪峰之巔！",
+      "raw_wav_duration": 5.252,
+      "before": {
+        "master_start": 64.179,
+        "master_end": 68.929,
+        "window": 4.75,
+        "implied_rate": 1.106
+      },
+      "after": {
+        "anchor_in_master": 63.88,
+        "out_start": 65.005,
+        "out_end": 69.956,
+        "duration": 4.951,
+        "atempo": 1.03,
+        "pause_cap": 0.3,
+        "effective_rate": 1.061,
+        "gap_to_next": 0.269
+      }
+    },
+    {
+      "id": "SEQ_08_L1",
+      "seq": "SEQ_08",
+      "role": "director",
+      "text": "玩具拖拉機爬雪峰？領導，這會不會有點太扯了？",
+      "raw_wav_duration": 4.179,
+      "before": {
+        "master_start": 69.356,
+        "master_end": 72.356,
+        "window": 3.0,
+        "implied_rate": 1.393
+      },
+      "after": {
+        "anchor_in_master": 69.1,
+        "out_start": 70.225,
+        "out_end": 73.404,
+        "duration": 3.179,
+        "atempo": 1.17,
+        "pause_cap": 0.25,
+        "effective_rate": 1.315,
+        "gap_to_next": 0.171
+      }
+    },
+    {
+      "id": "SEQ_08_L2",
+      "seq": "SEQ_08",
+      "role": "boss",
+      "text": "我只是給你們舉個例子，幫你們理解一下品牌精神！",
+      "raw_wav_duration": 4.693,
+      "before": {
+        "master_start": 72.556,
+        "master_end": 75.856,
+        "window": 3.3,
+        "implied_rate": 1.422
+      },
+      "after": {
+        "anchor_in_master": 72.45,
+        "out_start": 73.575,
+        "out_end": 77.486,
+        "duration": 3.911,
+        "atempo": 1.15,
+        "pause_cap": 0.25,
+        "effective_rate": 1.2,
+        "gap_to_next": 0.189
+      }
+    },
+    {
+      "id": "SEQ_08_L3",
+      "seq": "SEQ_08",
+      "role": "boss",
+      "text": "另外，車身厚實安全，也是我們重點想體現的。",
+      "raw_wav_duration": 3.777,
+      "before": {
+        "master_start": 76.006,
+        "master_end": 79.056,
+        "window": 3.05,
+        "implied_rate": 1.238
+      },
+      "after": {
+        "anchor_in_master": 76.55,
+        "out_start": 77.675,
+        "out_end": 80.758,
+        "duration": 3.083,
+        "atempo": 1.18,
+        "pause_cap": 0.15,
+        "effective_rate": 1.225,
+        "gap_to_next": 0.167
+      }
+    },
+    {
+      "id": "SEQ_09_L1",
+      "seq": "SEQ_09",
+      "role": "director",
+      "text": "這點我早就想好了！",
+      "raw_wav_duration": 1.24,
+      "before": {
+        "master_start": 79.383,
+        "master_end": 81.383,
+        "window": 2.0,
+        "implied_rate": 0.62
+      },
+      "after": {
+        "anchor_in_master": 79.8,
+        "out_start": 80.925,
+        "out_end": 82.165,
+        "duration": 1.24,
+        "atempo": 1.0,
+        "pause_cap": null,
+        "effective_rate": 1.0,
+        "gap_to_next": 0.96
+      }
+    },
+    {
+      "id": "SEQ_09_L2",
+      "seq": "SEQ_09",
+      "role": "director",
+      "text": "安全這東西光靠嘴說觀眾會覺得假，",
+      "raw_wav_duration": 3.003,
+      "before": {
+        "master_start": 81.533,
+        "master_end": 84.733,
+        "window": 3.2,
+        "implied_rate": 0.938
+      },
+      "after": {
+        "anchor_in_master": 82.0,
+        "out_start": 83.125,
+        "out_end": 86.128,
+        "duration": 3.003,
+        "atempo": 1.0,
+        "pause_cap": null,
+        "effective_rate": 1.0,
+        "gap_to_next": 0.197
+      }
+    },
+    {
+      "id": "SEQ_09_L3",
+      "seq": "SEQ_09",
+      "role": "director",
+      "text": "我建議片頭先來段重卡對峙的懸念比喻大片！",
+      "raw_wav_duration": 3.884,
+      "before": {
+        "master_start": 84.883,
+        "master_end": 88.983,
+        "window": 4.1,
+        "implied_rate": 0.947
+      },
+      "after": {
+        "anchor_in_master": 85.2,
+        "out_start": 86.325,
+        "out_end": 90.099,
+        "duration": 3.774,
+        "atempo": 1.03,
+        "pause_cap": null,
+        "effective_rate": 1.029,
+        "gap_to_next": 0.176
+      }
+    },
+    {
+      "id": "SEQ_10A_L1",
+      "seq": "SEQ_10A",
+      "role": "director",
+      "text": "拖拉機和重卡模型影棚對峙，網上的話題熱度絕對拉滿！",
+      "raw_wav_duration": 4.602,
+      "before": {
+        "master_start": 89.41,
+        "master_end": 93.86,
+        "window": 4.45,
+        "implied_rate": 1.034
+      },
+      "after": {
+        "anchor_in_master": 89.15,
+        "out_start": 90.275,
+        "out_end": 94.488,
+        "duration": 4.213,
+        "atempo": 1.05,
+        "pause_cap": 0.25,
+        "effective_rate": 1.092,
+        "gap_to_next": 0.637
+      }
+    },
+    {
+      "id": "SEQ_10A_L2",
+      "seq": "SEQ_10A",
+      "role": "director",
+      "text": "兩車正面對沖，多機位高速攝影推拉對比！",
+      "raw_wav_duration": 3.321,
+      "before": {
+        "master_start": 94.06,
+        "master_end": 99.01,
+        "window": 4.95,
+        "implied_rate": 0.671
+      },
+      "after": {
+        "anchor_in_master": 94.0,
+        "out_start": 95.125,
+        "out_end": 98.406,
+        "duration": 3.281,
+        "atempo": 1.0,
+        "pause_cap": 0.25,
+        "effective_rate": 1.012,
+        "gap_to_next": 1.869
+      }
+    },
+    {
+      "id": "SEQ_10B_L1",
+      "seq": "SEQ_10B",
+      "role": "director",
+      "text": "交叉剪輯，一秒的對峙片段，咱們給它剪成十秒！",
+      "raw_wav_duration": 5.25,
+      "before": {
+        "master_start": 99.437,
+        "master_end": 103.887,
+        "window": 4.45,
+        "implied_rate": 1.18
+      },
+      "after": {
+        "anchor_in_master": 99.15,
+        "out_start": 100.275,
+        "out_end": 104.705,
+        "duration": 4.43,
+        "atempo": 1.0,
+        "pause_cap": 0.3,
+        "effective_rate": 1.185,
+        "gap_to_next": 0.22
+      }
+    },
+    {
+      "id": "SEQ_10B_L2",
+      "seq": "SEQ_10B",
+      "role": "director",
+      "text": "就在馬上要碰上的前一刻——直接cut！真相放到下集揭曉！",
+      "raw_wav_duration": 6.469,
+      "before": {
+        "master_start": 104.087,
+        "master_end": 109.087,
+        "window": 5.0,
+        "implied_rate": 1.294
+      },
+      "after": {
+        "anchor_in_master": 103.8,
+        "out_start": 104.925,
+        "out_end": 110.294,
+        "duration": 5.369,
+        "atempo": 1.0,
+        "pause_cap": 0.3,
+        "effective_rate": 1.205,
+        "gap_to_next": 0.231
+      }
+    },
+    {
+      "id": "SEQ_11_L1",
+      "seq": "SEQ_11",
+      "role": "director",
+      "text": "怎麼樣，這懸念拉滿吧？",
+      "raw_wav_duration": 1.821,
+      "before": {
+        "master_start": 109.464,
+        "master_end": 111.464,
+        "window": 2.0,
+        "implied_rate": 0.91
+      },
+      "after": {
+        "anchor_in_master": 109.4,
+        "out_start": 110.525,
+        "out_end": 112.166,
+        "duration": 1.641,
+        "atempo": 1.0,
+        "pause_cap": 0.3,
+        "effective_rate": 1.11,
+        "gap_to_next": 2.309
+      }
+    },
+    {
+      "id": "SEQ_11_L2",
+      "seq": "SEQ_11",
+      "role": "director",
+      "text": "領導，是有哪不合適嗎？",
+      "raw_wav_duration": 1.944,
+      "before": {
+        "master_start": 113.414,
+        "master_end": 115.464,
+        "window": 2.05,
+        "implied_rate": 0.948
+      },
+      "after": {
+        "anchor_in_master": 113.35,
+        "out_start": 114.475,
+        "out_end": 116.159,
+        "duration": 1.684,
+        "atempo": 1.0,
+        "pause_cap": 0.25,
+        "effective_rate": 1.154,
+        "gap_to_next": 0.766
+      }
+    },
+    {
+      "id": "SEQ_11_L3",
+      "seq": "SEQ_11",
+      "role": "boss",
+      "text": "拿兒童慢速玩具車和半掛對峙？虧你們能想得出來！",
+      "raw_wav_duration": 4.722,
+      "before": {
+        "master_start": 115.614,
+        "master_end": 119.164,
+        "window": 3.55,
+        "implied_rate": 1.33
+      },
+      "after": {
+        "anchor_in_master": 115.8,
+        "out_start": 116.925,
+        "out_end": 120.678,
+        "duration": 3.753,
+        "atempo": 1.18,
+        "pause_cap": 0.25,
+        "effective_rate": 1.258,
+        "gap_to_next": 0.184
+      }
+    },
+    {
+      "id": "SEQ_12A_L1",
+      "seq": "SEQ_12A",
+      "role": "boss",
+      "text": "真要加虛構腦洞，也得溫馨點——比如假想個童話守護傘！",
+      "raw_wav_duration": 5.288,
+      "before": {
+        "master_start": 119.491,
+        "master_end": 123.391,
+        "window": 3.9,
+        "implied_rate": 1.356
+      },
+      "after": {
+        "anchor_in_master": 119.32,
+        "out_start": 120.862,
+        "out_end": 124.975,
+        "duration": 4.113,
+        "atempo": 1.15,
+        "pause_cap": 0.15,
+        "effective_rate": 1.286,
+        "gap_to_next": 0.217
+      }
+    },
+    {
+      "id": "SEQ_12A_L2",
+      "seq": "SEQ_12A",
+      "role": "boss",
+      "text": "遇到小皮球滾過來時，童話魔法讓小座椅輕輕飄起！",
+      "raw_wav_duration": 4.842,
+      "before": {
+        "master_start": 123.591,
+        "master_end": 129.091,
+        "window": 5.5,
+        "implied_rate": 0.88
+      },
+      "after": {
+        "anchor_in_master": 124.9,
+        "out_start": 125.192,
+        "out_end": 129.669,
+        "duration": 4.477,
+        "atempo": 1.05,
+        "pause_cap": 0.25,
+        "effective_rate": 1.082,
+        "gap_to_next": 0.123
+      }
+    },
+    {
+      "id": "SEQ_12B_L1",
+      "seq": "SEQ_12B",
+      "role": "boss",
+      "text": "在空中打開大降落傘，穩穩落回花叢裡，這才叫童話比喻嘛！",
+      "raw_wav_duration": 5.836,
+      "before": {
+        "master_start": 129.518,
+        "master_end": 134.868,
+        "window": 5.35,
+        "implied_rate": 1.091
+      },
+      "after": {
+        "anchor_in_master": 129.5,
+        "out_start": 129.792,
+        "out_end": 134.843,
+        "duration": 5.051,
+        "atempo": 1.1,
+        "pause_cap": 0.25,
+        "effective_rate": 1.155,
+        "gap_to_next": 0.749
+      }
+    },
+    {
+      "id": "SEQ_12B_L2",
+      "seq": "SEQ_12B",
+      "role": "boss",
+      "text": "是不是既夢幻又安全？",
+      "raw_wav_duration": 1.617,
+      "before": {
+        "master_start": 135.368,
+        "master_end": 138.668,
+        "window": 3.3,
+        "implied_rate": 0.49
+      },
+      "after": {
+        "anchor_in_master": 135.3,
+        "out_start": 135.592,
+        "out_end": 137.209,
+        "duration": 1.617,
+        "atempo": 1.0,
+        "pause_cap": null,
+        "effective_rate": 1.0,
+        "gap_to_next": 0.991
+      }
+    },
+    {
+      "id": "SEQ_13_L1",
+      "seq": "SEQ_13",
+      "role": "director",
+      "text": "連虛構比喻都這麼人性化！",
+      "raw_wav_duration": 2.116,
+      "before": {
+        "master_start": 139.495,
+        "master_end": 141.645,
+        "window": 2.15,
+        "implied_rate": 0.984
+      },
+      "after": {
+        "anchor_in_master": 139.2,
+        "out_start": 138.2,
+        "out_end": 140.263,
+        "duration": 2.063,
+        "atempo": 1.03,
+        "pause_cap": null,
+        "effective_rate": 1.026,
+        "gap_to_next": 0.187
+      }
+    },
+    {
+      "id": "SEQ_13_L2",
+      "seq": "SEQ_13",
+      "role": "boss",
+      "text": "那當然！不過比喻歸比喻，正片必須全部實拍真車真實動作！",
+      "raw_wav_duration": 5.904,
+      "before": {
+        "master_start": 141.795,
+        "master_end": 145.195,
+        "window": 3.4,
+        "implied_rate": 1.736
+      },
+      "after": {
+        "anchor_in_master": 141.45,
+        "out_start": 140.45,
+        "out_end": 145.165,
+        "duration": 4.715,
+        "atempo": 1.12,
+        "pause_cap": 0.15,
+        "effective_rate": 1.252,
+        "gap_to_next": 0.135
+      }
+    },
+    {
+      "id": "SEQ_13_L3",
+      "seq": "SEQ_13",
+      "role": "boss",
+      "text": "我們專門為寶爸設計了車尾手動後翻大拖斗，讓娃自己開過來停穩，寶爸親手翻斗卸貨過把癮！",
+      "raw_wav_duration": 9.103,
+      "before": {
+        "master_start": 145.345,
+        "master_end": 149.245,
+        "window": 3.9,
+        "implied_rate": 2.334
+      },
+      "after": {
+        "anchor_in_master": 146.3,
+        "out_start": 145.3,
+        "out_end": 153.035,
+        "duration": 7.735,
+        "atempo": 1.12,
+        "pause_cap": 0.2,
+        "effective_rate": 1.177,
+        "gap_to_next": 0.765
+      }
+    },
+    {
+      "id": "SEQ_14A_L1",
+      "seq": "SEQ_14A",
+      "role": "director",
+      "text": "這個好！那咱們去小區塑膠道搞個親子運積木實拍！",
+      "raw_wav_duration": 4.199,
+      "before": {
+        "master_start": 149.572,
+        "master_end": 153.172,
+        "window": 3.6,
+        "implied_rate": 1.166
+      },
+      "after": {
+        "anchor_in_master": 149.3,
+        "out_start": 153.8,
+        "out_end": 157.41,
+        "duration": 3.61,
+        "atempo": 1.02,
+        "pause_cap": 0.3,
+        "effective_rate": 1.163,
+        "gap_to_next": 0.19
+      }
+    },
+    {
+      "id": "SEQ_14A_L2",
+      "seq": "SEQ_14A",
+      "role": "boss",
+      "text": "不行！現在是個童車就在小區塑膠道拍，太low了！",
+      "raw_wav_duration": 4.33,
+      "before": {
+        "master_start": 153.322,
+        "master_end": 157.222,
+        "window": 3.9,
+        "implied_rate": 1.11
+      },
+      "after": {
+        "anchor_in_master": 153.1,
+        "out_start": 157.6,
+        "out_end": 161.0,
+        "duration": 3.4,
+        "atempo": 1.12,
+        "pause_cap": 0.2,
+        "effective_rate": 1.274,
+        "gap_to_next": 3.051
+      }
+    },
+    {
+      "id": "SEQ_14B_L1",
+      "seq": "SEQ_14B",
+      "role": "girl",
+      "text": "拉到荒野沙石大片場，按百億工程紀錄片的排面實拍卸積木怎麼樣？",
+      "raw_wav_duration": 5.242,
+      "before": {
+        "master_start": 159.549,
+        "master_end": 163.099,
+        "window": 3.55,
+        "implied_rate": 1.477
+      },
+      "after": {
+        "anchor_in_master": 159.5,
+        "out_start": 164.051,
+        "out_end": 168.195,
+        "duration": 4.144,
+        "atempo": 1.18,
+        "pause_cap": 0.15,
+        "effective_rate": 1.265,
+        "gap_to_next": 2.863
+      }
+    },
+    {
+      "id": "SEQ_14B_L2",
+      "seq": "SEQ_14B",
+      "role": "boss",
+      "text": "這個好！",
+      "raw_wav_duration": 0.456,
+      "before": {
+        "master_start": 166.799,
+        "master_end": 168.949,
+        "window": 2.15,
+        "implied_rate": 0.212
+      },
+      "after": {
+        "anchor_in_master": 166.1,
+        "out_start": 171.058,
+        "out_end": 171.555,
+        "duration": 0.497,
+        "atempo": 0.9,
+        "pause_cap": null,
+        "effective_rate": 0.918,
+        "gap_to_next": 2.603
+      }
+    },
+    {
+      "id": "SEQ_15_L1",
+      "seq": "SEQ_15",
+      "role": "narrator",
+      "text": "後勤團隊正在為小駕駛員整理背帶褲、裝載積木，",
+      "raw_wav_duration": 4.634,
+      "before": {
+        "master_start": 169.626,
+        "master_end": 173.176,
+        "window": 3.55,
+        "implied_rate": 1.305
+      },
+      "after": {
+        "anchor_in_master": 169.2,
+        "out_start": 174.158,
+        "out_end": 178.378,
+        "duration": 4.22,
+        "atempo": 1.1,
+        "pause_cap": null,
+        "effective_rate": 1.098,
+        "gap_to_next": 0.18
+      }
+    },
+    {
+      "id": "SEQ_15_L2",
+      "seq": "SEQ_15",
+      "role": "narrator",
+      "text": "手動卸貨任務進入最後準備階段！",
+      "raw_wav_duration": 3.25,
+      "before": {
+        "master_start": 173.376,
+        "master_end": 176.076,
+        "window": 2.7,
+        "implied_rate": 1.204
+      },
+      "after": {
+        "anchor_in_master": 173.6,
+        "out_start": 178.558,
+        "out_end": 181.67,
+        "duration": 3.112,
+        "atempo": 1.05,
+        "pause_cap": null,
+        "effective_rate": 1.044,
+        "gap_to_next": 0.238
+      }
+    },
+    {
+      "id": "SEQ_16_L1",
+      "seq": "SEQ_16",
+      "role": "narrator",
+      "text": "十機位航拍到位，小小農機手穩穩駛向終點線！",
+      "raw_wav_duration": 5.003,
+      "before": {
+        "master_start": 180.003,
+        "master_end": 184.703,
+        "window": 4.7,
+        "implied_rate": 1.064
+      },
+      "after": {
+        "anchor_in_master": 176.95,
+        "out_start": 181.908,
+        "out_end": 186.632,
+        "duration": 4.724,
+        "atempo": 1.05,
+        "pause_cap": 0.2,
+        "effective_rate": 1.059,
+        "gap_to_next": 5.926
+      }
+    },
+    {
+      "id": "SEQ_16_L2",
+      "seq": "SEQ_16",
+      "role": "boss",
+      "text": "停穩了！寶爸上！",
+      "raw_wav_duration": 0.963,
+      "before": {
+        "master_start": 187.103,
+        "master_end": 189.303,
+        "window": 2.2,
+        "implied_rate": 0.438
+      },
+      "after": {
+        "anchor_in_master": 187.6,
+        "out_start": 192.558,
+        "out_end": 193.618,
+        "duration": 1.059,
+        "atempo": 0.9,
+        "pause_cap": null,
+        "effective_rate": 0.909,
+        "gap_to_next": 2.04
+      }
+    },
+    {
+      "id": "SEQ_17_L1",
+      "seq": "SEQ_17",
+      "role": "narrator",
+      "text": "精準停穩，寶爸手動翻斗，一鍵省力傾卸。",
+      "raw_wav_duration": 3.958,
+      "before": {
+        "master_start": 189.83,
+        "master_end": 194.03,
+        "window": 4.2,
+        "implied_rate": 0.942
+      },
+      "after": {
+        "anchor_in_master": 190.7,
+        "out_start": 195.658,
+        "out_end": 199.617,
+        "duration": 3.958,
+        "atempo": 1.0,
+        "pause_cap": null,
+        "effective_rate": 1.0,
+        "gap_to_next": 2.841
+      }
+    },
+    {
+      "id": "SEQ_17_L2",
+      "seq": "SEQ_17",
+      "role": "narrator",
+      "text": "省力，只給下一代。",
+      "raw_wav_duration": 1.931,
+      "before": {
+        "master_start": 196.33,
+        "master_end": 199.18,
+        "window": 2.85,
+        "implied_rate": 0.678
+      },
+      "after": {
+        "anchor_in_master": 197.5,
+        "out_start": 202.458,
+        "out_end": 204.389,
+        "duration": 1.931,
+        "atempo": 1.0,
+        "pause_cap": null,
+        "effective_rate": 1.0
+      }
+    }
+  ]
+}

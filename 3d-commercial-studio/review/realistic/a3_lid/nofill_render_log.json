@@ -1,0 +1,53 @@
+{
+ "renderer": "Blender 4.5.9 LTS Cycles",
+ "device": [
+  "Apple M2 (GPU - 10 cores)"
+ ],
+ "config": "$HOME/Documents/ClaudeCodeProjects/川科特_3D_Commercial_Studio/library/scenes/realistic/room-a_realistic-v3.json",
+ "configSha256": "b2deb40fb907b1c8",
+ "override": "{\"light\":{\"fill\":{\"strength\":0.6},\"exposure\":1.7}}",
+ "version": "room-a@realistic-v3.0",
+ "samples": 24,
+ "adaptiveThreshold": 0.012000000104308128,
+ "denoiser": "OIDN albedo+normal",
+ "view": [
+  "AgX",
+  "AgX - Medium High Contrast"
+ ],
+ "res": [
+  540,
+  960
+ ],
+ "buildSec": 1.4,
+ "renders": [
+  {
+   "shot": "close",
+   "file": "$HOME/Documents/ClaudeCodeProjects/川科特_3D_Commercial_Studio/review/realistic/a3_lid/nofill_close.png",
+   "sec": 10.4,
+   "camera": {
+    "pos": [
+     0.4,
+     0.58,
+     1.1
+    ],
+    "target": [
+     0.03,
+     0.17,
+     0
+    ],
+    "level": false,
+    "pitchMax": 12,
+    "focal": 55,
+    "shiftX": 0,
+    "shiftY": -0.16,
+    "fstop": 4.5,
+    "focus": [
+     0,
+     0.3,
+     0.1
+    ]
+   },
+   "pitchDeg": -12
+  }
+ ]
+}

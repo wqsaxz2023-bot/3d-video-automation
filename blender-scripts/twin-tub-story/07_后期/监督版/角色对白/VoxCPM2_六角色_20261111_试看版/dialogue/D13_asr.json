@@ -1,0 +1,22 @@
+{
+  "id": "D13",
+  "file": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/dialogue/D13.wav",
+  "sha256": "a8b1c8884a85b516f9ef22bbc6ece211277d6c3553665cc70f02b18138df6157",
+  "expected_text": "袜子，住下边！",
+  "asr_transcript": "袜子 主下边",
+  "normalized_match": false,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "袜子 主下边",
+      "avg_logprob": -0.7893301784992218,
+      "no_speech_prob": 0.11983808130025864
+    }
+  ],
+  "seconds": 1.895,
+  "duration_target_met": true,
+  "voice": "youyou",
+  "reference": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/references/R04_右袜_v2.wav",
+  "voice_acceptance": "pending_human_listening"
+}

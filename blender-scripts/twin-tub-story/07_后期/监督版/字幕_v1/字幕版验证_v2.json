@@ -1,0 +1,39 @@
+{
+  "output": "/private/tmp/xiaoyifu_subtitles_v1/双桶_小衣服搬家记_90秒_可爱字幕版_v2.mp4",
+  "metadata": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1080,
+        "height": 1920,
+        "r_frame_rate": "24/1",
+        "nb_frames": "2160"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "nb_frames": "4220"
+      }
+    ],
+    "format": {
+      "duration": "90.000000",
+      "size": "23826913"
+    }
+  },
+  "font_selected": "DFWaWaSC-W5 (Wawati SC)",
+  "font_fallback_missing_glyphs": false,
+  "captions": 21,
+  "dialogue_lines": 27,
+  "audio_original_hash": "SHA256=5de445e2f5c99596a4f0ee117982409b1df0e3c2bce7323e2c934ae573d9db93",
+  "audio_output_hash": "SHA256=5de445e2f5c99596a4f0ee117982409b1df0e3c2bce7323e2c934ae573d9db93",
+  "audio_bitstream_unchanged": true,
+  "decode_errors": "",
+  "source_sha256": "e4c5c68e6d47a907b76945c7e402f4b8ed1abfcb6c2d08af727d658b5244b640",
+  "output_sha256": "2cdb18053533bdf6824a9871cd0735d4db7d35e88ab6229abce4858abc46b9b3"
+}

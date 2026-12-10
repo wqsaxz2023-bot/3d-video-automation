@@ -1,0 +1,139 @@
+{
+ "id": "pmvej6gd114o1bd",
+ "name": "A场景运镜预览 · 预览 0–6.5s",
+ "productId": "07kg-xihong",
+ "templateId": "scene-ad",
+ "platformId": "douyin",
+ "aspect": "9:16",
+ "duration": 6.5,
+ "fps": 30,
+ "sceneId": "room-a",
+ "tracks": [
+  {
+   "id": "trk_camera",
+   "type": "camera",
+   "name": "镜头",
+   "clips": [
+    {
+     "id": "cmvej6gd00xziv",
+     "start": 0,
+     "end": 4,
+     "kind": "sceneWide",
+     "params": {
+      "transition": "fade"
+     },
+     "label": "环境建立"
+    },
+    {
+     "id": "cmvej6gd03jkpx",
+     "start": 4,
+     "end": 6.5,
+     "kind": "sceneMid",
+     "params": {
+      "transition": "fade"
+     },
+     "label": "产品近景"
+    }
+   ]
+  },
+  {
+   "id": "trk_product",
+   "type": "product",
+   "name": "产品动画",
+   "clips": []
+  },
+  {
+   "id": "trk_fx",
+   "type": "fx",
+   "name": "功能动画",
+   "clips": []
+  },
+  {
+   "id": "trk_scene",
+   "type": "scene",
+   "name": "场景",
+   "clips": []
+  },
+  {
+   "id": "trk_light",
+   "type": "light",
+   "name": "灯光",
+   "clips": []
+  },
+  {
+   "id": "trk_caption",
+   "type": "caption",
+   "name": "字幕",
+   "clips": [
+    {
+     "id": "cmvej6gd01o8ir",
+     "start": 0.3,
+     "end": 3.9,
+     "kind": "hook",
+     "params": {
+      "text": "内裤袜子 单独洗烘",
+      "sub": "0.7kg 小型洗衣机"
+     },
+     "label": "环境建立"
+    },
+    {
+     "id": "cmvej6gd04hy5x",
+     "start": 4.3,
+     "end": 6.5,
+     "kind": "lower",
+     "params": {
+      "text": "0.7kg 洗烘一体",
+      "sub": "石墨灰机身 · 黑色玻璃上盖"
+     },
+     "label": "产品近景"
+    }
+   ]
+  },
+  {
+   "id": "trk_voice",
+   "type": "voice",
+   "name": "旁白",
+   "clips": []
+  },
+  {
+   "id": "trk_sfx",
+   "type": "sfx",
+   "name": "音效",
+   "clips": [
+    {
+     "id": "cmvej6gd024ung",
+     "start": 0,
+     "end": 0.8,
+     "kind": "whoosh",
+     "params": {
+      "gain": 0.5
+     },
+     "label": "环境建立"
+    }
+   ]
+  },
+  {
+   "id": "trk_music",
+   "type": "music",
+   "name": "背景音乐",
+   "clips": [
+    {
+     "id": "cmvej6gd013vzbo",
+     "start": 0,
+     "end": 6.5,
+     "kind": "music",
+     "params": {
+      "preset": "calm-tech",
+      "gain": 0.55,
+      "fadeIn": 0.6,
+      "fadeOut": 1.4
+     },
+     "label": "背景音乐"
+    }
+   ]
+  }
+ ],
+ "createdAt": "2026-10-19T00:43:22.836Z",
+ "updatedAt": "2026-10-19T00:43:22.847Z",
+ "rev": 1
+}

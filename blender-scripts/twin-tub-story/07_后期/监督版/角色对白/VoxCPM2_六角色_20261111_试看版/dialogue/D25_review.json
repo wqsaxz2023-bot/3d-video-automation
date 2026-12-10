@@ -1,0 +1,9 @@
+{
+  "id": "D25",
+  "sha256": "7dfbbeda2b4b9fa945ccc264acb7982c5b65c3880fe51aa1edf5f85ac3d983b6",
+  "expected_text": "小件分开洗。",
+  "asr_transcript": "小剑分开洗。",
+  "phonetic_equivalence_checked": true,
+  "basis": "件与剑均为 jian4。其余正文一致；这是ASR同音字书写差异，非人工听音验收。",
+  "voice_acceptance": "pending_human_listening"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "D05",
+  "file": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/dialogue/D05.wav",
+  "sha256": "175e387c4138d3a5498a4498122b7cf183c35d54ed315659075d3f4028701f06",
+  "expected_text": "出发咯，去阳台。",
+  "asr_transcript": "触发楼去阳台。",
+  "normalized_match": false,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.73,
+      "text": "触发楼去阳台。",
+      "avg_logprob": -0.526907280087471,
+      "no_speech_prob": 0.05617326498031616
+    }
+  ],
+  "seconds": 1.735,
+  "duration_target_met": true,
+  "voice": "xinxin",
+  "reference": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/references/R01_白背心.wav",
+  "voice_acceptance": "pending_human_listening"
+}

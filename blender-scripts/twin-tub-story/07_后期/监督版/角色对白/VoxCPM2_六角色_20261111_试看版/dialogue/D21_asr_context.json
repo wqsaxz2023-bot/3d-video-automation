@@ -1,0 +1,23 @@
+{
+  "id": "D21",
+  "file": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/dialogue/D21.wav",
+  "sha256": "da56179ebc509ac405af63050eb6756e3772cda67ec359ea55f281435d57f617",
+  "expected_text": "我也想……单独洗！",
+  "asr_transcript": "我也想单独洗。",
+  "normalized_match": true,
+  "asr_initial_prompt": "普通话动画对白，发生在洗衣房，角色是衣物和小袜子。请用简体中文记录。",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.56,
+      "text": "我也想单独洗。",
+      "avg_logprob": -0.4034847289323807,
+      "no_speech_prob": 0.10627143085002899
+    }
+  ],
+  "seconds": 2.565,
+  "duration_target_met": true,
+  "voice": "shoe",
+  "reference": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/references/R06_球鞋.wav",
+  "voice_acceptance": "pending_human_listening"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "D27",
+  "sha256": "fbabfd6ead6aa29de7eba3eb300876b057dc5828686d39a6249bda06b9987319",
+  "expected_text": "小件分开洗。",
+  "asr_transcript": "小剑分开洗。",
+  "phonetic_equivalence_checked": true,
+  "basis": "洗衣房泛场景上下文ASR的件/剑均为jian4，其余正文一致；未向ASR提供目标台词，非人工听音验收。",
+  "evidence_asr_path": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/dialogue/D27_asr_context.json",
+  "evidence_uses_domain_context": true,
+  "voice_acceptance": "pending_human_listening"
+}

@@ -1,0 +1,378 @@
+{
+  "source_video": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/08_成片/监督版/双桶_小衣服搬家记_90秒_监督版_v1.mp4",
+  "font_family": "Wawati SC",
+  "font_source": "/System/Library/AssetsV2/com_apple_MobileAsset_Font8/37618f984b05fb22375ca0987912653aba363389.asset/AssetData/WawaSC-Regular.otf",
+  "font_sha256": "3dd67c3f9e9a391aa7ce4d5656e6102a87b7f8ea73697e4d9f498689dab1dec3",
+  "font_names": {
+    "1": [
+      "Wawati SC",
+      "娃娃體-簡",
+      "娃娃体-简"
+    ],
+    "2": [
+      "Regular",
+      "標準體",
+      "常规体"
+    ],
+    "4": [
+      "Wawati SC Regular",
+      "娃娃體-簡 標準體",
+      "娃娃体-简 常规体"
+    ],
+    "6": [
+      "DFWaWaSC-W5"
+    ]
+  },
+  "font_size": 76,
+  "position": [
+    540,
+    1715
+  ],
+  "stroke_px": 4.5,
+  "dialogue_count": 27,
+  "merged_caption_count": 21,
+  "cues": [
+    {
+      "ids": [
+        "D01"
+      ],
+      "shot": "S02",
+      "text": "又……要跟臭球鞋一起洗啦……",
+      "actual_start": 5.6,
+      "actual_end": 8.84,
+      "start": 5.56,
+      "end": 9.02,
+      "display_text": "又……要跟臭球鞋\n一起洗啦……",
+      "position": [
+        540,
+        1715
+      ]
+    },
+    {
+      "ids": [
+        "D02"
+      ],
+      "shot": "S03",
+      "text": "嘘，我有张秘密地图。",
+      "actual_start": 10.6,
+      "actual_end": 12.75,
+      "start": 10.56,
+      "end": 12.93,
+      "display_text": "嘘，我有张秘密地图。",
+      "position": [
+        540,
+        1715
+      ]
+    },
+    {
+      "ids": [
+        "D03"
+      ],
+      "shot": "S04",
+      "text": "喏，阳台藏着小房子。",
+      "actual_start": 15.25,
+      "actual_end": 17.4,
+      "start": 15.21,
+      "end": 17.58,
+      "display_text": "喏，阳台藏着小房子。",
+      "position": [
+        540,
+        1715
+      ]
+    },
+    {
+      "ids": [
+        "D04"
+      ],
+      "shot": "S04",
+      "text": "哼，我才不信。",
+      "actual_start": 18.15,
+      "actual_end": 19.61,
+      "start": 18.11,
+      "end": 19.79,
+      "display_text": "哼，我才不信。",
+      "position": [
+        540,
+        1715
+      ]
+    },
+    {
+      "ids": [
+        "D05"
+      ],
+      "shot": "S05",
+      "text": "出发咯，去阳台。",
+      "actual_start": 20.8,
+      "actual_end": 22.535,
+      "start": 20.76,
+      "end": 22.715,
+      "display_text": "出发咯，去阳台。",
+      "position": [
+        540,
+        1715
+      ]
+    },
+    {
+      "ids": [
+        "D06"
+      ],
+      "shot": "S06",
+      "text": "嘘，别吵醒猫！",
+      "actual_start": 25.25,
+      "actual_end": 27.517625,
+      "start": 25.21,
+      "end": 27.566277708747513,
+      "display_text": "嘘，别吵醒猫！",
+      "position": [
+        540,
+        1715
+      ]
+    },
+    {
+      "ids": [
+        "D07"
+      ],
+      "shot": "S06",
+      "text": "我……才不怕。",
+      "actual_start": 27.614930417495028,
+      "actual_end": 29.896513750828362,
+      "start": 27.566277708747513,
+      "end": 29.98,
+      "display_text": "我……才不怕。",
+      "position": [
+        540,
+        1715
+      ]
+    },
+    {
+      "ids": [
+        "D08"
+      ],
+      "shot": "S07",
+      "text": "拖鞋山？绕过去！",
+      "actual_start": 30.8,
+      "actual_end": 32.68,
+      "start": 30.76,
+      "end": 32.86,
+      "display_text": "拖鞋山？绕过去！",
+      "position": [
+        540,
+        1715
+      ]
+    },
+    {
+      "ids": [
+        "D09"
+      ],
+      "shot": "S08",
+      "text": "那是……小房子？",
+      "actual_start": 35.8,
+      "actual_end": 38.459999999999994,
+      "start": 35.76,
+      "end": 38.63999999999999,
+      "display_text": "那是……小房子？",
+      "position": [
+        540,
+        1715
+      ]
+    },
+    {
+      "ids": [
+        "D10"
+      ],
+      "shot": "S09",
+      "text": "就是这个小房间！",
+      "actual_start": 40.6,
+      "actual_end": 41.7685,
+      "start": 40.56,
+      "end": 41.9485,
+      "display_text": "就是这个小房间！",
+      "position": [
+        540,
+        1715
+      ]
+    },
+    {
+      "ids": [
+        "D11"
+      ],
+      "shot": "S10",
+      "text": "贴身的，住楼上。",
+      "actual_start": 45.8,
+      "actual_end": 47.684999999999995,
+      "start": 45.76,
+      "end": 47.864999999999995,
+      "display_text": "贴身的，住楼上。",
+      "position": [
+        540,
+        1470
+      ]
+    },
+    {
+      "ids": [
+        "D12"
+      ],
+      "shot": "S11",
+      "text": "嗯……这才像话。",
+      "actual_start": 51.0,
+      "actual_end": 53.365,
+      "start": 50.96,
+      "end": 53.545,
+      "display_text": "嗯……这才像话。",
+      "position": [
+        540,
+        1470
+      ]
+    },
+    {
+      "ids": [
+        "D13"
+      ],
+      "shot": "S12",
+      "text": "袜子，住下边！",
+      "actual_start": 55.4,
+      "actual_end": 57.295,
+      "start": 55.36,
+      "end": 57.475,
+      "display_text": "袜子，住下边！",
+      "position": [
+        540,
+        1715
+      ]
+    },
+    {
+      "ids": [
+        "D14"
+      ],
+      "shot": "S12",
+      "text": "我们俩不分开！",
+      "actual_start": 57.9,
+      "actual_end": 59.025,
+      "start": 57.86,
+      "end": 59.205,
+      "display_text": "我们俩不分开！",
+      "position": [
+        540,
+        1715
+      ]
+    },
+    {
+      "ids": [
+        "D15"
+      ],
+      "shot": "S13",
+      "text": "开工咯，把脏东西赶跑！",
+      "actual_start": 60.25,
+      "actual_end": 62.295,
+      "start": 60.21,
+      "end": 62.475,
+      "display_text": "开工咯，把脏东西赶跑！",
+      "position": [
+        540,
+        1715
+      ]
+    },
+    {
+      "ids": [
+        "D16"
+      ],
+      "shot": "S14",
+      "text": "再见啦，小灰灰。",
+      "actual_start": 65.8,
+      "actual_end": 67.36999999999999,
+      "start": 65.75999999999999,
+      "end": 67.55,
+      "display_text": "再见啦，小灰灰。",
+      "position": [
+        540,
+        1715
+      ]
+    },
+    {
+      "ids": [
+        "D17",
+        "D18",
+        "D19",
+        "D20"
+      ],
+      "shot": "S15",
+      "text": "哇，好干净！",
+      "actual_start": 71.1,
+      "actual_end": 73.065,
+      "start": 71.05999999999999,
+      "end": 73.245,
+      "display_text": "哇，好干净！",
+      "position": [
+        540,
+        1715
+      ]
+    },
+    {
+      "ids": [
+        "D21"
+      ],
+      "shot": "S16",
+      "text": "我也想……单独洗！",
+      "actual_start": 75.7,
+      "actual_end": 78.265,
+      "start": 75.66,
+      "end": 78.44500000000001,
+      "display_text": "我也想……单独洗！",
+      "position": [
+        540,
+        1715
+      ]
+    },
+    {
+      "ids": [
+        "D22"
+      ],
+      "shot": "S17",
+      "text": "你有你的大房间呀。",
+      "actual_start": 80.7,
+      "actual_end": 82.41,
+      "start": 80.66,
+      "end": 82.59,
+      "display_text": "你有你的大房间呀。",
+      "position": [
+        540,
+        1715
+      ]
+    },
+    {
+      "ids": [
+        "D23"
+      ],
+      "shot": "S18",
+      "text": "贴身的在上，袜子在下。",
+      "actual_start": 85.15,
+      "actual_end": 87.44500000000001,
+      "start": 85.11,
+      "end": 87.62500000000001,
+      "display_text": "贴身的在上，\n袜子在下。",
+      "position": [
+        540,
+        1715
+      ]
+    },
+    {
+      "ids": [
+        "D24",
+        "D25",
+        "D26",
+        "D27"
+      ],
+      "shot": "S18",
+      "text": "小件分开洗。",
+      "actual_start": 88.15,
+      "actual_end": 89.81577083333335,
+      "start": 88.11,
+      "end": 89.98,
+      "display_text": "小件分开洗。",
+      "position": [
+        540,
+        1715
+      ]
+    }
+  ]
+}

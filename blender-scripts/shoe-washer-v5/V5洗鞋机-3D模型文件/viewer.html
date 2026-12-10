@@ -1,0 +1,436 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>V5 洗鞋机 3D 模型</title>
+<style>
+  :root { --bg: #ffffff; --ink: #1d2330; --muted: #5b6475; --line: #d8dde3; --accent: #1f4e9e; --chip: #f2f4f7; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; background: var(--bg); color: var(--ink);
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; overflow: hidden; }
+  #bar { position: absolute; top: 0; left: 0; right: 0; padding: 10px 12px 8px; background: rgba(255,255,255,.92);
+    border-bottom: 1px solid var(--line); z-index: 2; }
+  #bar h1 { margin: 0 0 6px; font-size: 15px; font-weight: 600; }
+  .row { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-top: 4px; }
+  button, label.tg { font: inherit; font-size: 12px; padding: 3px 8px; border: 1px solid var(--line); border-radius: 6px;
+    background: var(--chip); color: var(--ink); cursor: pointer; user-select: none; }
+  button:hover, label.tg:hover { border-color: var(--accent); }
+  label.tg input { margin: 0 4px 0 0; vertical-align: -1px; }
+  .sl { display: flex; align-items: center; gap: 6px; font-size: 12.5px; color: var(--muted); }
+  .sl input { width: 140px; }
+  #hint { font-size: 11.5px; color: var(--muted); }
+  #tip { position: absolute; left: 12px; bottom: 12px; right: 12px; z-index: 2; font-size: 13px; padding: 6px 10px;
+    border-radius: 6px; background: rgba(29,35,48,.86); color: #fff; display: none; }
+  #load { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; color: var(--muted); font-size: 14px; }
+  #play { background: var(--accent); color: #fff; border-color: var(--accent); }
+  #steps button { font-size: 12px; padding: 3px 8px; }
+  #steps button.on { background: #e3ebf8; border-color: var(--accent); color: var(--accent); }
+  #hud { position: absolute; left: 12px; right: 12px; bottom: 48px; z-index: 2; display: none; padding: 9px 12px 8px;
+    border: 1px solid var(--line); border-radius: 8px; background: rgba(255,255,255,.94); box-shadow: 0 2px 10px rgba(20,30,50,.08); }
+  #hudT { font-size: 14px; font-weight: 600; margin-bottom: 3px; }
+  #hudN { font-size: 12.5px; line-height: 1.5; color: var(--ink); }
+  @media (max-width: 900px) { #hint { display: none; } #bar h1 { font-size: 14px; margin-bottom: 4px; } #hud { bottom: 12px; } }
+  #hudV { font-size: 12px; color: var(--muted); margin-top: 5px; font-variant-numeric: tabular-nums; }
+  #hudV b { color: var(--ink); font-weight: 600; }
+  #hudV .avoid { color: #c0392b; font-weight: 600; }
+  /* 录像模式（?video=1）：隐藏工具栏，字幕放大 */
+  #vtitle, #vsteps { display: none; }
+  body.video #bar, body.video #tip { display: none !important; }
+  body.video #vtitle { display: block; position: absolute; left: 48px; top: 36px; z-index: 3; }
+  body.video #vtitle .t1 { font-size: 34px; font-weight: 600; letter-spacing: .5px; }
+  body.video #vtitle .t2 { font-size: 18px; color: var(--muted); margin-top: 6px; }
+  body.video #vsteps { display: flex; gap: 8px; position: absolute; left: 48px; top: 122px; z-index: 3; flex-wrap: wrap; max-width: 1300px; }
+  body.video #vsteps span { font-size: 16px; padding: 5px 12px; border-radius: 16px; border: 1px solid var(--line); color: var(--muted); background: rgba(255,255,255,.9); }
+  body.video #vsteps span.on { color: #fff; background: var(--accent); border-color: var(--accent); }
+  body.video #vsteps span.done { color: var(--accent); border-color: #b9c9e6; }
+  body.video #hud { left: 48px; right: auto; bottom: 40px; width: 1180px; padding: 16px 22px 14px; border-radius: 12px; }
+  body.video #hudT { font-size: 27px; margin-bottom: 6px; }
+  body.video #hudN { font-size: 21px; line-height: 1.55; }
+  body.video #hudV { font-size: 17px; margin-top: 9px; }
+  canvas { display: block; }
+</style>
+<script type="importmap">
+{ "imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+    "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/" } }
+</script>
+</head>
+<body>
+<div id="bar">
+  <h1>V5 洗鞋机 · 3D 模型（520 × 420 × 710 mm）</h1>
+  <div class="row">
+    <button data-view="iso">等轴</button><button data-view="front">前</button><button data-view="left">左</button>
+    <button data-view="right">右</button><button data-view="back">后</button><button data-view="top">俯</button>
+    <label class="tg"><input type="checkbox" id="xray">外壳半透明</label>
+    <label class="tg"><input type="checkbox" id="hideShell">隐藏外壳</label>
+    <label class="tg"><input type="checkbox" id="edges" checked>描边</label>
+    <label class="tg"><input type="checkbox" id="spin">自动旋转</label>
+  </div>
+  <div class="row">
+    <span class="sl">爆炸 <input type="range" id="explode" min="0" max="1" step="0.01" value="0"></span>
+    <span id="hint">拖动旋转 · 滚轮缩放 · 右键拖动平移 · 悬停看零件名 · 点击零件高亮</span>
+  </div>
+  <div class="row">
+    <button id="play">▶ 运行演示</button><button id="reset">■ 复位</button>
+    <span class="sl">速度 <select id="speed"><option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="2">2×</option></select></span>
+    <button data-view="demo">演示视角</button>
+  </div>
+  <div class="row" id="steps"></div>
+</div>
+<div id="hud"><div id="hudT"></div><div id="hudN"></div><div id="hudV"></div></div>
+<div id="vtitle"><div class="t1">V5 洗鞋机 · 运行动作演示</div>
+  <div class="t2">一个刷头 + 鞋撑旋转：鞋转 θ、刷头升降 Z、刷头贴合 R · 概念演示，未经样机验证</div></div>
+<div id="vsteps"></div>
+<div id="load">正在载入 shoe-washer-v5.glb …</div>
+<div id="tip"></div>
+<script type="module">
+import * as THREE from "three";
+import { OrbitControls } from "three/addons/controls/OrbitControls.js";
+import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
+
+const IS_VIDEO = new URLSearchParams(location.search).has("video");
+const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: IS_VIDEO });
+renderer.setPixelRatio(IS_VIDEO ? 1 : Math.min(devicePixelRatio, 2));
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+document.body.appendChild(renderer.domElement);
+const scene = new THREE.Scene(); scene.background = new THREE.Color(0xffffff);
+const camera = new THREE.PerspectiveCamera(32, 1, 0.01, 50);
+const controls = new OrbitControls(camera, renderer.domElement);
+controls.enableDamping = true; controls.dampingFactor = 0.08;
+scene.add(new THREE.HemisphereLight(0xffffff, 0xaeb4bd, 1.55));
+const key = new THREE.DirectionalLight(0xffffff, 1.35); key.position.set(-1.6, 2.6, 2.2); scene.add(key);
+const rim = new THREE.DirectionalLight(0xffffff, 0.45); rim.position.set(1.8, 1.2, -2.0); scene.add(rim);
+const ground = new THREE.Mesh(new THREE.CircleGeometry(1.6, 64), new THREE.MeshBasicMaterial({ color: 0xf3f4f6 }));
+ground.rotation.x = -Math.PI / 2; ground.position.y = -0.0125; scene.add(ground);
+
+// 爆炸分组（与 build_v5_model.py 的 OFF 一致；Blender (x,y,z) mm → three (x, z, −y) m）
+const GROUPS = {
+  base: ["A01", "A07"], bay: ["B01", "B02", "E03", "E04", "E08", "E10", "E11", "F01", "F02", "F03", "F05", "G01", "G02", "G04", "G05", "G06"],
+  chamber: ["A02", "D03", "E05", "E06", "E09"], posts: ["B03", "B08", "D01", "D02", "X01", "X02"],
+  motion: ["B05", "B06", "B07", "B09", "C02", "C03", "C04", "C05", "C06", "C07", "C08"], top: ["B04", "C01", "E01", "E02", "E07"],
+  shell: ["A03", "A04", "A05", "A06", "A08", "A09", "G03", "F04"],
+};
+const OFF = { base: [0, 0, -470], bay: [0, 0, -250], chamber: [0, 0, 0], posts: [0, -30, 430], motion: [0, 90, 690], top: [0, 60, 1010] };
+const groupOf = code => Object.keys(GROUPS).find(g => GROUPS[g].includes(code)) || "chamber";
+const toThree = ([x, y, z]) => new THREE.Vector3(x, z, -y).multiplyScalar(0.001);
+
+const parts = [];            // { mesh, code, group, home, off, edges, label }
+const edgeMat = new THREE.LineBasicMaterial({ color: 0x1b1e24, transparent: true, opacity: 0.85 });
+let center = new THREE.Vector3(0, 0.355, 0);
+
+new GLTFLoader().load("shoe-washer-v5.glb", gltf => {
+  const root = gltf.scene; scene.add(root);
+  root.updateMatrixWorld(true);
+  root.traverse(o => {
+    if (!o.isMesh) return;
+    const label = (o.parent && !o.parent.isScene && o.parent.name && /^[A-Z]\d\d/.test(o.parent.name) ? o.parent.name : o.name).replace(/_/g, " ");
+    const code = label.slice(0, 3);
+    const group = groupOf(code);
+    const mats = Array.isArray(o.material) ? o.material : [o.material];
+    o.material = mats.map(m => { const c = m.clone(); c.userData.alpha = m.opacity; c.side = THREE.DoubleSide; return c; });
+    if (o.material.length === 1) o.material = o.material[0];
+    const e = new THREE.LineSegments(new THREE.EdgesGeometry(o.geometry, 28), edgeMat); o.add(e);
+    parts.push({ mesh: o, code, group, home: o.position.clone(), edges: e, label });
+  });
+  // 外壳件爆炸时向外、向上散开；其余按分组偏移
+  const box = new THREE.Box3().setFromObject(root); box.getCenter(center);
+  for (const p of parts) {
+    if (p.group === "shell") {
+      const c = new THREE.Box3().setFromObject(p.mesh).getCenter(new THREE.Vector3());
+      const d = new THREE.Vector3(c.x - center.x, 0, c.z - center.z);
+      const up = c.y > 0.58 ? 0.55 : 0;
+      p.off = (d.length() > 0.05 ? d.normalize().multiplyScalar(0.38) : new THREE.Vector3()).add(new THREE.Vector3(0, up, 0));
+    } else p.off = toThree(OFF[p.group]);   // GLB 节点无旋转缩放，偏移可直接加在本地坐标上
+  }
+  buildRigs(root);
+  for (const p of parts) p.home = p.mesh.position.clone();   // 挂到运动架之后再记原位
+  document.getElementById("load").remove();
+  setView("iso", true);
+  window.__ready = true;
+}, undefined, err => { document.getElementById("load").textContent = "载入失败：" + err.message; });
+
+// ---------- 视角 ----------
+const VIEWS = { iso: [-1.25, 0.95, 1.55], front: [0, 0.36, 2.25], back: [0, 0.36, -2.25], left: [-2.25, 0.36, 0], right: [2.25, 0.36, 0], top: [0, 2.4, 0.0001], demo: [1.55, 0.62, -1.75] };
+let anim = null;
+function setView(name, instant) {
+  const to = new THREE.Vector3(...VIEWS[name]).multiplyScalar(explodeT > 0.05 ? 1.45 : 1);
+  const target = center.clone().add(new THREE.Vector3(0, explodeT * 0.22, 0));
+  if (instant) { camera.position.copy(target).add(to); controls.target.copy(target); controls.update(); return; }
+  anim = { t: 0, p0: camera.position.clone(), p1: target.clone().add(to), q0: controls.target.clone(), q1: target };
+}
+document.querySelectorAll("[data-view]").forEach(b => b.onclick = () => setView(b.dataset.view));
+
+// ---------- 外壳、描边、爆炸 ----------
+const isShell = p => p.group === "shell" || p.code === "A01" || p.code === "A02";
+function applyShell() {
+  const xr = document.getElementById("xray").checked, hide = document.getElementById("hideShell").checked;
+  for (const p of parts) {
+    if (!isShell(p)) continue;
+    p.mesh.visible = !hide;
+    const ms = Array.isArray(p.mesh.material) ? p.mesh.material : [p.mesh.material];
+    for (const m of ms) {
+      m.transparent = xr || m.userData.alpha < 1;
+      m.opacity = xr ? 0.12 : m.userData.alpha;
+      m.depthWrite = !xr && m.userData.alpha >= 1;
+      m.needsUpdate = true;
+    }
+    p.edges.material = xr ? edgeFaint : edgeMat;
+  }
+}
+const edgeFaint = new THREE.LineBasicMaterial({ color: 0x1b1e24, transparent: true, opacity: 0.25 });
+document.getElementById("xray").onchange = applyShell;
+document.getElementById("hideShell").onchange = applyShell;
+document.getElementById("edges").onchange = e => parts.forEach(p => p.edges.visible = e.target.checked);
+let explodeT = 0;
+document.getElementById("explode").oninput = e => {
+  explodeT = +e.target.value;
+  for (const p of parts) p.mesh.position.copy(p.home).addScaledVector(p.off, explodeT);
+};
+document.getElementById("spin").onchange = e => controls.autoRotate = e.target.checked;
+controls.autoRotateSpeed = 1.6;
+
+// ---------- 悬停 / 点击看零件 ----------
+const ray = new THREE.Raycaster(), mouse = new THREE.Vector2(), tip = document.getElementById("tip");
+let pinned = null, hoverName = "";
+function pick(ev) {
+  const r = renderer.domElement.getBoundingClientRect();
+  mouse.set(((ev.clientX - r.left) / r.width) * 2 - 1, -((ev.clientY - r.top) / r.height) * 2 + 1);
+  ray.setFromCamera(mouse, camera);
+  const hits = ray.intersectObjects(parts.filter(p => p.mesh.visible).map(p => p.mesh), false);
+  const xr = document.getElementById("xray").checked;
+  const h = hits.find(h => !(xr && isShell(parts.find(p => p.mesh === h.object))));
+  return h ? parts.find(p => p.mesh === h.object) : null;
+}
+renderer.domElement.addEventListener("pointermove", ev => {
+  const p = pick(ev); hoverName = p ? p.label : "";
+  showTip();
+});
+let down = null;
+renderer.domElement.addEventListener("pointerdown", ev => down = [ev.clientX, ev.clientY]);
+renderer.domElement.addEventListener("pointerup", ev => {
+  if (!down || Math.hypot(ev.clientX - down[0], ev.clientY - down[1]) > 4) return;
+  const p = pick(ev);
+  if (pinned) setGlow(pinned, false);
+  pinned = p && p !== pinned ? p : null;
+  if (pinned) setGlow(pinned, true);
+  showTip();
+});
+function setGlow(p, on) {
+  const ms = Array.isArray(p.mesh.material) ? p.mesh.material : [p.mesh.material];
+  ms.forEach(m => { if (m.emissive) m.emissive.setHex(on ? 0x2d5bd0 : 0x000000); });
+}
+function showTip() {
+  const s = hoverName || (pinned ? pinned.label : "");
+  tip.style.display = s ? "block" : "none";
+  tip.style.bottom = hud.style.display === "block" ? (hud.offsetHeight + 24) + "px" : "12px";
+  tip.textContent = (pinned && !hoverName ? "已选中：" : "") + s;
+}
+
+// ---------- 运行演示 ----------
+// 运动架：两鞋撑各一个旋转轴（θ），Z 滑架整体升降，刷头组沿径向贴合 / 后退（R）
+const POST_X = 0.115, POST_Z = 0.040;            // 鞋撑轴心（three 坐标，m）
+const HEEL_Z = 266, ARM_TOP = 344, BZ0 = 400;     // 鞋跟底端、撑臂拐进鞋口的高度、模型里刷头中心高度（mm，离底面）
+const rig = { pivots: [], z: null, r: [] };
+function buildRigs(root) {
+  const nodeOf = m => (m.parent && m.parent !== root && /^[A-Z]\d\d/.test(m.parent.name)) ? m.parent : m;
+  const sideOf = p => p.label.includes("左") ? "L" : p.label.includes("右") ? "R" : "";
+  const pick = (codes, side) => [...new Set(parts.filter(p => codes.includes(p.code) && (!side || sideOf(p) === side)).map(p => nodeOf(p.mesh)))];
+  for (const [side, sx] of [["L", -1], ["R", 1]]) {
+    const pv = new THREE.Object3D(); pv.position.set(sx * POST_X, 0, POST_Z); scene.add(pv); pv.updateMatrixWorld();
+    pick(["D01", "D02", "X01", "X02"], side).forEach(n => pv.attach(n)); rig.pivots.push(pv);
+  }
+  rig.z = new THREE.Object3D(); scene.add(rig.z);
+  pick(["B07", "B09", "C02"]).forEach(n => rig.z.attach(n));
+  for (const side of ["L", "R"]) {
+    const r = new THREE.Object3D(); rig.z.add(r);
+    pick(["C03", "C04", "C05", "C06", "C07", "C08"], side).forEach(n => r.attach(n)); rig.r.push(r);
+  }
+}
+
+// 鞋面在刷头方向上离轴心的距离（mm）：用模型同一份 45 码鞋外形，截面近似为椭圆，大底侧离轴 50，鞋面侧离轴 hx−20
+const FOOT = [[0,0],[3,20],[12,30],[35,34],[80,33],[125,30],[175,41],[210,48],[240,47],[265,38],[280,24],[288,10],[290,0]];
+function halfWidth(x) {
+  x = Math.max(0, Math.min(290, x));
+  for (let i = 0; i < FOOT.length - 1; i++) {
+    const [xa, wa] = FOOT[i], [xb, wb] = FOOT[i + 1];
+    if (x >= xa && x <= xb) { let t = (x - xa) / (xb - xa); t = t * t * (3 - 2 * t); return wa + (wb - wa) * t; }
+  }
+  return 0;
+}
+function surfaceR(thDeg, bz) {
+  const x = Math.max(4, Math.min(286, bz - HEEL_Z));
+  const a = Math.max(halfWidth(x), 8), hx = x < 120 ? 82 : 82 - (x - 120) * 0.22, h = hx - 20;
+  const c = (50 - h) / 2, b = (50 + h) / 2, t = thDeg * Math.PI / 180;
+  return c * Math.cos(t) + Math.sqrt((b * Math.cos(t)) ** 2 + (a * Math.sin(t)) ** 2);
+}
+
+const S = Math.sin, TAU = Math.PI * 2;
+const ease = u => u <= 0 ? 0 : u >= 1 ? 1 : u * u * (3 - 2 * u);
+const tri = u => { u = ((u % 1) + 1) % 1; return u < 0.5 ? 2 * u : 2 - 2 * u; };
+const lerp = (a, b, k) => a + (b - a) * k;
+const wrap = d => ((((d + 180) % 360) + 360) % 360) - 180;
+const SEGS = [
+  { name: "准备", T: 2.5, blend: 2.5, pat: t => ({ th: 0, bz: 300 }), force: "—",
+    note: "鞋撑回到零位：大底朝后，正对刷头；刷头降到鞋跟附近。两只鞋由同一个电机同步转，两个刷头装在同一个 Z 滑架上。" },
+  { name: "① 大底", T: 10, blend: 0.8, pat: t => ({ th: 20 * S(TAU * 0.9 * t), bz: lerp(300, 526, tri(t / 10)) + 8 * S(TAU * 1.1 * t) }),
+    force: "18–22 N（软毛压弯，内排硬毛刷进花纹）",
+    note: "大底正对刷头，鞋左右摆 ±20°；刷头上下抖动 ±8 mm，同时从鞋跟扫到鞋尖再回来，两种动作叠加成交叉刷痕。" },
+  { name: "② 内侧 / 外侧", T: 12, blend: 1.2, pat: t => ({ th: (90 - 180 * ease((t - 5.4) / 1.2)) + 35 * S(TAU * 0.7 * t), bz: lerp(300, 526, tri(t / 6)) }),
+    force: "5–8 N（只有软毛接触）",
+    note: "鞋转 90°，一侧鞋面正对刷头，摆 ±35°；前半段刷一侧，后半段经大底转到另一侧。左右脚是镜像的，转满一圈两侧都刷到。" },
+  { name: "③ 鞋面 / 鞋带 / 鞋舌", T: 9, blend: 1.6, pat: t => ({ th: 180 + 30 * S(TAU * 0.7 * t), bz: lerp(526, 425, tri(t / 9)) }),
+    force: "5–8 N（软毛，鞋带不拆）",
+    note: "鞋转 180°，鞋带一侧正对刷头，摆 ±30°。刷头从鞋尖往下刷到离鞋跟约 90 mm 就停，再往下撑臂就在这一侧。卡住鞋带会自动退刷。" },
+  { name: "③b 鞋口高度：避让撑臂", T: 9, blend: 1.2, pat: t => ({ th: 180 + 360 * (t / 9), bz: 362 }),
+    force: "5–8 N",
+    note: "刷头降到鞋口高度，鞋转一整圈。转到鞋带一侧时撑臂经过，刷头后退让开，转过去再贴回鞋面。所以鞋口一圈和鞋舌最上缘刷不到。" },
+  { name: "④ 后跟侧面", T: 7, blend: 1.6, pat: t => ({ th: 70 * S(TAU * 0.45 * t), bz: 322 }),
+    force: "6–10 N",
+    note: "鞋左右摆 ±70°，刷头包住后跟两侧和圆弧；摆动范围不进入撑臂扇区。" },
+  { name: "⑤ 跟底端（下沿上翻毛）", T: 9, blend: 1.0, pat: t => ({ th: 360 * (t / 9), bz: 308 }),
+    force: "位置控制：翻毛压缩 3–5 mm，约 6–10 N",
+    note: "刷头降到最低，L 形刷头下沿的上翻毛顶住朝下的跟底端；鞋慢转一圈，翻毛扫过跟底外圈（正中心约 Φ30 刷不到）。撑臂经过时整个刷头退开。" },
+  { name: "⑥ 鞋尖", T: 7, blend: 1.6, pat: t => ({ th: 360 * (t / 7), bz: 526 }),
+    force: "6–10 N",
+    note: "刷头升到最高（中心 526 mm），鞋慢速连续转一圈，刷毛压弯包住鞋尖。这个高度在撑臂上方，不用避让。鞋尖最顶点朝上，是残留风险。" },
+];
+const demo = { on: false, i: 0, t: 0, entry: { th: 0, bz: BZ0 }, th: 0, bz: BZ0, r: 50, speed: 1, xrayWas: null };
+window.__demo = demo;      // 调试用：控制台可读写演示状态
+const hud = document.getElementById("hud"), playBtn = document.getElementById("play");
+const stepsEl = document.getElementById("steps");
+SEGS.forEach((s, i) => { if (!i) return; const b = document.createElement("button"); b.textContent = s.name; b.onclick = () => jump(i); stepsEl.appendChild(b); });
+const vsteps = document.getElementById("vsteps");
+SEGS.forEach((s, i) => { if (!i) return; const e = document.createElement("span"); e.textContent = s.name; vsteps.appendChild(e); });
+function markStep() {
+  [...stepsEl.children].forEach((b, k) => b.classList.toggle("on", k + 1 === demo.i));
+  [...vsteps.children].forEach((b, k) => { b.classList.toggle("on", k + 1 === demo.i); b.classList.toggle("done", demo.i > 0 && k + 1 < demo.i); });
+}
+function jump(i) { demo.i = i; demo.t = 0; demo.entry = { th: demo.th, bz: demo.bz }; markStep(); if (!demo.on) start(); }
+function start() {
+  if (!rig.z) return;
+  const xr = document.getElementById("xray");
+  if (demo.xrayWas === null) { demo.xrayWas = xr.checked; if (!xr.checked) { xr.checked = true; applyShell(); } }
+  const ex = document.getElementById("explode"); if (+ex.value) { ex.value = 0; ex.dispatchEvent(new Event("input")); }
+  demo.on = true; playBtn.textContent = "⏸ 暂停"; hud.style.display = "block"; markStep();
+  if (!demo.started) { demo.started = true; setView("demo"); }
+}
+function pause() { demo.on = false; playBtn.textContent = "▶ 继续演示"; }
+function resetDemo() {
+  demo.on = false; demo.started = false; demo.i = 0; demo.t = 0; demo.th = 0; demo.bz = BZ0; demo.r = 50; demo.entry = { th: 0, bz: BZ0 };
+  applyPose(false); hud.style.display = "none"; playBtn.textContent = "▶ 运行演示"; markStep();
+  const xr = document.getElementById("xray");
+  if (demo.xrayWas !== null) { xr.checked = demo.xrayWas; applyShell(); demo.xrayWas = null; }
+}
+playBtn.onclick = () => demo.on ? pause() : start();
+document.getElementById("reset").onclick = resetDemo;
+document.getElementById("speed").onchange = e => demo.speed = +e.target.value;
+
+function applyPose(avoid) {
+  if (!rig.z) return;
+  rig.pivots.forEach(pv => pv.rotation.y = demo.th * Math.PI / 180);
+  rig.z.position.y = (demo.bz - BZ0) * 0.001;
+  rig.r.forEach(r => r.position.z = -(demo.r - 50) * 0.001);
+}
+function demoTick(dt) {
+  let seg = SEGS[demo.i];
+  demo.t += dt * demo.speed;
+  if (demo.t >= seg.T) {
+    demo.i = (demo.i + 1) % SEGS.length; demo.t = 0; demo.entry = { th: demo.th, bz: demo.bz };
+    seg = SEGS[demo.i]; markStep();
+  }
+  const p = seg.pat(demo.t), k = ease(demo.t / seg.blend);
+  demo.th = demo.entry.th + wrap(p.th - demo.entry.th) * k;
+  demo.bz = lerp(demo.entry.bz, p.bz, k);
+  // 撑臂在鞋带一侧（θ = 180° 方向），从轮毂到离底面 344 mm；刷头下沿低于它且转到这一侧时后退让开
+  const avoid = (demo.bz - 66) < ARM_TOP + 12 && Math.abs(wrap(demo.th - 180)) < 40;
+  const target = avoid ? Math.max(surfaceR(demo.th, demo.bz), 100) : surfaceR(demo.th, demo.bz);
+  demo.r += (target - demo.r) * Math.min(1, dt * demo.speed * 9);
+  applyPose(avoid);
+  const thShow = Math.round(wrap(demo.th));
+  document.getElementById("hudT").textContent = seg.name;
+  document.getElementById("hudN").textContent = seg.note;
+  document.getElementById("hudV").innerHTML =
+    `θ <b>${thShow > 0 ? "+" : ""}${thShow}°</b>（0° 为大底朝刷头）· 刷头中心 Z <b>${Math.round(demo.bz)} mm</b>（离鞋跟 ${Math.round(demo.bz - HEEL_Z)}）· ` +
+    `R <b>${Math.round(demo.r)} mm</b> · 目标刷压 <b>${seg.force}</b> · ` +
+    (avoid ? `<span class="avoid">避让撑臂（刷头后退）</span>` : `贴合鞋面`);
+}
+
+// ---------- 渲染循环 ----------
+const clock = new THREE.Clock();
+function resize() {
+  const w = innerWidth, h = innerHeight;
+  renderer.setSize(w, h); camera.aspect = w / h; camera.updateProjectionMatrix();
+}
+addEventListener("resize", resize); resize();
+
+// ---------- 录像模式：逐帧推进，由录制脚本调用 window.__frame(dt) ----------
+const VIDEO = new URLSearchParams(location.search).has("video");
+const V = { t: 0, intro: 3.0, trans: 2.4, outro: 4.5 };
+const DEMO_LEN = SEGS.reduce((s, g) => s + g.T, 0);
+const edgeShell = new THREE.LineBasicMaterial({ color: 0x1b1e24, transparent: true, opacity: 0.85 });
+function setShellAlpha(a) {
+  for (const p of parts) {
+    if (!isShell(p)) continue;
+    p.edges.material = edgeShell;
+    for (const m of (Array.isArray(p.mesh.material) ? p.mesh.material : [p.mesh.material])) {
+      const o = Math.min(m.userData.alpha, a), tr = o < 0.999;
+      if (m.transparent !== tr) { m.transparent = tr; m.needsUpdate = true; }
+      m.opacity = o; m.depthWrite = !tr;
+    }
+  }
+  edgeShell.opacity = 0.2 + 0.65 * Math.min(1, Math.max(0, (a - 0.12) / 0.88));
+}
+function placeCam(azDeg, elDeg, dist, tgt) {
+  const az = azDeg * Math.PI / 180, el = elDeg * Math.PI / 180;
+  camera.position.set(tgt.x + dist * Math.cos(el) * Math.sin(az), tgt.y + dist * Math.sin(el), tgt.z + dist * Math.cos(el) * Math.cos(az));
+  camera.lookAt(tgt);
+}
+const C0 = new THREE.Vector3(0, 0.355, 0.0), C1 = new THREE.Vector3(0, 0.40, 0.0);
+const AZ_DEMO = 105;
+if (VIDEO) {
+  document.body.classList.add("video");
+  renderer.setAnimationLoop(null);
+  window.__videoLength = V.intro + V.trans + DEMO_LEN + V.outro;
+  window.__frame = dt => {
+    V.t += dt; const t = V.t;
+    const tDemo0 = V.intro + V.trans, tOut0 = tDemo0 + DEMO_LEN;
+    if (t < V.intro) {
+      const u = t / V.intro;
+      setShellAlpha(1); placeCam(-50 + 30 * u, 24, 2.05, C0);
+    } else if (t < tDemo0) {
+      const k = ease((t - V.intro) / V.trans);
+      setShellAlpha(lerp(1, 0.12, ease((t - V.intro) / (V.trans * 0.7))));
+      placeCam(lerp(-20, AZ_DEMO, k), lerp(24, 16, k), lerp(2.05, 1.65, k), C0.clone().lerp(C1, k));
+    } else if (t < tOut0) {
+      if (!demo.on) { demo.on = true; demo.i = 0; demo.t = 0; demo.entry = { th: 0, bz: BZ0 }; hud.style.display = "block"; markStep(); }
+      demoTick(dt);
+      const td = t - tDemo0;
+      setShellAlpha(0.12); placeCam(AZ_DEMO + 12 * Math.sin(TAU * td / 45), 16 + 3 * Math.sin(TAU * td / 30), 1.65, C1);
+    } else {
+      if (demo.on) {
+        demo.on = false; markStep(); [...vsteps.children].forEach(b => { b.classList.remove("on"); b.classList.add("done"); });
+        document.getElementById("hudT").textContent = "小结";
+        document.getElementById("hudN").textContent = "一个刷头 + 鞋转，大底、内外两侧、鞋面鞋带、后跟、跟底外圈、鞋尖都能刷到。刷不到的是：鞋口一圈和鞋舌最上缘（撑臂在这一侧）、跟底正中心约 Φ30、鞋尖最顶点。";
+        document.getElementById("hudV").innerHTML = "下一步：在 G0 单柱试验台上实测覆盖率、刷压精度和网面损伤，再定量产方案。";
+      }
+      const td = t - tDemo0;
+      setShellAlpha(0.12); placeCam(AZ_DEMO + 12 * Math.sin(TAU * td / 45), 16 + 3 * Math.sin(TAU * td / 30), 1.65, C1);
+    }
+    renderer.render(scene, camera);
+  };
+}
+
+if (!VIDEO) renderer.setAnimationLoop(() => {
+  const dt = Math.min(clock.getDelta(), 0.05);
+  if (demo.on) demoTick(dt);
+  if (anim) {
+    anim.t = Math.min(1, anim.t + 0.06); const k = 1 - Math.pow(1 - anim.t, 3);
+    camera.position.lerpVectors(anim.p0, anim.p1, k); controls.target.lerpVectors(anim.q0, anim.q1, k);
+    if (anim.t >= 1) anim = null;
+  }
+  controls.update(); renderer.render(scene, camera);
+});
+</script>
+</body>
+</html>

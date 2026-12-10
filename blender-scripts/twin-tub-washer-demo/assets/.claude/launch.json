@@ -1,0 +1,16 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "twin-commercial-studio",
+      "url": "http://localhost:3123",
+      "port": 3123
+    },
+    {
+      "name": "v5-shoe-washer-viewer",
+      "runtimeExecutable": "/bin/sh",
+      "runtimeArgs": ["-c", "cd /private/tmp/claude-501/-Users-<MAINTAINER>-Documents-ClaudeCodeProjects------------assets/48fb665b-74cb-42cc-958f-52e3282a643f/scratchpad/v5viewer && exec python3 -m http.server 8765 --bind 127.0.0.1"],
+      "port": 8765
+    }
+  ]
+}

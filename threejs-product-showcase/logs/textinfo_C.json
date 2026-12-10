@@ -1,0 +1,362 @@
+[
+ {
+  "frame": 55,
+  "shot": "C1",
+  "style": "title",
+  "value": "上下双筒 分区洗护",
+  "tone": null,
+  "plate": false,
+  "color": "rgb(31, 33, 36)",
+  "rect": [
+   267.21875,
+   1539,
+   551.171875,
+   84
+  ]
+ },
+ {
+  "frame": 165,
+  "shot": "C2",
+  "style": "title",
+  "value": "上筒 贴身小件",
+  "tone": null,
+  "plate": false,
+  "color": "rgb(31, 33, 36)",
+  "rect": [
+   333.3125,
+   204.59375,
+   418.96875,
+   84
+  ]
+ },
+ {
+  "frame": 315,
+  "shot": "C3",
+  "style": "title",
+  "value": "下筒 袜子分区",
+  "tone": null,
+  "plate": false,
+  "color": "rgb(31, 33, 36)",
+  "rect": [
+   333.3125,
+   1539,
+   418.96875,
+   84
+  ]
+ },
+ {
+  "frame": 489,
+  "shot": "C4",
+  "style": "tag",
+  "value": "结构示意",
+  "tone": null,
+  "plate": true,
+  "color": "rgb(63, 67, 72)",
+  "rect": [
+   75.59375,
+   138.234375,
+   170.46875,
+   62.4375
+  ]
+ },
+ {
+  "frame": 489,
+  "shot": "C4",
+  "style": "title",
+  "value": "上筒 贴身小件",
+  "tone": null,
+  "plate": false,
+  "color": "rgb(31, 33, 36)",
+  "rect": [
+   333.3125,
+   1539,
+   418.96875,
+   84
+  ]
+ },
+ {
+  "frame": 487,
+  "shot": "C4",
+  "style": "tag",
+  "value": "结构示意",
+  "tone": null,
+  "plate": true,
+  "color": "rgb(63, 67, 72)",
+  "rect": [
+   75.59375,
+   138.234375,
+   170.46875,
+   62.4375
+  ]
+ },
+ {
+  "frame": 487,
+  "shot": "C4",
+  "style": "title",
+  "value": "上筒 贴身小件",
+  "tone": null,
+  "plate": false,
+  "color": "rgb(31, 33, 36)",
+  "rect": [
+   333.3125,
+   1539,
+   418.96875,
+   84
+  ]
+ },
+ {
+  "frame": 615,
+  "shot": "C5",
+  "style": "tag",
+  "value": "结构示意",
+  "tone": null,
+  "plate": true,
+  "color": "rgb(63, 67, 72)",
+  "rect": [
+   75.59375,
+   138.234375,
+   170.46875,
+   62.4375
+  ]
+ },
+ {
+  "frame": 750,
+  "shot": "C6",
+  "style": "tag",
+  "value": "结构示意",
+  "tone": null,
+  "plate": true,
+  "color": "rgb(63, 67, 72)",
+  "rect": [
+   75.59375,
+   138.234375,
+   170.46875,
+   62.4375
+  ]
+ },
+ {
+  "frame": 750,
+  "shot": "C6",
+  "style": "title",
+  "value": "下筒 袜子分区",
+  "tone": null,
+  "plate": false,
+  "color": "rgb(31, 33, 36)",
+  "rect": [
+   333.3125,
+   1539,
+   418.96875,
+   84
+  ]
+ },
+ {
+  "frame": 751,
+  "shot": "C6",
+  "style": "tag",
+  "value": "结构示意",
+  "tone": null,
+  "plate": true,
+  "color": "rgb(63, 67, 72)",
+  "rect": [
+   75.59375,
+   138.234375,
+   170.46875,
+   62.4375
+  ]
+ },
+ {
+  "frame": 751,
+  "shot": "C6",
+  "style": "title",
+  "value": "下筒 袜子分区",
+  "tone": null,
+  "plate": false,
+  "color": "rgb(31, 33, 36)",
+  "rect": [
+   333.3125,
+   1539,
+   418.96875,
+   84
+  ]
+ },
+ {
+  "frame": 870,
+  "shot": "C7",
+  "style": "title",
+  "value": "壁挂安装 释放台面",
+  "tone": null,
+  "plate": false,
+  "color": "rgb(31, 33, 36)",
+  "rect": [
+   267.21875,
+   1539,
+   551.171875,
+   84
+  ]
+ },
+ {
+  "frame": 961,
+  "shot": "C8",
+  "style": "title",
+  "value": "曲面玻璃门",
+  "tone": "plate",
+  "plate": true,
+  "color": "rgb(242, 243, 244)",
+  "rect": [
+   342.015625,
+   1536,
+   401.578125,
+   124.015625
+  ]
+ },
+ {
+  "frame": 1050,
+  "shot": "C9",
+  "style": "tag",
+  "value": "竖版 · 灰色",
+  "tone": null,
+  "plate": true,
+  "color": "rgb(63, 67, 72)",
+  "rect": [
+   75.59375,
+   138.234375,
+   274.921875,
+   73.59375
+  ]
+ },
+ {
+  "frame": 1050,
+  "shot": "C9",
+  "style": "title",
+  "value": "白色 / 灰色 可选\n横版 / 竖版 可选",
+  "tone": null,
+  "plate": false,
+  "color": "rgb(31, 33, 36)",
+  "rect": [
+   298.78125,
+   1491,
+   488.03125,
+   174.71875
+  ]
+ },
+ {
+  "frame": 1110,
+  "shot": "C9",
+  "style": "tag",
+  "value": "竖版 · 白色",
+  "tone": null,
+  "plate": true,
+  "color": "rgb(63, 67, 72)",
+  "rect": [
+   75.59375,
+   138.234375,
+   274.921875,
+   73.59375
+  ]
+ },
+ {
+  "frame": 1110,
+  "shot": "C9",
+  "style": "title",
+  "value": "白色 / 灰色 可选\n横版 / 竖版 可选",
+  "tone": null,
+  "plate": false,
+  "color": "rgb(31, 33, 36)",
+  "rect": [
+   298.78125,
+   1491,
+   488.03125,
+   174.71875
+  ]
+ },
+ {
+  "frame": 1192,
+  "shot": "C9",
+  "style": "tag",
+  "value": "横版 · 灰色",
+  "tone": null,
+  "plate": true,
+  "color": "rgb(63, 67, 72)",
+  "rect": [
+   75.59375,
+   138.234375,
+   274.921875,
+   73.59375
+  ]
+ },
+ {
+  "frame": 1192,
+  "shot": "C9",
+  "style": "title",
+  "value": "白色 / 灰色 可选\n横版 / 竖版 可选",
+  "tone": null,
+  "plate": false,
+  "color": "rgb(31, 33, 36)",
+  "rect": [
+   298.78125,
+   1491,
+   488.03125,
+   174.71875
+  ]
+ },
+ {
+  "frame": 1297,
+  "shot": "C9",
+  "style": "tag",
+  "value": "横版 · 白色",
+  "tone": null,
+  "plate": true,
+  "color": "rgb(63, 67, 72)",
+  "rect": [
+   75.59375,
+   138.234375,
+   274.921875,
+   73.59375
+  ]
+ },
+ {
+  "frame": 1297,
+  "shot": "C9",
+  "style": "title",
+  "value": "白色 / 灰色 可选\n横版 / 竖版 可选",
+  "tone": null,
+  "plate": false,
+  "color": "rgb(31, 33, 36)",
+  "rect": [
+   298.78125,
+   1491,
+   488.03125,
+   174.71875
+  ]
+ },
+ {
+  "frame": 1185,
+  "shot": "C9",
+  "style": "tag",
+  "value": "横版 · 灰色",
+  "tone": null,
+  "plate": true,
+  "color": "rgb(63, 67, 72)",
+  "rect": [
+   75.59375,
+   138.234375,
+   274.921875,
+   73.59375
+  ]
+ },
+ {
+  "frame": 1185,
+  "shot": "C9",
+  "style": "title",
+  "value": "白色 / 灰色 可选\n横版 / 竖版 可选",
+  "tone": null,
+  "plate": false,
+  "color": "rgb(31, 33, 36)",
+  "rect": [
+   298.78125,
+   1491,
+   488.03125,
+   174.71875
+  ]
+ }
+]

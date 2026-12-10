@@ -1,0 +1,13 @@
+C 清晰解说女声（2026-10-05）
+
+1. 修改本文件夹内的“配音文案.txt”并保存。
+2. 双击“Mac-自然配音.command”。
+3. 在“审核区/配音试听”听本次 WAV，核对读音后用于剪辑。
+
+默认仅使用你已选定的C女声（VoxCPM2）。本地离线生成，不上传文案或声音。
+原Piper、Qwen 0.6B、Qwen 1.7B模型已按你的要求卸载；既有音频、视频和实拍素材保留。
+为适应8GB内存，长文案会按标点拆段；每次最多300字，单句建议不超过45字。
+生成时请勿同时渲染视频。每次建立新输出目录，不覆盖旧文件。
+模型：$HOME/Documents/Codex/抖音工作流/runtime/voices/voxcpm2-4bit
+项目：https://github.com/OpenBMB/VoxCPM
+Mac适配：https://github.com/Blaizzy/mlx-audio

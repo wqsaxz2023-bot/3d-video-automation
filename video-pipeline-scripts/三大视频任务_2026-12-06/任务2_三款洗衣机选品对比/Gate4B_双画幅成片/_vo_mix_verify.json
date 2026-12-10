@@ -1,0 +1,146 @@
+{
+  "timeline": [
+    {
+      "shot": "M1",
+      "file": "W2_VO_01.wav",
+      "raw_dur": 6.44,
+      "trimmed_dur": 6.208,
+      "placed_start": 0.1,
+      "placed_end": 6.044,
+      "placed_dur": 5.944,
+      "gap_to_next": 0.276
+    },
+    {
+      "shot": "M2",
+      "file": "W2_VO_02.wav",
+      "raw_dur": 9.97,
+      "trimmed_dur": 9.678,
+      "placed_start": 6.32,
+      "placed_end": 15.595,
+      "placed_dur": 9.275,
+      "gap_to_next": 0.225
+    },
+    {
+      "shot": "M3",
+      "file": "W2_VO_03.wav",
+      "raw_dur": 10.02,
+      "trimmed_dur": 9.709,
+      "placed_start": 15.82,
+      "placed_end": 25.109,
+      "placed_dur": 9.289,
+      "gap_to_next": 0.241
+    },
+    {
+      "shot": "M4",
+      "file": "W2_VO_04.wav",
+      "raw_dur": 11.46,
+      "trimmed_dur": 11.194,
+      "placed_start": 25.35,
+      "placed_end": 36.075,
+      "placed_dur": 10.725,
+      "gap_to_next": 0.325
+    },
+    {
+      "shot": "M5",
+      "file": "W2_VO_05.wav",
+      "raw_dur": 10.26,
+      "trimmed_dur": 10.039,
+      "placed_start": 36.4,
+      "placed_end": 45.989,
+      "placed_dur": 9.589,
+      "gap_to_next": 0.231
+    },
+    {
+      "shot": "M6",
+      "file": "W2_VO_06.wav",
+      "raw_dur": 7.16,
+      "trimmed_dur": 6.953,
+      "placed_start": 46.22,
+      "placed_end": 52.876,
+      "placed_dur": 6.656,
+      "gap_to_next": 0.424
+    }
+  ],
+  "results": {
+    "16x9": {
+      "ffprobe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1920,
+            "height": 1080,
+            "pix_fmt": "yuv420p",
+            "r_frame_rate": "30/1"
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "sample_rate": "48000",
+            "channels": 2,
+            "r_frame_rate": "0/0"
+          }
+        ],
+        "format": {
+          "duration": "53.290667",
+          "size": "27183722",
+          "bit_rate": "4080822"
+        }
+      },
+      "loudness": {
+        "input_i": "-15.08",
+        "input_tp": "-1.41",
+        "input_lra": "2.60",
+        "input_thresh": "-25.52",
+        "output_i": "-15.11",
+        "output_tp": "-1.23",
+        "output_lra": "2.70",
+        "output_thresh": "-25.55",
+        "normalization_type": "dynamic",
+        "target_offset": "0.11"
+      }
+    },
+    "9x16": {
+      "ffprobe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1080,
+            "height": 1920,
+            "pix_fmt": "yuv420p",
+            "r_frame_rate": "30/1"
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "sample_rate": "48000",
+            "channels": 2,
+            "r_frame_rate": "0/0"
+          }
+        ],
+        "format": {
+          "duration": "53.290667",
+          "size": "10050807",
+          "bit_rate": "1508828"
+        }
+      },
+      "loudness": {
+        "input_i": "-15.08",
+        "input_tp": "-1.41",
+        "input_lra": "2.60",
+        "input_thresh": "-25.52",
+        "output_i": "-15.11",
+        "output_tp": "-1.23",
+        "output_lra": "2.70",
+        "output_thresh": "-25.55",
+        "normalization_type": "dynamic",
+        "target_offset": "0.11"
+      }
+    }
+  }
+}

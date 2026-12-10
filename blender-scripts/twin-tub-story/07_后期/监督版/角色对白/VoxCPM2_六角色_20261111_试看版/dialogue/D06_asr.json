@@ -1,0 +1,22 @@
+{
+  "id": "D06",
+  "file": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/dialogue/D06.wav",
+  "sha256": "5eb737438a70a867e2ed62cb13b0135c0fe11bf3f475632396f15cf6d37137eb",
+  "expected_text": "嘘，别吵醒猫！",
+  "asr_transcript": "嘻!别吵醒猫，",
+  "normalized_match": false,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.44,
+      "text": "嘻!别吵醒猫，",
+      "avg_logprob": -0.6619377692540487,
+      "no_speech_prob": 0.060650408267974854
+    }
+  ],
+  "seconds": 2.435,
+  "duration_target_met": false,
+  "voice": "zuozuo",
+  "reference": "$HOME/Documents/ClaudeCodeProjects/双桶_小衣服搬家记/07_后期/监督版/角色对白/VoxCPM2_六角色_20261111_试看版/references/R03_左袜_v2.wav",
+  "voice_acceptance": "pending_human_listening"
+}
